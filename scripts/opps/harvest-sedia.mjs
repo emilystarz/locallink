@@ -21,7 +21,7 @@ async function page(n, types) {
 const all = [];
 for (let n = 1; ; n++) { const p = await page(n, ['1', '6', '8']); all.push(...p.results); if (all.length >= p.totalResults || !p.results.length) break; await sleep(500); }
 console.log(`search: ${all.length} open/forthcoming calls`);
-const seen = new Set(), out = [], skipped = {};
+const seen = new Set(), out = [], skipped = {}, full = [];
 let shown = false;
 for (const r of all) {
   const m = r.metadata, type = first(m.type), id = first(m.identifier);
@@ -40,6 +40,7 @@ for (const r of all) {
     await sleep(300);
   }
   const conditions = topic ? strip(topic.conditions ?? topic.topicConditions ?? '') : '';
+  if (topic && status === 'open') full.push({ id, title, deadlines, conditions, description: strip(topic.description ?? ''), budget: topic.budgetOverviewJSONItem ?? null, actions: topic.actions ?? null, supportInfo: strip(topic.supportInfo ?? '') });
   const providerName = type === '8' ? (info.match(/launched solely by ([^.]+)\./i)?.[1] ?? 'EU-funded project (third-party call)') : 'European Commission / EU funding body';
   const url = r.url;
   out.push({
@@ -62,5 +63,6 @@ for (const r of all) {
 }
 mkdirSync('research/opportunities/staging', { recursive: true });
 writeFileSync('research/opportunities/staging/sedia.json', JSON.stringify({ batch: `staging-sedia-${today}`, format: 3, created: today, source: 'EU Funding & Tenders Portal (open and forthcoming calls)', source_key: 'eu-funding-tenders', listings: out.map(normalize) }, null, 1));
+writeFileSync('research/opportunities/staging/sedia-conditions.json', JSON.stringify({ created: today, note: 'Full topic conditions for open EU calls (research input, not listings).', topics: full }, null, 1));
 const c = (f) => out.filter(f).length;
 console.log(`staged ${out.length}: EU topics ${c((l) => l.type_code === '1')}, JU ${c((l) => l.type_code === '6')}, third-party calls ${c((l) => l.type_code === '8')}; open ${c((l) => l.call_status === 'open')}, forthcoming ${c((l) => l.call_status === 'forthcoming')}; with topic conditions ${c((l) => l._conditions_excerpt)}; skipped ${JSON.stringify(skipped)}`);

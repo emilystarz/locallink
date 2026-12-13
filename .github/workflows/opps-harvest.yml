@@ -25,7 +25,7 @@ jobs:
         run: |
           for s in $(echo "${{ inputs.sources }}" | tr ',' ' '); do echo "== $s"; node scripts/opps/harvest-$s.mjs | tee -a "$GITHUB_STEP_SUMMARY"; done
       - name: Validate staged batches
-        run: for f in research/opportunities/staging/*.json; do node scripts/validate-batch.mjs "$f" | tail -3; done
+        run: for f in research/opportunities/staging/*.json; do case "$f" in *-conditions.json) continue;; esac; node scripts/validate-batch.mjs "$f" | tail -3; done
       - name: Commit staging files to the research-staging branch
         run: |
           mkdir -p /tmp/stage && cp research/opportunities/staging/*.json /tmp/stage/
