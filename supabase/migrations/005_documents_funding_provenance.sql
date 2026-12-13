@@ -137,3 +137,6 @@ create trigger resources_before_write_v5 before insert or update on public.resou
   for each row execute function public.resources_before_write_v5();
 
 grant all on all tables in schema public to service_role;
+
+-- let the API see the new/removed columns immediately
+notify pgrst, 'reload schema';

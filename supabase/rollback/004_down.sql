@@ -137,3 +137,6 @@ delete from public.categories c
    and not exists (select 1 from public.community_needs n where n.category = c.slug);
 alter table public.categories drop constraint if exists categories_kind_check;
 alter table public.categories drop column if exists kind;
+
+-- let the API see the new/removed columns immediately
+notify pgrst, 'reload schema';

@@ -54,19 +54,34 @@ function diff(a, b) {
 }
 const fmtDiff = (d) => Object.entries(d).map(([k, v]) => `| ${k} | ${v.added.length} | ${v.removed.length} | ${v.changed.length} | ${[...v.added.map((x) => '+' + x), ...v.removed.map((x) => '−' + x), ...v.changed.map((x) => '~' + x)].slice(0, 40).join(', ')}${v.added.length + v.removed.length + v.changed.length > 40 ? ' …' : ''} |`).join('\n');
 
-// ---------------- data digests over a fixed column list ----------------
+// ---------------- per-row digests over a fixed column list, keyed by primary key ----------------
 async function columnsNow() {
   const rows = await q(`select table_name t, array_agg(column_name::text order by ordinal_position) c from information_schema.columns where table_schema='public' and table_name in (select tablename from pg_tables where schemaname='public') group by 1`);
-  return new Map(rows.map((r) => [r.t, r.c]));
+  const pks = await q(`select c.relname t, array_agg(a.attname::text order by a.attnum) k from pg_index i join pg_class c on c.oid=i.indrelid join pg_attribute a on a.attrelid=c.oid and a.attnum = any(i.indkey) where i.indisprimary and c.relnamespace='public'::regnamespace group by 1`);
+  const pk = new Map(pks.map((r) => [r.t, r.k]));
+  return new Map(rows.map((r) => [r.t, { cols: r.c, pk: pk.get(r.t) ?? r.c }]));
 }
 async function digests(colMap) {
   const out = new Map();
-  for (const [t, cols] of colMap) {
-    const list = cols.map((c) => `"${c}"`).join(',');
-    const [r] = await q(`select count(*)::int n, md5(coalesce(string_agg(x, '|' order by x), '')) h from (select row(${list})::text x from public."${t}") s`);
-    out.set(t, r);
+  for (const [t, { cols, pk }] of colMap) {
+    const rows = await q(`select row(${pk.map((c) => `"${c}"`).join(',')})::text k, md5(row(${cols.map((c) => `"${c}"`).join(',')})::text) h from public."${t}"`);
+    out.set(t, new Map(rows.map((r) => [r.k, r.h])));
   }
   return out;
+}
+function compareRows(before, after) {
+  let kept = 0, changed = 0, missing = 0;
+  for (const [k, h] of before) { const a = after.get(k); if (a === undefined) missing++; else if (a === h) kept++; else changed++; }
+  return { kept, changed, missing, added: [...after.keys()].filter((k) => !before.has(k)).length };
+}
+/** Wait until the API (PostgREST) has reloaded its schema cache and sees (or no longer sees) a column. */
+async function waitForColumn(col, present) {
+  for (let i = 0; i < 40; i++) {
+    const { error } = await anon.from('resources').select(`id,${col}`).limit(1);
+    if (Boolean(error) !== present) return true;
+    await new Promise((r) => setTimeout(r, 500));
+  }
+  return false;
 }
 
 // ---------------- auth users ----------------
@@ -165,19 +180,20 @@ for (const f of ['004_all_ages_directory', '005_documents_funding_provenance', '
 for (const f of ['004_all_ages_directory', '005_documents_funding_provenance', '006_map_indexes']) apply(`supabase/migrations/${f}.sql`);
 check(true, 'all three migrations re-run cleanly (idempotent)');
 
+check(await waitForColumn('map_layer', true), 'the API sees the new columns after the migration (schema cache reloaded)');
 const after = await catalog();
 log('\n### Schema: before → after\n\n| Object | Added | Removed | Changed | Items |\n|---|---|---|---|---|');
 log(fmtDiff(diff(before, after)));
 const d1 = diff(before, after);
 check(d1.cols.removed.length === 0 && d1.pol.removed.length === 0 && d1.pol.changed.length === 0 && d1.rls.changed.length === 0, 'no column, RLS policy or RLS setting removed or changed');
 
-log('\n### Data preservation (every pre-existing column of every table)\n\n| Table | Rows before | Rows after | Values identical |\n|---|---|---|---|');
+log('\n### Data preservation (every pre-existing row, every pre-existing column)\n\n| Table | Rows before | Unchanged | Changed | Missing | New rows added by the migration |\n|---|---|---|---|---|---|');
 const dataAfter = await digests(colsBefore);
 let allSame = true;
 for (const [t, b] of dataBefore) {
-  const a = dataAfter.get(t); const same = a && a.n === b.n && a.h === b.h;
-  if (!same) allSame = false;
-  log(`| ${t} | ${b.n} | ${a?.n} | ${same ? 'yes' : '**NO**'} |`);
+  const c = compareRows(b, dataAfter.get(t) ?? new Map());
+  if (c.changed || c.missing) allSame = false;
+  log(`| ${t} | ${b.size} | ${c.kept} | ${c.changed ? `**${c.changed}**` : 0} | ${c.missing ? `**${c.missing}**` : 0} | ${c.added} |`);
 }
 check(allSame, 'every existing row keeps every existing value (including updated_at) after 004–006');
 const [{ n: authAfter }] = await q('select count(*)::int n from auth.users');
@@ -189,6 +205,7 @@ check(typed === 0, 'every listing has the listing type of its category');
 
 log('\n## 3. Rollback 006 → 005 → 004, then re-apply\n');
 for (const f of ['006_down', '005_down', '004_down']) log(`- ${f} in ${apply(`supabase/rollback/${f}.sql`)} ms`);
+check(await waitForColumn('map_layer', false), 'the API stops seeing removed columns after the rollback');
 const rolled = await catalog();
 const d2 = diff(before, rolled);
 log('\n| Object | Added | Removed | Changed | Items |\n|---|---|---|---|---|');
@@ -196,11 +213,12 @@ log(fmtDiff(d2));
 const residual = Object.values(d2).reduce((n, v) => n + v.added.length + v.removed.length + v.changed.length, 0);
 check(residual === 0, 'after rollback the schema is identical to before 004', `${residual} differences`);
 const dataRolled = await digests(colsBefore);
-check([...dataBefore].every(([t, b]) => dataRolled.get(t)?.h === b.h && dataRolled.get(t)?.n === b.n), 'after rollback every pre-existing value is identical to before 004');
+check([...dataBefore].every(([t, b]) => { const c = compareRows(b, dataRolled.get(t) ?? new Map()); return !c.changed && !c.missing && !c.added; }), 'after rollback every table holds exactly the rows and values it had before 004');
 const [{ ok: snapOk }] = await q(`select (select md5(string_agg(x, '|' order by x)) from (select row(r.*)::text x from backup_before_004.resources r) s)
   = (select md5(string_agg(x, '|' order by x)) from (select row(r.*)::text x from public.resources r) s) ok`);
 check(snapOk, 'the recovery snapshot (000) matches the rolled-back resources table exactly');
 for (const f of ['004_all_ages_directory', '005_documents_funding_provenance', '006_map_indexes']) apply(`supabase/migrations/${f}.sql`);
+check(await waitForColumn('required_documents', true), 'the API sees the columns again after re-applying');
 const reapplied = await catalog();
 const d3 = diff(after, reapplied);
 check(Object.values(d3).every((v) => !v.added.length && !v.removed.length && !v.changed.length), 're-applying after a rollback gives the same schema as the first apply');
@@ -223,11 +241,11 @@ log('\n## 5. ODbL extract\n');
   check(x1.count === 3 && x1.records.every((r) => r.source_key === 'paris-sanisettes'), 'the extract contains exactly the Paris-derived rows', `${x1.count} records`);
   check(!x1.records.some((r) => 'submitted_by' in r || 'report_count' in r), 'account and moderation fields are left out');
   check(/ODbL/.test(x1.licence) && /Open Database License/.test(x1.notice) && x1.sources.length === 2 && Boolean(x1.method), 'licence, notice, source links and method are in the extract header');
-  const pid = ins.data.find((r) => r.source_key === 'paris-sanisettes').id;
+  const pid = ins.data?.find((r) => r.source_key === 'paris-sanisettes')?.id;
   await admin.from('resources').update({ hours_text: '06h00 - 22h00 (corrected)' }).eq('id', pid);
   const x2 = run();
   check(x2.records.find((r) => r.id === pid)?.hours_text === '06h00 - 22h00 (corrected)', 'a correction to a Paris record appears in the next extract');
-  await admin.from('resources').delete().in('id', ins.data.map((r) => r.id));
+  if (ins.data) await admin.from('resources').delete().in('id', ins.data.map((r) => r.id));
 }
 
 log(`\n## Result: ${failures ? `**${failures} FAILED**` : 'all checks passed'}`);

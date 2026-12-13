@@ -28,3 +28,6 @@ delete from public.categories c
                   'public_consultation','artist_residency','call_for_submissions','incubator_accelerator')
    and not exists (select 1 from public.resources r where r.category = c.slug)
    and not exists (select 1 from public.community_needs n where n.category = c.slug);
+
+-- let the API see the new/removed columns immediately
+notify pgrst, 'reload schema';

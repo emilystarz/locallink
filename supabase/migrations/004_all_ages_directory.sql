@@ -299,3 +299,6 @@ alter table public.verification_evidence add constraint verification_evidence_st
   check (status_set in ('verified','people_sent','unverified','needs_review','expired'));
 
 grant all on all tables in schema public to service_role;
+
+-- let the API see the new/removed columns immediately
+notify pgrst, 'reload schema';

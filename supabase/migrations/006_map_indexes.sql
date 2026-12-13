@@ -11,3 +11,6 @@ create index if not exists resources_lat_lng_idx on public.resources (lat, lng) 
 create index if not exists resources_layer_lat_lng_idx on public.resources (map_layer, lat, lng) where lat is not null;
 -- list pages filter by listing type and format before paging
 create index if not exists resources_type_mode_idx on public.resources (listing_type, mode);
+
+-- let the API see the new/removed columns immediately
+notify pgrst, 'reload schema';
