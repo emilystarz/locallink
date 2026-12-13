@@ -1,0 +1,30 @@
+# Paris (Ville de Paris / Eau de Paris)
+https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/fontaines-a-boire/records?limit=3
+https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/sanisettesparis/records?limit=3
+https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/ilots-de-fraicheur-equipements-activites/records?limit=3
+https://opendata.paris.fr/api/explore/v2.1/catalog/datasets?where=search(%22biblioth%C3%A8ques%22)&limit=10&select=dataset_id
+# Australia national + Melbourne
+https://data.gov.au/data/api/3/action/package_show?id=553b3049-2b8b-46a2-95e6-640d7986a8c1
+https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/public-toilets/records?limit=2
+https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/drinking-fountains/records?limit=2
+# New York City
+https://data.cityofnewyork.us/resource/sejx-2gn3.json?$limit=2
+https://data.cityofnewyork.us/resource/feuq-due4.json?$limit=2
+https://www.bklynlibrary.org/api/locations/v1/map
+# Toronto
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=library-branch-general-information
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_search?q=drop-in&rows=10
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_search?q=washroom&rows=10
+# Latin America
+https://data.buenosaires.gob.ar/api/3/action/package_search?q=bibliotecas&rows=10
+https://data.buenosaires.gob.ar/api/3/action/package_search?q=salud&rows=10
+https://datos.cdmx.gob.mx/api/3/action/package_search?q=bibliotecas&rows=10
+https://datosabiertos.bogota.gov.co/api/3/action/package_search?q=bibliotecas&rows=10
+# Asia
+https://data.gov.sg/api/action/package_search?q=library
+https://api-open.data.gov.sg/v2/public/api/datasets?page=1
+https://data.gov.hk/en-data/api/3/action/package_search?q=library
+# Europe more
+https://data.stad.gent/api/explore/v2.1/catalog/datasets?where=search(%22toilet%22)&limit=10&select=dataset_id
+https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets?where=search(%22fontaine%22)&limit=10&select=dataset_id
+https://data.toulouse-metropole.fr/api/explore/v2.1/catalog/datasets?where=search(%22fontaines%22)&limit=10&select=dataset_id
