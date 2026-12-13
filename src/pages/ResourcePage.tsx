@@ -1,6 +1,7 @@
 import { useLocation, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useStore } from '../lib/store';
+import { usePlaceQuery } from '../lib/mapData';
 import ResourceDetail from '../components/ResourceDetail';
 import MapView from '../components/MapView';
 import { CATEGORY_META } from '../lib/categories';
@@ -12,8 +13,11 @@ export default function ResourcePage() {
   const { resources, mode } = useStore();
   const location = useLocation();
   const published = (location.state as { published?: string } | null)?.published;
-  const r = resources.find((x) => x.id === id);
-  if (!r) return <div className="page page--narrow"><p className="muted">{mode === 'loading' ? t('common.loading') : t('detail.notFound')}</p></div>;
+  const stored = resources.find((x) => x.id === id);
+  // places are not in the store (they load by map area): look this one up on its own
+  const fetched = usePlaceQuery(!stored && id ? `id:${id}` : null, (q) => q.eq('id', id!), 1);
+  const r = stored ?? fetched.rows[0];
+  if (!r) return <div className="page page--narrow"><p className="muted">{mode === 'loading' || fetched.loading ? t('common.loading') : t('detail.notFound')}</p></div>;
   return (
     <div className="page page--detail">
       {published && <Notice kind="success">{published === 'updated' ? t('contribute.updated') : t('contribute.published')}</Notice>}

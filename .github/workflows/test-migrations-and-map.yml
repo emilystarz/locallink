@@ -1,0 +1,62 @@
+name: Test migrations and map (disposable database)
+# Manual. Starts a throwaway local Supabase inside the GitHub runner — it never connects to the live project
+# and uses no repository secrets. Tests migrations 004–006 (schema, data preservation, RLS, rollback, ODbL extract)
+# and then measures the map with ~32,000 synthetic places. Reports: the run summary and the "test-reports" artifact.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm i --no-save pg@8 playwright@1
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Start a disposable local Supabase (empty, no link to the live project)
+        run: |
+          mkdir -p /tmp/sb && cd /tmp/sb
+          supabase init < /dev/null || true
+          test -f supabase/config.toml
+          supabase start -x realtime,storage-api,imgproxy,postgres-meta,studio,edge-runtime,logflare,vector,supavisor,mailpit \
+            || supabase start -x realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector \
+            || supabase start
+          supabase status -o env > /tmp/sb/env.txt
+          node -e "
+            const t=require('fs').readFileSync('/tmp/sb/env.txt','utf8'); const g=(k)=>(t.match(new RegExp('^'+k+'=\"?([^\"\\n]+)','m'))||[])[1];
+            const v={API_URL:g('API_URL'),DB_URL:g('DB_URL'),ANON_KEY:g('ANON_KEY')||g('PUBLISHABLE_KEY'),SERVICE_ROLE_KEY:g('SERVICE_ROLE_KEY')||g('SECRET_KEY')};
+            for (const [k,x] of Object.entries(v)) { if(!x) { console.error('missing '+k); process.exit(1);} if(/KEY/.test(k)) console.log('::add-mask::'+x); require('fs').appendFileSync(process.env.GITHUB_ENV, k+'='+x+'\n'); }"
+      - name: Migration tests (004, 005, 006 on a copy of the live schema)
+        run: node tests/migration/run.mjs
+      - name: Seed ~32,000 synthetic places for the map test
+        run: psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/perf/seed-places.sql
+      - name: Build the site against the disposable database
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ env.API_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ env.ANON_KEY }}
+      - name: Map load test (desktop, mobile Fast 3G with slow CPU, Slow 3G)
+        run: |
+          (npx vite preview --port 4173 --strictPort > /tmp/preview.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf http://localhost:4173/ > /dev/null && break; sleep 1; done
+          which google-chrome || npx playwright install chromium
+          BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
+      - name: Print reports
+        if: always()
+        run: cat tests/migration/report.md tests/perf/report.md 2>/dev/null || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: test-reports
+          path: |
+            tests/migration/report.md
+            tests/perf/report.md
+          retention-days: 30

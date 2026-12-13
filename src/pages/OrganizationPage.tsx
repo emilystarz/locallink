@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeft, ExternalLink, Flag, Pencil, Plus } from 'lucide-react';
 import { useStore, usePublicResources } from '../lib/store';
+import { usePlaceQuery } from '../lib/mapData';
 import { supabase } from '../lib/supabase';
 import MapView from '../components/MapView';
 import ResourceCard from '../components/ResourceCard';
@@ -24,7 +25,8 @@ export default function OrganizationPage() {
     if (o?.submitted_by) void loadDisplayNames([o.submitted_by]);
   }, [o?.submitted_by, loadDisplayNames]);
 
-  const linked = useMemo(() => resources.filter((r) => r.organization_id === id), [resources, id]);
+  const orgPlaces = usePlaceQuery(id ? `org:${id}` : null, (q) => q.eq('organization_id', id!).eq('hidden', false).order('title'), 300);
+  const linked = useMemo(() => [...resources.filter((r) => r.organization_id === id), ...orgPlaces.rows.filter((r) => !r.hidden)], [resources, id, orgPlaces.rows]);
   const events = linked.filter((r) => r.category === 'event');
   const volunteer = linked.filter((r) => r.category === 'volunteering');
   const other = linked.filter((r) => r.category !== 'event' && r.category !== 'volunteering');

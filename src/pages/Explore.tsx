@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ChevronDown, ChevronUp, LocateFixed, MapPin, Search, SlidersHorizontal } from 'lucide-react';
@@ -8,6 +8,7 @@ import MapView, { type Bounds, type MapHandle } from '../components/MapView';
 import ResourceCard from '../components/ResourceCard';
 import ResourceDetail from '../components/ResourceDetail';
 import { useStore, usePublicResources } from '../lib/store';
+import { placeLoader, useMapPlaces } from '../lib/mapData';
 import { CATEGORY_META } from '../lib/categories';
 import { distanceKm, searchPlaces, type Place } from '../lib/geo';
 import { isClosed } from '../lib/format';
@@ -26,8 +27,8 @@ function inBounds(lat: number, lng: number, b: Bounds): boolean {
 
 export default function Explore() {
   const { t, i18n } = useTranslation();
-  const { resources: all, organizations } = useStore();
-  const resources = usePublicResources();
+  const { resources: stored, organizations } = useStore();
+  const storedPublic = usePublicResources();
   const [params, setParams] = useSearchParams();
   const selectedId = params.get('r');
   const mapRef = useRef<MapHandle>(null);
@@ -47,6 +48,14 @@ export default function Explore() {
   const [locError, setLocError] = useState<string | null>(null);
 
   const f = readFilters(params);
+  // Places (toilets, libraries, computer centres…) are loaded for the visible area only; other listings come from the store.
+  const placeSnap = useMapPlaces(bounds, f.layers);
+  const all = useMemo(() => {
+    const m = new Map(stored.map((r) => [r.id, r]));
+    for (const r of placeSnap.records) if (!m.has(r.id)) m.set(r.id, r);
+    return [...m.values()];
+  }, [stored, placeSnap.records]);
+  const resources = useMemo(() => (placeSnap.records.length ? all.filter((r) => !r.hidden) : storedPublic), [all, storedPublic, placeSnap.records.length]);
   const setFilter = (key: keyof FilterState, value: unknown) => setParams(writeFilter(params, key, value), { replace: true });
   const resetFilters = () => {
     const next = new URLSearchParams();
@@ -105,6 +114,11 @@ export default function Explore() {
   }, [filtered, bounds]);
 
   const selected = selectedId ? all.find((r) => r.id === selectedId) ?? null : null;
+  // a place opened from a link may be outside the loaded area: fetch it on its own
+  useEffect(() => {
+    if (selectedId && !selected) void placeLoader.fetchOne(selectedId);
+  }, [selectedId, selected]);
+  const bubbleLabel = useMemo(() => (n: number) => t('map.denseBubble', { count: n }), [t]);
 
   function select(id: string | null, fly = false) {
     const next = new URLSearchParams(params);
@@ -264,6 +278,7 @@ export default function Explore() {
                     ))}
                   </div>
                   {allMatches.length > 200 && <p className="hint">{t('map.refineHint')}</p>}
+                  <p className="hint">{t('map.placesLoadedNote')}</p>
                   {unpinned.length > 0 && <p className="hint">{t('map.unpinnedNote')}</p>}
                 </>
               )}
@@ -279,7 +294,17 @@ export default function Explore() {
         </div>
       </aside>
       <div className="explore__map">
-        <MapView ref={mapRef} markers={markers} selectedId={selectedId} onSelect={(id) => select(id)} onBoundsChange={setBounds} ariaLabel={t('explore.title')} dataAttribution={dataAttribution} />
+        <MapView ref={mapRef} markers={markers} selectedId={selectedId} onSelect={(id) => select(id)} onBoundsChange={setBounds} ariaLabel={t('explore.title')} dataAttribution={dataAttribution}
+          bubbles={placeSnap.dense} bubbleLabel={bubbleLabel} />
+        {(placeSnap.loading || placeSnap.error || placeSnap.dense.length > 0) && (
+          <div className="map-status" role="status" aria-live="polite">
+            {placeSnap.loading && <span>{t('map.loadingArea')}</span>}
+            {!placeSnap.loading && placeSnap.dense.length > 0 && <span>{t('map.denseHint')}</span>}
+            {placeSnap.error && (
+              <span>{t('map.loadError')} <button type="button" className="link-btn" onClick={() => placeLoader.retryErrors()}>{t('banner.retry')}</button></span>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

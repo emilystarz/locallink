@@ -1,19 +1,24 @@
-import { useMemo } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ExternalLink } from 'lucide-react';
 import { SOURCES, ODBL_EXTRACT_PATH } from '../lib/sources';
-import { useStore } from '../lib/store';
+import { supabase } from '../lib/supabase';
 import { formatDate } from '../lib/format';
 
 /** Data sources & licences: every source LocalLink uses or has reviewed, its licence and the credit it asks for. */
 export default function Sources() {
   const { t, i18n } = useTranslation();
-  const { resources } = useStore();
-  const counts = useMemo(() => {
-    const c: Record<string, number> = {};
-    for (const r of resources) if (r.source_key) c[r.source_key] = (c[r.source_key] ?? 0) + 1;
-    return c;
-  }, [resources]);
+  // listings per source, counted in the database (places are not all loaded in the browser)
+  const [counts, setCounts] = useState<Record<string, number | null>>({});
+  useEffect(() => {
+    if (!supabase) return;
+    let off = false;
+    void Promise.all(SOURCES.map(async (s) => {
+      const { count, error } = await supabase!.from('resources').select('id', { count: 'exact', head: true }).eq('source_key', s.key);
+      return [s.key, error ? null : count ?? 0] as const;
+    })).then((pairs) => { if (!off) setCounts(Object.fromEntries(pairs)); });
+    return () => { off = true; };
+  }, []);
   const used = SOURCES.filter((s) => s.approval === 'approved' || s.approval === 'approved_with_conditions' || s.approval === 'pending_review');
   const other = SOURCES.filter((s) => !used.includes(s));
   const card = (s: (typeof SOURCES)[number]) => (

@@ -3,6 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Check, ExternalLink, Flag, ThumbsUp, Trash2 } from 'lucide-react';
 import { useStore, usePublicResources } from '../lib/store';
+import { usePlaceQuery } from '../lib/mapData';
 import { supabase } from '../lib/supabase';
 import { friendlyError } from '../lib/errors';
 import { countryName, formatDate, hostOf, isClosed, safeUrl } from '../lib/format';
@@ -50,9 +51,15 @@ export default function NeedPage() {
     supabase.from('need_supports').select('need_id').eq('need_id', id).eq('user_id', uid).maybeSingle().then(({ data }) => setSupported(Boolean(data)));
   }, [id, uid]);
 
+  // places near the need (±0.5°, about 50 km) come from the database; other listings from the store
+  const near = usePlaceQuery(need?.lat != null && need?.lng != null ? `near:${need.lat.toFixed(2)},${need.lng.toFixed(2)}` : null,
+    (q) => {
+      const box = q.gte('lat', need!.lat! - 0.5).lte('lat', need!.lat! + 0.5).gte('lng', need!.lng! - 0.7).lte('lng', need!.lng! + 0.7).eq('hidden', false);
+      return need!.category ? box.eq('category', need!.category) : box;
+    }, 300);
   const nearby = useMemo(() => {
     if (!need || need.lat == null || need.lng == null) return { list: [], sameCategory: false };
-    const close = resources
+    const close = [...resources, ...near.rows]
       .filter((r) => r.lat != null && r.lng != null && !isClosed(r))
       .map((r) => ({ r, d: distanceKm(need.lat!, need.lng!, r.lat!, r.lng!) }))
       .filter((x) => x.d <= 50)
@@ -62,7 +69,7 @@ export default function NeedPage() {
       return { list: same.slice(0, 6), sameCategory: true };
     }
     return { list: close.slice(0, 6), sameCategory: false };
-  }, [need, resources]);
+  }, [need, resources, near.rows]);
 
   if (!need) return <div className="page page--narrow"><p className="muted">{mode === 'loading' ? t('common.loading') : t('missing.notFound')}</p></div>;
 

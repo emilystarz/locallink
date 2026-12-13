@@ -784,7 +784,15 @@
     "allTitle_other": "{{count}} resultados con estos filtros",
     "unpinnedLink": "{{count}} servicios sin marcador (toda una región o dirección confidencial). Verlos",
     "unpinnedLink_one": "1 servicio sin marcador. Verlo",
-    "unpinnedLink_other": "{{count}} servicios sin marcador (toda una región o dirección confidencial). Verlos"
+    "unpinnedLink_other": "{{count}} servicios sin marcador (toda una región o dirección confidencial). Verlos",
+    "denseBubble": "{{count}} lugares aquí — acerca el mapa para verlos",
+    "denseBubble_one": "{{count}} lugares aquí — acerca el mapa para verlos",
+    "denseBubble_other": "{{count}} lugares aquí — acerca el mapa para verlos",
+    "loadingArea": "Cargando lugares de esta zona…",
+    "denseHint": "Algunas zonas tienen muchos lugares: acerca el mapa para verlos",
+    "loadError": "No se pudieron cargar algunos lugares.",
+    "placesLoadedNote": "Los lugares como baños, bibliotecas y centros de computadoras se muestran para las zonas del mapa que has visto. Mueve o acerca el mapa para ver más.",
+    "placesOnMap": "Los lugares públicos como baños, bibliotecas y centros de computadoras se encuentran en el mapa."
   },
   "kind": {
     "filterTitle": "¿Qué buscas?",

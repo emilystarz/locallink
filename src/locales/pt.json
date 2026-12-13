@@ -784,7 +784,15 @@
     "allTitle_other": "{{count}} resultados com estes filtros",
     "unpinnedLink": "{{count}} serviços sem marcador (região inteira ou endereço sigiloso). Ver",
     "unpinnedLink_one": "1 serviço sem marcador. Ver",
-    "unpinnedLink_other": "{{count}} serviços sem marcador (região inteira ou endereço sigiloso). Ver"
+    "unpinnedLink_other": "{{count}} serviços sem marcador (região inteira ou endereço sigiloso). Ver",
+    "denseBubble": "{{count}} lugares aqui — aproxime para ver",
+    "denseBubble_one": "{{count}} lugares aqui — aproxime para ver",
+    "denseBubble_other": "{{count}} lugares aqui — aproxime para ver",
+    "loadingArea": "Carregando lugares desta área…",
+    "denseHint": "Algumas áreas têm muitos lugares: aproxime para vê-los",
+    "loadError": "Alguns lugares não puderam ser carregados.",
+    "placesLoadedNote": "Lugares como banheiros, bibliotecas e centros de computadores aparecem para as áreas do mapa que você viu. Mova ou aproxime o mapa para ver mais.",
+    "placesOnMap": "Lugares públicos como banheiros, bibliotecas e centros de computadores estão no mapa."
   },
   "kind": {
     "filterTitle": "O que você procura?",

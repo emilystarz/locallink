@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Building2, Lightbulb } from 'lucide-react';
 import { supabase, isConfigured } from '../lib/supabase';
+import { usePlaceQuery } from '../lib/mapData';
 import { useStore } from '../lib/store';
 import { friendlyError, type FriendlyError } from '../lib/errors';
 import { currencyCodes, sortedCountries } from '../lib/format';
@@ -42,6 +43,8 @@ export default function Contribute() {
   const [params] = useSearchParams();
   const { resources, organizations, session, upsertResource, upsertOrganization, mode: dataMode } = useStore();
   const editId = params.get('edit');
+  // a place being edited is not in the store (places load by map area)
+  const editPlace = usePlaceQuery(editId ? `id:${editId}` : null, (q) => q.eq('id', editId!), 1);
   const initialKind = (params.get('type') as Kind) || (params.get('org') ? 'volunteering' : 'volunteering');
   const [kind, setKind] = useState<Kind>(initialKind);
   const [r, setR] = useState({ ...emptyResource, organization_id: params.get('org') ?? '', language: lang.slice(0, 2) });
@@ -84,7 +87,7 @@ export default function Contribute() {
       setContactOk(Boolean(org.contact_email || org.contact_phone));
       return;
     }
-    const res = resources.find((x) => x.id === editId);
+    const res = resources.find((x) => x.id === editId) ?? editPlace.rows[0];
     if (!res) return;
     if (res.submitted_by !== uid) return setEditBlocked(true);
     setKind(res.category);
@@ -110,7 +113,7 @@ export default function Contribute() {
     setLoc({ lat: res.lat, lng: res.lng });
     setAddressOk(Boolean(res.address_public));
     setContactOk(Boolean(res.contact_email || res.contact_phone));
-  }, [editId, resources, organizations, session, params]);
+  }, [editId, resources, organizations, session, params, editPlace.rows]);
 
   const ur = (k: keyof typeof r) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setR((s) => ({ ...s, [k]: e.target.value }));
   const uo = (k: keyof typeof o) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setO((s) => ({ ...s, [k]: e.target.value }));

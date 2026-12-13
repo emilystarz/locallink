@@ -45,6 +45,9 @@ interface Props {
   ariaLabel?: string;
   /** Extra attribution HTML (data sources and licence notices for what is shown). Must be trusted, static markup. */
   dataAttribution?: string;
+  /** Areas with too many places to draw as pins: shown as a count bubble; clicking zooms into the area. */
+  bubbles?: { key: string; lat: number; lng: number; count: number; south: number; north: number; west: number; east: number }[];
+  bubbleLabel?: (count: number) => string;
 }
 
 function iconFor(m: MapMarker, selected: boolean) {
@@ -58,12 +61,13 @@ function iconFor(m: MapMarker, selected: boolean) {
 }
 
 const MapView = forwardRef<MapHandle, Props>(function MapView(
-  { markers, selectedId, onSelect, onBoundsChange, onMapClick, initialCenter = [20, 10], initialZoom = 2, cluster = true, className, ariaLabel, dataAttribution },
+  { markers, selectedId, onSelect, onBoundsChange, onMapClick, initialCenter = [20, 10], initialZoom = 2, cluster = true, className, ariaLabel, dataAttribution, bubbles, bubbleLabel },
   ref,
 ) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map | null>(null);
   const layer = useRef<L.LayerGroup | null>(null);
+  const bubbleLayer = useRef<L.LayerGroup | null>(null);
   const markerRefs = useRef(new Map<string, { marker: L.Marker; data: MapMarker }>());
   const handlers = useRef({ onSelect, onBoundsChange, onMapClick });
   handlers.current = { onSelect, onBoundsChange, onMapClick };
@@ -90,6 +94,7 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
       : L.layerGroup();
     group.addTo(m);
     layer.current = group;
+    bubbleLayer.current = L.layerGroup().addTo(m);
     let alive = true;
     const emit = () => {
       if (!alive) return;
@@ -103,6 +108,8 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
     m.on('moveend', emit);
     m.on('click', (e: L.LeafletMouseEvent) => handlers.current.onMapClick?.(e.latlng.lat, e.latlng.lng));
     map.current = m;
+    // automated map tests set <html data-ll-test="1"> before the page loads; nothing is exposed otherwise
+    if (document.documentElement.dataset.llTest === '1') (window as unknown as { __llMap?: L.Map }).__llMap = m;
     const first = setTimeout(() => {
       if (!alive) return;
       m.invalidateSize();
@@ -158,6 +165,23 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [markers]);
+
+  // Count bubbles for dense areas (not clustered with pins)
+  useEffect(() => {
+    const g = bubbleLayer.current;
+    if (!g) return;
+    g.clearLayers();
+    for (const b of bubbles ?? []) {
+      const label = bubbleLabel ? bubbleLabel(b.count) : String(b.count);
+      const text = b.count >= 10000 ? `${Math.round(b.count / 1000)}k` : b.count >= 1000 ? `${(b.count / 1000).toFixed(1)}k` : String(b.count);
+      const mk = L.marker([b.lat, b.lng], {
+        icon: L.divIcon({ className: 'll-dense-wrap', html: `<span class="ll-dense">${text}</span>`, iconSize: [44, 44], iconAnchor: [22, 22] }),
+        title: label, alt: label, keyboard: true,
+      });
+      mk.on('click', () => map.current?.fitBounds([[b.south, b.west], [b.north, b.east]], { padding: [10, 10] }));
+      g.addLayer(mk);
+    }
+  }, [bubbles, bubbleLabel]);
 
   // Data-source attribution (licence notices for the records on the map)
   const prevAttr = useRef<string | null>(null);

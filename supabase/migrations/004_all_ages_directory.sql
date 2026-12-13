@@ -123,9 +123,13 @@ alter table public.resources add constraint resources_availability_check
 
 create index if not exists resources_listing_type_idx on public.resources(listing_type);
 
--- existing listings take their type from their category
+-- existing listings take their type from their category.
+-- Triggers are paused for this backfill so that no other column of an existing row changes
+-- (updated_at, normalised keys); only listing_type is set. Re-enabled immediately after.
+alter table public.resources disable trigger user;
 update public.resources r set listing_type = c.kind
   from public.categories c where c.slug = r.category and r.listing_type is distinct from c.kind;
+alter table public.resources enable trigger user;
 
 -- ---------------- relaxed rules for places, services and events ----------------
 -- Replaces the 001 rule set. Changes: a website is required only for opportunities and

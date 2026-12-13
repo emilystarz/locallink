@@ -1,0 +1,275 @@
+// Loads place listings (toilets, libraries, computer centres…) for the visible map area only.
+//
+// The world is cut into fixed web-map tiles at three fetch levels (z3, z6, z9). For the visible bounds the loader
+// picks one level from the map zoom, works out which tiles are not loaded yet (a loaded parent tile covers its
+// children), and asks the database for the places inside each tile, page by page. A tile with more places than
+// its level's cap (TILE_CAPS) is not downloaded: it becomes a "dense" tile that the map shows as a count bubble ("zoom in"), so
+// nothing is silently dropped by a fixed query limit. Requests are debounced, de-duplicated (a tile is fetched
+// once), run at most MAX_PARALLEL at a time, and old tiles are evicted when too many places are in memory.
+// Optional-layer places (e.g. drinking fountains) live in separate tiles that are only fetched when the visitor
+// turns the layer on. Non-place listings (opportunities, services…) are still loaded by the store.
+import { useEffect, useRef, useSyncExternalStore } from 'react';
+import { supabase } from './supabase';
+import { normalizeResource } from './store';
+import { PLACE_CATEGORIES, type Resource } from './types';
+import type { Bounds } from '../components/MapView';
+
+export { PLACE_CATEGORIES };
+const PAGE = 1000; // Supabase's default maximum rows per request
+// More places than this in one tile → count bubble instead of pins. Coarse tiles (zoomed far out) only fetch
+// counts unless the area is nearly empty, so a world view never downloads tens of thousands of rows.
+export const TILE_CAPS: Record<number, number> = { 3: 300, 6: 1500, 9: 5000 };
+const MAX_PARALLEL = 4;
+const MAX_RECORDS = 20000; // evict tiles away from the view above this many places in memory
+const DEBOUNCE_MS = 250;
+const LEVELS = [3, 6, 9];
+
+export type Layer = 'main' | 'optional';
+export interface DenseTile { key: string; layer: Layer; count: number; south: number; north: number; west: number; east: number; lat: number; lng: number }
+interface TileState { status: 'loading' | 'loaded' | 'dense' | 'error'; ids: string[]; count?: number; layer: Layer; z: number; x: number; y: number }
+export interface LoaderStats { requests: number; rows: number; tilesLoaded: number; tilesDense: number; tilesError: number; inFlight: number; queued: number }
+
+export function fetchLevel(zoom: number): number {
+  return zoom <= 4 ? LEVELS[0] : zoom <= 7 ? LEVELS[1] : LEVELS[2];
+}
+const lon2x = (lng: number, z: number) => Math.floor(((lng + 180) / 360) * 2 ** z);
+const lat2y = (lat: number, z: number) => {
+  const r = (Math.max(-85.0511, Math.min(85.0511, lat)) * Math.PI) / 180;
+  return Math.floor(((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * 2 ** z);
+};
+const x2lon = (x: number, z: number) => (x / 2 ** z) * 360 - 180;
+const y2lat = (y: number, z: number) => { const n = Math.PI - (2 * Math.PI * y) / 2 ** z; return (180 / Math.PI) * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n))); };
+export function tileBox(z: number, x: number, y: number) {
+  return { west: x2lon(x, z), east: x2lon(x + 1, z), north: y2lat(y, z), south: y2lat(y + 1, z) };
+}
+/** Tiles at level z that cover the bounds (longitudes wrapped into −180…180). */
+export function tilesFor(b: Pick<Bounds, 'south' | 'north' | 'west' | 'east'>, z: number): [number, number][] {
+  const n = 2 ** z;
+  const out = new Map<string, [number, number]>();
+  const west = Math.max(b.west, -540), east = Math.min(b.east, 540);
+  const span = east - west >= 360 ? [[-180, 180]] : [[west, east]];
+  const y0 = lat2y(b.north, z), y1 = lat2y(b.south, z);
+  for (const [w, e] of span) {
+    for (let xi = lon2x(w, z); xi <= lon2x(Math.min(e, w + 360) - 1e-9, z); xi++) {
+      const x = ((xi % n) + n) % n;
+      for (let y = Math.max(0, y0); y <= Math.min(n - 1, y1); y++) out.set(`${x}:${y}`, [x, y]);
+    }
+  }
+  return [...out.values()];
+}
+
+type Listener = () => void;
+
+export class PlaceLoader {
+  records = new Map<string, Resource>();
+  tiles = new Map<string, TileState>();
+  stats: LoaderStats = { requests: 0, rows: 0, tilesLoaded: 0, tilesDense: 0, tilesError: 0, inFlight: 0, queued: 0 };
+  private hasLayerColumn: boolean | null = null;
+  private queue: { key: string; z: number; x: number; y: number; layer: Layer }[] = [];
+  private listeners = new Set<Listener>();
+  private version = 0;
+  private snapshot: { version: number; records: Resource[]; dense: DenseTile[]; loading: boolean; error: boolean } = { version: 0, records: [], dense: [], loading: false, error: false };
+  private view: { b: Bounds; layers: Layer[] } | null = null;
+
+  subscribe = (l: Listener) => { this.listeners.add(l); return () => this.listeners.delete(l); };
+  getSnapshot = () => this.snapshot;
+  private emit() {
+    this.version++;
+    const visible = this.view;
+    const dense: DenseTile[] = [];
+    for (const [key, t] of this.tiles) {
+      if (t.status !== 'dense' || !visible || !visible.layers.includes(t.layer)) continue;
+      const box = tileBox(t.z, t.x, t.y);
+      if (box.north < visible.b.south || box.south > visible.b.north) continue;
+      dense.push({ key, layer: t.layer, count: t.count ?? 0, ...box, lat: (box.north + box.south) / 2, lng: (box.west + box.east) / 2 });
+    }
+    const loading = this.stats.inFlight + this.queue.length > 0;
+    const error = [...this.tiles.values()].some((t) => t.status === 'error');
+    this.snapshot = { version: this.version, records: [...this.records.values()], dense, loading, error };
+    this.listeners.forEach((l) => l());
+  }
+
+  private key(z: number, x: number, y: number, layer: Layer) { return `${layer}/${z}/${x}/${y}`; }
+  /** A tile is covered when it, or a loaded ancestor at a coarser fetch level, is loaded. */
+  private covered(z: number, x: number, y: number, layer: Layer): TileState | null {
+    for (const lz of LEVELS) {
+      if (lz > z) break;
+      const f = 2 ** (z - lz);
+      const t = this.tiles.get(this.key(lz, Math.floor(x / f), Math.floor(y / f), layer));
+      if (t && (t.status === 'loaded' || t.status === 'loading')) return t;
+      if (lz === z && t) return t; // dense or error at this level: don't refetch automatically
+    }
+    return null;
+  }
+
+  /** Make sure the places for these bounds are loaded (or counted). */
+  request(b: Bounds, layers: Layer[]) {
+    this.view = { b, layers };
+    if (!supabase) return;
+    const z = fetchLevel(b.zoom);
+    for (const layer of layers) {
+      for (const [x, y] of tilesFor(b, z)) {
+        // a dense parent means this area must be loaded at a finer level, which is what z already is
+        if (this.covered(z, x, y, layer)) continue;
+        const key = this.key(z, x, y, layer);
+        this.tiles.set(key, { status: 'loading', ids: [], layer, z, x, y });
+        this.queue.push({ key, z, x, y, layer });
+      }
+    }
+    this.stats.queued = this.queue.length;
+    this.pump();
+    this.evict(b);
+    this.emit();
+  }
+
+  retryErrors() {
+    for (const [k, t] of this.tiles) if (t.status === 'error') this.tiles.delete(k);
+    if (this.view) this.request(this.view.b, this.view.layers);
+  }
+
+  private pump() {
+    while (this.stats.inFlight < MAX_PARALLEL && this.queue.length) {
+      const job = this.queue.shift()!;
+      this.stats.inFlight++;
+      this.stats.queued = this.queue.length;
+      void this.load(job).finally(() => {
+        this.stats.inFlight--;
+        this.pump();
+        this.emit();
+      });
+    }
+  }
+
+  private query(job: { z: number; x: number; y: number; layer: Layer }, from: number, withLayer: boolean, countOnly = false) {
+    const box = tileBox(job.z, job.x, job.y);
+    let q = supabase!.from('resources').select(countOnly ? 'id' : '*', { count: from === 0 ? 'exact' : undefined, head: countOnly })
+      .in('category', PLACE_CATEGORIES as unknown as string[])
+      .gte('lat', box.south).lt('lat', box.north).gte('lng', box.west).lt('lng', box.east)
+      .neq('mode', 'remote');
+    if (withLayer) q = q.eq('map_layer', job.layer);
+    return countOnly ? q : q.order('id').range(from, from + PAGE - 1);
+  }
+
+  private async load(job: { key: string; z: number; x: number; y: number; layer: Layer }) {
+    const state = this.tiles.get(job.key)!;
+    try {
+      if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; } // no optional layer before migration 005
+      let withLayer = this.hasLayerColumn !== false;
+      const cap = TILE_CAPS[job.z] ?? 5000;
+      const countFirst = job.z < LEVELS[LEVELS.length - 1]; // coarse tiles: ask for the count before any rows
+      this.stats.requests++;
+      let res = await this.query(job, 0, withLayer, countFirst);
+      if (res.error && withLayer && /map_layer/.test(res.error.message ?? '')) {
+        this.hasLayerColumn = false; withLayer = false;
+        if (job.layer === 'optional') { state.status = 'loaded'; return; }
+        this.stats.requests++;
+        res = await this.query(job, 0, false, countFirst);
+      } else if (!res.error && withLayer) this.hasLayerColumn = true;
+      if (res.error) throw res.error;
+      const count = res.count ?? (res.data ?? []).length;
+      if (count > cap) {
+        state.status = 'dense'; state.count = count; this.stats.tilesDense++;
+        return;
+      }
+      if (countFirst && count > 0) { this.stats.requests++; res = await this.query(job, 0, withLayer); if (res.error) throw res.error; }
+      const rows = countFirst && count === 0 ? [] : [...(res.data ?? [])];
+      for (let from = PAGE; rows.length < count; from += PAGE) {
+        this.stats.requests++;
+        const more = await this.query(job, from, withLayer);
+        if (more.error) throw more.error;
+        if (!more.data?.length) break;
+        rows.push(...more.data);
+      }
+      for (const r of rows) {
+        const rec = normalizeResource(r as Partial<Resource>);
+        this.records.set(rec.id, rec);
+        state.ids.push(rec.id);
+      }
+      this.stats.rows += rows.length;
+      state.status = 'loaded'; this.stats.tilesLoaded++;
+    } catch (e) {
+      console.warn('LocalLink: could not load places for map tile', job.key, e);
+      state.status = 'error'; this.stats.tilesError++;
+    }
+  }
+
+  /** Above MAX_RECORDS, drop loaded tiles that are far from the current view. */
+  private evict(b: Bounds) {
+    if (this.records.size <= MAX_RECORDS) return;
+    const cLat = (b.north + b.south) / 2, cLng = (b.east + b.west) / 2;
+    const loaded = [...this.tiles.entries()].filter(([, t]) => t.status === 'loaded')
+      .map(([k, t]) => { const box = tileBox(t.z, t.x, t.y); return { k, t, d: Math.hypot((box.north + box.south) / 2 - cLat, (box.east + box.west) / 2 - cLng) }; })
+      .sort((a, b2) => b2.d - a.d);
+    const keep = new Set<string>();
+    for (const { k, t } of loaded) {
+      if (this.records.size <= MAX_RECORDS * 0.7) break;
+      this.tiles.delete(k);
+      for (const id of t.ids) this.records.delete(id);
+    }
+    for (const t of this.tiles.values()) t.ids.forEach((id) => keep.add(id));
+    for (const id of [...this.records.keys()]) if (!keep.has(id)) this.records.delete(id);
+  }
+
+  /** A place outside the loaded tiles (opened from a link): fetch it alone. */
+  async fetchOne(id: string): Promise<Resource | null> {
+    const hit = this.records.get(id);
+    if (hit || !supabase) return hit ?? null;
+    const { data } = await supabase.from('resources').select('*').eq('id', id).maybeSingle();
+    if (!data) return null;
+    const rec = normalizeResource(data as Partial<Resource>);
+    this.records.set(rec.id, rec);
+    this.emit();
+    return rec;
+  }
+}
+
+export const placeLoader = new PlaceLoader();
+if (typeof document !== 'undefined' && document.documentElement.dataset.llTest === '1') (window as unknown as { __llLoader?: PlaceLoader }).__llLoader = placeLoader;
+
+/** Places for the visible map area. `layers` decides whether optional-layer places are fetched. */
+export function useMapPlaces(bounds: Bounds | null, showOptional: boolean) {
+  const snap = useSyncExternalStore(placeLoader.subscribe, placeLoader.getSnapshot);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => {
+    if (!bounds) return;
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(() => placeLoader.request(bounds, showOptional ? ['main', 'optional'] : ['main']), DEBOUNCE_MS);
+    return () => { if (timer.current) clearTimeout(timer.current); };
+  }, [bounds, showOptional]);
+  return snap;
+}
+
+/** Places matching a small server-side query (an organisation's sites, a parent's facilities, places near a point,
+ *  hidden places for moderators). Results are capped at `limit`; `more` says whether the cap was hit. */
+export function usePlaceQuery(key: string | null, build: ((q: ReturnType<typeof placesBase>) => ReturnType<typeof placesBase>) | null, limit = 200) {
+  const snap = useSyncExternalStore(queryCache.subscribe, queryCache.getSnapshot);
+  useEffect(() => {
+    if (!key || !build || !supabase || queryCache.has(key)) return;
+    queryCache.start(key);
+    void build(placesBase()).limit(limit + 1).then(({ data, error }) => {
+      if (error) { queryCache.done(key, [], false, true); return; }
+      const rows = (data ?? []).map((r) => normalizeResource(r as Partial<Resource>));
+      rows.forEach((r) => placeLoader.records.has(r.id) || placeLoader.records.set(r.id, r));
+      queryCache.done(key, rows.slice(0, limit), rows.length > limit, false);
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return (key && snap.results.get(key)) || { rows: [] as Resource[], more: false, loading: Boolean(key && supabase), error: false };
+}
+function placesBase() {
+  return supabase!.from('resources').select('*').in('category', PLACE_CATEGORIES as unknown as string[]);
+}
+const queryCache = (() => {
+  const listeners = new Set<Listener>();
+  let snapshot = { results: new Map<string, { rows: Resource[]; more: boolean; loading: boolean; error: boolean }>() };
+  const set = (k: string, v: { rows: Resource[]; more: boolean; loading: boolean; error: boolean }) => {
+    const results = new Map(snapshot.results); results.set(k, v); snapshot = { results }; listeners.forEach((l) => l());
+  };
+  return {
+    subscribe: (l: Listener) => { listeners.add(l); return () => listeners.delete(l); },
+    getSnapshot: () => snapshot,
+    has: (k: string) => snapshot.results.has(k),
+    start: (k: string) => set(k, { rows: [], more: false, loading: true, error: false }),
+    done: (k: string, rows: Resource[], more: boolean, error: boolean) => set(k, { rows, more, loading: false, error }),
+  };
+})();

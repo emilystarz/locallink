@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { supabase, isConfigured, redirectUrl } from './supabase';
-import type { CommunityNeed, Organization, Resource, UpdateRun } from './types';
+import { PLACE_CATEGORIES, type CommunityNeed, type Organization, type Resource, type UpdateRun } from './types';
 import offline from '../data/offline.json';
 
 export type DataMode = 'loading' | 'live' | 'offline' | 'fallback';
@@ -36,10 +36,14 @@ interface Store {
 const Ctx = createContext<Store | null>(null);
 
 const PAGE = 1000;
+/** Reads a whole table page by page (no fixed cap, so nothing is silently cut off).
+ *  For resources, place listings are left out: the map loads them by visible area (lib/mapData). */
 async function fetchAll<T>(table: string, order = 'created_at'): Promise<T[]> {
   const out: T[] = [];
-  for (let from = 0; from < 20000; from += PAGE) {
-    const { data, error } = await supabase!.from(table).select('*').order(order, { ascending: false }).range(from, from + PAGE - 1);
+  for (let from = 0; ; from += PAGE) {
+    let q = supabase!.from(table).select('*');
+    if (table === 'resources') q = q.not('category', 'in', `(${PLACE_CATEGORIES.join(',')})`);
+    const { data, error } = await q.order(order, { ascending: false }).order('id').range(from, from + PAGE - 1);
     if (error) throw error;
     out.push(...((data ?? []) as T[]));
     if (!data || data.length < PAGE) break;

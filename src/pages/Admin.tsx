@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { supabase } from '../lib/supabase';
+import { usePlaceQuery } from '../lib/mapData';
 import { useStore } from '../lib/store';
 import { friendlyError } from '../lib/errors';
 import { formatDate, safeUrl } from '../lib/format';
@@ -100,7 +101,9 @@ export default function Admin() {
     return resources.filter((r) => !f || r.title.toLowerCase().includes(f)).slice(0, 50);
   }, [resources, filter]);
 
-  const hidden = resources.filter((r) => r.hidden);
+  // hidden places are not in the store (places load by map area): ask the database
+  const hiddenPlaces = usePlaceQuery(isAdmin ? 'admin:hidden' : null, (q) => q.eq('hidden', true).order('updated_at', { ascending: false }), 200);
+  const hidden = [...resources.filter((r) => r.hidden), ...hiddenPlaces.rows];
 
   if (!isAdmin) return <div className="page page--narrow"><Notice kind="warn">{t('admin.notAdmin')}</Notice></div>;
 

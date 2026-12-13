@@ -71,6 +71,9 @@ export function parisHoursOk(h) {
 
 // Australian "OpeningHours" counts as published hours when it states times or 24 hours;
 // "Variable hours", "Daylight hours", "Unknown" and blanks do not.
+// "Park or reserve" — not "Car park".
+const isPark = (t) => /park or reserve|^park\b|\breserve\b/i.test(t) && !/car ?park|caravan/i.test(t);
+
 export function auHoursPublished(h) {
   const t = String(h ?? '').replace(/^OPEN:\s*/i, '').trim();
   if (!t || /^(variable|unknown|daylight|dawn|varies|seasonal|see )/i.test(t)) return false;
@@ -215,14 +218,14 @@ export const POLICY = {
       if (accessible && /beach|foreshore/i.test(t)) return { tier: 'main', reason: 'accessible toilet at a beach' };
       if (accessible && /train|railway|bus|ferry|airport|transit|tram/i.test(t)) return { tier: 'main', reason: 'accessible toilet at a public transport facility' };
       if (accessible && /rest area/i.test(t)) return { tier: 'main', reason: 'accessible toilet at a public rest area' };
-      if (accessible && /park|reserve/i.test(t) && published) return { tier: 'main', reason: 'accessible park toilet with published hours' };
+      if (accessible && isPark(t) && published) return { tier: 'main', reason: 'accessible park toilet with published hours' };
       if (/park|reserve|beach|foreshore|train|railway|bus|ferry|airport|rest area|community|library|sport|recreation|picnic|playground|tourist|visitor|camp|car park|jetty|swimming|cemetery/i.test(t) || accessible)
-        return { tier: 'optional', reason: accessible ? `accessible, below the main criteria (${t || 'type not stated'}${/park|reserve/i.test(t) ? ', no published hours' : ''})` : `public site type "${t}", not accessible` };
+        return { tier: 'optional', reason: accessible ? `accessible, below the main criteria (${t || 'type not stated'}${isPark(t) ? ', no published hours' : ''})` : `public site type "${t}", not accessible` };
       return { tier: 'excluded', reason: `site type "${t || 'not stated'}", not accessible` };
     },
     checklist: (m, r) => ({
       exists: SR, exact_location: SR, operator: U, public_access: SR, status: SR,
-      hours: auHoursPublished(r.OpeningHours) ? SR : U, accessibility: has(r.Accessible) ? SR : U,
+      hours: auHoursPublished(r.OpeningHours) ? SR : U, accessibility: yes(r.Accessible) ? SR : U, // "False" may mean not recorded
       cost: yes(r.PaymentRequired) || no(r.PaymentRequired) ? SR : U, access_restrictions: has(r.KeyRequired) ? SR : U, seasonal: U, contact: U,
     }),
   },

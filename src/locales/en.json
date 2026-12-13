@@ -777,7 +777,15 @@
     "allTitle_other": "{{count}} places and services matching these filters",
     "unpinnedLink": "{{count}} matching services have no map pin (whole region or confidential address). Show them",
     "unpinnedLink_one": "1 matching service has no map pin (whole region or confidential address). Show it",
-    "unpinnedLink_other": "{{count}} matching services have no map pin (whole region or confidential address). Show them"
+    "unpinnedLink_other": "{{count}} matching services have no map pin (whole region or confidential address). Show them",
+    "denseBubble": "{{count}} places here — zoom in to see them",
+    "denseBubble_one": "{{count}} places here — zoom in to see them",
+    "denseBubble_other": "{{count}} places here — zoom in to see them",
+    "loadingArea": "Loading places in this area…",
+    "denseHint": "Some areas have many places: zoom in to see them as pins",
+    "loadError": "Some places could not be loaded.",
+    "placesLoadedNote": "Places such as toilets, libraries and computer centres are listed for the map areas you have viewed. Move or zoom the map to find more.",
+    "placesOnMap": "Public places such as toilets, libraries and computer centres are found on the map."
   },
   "kind": {
     "filterTitle": "What are you looking for?",

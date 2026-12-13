@@ -44,6 +44,8 @@ export function kindOf(c: string): ListingType {
   return 'opportunity';
 }
 export const categoriesOfKind = (k: ListingType) => CATEGORIES.filter((c) => kindOf(c) === k);
+/** Place categories: loaded by visible map area (lib/mapData), never all at once. */
+export const PLACE_CATEGORIES = categoriesOfKind('place');
 
 export type Recurrence = 'ongoing' | 'recurring' | 'seasonal' | 'annual' | 'temporary' | 'one_time' | 'unknown';
 export const RECURRENCES: Recurrence[] = ['ongoing', 'recurring', 'seasonal', 'annual', 'temporary', 'one_time', 'unknown'];

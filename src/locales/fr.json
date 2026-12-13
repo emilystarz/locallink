@@ -784,7 +784,15 @@
     "allTitle_other": "{{count}} résultats avec ces filtres",
     "unpinnedLink": "{{count}} services sans épingle (région entière ou adresse confidentielle). Les afficher",
     "unpinnedLink_one": "1 service sans épingle. L’afficher",
-    "unpinnedLink_other": "{{count}} services sans épingle (région entière ou adresse confidentielle). Les afficher"
+    "unpinnedLink_other": "{{count}} services sans épingle (région entière ou adresse confidentielle). Les afficher",
+    "denseBubble": "{{count}} lieux ici — zoomez pour les voir",
+    "denseBubble_one": "{{count}} lieux ici — zoomez pour les voir",
+    "denseBubble_other": "{{count}} lieux ici — zoomez pour les voir",
+    "loadingArea": "Chargement des lieux de cette zone…",
+    "denseHint": "Certaines zones ont beaucoup de lieux : zoomez pour les voir",
+    "loadError": "Certains lieux n’ont pas pu être chargés.",
+    "placesLoadedNote": "Les lieux (toilettes, bibliothèques, centres informatiques…) sont listés pour les zones de la carte que vous avez consultées. Déplacez ou zoomez pour en voir plus.",
+    "placesOnMap": "Les lieux publics (toilettes, bibliothèques, centres informatiques…) se trouvent sur la carte."
   },
   "kind": {
     "filterTitle": "Que cherchez-vous ?",

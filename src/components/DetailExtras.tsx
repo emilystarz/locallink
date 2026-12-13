@@ -3,6 +3,7 @@ import { ExternalLink } from 'lucide-react';
 import type { Resource } from '../lib/types';
 import { formatMoney, hostOf, safeUrl } from '../lib/format';
 import { useStore } from '../lib/store';
+import { usePlaceQuery } from '../lib/mapData';
 import { sourceByKey, ODBL_EXTRACT_PATH } from '../lib/sources';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -94,8 +95,10 @@ export function FacilitySection({ r }: { r: Resource }) {
   const { t } = useTranslation();
   const { resources } = useStore();
   const feats = r.facility_features ?? [];
-  const parent = r.parent_id ? resources.find((x) => x.id === r.parent_id) : null;
-  const children = resources.filter((x) => x.parent_id === r.id);
+  const parentQ = usePlaceQuery(r.parent_id ? `id:${r.parent_id}` : null, (q) => q.eq('id', r.parent_id!), 1);
+  const childQ = usePlaceQuery(r.listing_type === 'place' && 'parent_id' in r ? `parent:${r.id}` : null, (q) => q.eq('parent_id', r.id).eq('hidden', false), 50);
+  const parent = r.parent_id ? resources.find((x) => x.id === r.parent_id) ?? parentQ.rows[0] ?? null : null;
+  const children = [...resources.filter((x) => x.parent_id === r.id), ...childQ.rows];
   if (!feats.length && !r.location_note && !parent && !children.length && !r.seasonal_note && (!r.public_access || r.public_access === 'unknown')) return null;
   return (
     <Section title={t('x.secFacility')}>

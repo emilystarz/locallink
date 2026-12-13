@@ -14,6 +14,7 @@ export default function Discover() {
         <p className="view-links">
           <a className="map-link" href="#/"><MapIcon size={15} aria-hidden /> {t('map.viewMapInPerson')}</a>
           <a className="map-link" href="#/remote"><Globe2 size={15} aria-hidden /> {t('map.viewRemote')}</a>
+          <span className="hint">{t('map.placesOnMap')}</span>
         </p>
       }
     />
