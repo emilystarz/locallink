@@ -32,9 +32,10 @@ satisfies this.
 `services`, `access_restrictions`, `seasonal`, `contact`. Each is shown with its own evidence level.
 
 **Counting rule for facilities.** A facility is **Verified** and counts toward the 25,000 goal only if
-part A is met **and** `status` is `confirmed` from a record-specific source no older than 12 months (for
-example the operator's page for that facility is live and shows no closure notice on the check date). A
-dataset field alone never confirms status. Other detail checks never block counting, but the listing shows
+part A is met **and** `status` is `confirmed` from a record-specific source no older than 12 months. The
+source must say something positive about current operation, such as current opening hours on the operator's
+page for that facility, or the facility listed in the operator's current directory. The absence of a closure
+notice is not enough (see "Evidence quality"). A dataset field alone never confirms status. Other detail checks never block counting, but the listing shows
 each one honestly ("Hours: from the City of Toronto's branch data, 2026-12", "Cost: unknown").
 
 Records that meet A but not the status check are imported, when approved, as **Unverified** with the
@@ -78,13 +79,52 @@ Under it, the listing shows the evidence for each check that applies, for exampl
 - **hours, cost, accessibility, services, contact, seasonal** — as stated for this record; the source decides the evidence value.
 - **documents** — what applicants must prepare and when; `not_published` shows "Not specified by provider".
 
+## Evidence quality (corrected 2026-12-13)
+
+**Order of preference** for any claim:
+
+1. The operator's or provider's own page for this specific facility or opportunity.
+2. The operator's official current directory or list.
+3. A current official notice, such as a closure, renovation or call for applications.
+4. Other credible evidence, such as an official dataset or a government page about the programme. These are
+   recorded, but they never confirm current operation on their own.
+
+**What each claim records** (`evidence.sources[]` in batch format 3):
+- the source URL;
+- the publisher;
+- the date accessed;
+- the date published or last updated (or "not stated");
+- the exact claim it supports;
+- the evidence level;
+- any contradiction found.
+
+**Rules.**
+- **Repeat checks are not independent.** Two checks of the same page on the same day, or by the same
+  automated run, are one piece of evidence. Agreement between repeat runs shows the check is stable, nothing
+  more.
+- **A 403, timeout or "fetch failed" is not evidence.** It does not show the facility is closed, and it does
+  not show it is open. The record stays where it was, usually Unverified.
+- **A missing or moved page is not proof of closure.** It is a reason to look again: the operator's directory,
+  a renamed page, or a notice.
+- **No closure notice is not proof of operation.** Status needs positive, current evidence.
+- **Official datasets support existence and location, not current operation.**
+- **There is no universal two-source rule.** One record-specific operator page can confirm a claim. Several
+  secondary sources together still cannot.
+- **Conflicting evidence means Needs review.** Examples: one run finds a closure notice and another does not;
+  two official pages disagree on who is eligible. Record both sources and the contradiction. Do not pick the
+  convenient one.
+- **Unconfirmed means Unverified.** Do not upgrade a record to complete a pilot or batch.
+
 ## Record-specific page checks
 
 `scripts/check-pages.mjs` (run by the "Check operator pages" workflow) fetches each candidate's own operator
 page, respecting robots.txt and a 2-second delay per host, and records: HTTP status, final URL, whether the
 facility name and the address or postal code appear, and whether closure words appear. A page check can
-confirm `exists`, `exact_location` (address match), `operator` (operator's domain) and `status` (live page,
-no closure notice). It never confirms hours, cost or accessibility unless those are matched explicitly.
+confirm `exists` (the operator's page names this facility), `exact_location` (address match) and `operator`
+(operator's domain). It proposes `status` only when the page shows current operating information, such as
+hours, and no closure, renovation or relocation notice. A person reviews that proposal before it counts. It
+never confirms hours, cost or accessibility unless those are matched explicitly. Failed fetches (403, timeout)
+are recorded as "not checked", never as closed or open.
 
 ## Sources that never verify on their own
 

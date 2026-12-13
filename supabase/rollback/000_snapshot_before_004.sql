@@ -16,4 +16,7 @@ create table backup_before_004.taken_at as select now() as taken_at,
   (select count(*) from public.resources) as resources, (select count(*) from public.categories) as categories,
   (select count(*) from public.corrections) as corrections, (select count(*) from public.verification_evidence) as evidence;
 
+-- belt and braces: no API role can read the copies even if schema usage were granted later
+revoke all on all tables in schema backup_before_004 from public, anon, authenticated;
+
 select * from backup_before_004.taken_at;

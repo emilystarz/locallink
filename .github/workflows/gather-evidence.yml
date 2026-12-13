@@ -1,0 +1,20 @@
+name: Gather record evidence (read-only)
+# Manual. Reads official pages listed in research/evidence/targets.json and prints the passages that matter.
+# robots.txt respected, 2 s per host, no retries. Writes nothing to the database.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node scripts/evidence-pages.mjs research/evidence/targets.json evidence.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: evidence
+          path: evidence.json

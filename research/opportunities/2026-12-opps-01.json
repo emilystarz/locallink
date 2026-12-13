@@ -1,0 +1,898 @@
+{
+ "batch": "2026-12-opps-01",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "Global opportunity research pass 1 — government scholarships, research fellowships, individual grants, paid training (HU, DE, CH, TR, IN, KR, ES, MX, FR, CA, GB). Research candidates; nothing imported.",
+ "listings": [
+  {
+   "key": "hu-stipendium-hungaricum-2027-28",
+   "status": "verified",
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 (bachelor’s, master’s, one-tier master’s, non-degree)",
+   "category": "scholarship",
+   "subcategory": "Government scholarship for international students",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Tempus Public Foundation (for Hungary’s Ministry of Foreign Affairs)",
+    "website_url": "https://stipendiumhungaricum.hu/",
+    "country_code": "HU",
+    "city": "Budapest"
+   },
+   "description": "Hungarian government scholarship for citizens of partner countries to study at Hungarian universities. It covers tuition, a small monthly stipend, a dormitory place or housing contribution, and health insurance; applicants apply online and through their own country’s sending partner.",
+   "country_code": "HU",
+   "city": "Budapest",
+   "location_precision": "country",
+   "lat": 47.4979,
+   "lng": 19.0402,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "travel_required": "yes",
+   "education_levels": [
+    "recent_graduate",
+    "undergraduate",
+    "graduate"
+   ],
+   "eligibility": "Citizens of a Sending Partner country listed in the call, applying through that partner. Born on or before 31 August 2009 (except dance programmes). Bachelor’s/one-tier master’s: secondary school certificate; master’s: bachelor’s degree. Hungarian citizens (including dual), refugees and some long-term residents of Hungary are excluded; language level set by each host institution. Eligible countries: see the provider’s current list (not transcribed here).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 43700,
+   "compensation_currency": "HUF",
+   "compensation_period": "month",
+   "funding_covers": [
+    "tuition",
+    "living",
+    "accommodation",
+    "other"
+   ],
+   "award_text": "Tuition-free study; HUF 43,700 a month for 12 months a year; free dormitory place (subject to capacity) or HUF 40,000 a month towards housing; health care plus supplementary insurance up to HUF 65,000 a year. The call says this does not cover all living costs.",
+   "applicant_type": "individual",
+   "deadline": "2027-01-15",
+   "availability": "unknown",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "application_url": "https://apply.stipendiumhungaricum.hu/",
+   "website_url": "https://stipendiumhungaricum.hu/",
+   "source_url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form in English with a recent photo",
+     "stage": "application"
+    },
+    {
+     "name": "Motivation letter (at least one page)",
+     "stage": "application"
+    },
+    {
+     "name": "Proof of language proficiency (with translation if needed)",
+     "stage": "application"
+    },
+    {
+     "name": "School certificates or bachelor’s transcript (with translation if needed)",
+     "stage": "application"
+    },
+    {
+     "name": "Copy of passport data page or national ID",
+     "stage": "application"
+    },
+    {
+     "name": "Portfolio (art and music programmes, as the host requires)",
+     "stage": "application"
+    },
+    {
+     "name": "Medical certificate dated on or after 1 November 2026",
+     "stage": "after_selection"
+    }
+   ],
+   "document_rules": "Files up to 4 MB, uploaded to the online system. Some documents may be uploaded later, by 1 August 2027.",
+   "application_steps": [
+    "Submit the online application at apply.stipendiumhungaricum.hu by 15 January 2027, 2 p.m. CET (a saved but unsubmitted application is rejected).",
+    "Also apply to your country’s Sending Partner, which may set an earlier deadline and nominates candidates.",
+    "Technical check and nomination (January–February 2027).",
+    "Entrance exams by host institutions (March–May 2027; minimum 56/100).",
+    "Allocation and results from the end of June 2027; accept by 1 August 2027."
+   ],
+   "selection_criteria": "Eligibility and completeness check, nomination by the sending partner, then each host institution’s entrance evaluation (scored out of 100, minimum 56).",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider’s official call; LocalLink summary",
+   "checklist_type": "scholarship",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+      "publisher": "Tempus Public Foundation",
+      "accessed": "2026-12-13",
+      "updated": "2026-12 (upload folder; exchange rate dated 9 Oct 2026)",
+      "claims": [
+       "administrator",
+       "eligibility incl. age and exclusions",
+       "stipend and housing amounts",
+       "deadline 15 Jan 2027 14:00 CET",
+       "documents",
+       "selection stages and dates"
+      ],
+      "level": "confirmed",
+      "contradictions": "Opening date of the online system not stated in the call."
+     }
+    ],
+    "note": "Official 2027/28 call (PDF in the provider’s December 2026 uploads) read 2026-12-13."
+   },
+   "audiences": [
+    "young_adults",
+    "adults",
+    "students"
+   ]
+  },
+  {
+   "key": "de-humboldt-research-fellowship",
+   "status": "verified",
+   "title": "Humboldt Research Fellowship (postdoctoral and experienced researchers)",
+   "category": "fellowship",
+   "subcategory": "Research fellowship",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Alexander von Humboldt Foundation",
+    "website_url": "https://www.humboldt-foundation.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Funds researchers from outside Germany to carry out their own research project in Germany with a host they choose, for 6–24 months (postdocs) or 6–18 months (experienced researchers). All disciplines; applications are online, with three calls a year.",
+   "country_code": "DE",
+   "city": "Bonn",
+   "location_precision": "country",
+   "lat": 50.7374,
+   "lng": 7.0982,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "travel_required": "yes",
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "eligibility": "Postdocs: doctorate within the last 4 years; experienced researchers: doctorate within the last 12 years plus a leadership role and strong publication record. Not German nationals (narrow exceptions), no more than 90 days in Germany in the 18 months before applying, not previously sponsored by the Foundation, and a host at a German research institution (not your doctoral supervisor).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 3000,
+   "compensation_currency": "EUR",
+   "compensation_period": "month",
+   "award_text": "€3,000 a month (postdocs) or €3,600 a month (experienced researchers), plus allowances for travel, family, health insurance and an optional German course; amounts of the allowances are in the programme information PDF.",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "application_opens": "2027-03-15",
+   "recurrence": "recurring",
+   "time_commitment": "full_time",
+   "application_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "website_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "CV (max. 2 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Research outline (max. 5 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Complete publication list and 1–3 key publications",
+     "stage": "application"
+    },
+    {
+     "name": "Doctoral certificate or confirmation of completion before the selection meeting",
+     "stage": "application"
+    },
+    {
+     "name": "Two expert reviews (uploaded by the reviewers)",
+     "stage": "application"
+    },
+    {
+     "name": "Host statement and confirmation of research facilities",
+     "stage": "application"
+    },
+    {
+     "name": "German language certificate, if required for the field",
+     "stage": "optional"
+    }
+   ],
+   "selection_criteria": "Academic record, quality of key publications, originality and feasibility of the project, future potential; about 20–25% of applications are approved.",
+   "next_cycle": "Calls open on 15 March, 15 July and 15 November; each closes early once it reaches 800 applications. The call that opened on 15 November 2026 has reached that limit; the next opens on 15 March 2027.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider’s official page; LocalLink summary",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "format_location": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "dates_deadline": "confirmed",
+     "cost_compensation": "confirmed",
+     "documents": "confirmed",
+     "age_education": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+      "publisher": "Alexander von Humboldt Foundation",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility windows and exclusions",
+       "monthly amounts and durations",
+       "online application",
+       "documents",
+       "call dates and 800-application cap",
+       "current call full; next call 15 Mar 2027"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Programme page read 2026-12-13. Allowance amounts not on the page (programme information PDF not read)."
+   },
+   "audiences": [
+    "adults"
+   ]
+  },
+  {
+   "key": "ch-swiss-government-excellence-scholarships",
+   "status": "unverified",
+   "title": "Swiss Government Excellence Scholarships 2027–2028 (research and art)",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "Federal Commission for Scholarships for Foreign Students (FCS), State Secretariat for Education, Research and Innovation",
+    "website_url": "https://www.sbfi.admin.ch/scholarships_en",
+    "country_code": "CH",
+    "city": "Bern"
+   },
+   "description": "Swiss federal scholarships for early-career researchers who already hold a master’s degree (research fellowships and PhD scholarships) and, for some countries, for master’s study in the arts. Applications go to the Swiss embassy in the applicant’s country; deadlines differ by country.",
+   "country_code": "CH",
+   "city": "Bern",
+   "location_precision": "country",
+   "lat": 46.948,
+   "lng": 7.4474,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.sbfi.admin.ch/scholarships_en",
+   "website_url": "https://www.sbfi.admin.ch/scholarships_en",
+   "verification_note": "Unverified: the federal page confirms provider, CHF 2,450/month, embassy route and that applications opened 20 Aug 2026, but deadlines and available scholarship types are published per country and were not checked; the page gives an age limit of 35 without saying which types it applies to.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.sbfi.admin.ch/scholarships_en",
+      "publisher": "SERI / FCS",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "provider",
+       "CHF 2,450 per month",
+       "applications via Swiss representations",
+       "cycle opened 20 Aug 2026",
+       "selection criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": "Age limit 35 stated without saying which scholarship types it covers."
+     }
+    ]
+   },
+   "eligibility_scope": "unknown",
+   "funding_available": "yes",
+   "application_fee": "none",
+   "cost_type": "free",
+   "audiences": [
+    "adults"
+   ],
+   "eligibility": " Eligible countries: see the provider’s current list (not transcribed here)."
+  },
+  {
+   "key": "tr-turkiye-burslari-2027",
+   "status": "unverified",
+   "title": "Türkiye Scholarships (Türkiye Bursları) 2027",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "Presidency for Turks Abroad and Related Communities (YTB)",
+    "website_url": "https://turkiyeburslari.gov.tr/",
+    "country_code": "TR",
+    "city": "Ankara"
+   },
+   "description": "Turkish government scholarship for international students at Turkish universities at associate, bachelor’s, master’s and doctoral level, typically with tuition, a monthly stipend, accommodation, health insurance and a Turkish language year.",
+   "country_code": "TR",
+   "city": "Ankara",
+   "location_precision": "country",
+   "lat": 39.9334,
+   "lng": 32.8597,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://turkiyeburslari.gov.tr/",
+   "website_url": "https://turkiyeburslari.gov.tr/",
+   "verification_note": "Unverified: the 2027 application dates and conditions were not found on the provider’s own pages. Third-party guides say 10 Jan – 20 Feb 2027, which is not used as evidence. Note: the separate one-year Success Scholarship (Başarı Bursu) for students already in Türkiye had its own window, 6–27 Nov 2026.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://turkiyeburslari.gov.tr/",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "official_link": "confirmed",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "unknown",
+     "nationality_residency": "unknown",
+     "selection_criteria": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126",
+      "publisher": "YTB",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "provider",
+       "official portal tbbs.turkiyeburslari.gov.tr"
+      ],
+      "level": "confirmed",
+      "contradictions": "Announcement body not readable; 2027 main-call dates only on third-party sites."
+     }
+    ]
+   },
+   "audiences": [
+    "young_adults",
+    "students"
+   ]
+  },
+  {
+   "key": "in-inspire-she",
+   "status": "needs_review",
+   "title": "INSPIRE Scholarship for Higher Education (SHE) — natural and basic sciences",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "Department of Science and Technology, Government of India",
+    "website_url": "https://online-inspire.gov.in/",
+    "country_code": "IN",
+    "city": "New Delhi"
+   },
+   "description": "Indian government scholarship for high-achieving students taking bachelor’s or integrated master’s degrees in the natural and basic sciences: ₹80,000 a year (₹60,000 scholarship plus a ₹20,000 summer research mentorship grant) for up to five years, with a summer research project each year.",
+   "country_code": "IN",
+   "city": "New Delhi",
+   "location_precision": "country",
+   "lat": 28.6139,
+   "lng": 77.209,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.myscheme.gov.in/schemes/inspire-she",
+   "website_url": "https://www.myscheme.gov.in/schemes/inspire-she",
+   "verification_note": "Needs review: the government scheme page confirms eligibility routes, amounts and documents but gives no application dates; a news report says the 2026 call closed 7 Dec 2026, while another report in July 2026 said there had been no notice for close to two years. Current cycle not confirmed on an official DST page.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.myscheme.gov.in/schemes/inspire-she",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.myscheme.gov.in/schemes/inspire-she",
+      "publisher": "myScheme (Government of India)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility routes (top 1% board marks, JEE/AIPMT ranks, KVPY, NTSE, Olympiad medallists)",
+       "₹80,000/year",
+       "eligible and excluded subjects",
+       "documents",
+       "online portal"
+      ],
+      "level": "confirmed",
+      "contradictions": "No dates; conflicting news on whether the 2026 call ran."
+     }
+    ]
+   },
+   "education_levels": [
+    "undergraduate",
+    "graduate"
+   ],
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "IN"
+   ],
+   "audiences": [
+    "young_adults",
+    "students"
+   ]
+  },
+  {
+   "key": "kr-global-korea-scholarship-undergraduate",
+   "status": "unverified",
+   "title": "Global Korea Scholarship (GKS) — undergraduate degrees",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "National Institute for International Education (NIIED), Ministry of Education, Republic of Korea",
+    "website_url": "https://www.studyinkorea.go.kr/",
+    "country_code": "KR",
+    "city": "Seoul"
+   },
+   "description": "Korean government scholarship for international students: one year of Korean language study followed by an associate or bachelor’s degree at a Korean university, applied for through a Korean embassy or a participating university.",
+   "country_code": "KR",
+   "city": "Seoul",
+   "location_precision": "country",
+   "lat": 37.5665,
+   "lng": 126.978,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+   "website_url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+   "verification_note": "Unverified: an embassy notice (Canada, 10 Sep 2026) confirms the 2027 undergraduate round closed on 30 Sep 2026 and the Study in Korea online route; programme-wide eligibility and benefits were not read in the 2027 guidelines. Graduate (GKS-G) 2027 guidelines not yet checked.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "closed",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "publisher": "Embassy of the Republic of Korea in Canada",
+      "accessed": "2026-12-13",
+      "updated": "2026-09-10",
+      "claims": [
+       "NIIED administers",
+       "2027 GKS-U deadline 30 Sep 2026 18:00 KST",
+       "apply via Study in Korea"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "deadline": "2026-09-30",
+   "education_levels": [
+    "recent_graduate",
+    "undergraduate"
+   ],
+   "audiences": [
+    "young_adults",
+    "students"
+   ]
+  },
+  {
+   "key": "es-fundacion-carolina-becas",
+   "status": "unverified",
+   "title": "Becas Fundación Carolina (posgrado, doctorado y estancias) — convocatoria anual",
+   "category": "scholarship",
+   "language": "es",
+   "organization": {
+    "name": "Fundación Carolina",
+    "website_url": "https://www.fundacioncarolina.es/",
+    "country_code": "ES",
+    "city": "Madrid"
+   },
+   "description": "Annual Spanish scholarship call for people from Latin American countries (and other partner countries) to take postgraduate, doctoral and short research stays in Spain; the 2026–2027 call offered 736 awards.",
+   "country_code": "ES",
+   "city": "Madrid",
+   "location_precision": "country",
+   "lat": 40.4168,
+   "lng": -3.7038,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf",
+   "website_url": "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf",
+   "verification_note": "Unverified: the 2026–2027 call (12 Jan – 2 Mar 2026) is closed and the 2027–2028 call has not been published on the provider’s site as of 2026-12-13. Eligibility and benefits differ by programme and were not read.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "closed",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf",
+      "publisher": "Fundación Carolina",
+      "accessed": "2026-12-13",
+      "updated": "2026-01",
+      "claims": [
+       "2026–27 call: 736 awards, 12 Jan – 2 Mar 2026",
+       "online application"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "education_levels": [
+    "graduate"
+   ],
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "students"
+   ],
+   "eligibility": " Eligible countries: see the provider’s current list (not transcribed here)."
+  },
+  {
+   "key": "mx-jovenes-construyendo-el-futuro",
+   "status": "unverified",
+   "title": "Jóvenes Construyendo el Futuro — paid workplace training for 18–29-year-olds",
+   "category": "apprenticeship",
+   "language": "es",
+   "organization": {
+    "name": "Secretaría del Trabajo y Previsión Social (STPS), Gobierno de México",
+    "website_url": "https://jovenesconstruyendoelfuturo.stps.gob.mx/",
+    "country_code": "MX",
+    "city": "Ciudad de México"
+   },
+   "description": "Mexican federal programme that places young people who are neither studying nor working in up to 12 months of on-the-job training at a registered workplace, with a monthly payment and medical cover from IMSS.",
+   "country_code": "MX",
+   "city": "Ciudad de México",
+   "location_precision": "country",
+   "lat": 19.4326,
+   "lng": -99.1332,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://jovenesconstruyendoelfuturo.stps.gob.mx/",
+   "website_url": "https://jovenesconstruyendoelfuturo.stps.gob.mx/",
+   "verification_note": "Unverified: the official portal and operating rules exist (Diario Oficial de la Federación), but the 2026 amount (MXN 9,582.47/month), the current registration status (news reports registration paused October–December 2026, reopening January 2027) and requirements were only seen in news coverage, not on an official page read for this record.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://jovenesconstruyendoelfuturo.stps.gob.mx/",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "format_location": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "unknown",
+     "dates_deadline": "unknown",
+     "cost_compensation": "unknown",
+     "documents": "unknown",
+     "age_education": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5676030",
+      "publisher": "Diario Oficial de la Federación",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "programme exists; operating rules published"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.xataka.com.mx/empresas-y-economia/2027-sheinbaum-reabrira-registro-para-depositar-apoyo-9-500-pesos-al-mes-a-jovenes-18-a-29-anos-requisitos-como-inscribirse",
+      "publisher": "Xataka México (news)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "registration paused Oct–Dec 2026, reopening Jan 2027"
+      ],
+      "level": "unknown",
+      "contradictions": null
+     }
+    ]
+   },
+   "audiences": [
+    "young_adults",
+    "job_seekers"
+   ],
+   "min_age": 18,
+   "max_age": 29,
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "MX"
+   ]
+  },
+  {
+   "key": "fr-france-excellence-eiffel-2027",
+   "status": "unverified",
+   "title": "France Excellence Eiffel scholarships 2027–2028 (master’s and PhD)",
+   "category": "scholarship",
+   "language": "fr",
+   "organization": {
+    "name": "French Ministry for Europe and Foreign Affairs, managed by Campus France",
+    "website_url": "https://www.campusfrance.org/",
+    "country_code": "FR",
+    "city": "Paris"
+   },
+   "description": "French government scholarship for international master’s and doctoral students. Candidates do not apply directly: a French university or research body proposes them to Campus France; tuition fees are not covered.",
+   "country_code": "FR",
+   "city": "Paris",
+   "location_precision": "country",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme",
+   "website_url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme",
+   "verification_note": "Unverified: a participating university confirms the 2027 call (2027–28 intake) is open and that applications go through the French institution; programme rules on Campus France (amounts, criteria, calendar) were not read for this record.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "official_link": "unknown",
+     "status_or_cycle": "confirmed",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme",
+      "publisher": "Université Paris-Saclay",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "2027 call open",
+       "institution submits applications",
+       "first-time candidates only; not if already studying in France"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "education_levels": [
+    "graduate"
+   ],
+   "audiences": [
+    "young_adults",
+    "adults",
+    "students"
+   ]
+  },
+  {
+   "key": "ca-canada-council-artistic-creation",
+   "status": "needs_review",
+   "title": "Canada Council for the Arts — Artistic Creation grants (replacing Explore and Create project components)",
+   "category": "grant_award",
+   "language": "en",
+   "organization": {
+    "name": "Canada Council for the Arts",
+    "website_url": "https://canadacouncil.ca/",
+    "country_code": "CA",
+    "city": "Ottawa"
+   },
+   "description": "Federal arts grants for Canadian artists, groups and arts organizations to research, create, produce and share artistic work, up to $75,000 per application.",
+   "country_code": "CA",
+   "city": "Ottawa",
+   "location_precision": "country",
+   "lat": 45.4215,
+   "lng": -75.6972,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation",
+   "website_url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation",
+   "verification_note": "Needs review: the Council’s page says Artistic Creation is not currently available and will open after its updated portal launches, while the older Research and Creation page still invites applications. Status and dates must be re-checked.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "unknown",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "unknown",
+     "funding": "confirmed",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation",
+      "publisher": "Canada Council for the Arts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "up to $75,000",
+       "not currently available until new portal"
+      ],
+      "level": "confirmed",
+      "contradictions": "Research and Creation page still shows “Apply on the portal”."
+     }
+    ]
+   },
+   "applicant_type": "both",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "CA"
+   ],
+   "audiences": [
+    "adults"
+   ]
+  },
+  {
+   "key": "gb-ace-developing-your-creative-practice",
+   "status": "unverified",
+   "title": "Developing your Creative Practice (DYCP) — Arts Council England",
+   "category": "grant_award",
+   "language": "en",
+   "organization": {
+    "name": "Arts Council England",
+    "website_url": "https://www.artscouncil.org.uk/",
+    "country_code": "GB",
+    "city": "Manchester"
+   },
+   "description": "Grants for independent creative and cultural practitioners based in England to take time to develop their practice (research, training, experimentation, residencies), typically £2,000–£12,000, in timed rounds.",
+   "country_code": "GB",
+   "city": "Manchester",
+   "location_precision": "country",
+   "lat": 53.4808,
+   "lng": -2.2426,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://www.artscouncil.org.uk/dycp",
+   "website_url": "https://www.artscouncil.org.uk/dycp",
+   "verification_note": "Unverified: Round 24 ran 4 June – 2 July 2026 (reported by several arts organisations); the next round’s dates and the current guidance were not read on Arts Council England’s own site.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "closed",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.artscouncil.org.uk/dycp",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.nawe.co.uk/DB/jobs-and-opportunities/arts-council-england-developing-your-creative-practice-dycp-round-24.html",
+      "publisher": "NAWE (secondary)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "Round 24 dates"
+      ],
+      "level": "unknown",
+      "contradictions": null
+     }
+    ]
+   },
+   "applicant_type": "individual",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "audiences": [
+    "adults"
+   ]
+  }
+ ]
+}

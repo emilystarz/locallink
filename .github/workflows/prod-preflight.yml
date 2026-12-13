@@ -1,0 +1,20 @@
+name: Production preflight (read-only)
+# Manual. Sends only GET/HEAD requests: compares the live schema with what 001–003 should have created and
+# counts values that migrations 004–006 check. Prints counts and names only, never row contents.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Read-only preflight
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/prod-preflight.mjs | tee -a "$GITHUB_STEP_SUMMARY"
