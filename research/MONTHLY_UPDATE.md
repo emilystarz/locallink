@@ -125,3 +125,12 @@ To review only, without new research:
 - Always run `dry-run` first and read the plan: *create*, *update*, *duplicate*, *reject*, *invalid*. Rejected and invalid candidates are never written; duplicates of database rows are skipped; listings with community "people sent" data are never modified.
 - Batch `status` may be `verified`, `unverified`, `needs_review`, `expired` or `rejected`. `expired` is stored as an unverified (or, with `verified_before_expiry: true`, verified) listing marked expired and closed, so it stays visible under "show closed".
 - A shared *source* page alone no longer counts as a duplicate (news articles and directories list many programmes); it must come with a similar title. A shared specific *application* link still does.
+
+
+## Verification standard and open data (since session 3)
+
+- **Verified** means an official source (the operator's own site, a government directory or the operator's/government's own dataset) was opened and checked for: the listing exists, who runs it, its location or service area, who can use it, how to access it, and that it is currently operating. Batches with `"format": 2` must record this in `evidence` (`source_kind`, `url`, `checked_fields`); the importer writes it to `verification_evidence`.
+- Only verified, current listings with such an evidence record count toward the 10,000 goal (`Database summary` workflow prints the counter). Listings verified before session 3 must be re-checked.
+- **Open data:** `scripts/harvest/sources.mjs` lists official datasets; `Harvest open data` (Actions) downloads them, skips records the publisher marks out of service, gives `unverified` to records from datasets older than 12 months, and dry-runs (or, with `mode=apply`, imports) them. Run `Probe research sources` first to see a new dataset's fields.
+- Physical places are de-duplicated by position (unnamed street furniture within 20 m; named places within 60 m with similar names).
+- One-time events are never imported by research; they belong in People Sent and expire after their date.

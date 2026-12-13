@@ -216,7 +216,7 @@ export const SOURCES = {
       const lat = num(r._lat), lng = num(r._lng); if (lat == null || lng == null) return { skip: 'no location' };
       const name = tidy(r.NOMBRE ?? r.nombre ?? r.Nombre);
       if (!name) return { skip: 'no name' };
-      const addr = tidy(r.DIRECCION ?? r.direccion ?? r.DOMICILIO ?? r.domicilio ?? r.direccion_normalizada ?? r.DIRECCION_NORMALIZADA ?? [r.CALLE ?? r.calle, r.ALTURA ?? r.altura].filter(Boolean).join(' '));
+      const addr = tidy(r.dirreccion ?? r.DIRECCION ?? r.direccion ?? r.DOMICILIO ?? r.domicilio ?? r.direccion_normalizada ?? r.DIRECCION_NORMALIZADA ?? [r.CALLE ?? r.calle, r.ALTURA ?? r.altura].filter(Boolean).join(' '));
       const barrio = tidy(r.BARRIO ?? r.barrio);
       const tipo = tidy(r.TIPO ?? r.tipo ?? r.FUNCION ?? r.funcion);
       return {

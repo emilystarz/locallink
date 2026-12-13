@@ -1,5 +1,5 @@
 {
- "about": "Resumable research log. Update it at the end of every research session. Counts are of candidates researched, not of everything that exists.",
+ "about": "Resumable research log. Update it at the end of every research session. Counts are of candidates researched, not of everything that exists. Since session 3 the goal is 10,000 VERIFIED listings (official source checked, evidence recorded); only format-2 records with evidence count.",
  "last_session": "2026-12-13",
  "sessions": [
   {
@@ -265,6 +265,120 @@
      "community_listings": 0
     }
    }
+  },
+  {
+   "date": "2026-12-13",
+   "session": 3,
+   "focus": "All-ages directory: community services, helplines and useful public places; official open data; evidence-based verification",
+   "audit_of_existing_269": {
+    "opportunity": 260,
+    "service": 8,
+    "event": 1,
+    "place": 0,
+    "organization": 0,
+    "imbalance": "260 of 269 are opportunities and about 180 of those target high-school students; no public places, few services.",
+    "unverified_audit": "Not done yet: 229 unverified and 36 legacy-verified records still need their official pages re-checked (next session)."
+   },
+   "methods": [
+    "Official open-data portals downloaded by GitHub Actions (scripts/harvest-open-data.mjs): records come straight from the operator or government dataset with coordinates; out-of-service or unavailable records skipped; datasets older than 12 months give unverified records",
+    "Hand verification: official pages opened (WebFetch) for each service; government directories accepted as official sources; secondary sites only as leads"
+   ],
+   "search_languages": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "zh",
+    "ja",
+    "ko",
+    "ar"
+   ],
+   "sources_examined": {
+    "official_datasets_used": [
+     "opendata.paris.fr sanisettesparis (Ville de Paris, updated 2026-12-12)",
+     "opendata.paris.fr fontaines-a-boire (Eau de Paris, 2026-12-07)",
+     "data.melbourne.vic.gov.au public-toilets (2024-08, unverified)",
+     "data.melbourne.vic.gov.au drinking-fountains (2026-12-04)",
+     "NYC Open Data sejx-2gn3 Citywide Public Computer Centers (2026-03)",
+     "City of Toronto library-branch-general-information (2026-09)",
+     "data.buenosaires.gob.ar bibliotecas (2025-03 file, unverified)",
+     "data.gov.sg Community Clubs (2026-12-04)",
+     "data.gov.sg SportSG facilities (2025-11, unverified)",
+     "data.gov.tw 138798 Taipei public toilets (2026-11-26)",
+     "data.gov.au National Public Toilet Map (2026-11-30)"
+    ],
+    "official_pages_opened": [
+     "samhsa.gov 988 FAQs",
+     "samaritans.org contact page",
+     "lifeline.org.au",
+     "kidshelpphone.ca/call",
+     "cvv.org.br Q1-2025 report",
+     "pib.gov.in Tele MANAS (Feb 2025)",
+     "sanidad.gob.es Línea 024",
+     "sante.fr crisis directory (updated 2026-07)",
+     "bundesregierung.de helplines (archive page)",
+     "sadag.org helplines",
+     "gesund.bund.de / familienportal.de (search-result corroboration)"
+    ],
+    "tried_not_usable": [
+     "Brooklyn Public Library API (HTTP 403 from Actions)",
+     "Hong Kong library computers API (no coordinates)",
+     "Cape Town ArcGIS and Mexico City GeoNode (connection refused from Actions)",
+     "datos.cdmx.gob.mx and datosabiertos.bogota.gov.co CKAN (connection failed)",
+     "Kaohsiung toilets (last updated 2025-06; not used)"
+    ]
+   },
+   "candidates": {
+    "hand_verified_services": {
+     "file": "research/batches/2026-12-services-01.json",
+     "total": 27,
+     "verified": 25,
+     "unverified": 2,
+     "countries": {
+      "ZA": 7,
+      "FR": 6,
+      "DE": 6,
+      "GB": 2,
+      "US": 1,
+      "AU": 1,
+      "CA": 1,
+      "BR": 1,
+      "IN": 1,
+      "ES": 1
+     }
+    },
+    "open_data_places_after_dedupe": {
+     "paris-toilets": 577,
+     "paris-fountains": 1216,
+     "melbourne-fountains": 328,
+     "melbourne-toilets (unverified)": 72,
+     "nyc-computer-centers": 503,
+     "toronto-libraries": 100,
+     "buenos-aires-libraries (unverified)": 58,
+     "singapore-community-clubs": 118,
+     "singapore-sport-facilities (unverified)": 45,
+     "taipei-toilets": 1263,
+     "australia-toilets (held for decision)": 25117
+    },
+    "skipped_as_not_currently_available": {
+     "paris toilets out of service": 29,
+     "paris fountains under repair/closed/winter": 85,
+     "taipei customer-only restaurant toilets": 212,
+     "australia paid toilets": 166,
+     "toronto non-physical branches": 12
+    },
+    "duplicates_prevented_in_dry_run": {
+     "australia": 403,
+     "paris-fountains": 22,
+     "paris-toilets": 5,
+     "taipei": 61,
+     "melbourne": 12,
+     "nyc": 9,
+     "singapore": 5
+    }
+   },
+   "imported": "Nothing yet — waiting for approval and for migration 004 to be applied."
   }
  ],
  "by_country": {
@@ -310,8 +424,12 @@
   "Deutsche SchülerAkademie (DE)",
   "Eskom Expo for Young Scientists (ZA)",
   "European Youth Parliament",
+  "Feeding America all-food-banks page (198 regional food banks with addresses, phones and counties served) — parse in the harvester",
+  "France Travail, SEPE, Bundesagentur für Arbeit, SENA APE, Jobcentre Plus, Workforce Australia — national employment services",
+  "Hong Kong LCSD library locations (CSDI portal) with coordinates",
   "Kazakhstan/Uzbekistan presidential schools olympiads",
   "Mawhiba programs (SA)",
+  "Mexico City PILARES community learning centres (300) — portal unreachable from Actions; try another endpoint",
   "Nepal youth innovation challenges",
   "Nordic youth parliaments and science fairs (Unga Forskare, Norway)",
   "Olimpiada Matemática Argentina (AR)",
@@ -319,18 +437,23 @@
   "Olympiad national selections for IOI/IMO/IPhO in Africa (Nigeria, Kenya, Ghana, Ethiopia)",
   "PROMYS (Boston) 2027",
   "Pacific Islands youth climate councils",
+  "Paris îlots de fraîcheur (535 cooling places incl. libraries, pools, bains-douches)",
   "Philippine Science High School summer programmes",
   "Puspresnas FIKSI and LDI (Indonesia) — pages not read",
   "Ross Mathematics Program",
   "Science Without Borders Challenge (ocean art)",
   "Shad Canada",
   "Simons Summer Research Program (Stony Brook, US) — 2027 deadline 5 Feb 2027 seen in search results",
+  "Singapore Community in Bloom gardens (data.gov.sg)",
   "Singapore Science & Engineering Fair (SG)",
   "Stockholm Junior Water Prize (national rounds)",
   "Sutton Trust Summer Schools (UK)",
+  "Taiwan national public toilet register (MOENV API)",
   "Teen writing publication venues (Polyphony Lit, Young Writers)",
   "Telluride Association Summer Seminars (US)",
+  "Toronto park washrooms and parks drinking water (City of Toronto CKAN, updated 2026-12)",
   "UK Youth Parliament",
+  "UNHCR Help country pages (help.unhcr.org) for refugee services",
   "UNIQ Oxford (UK)",
   "Vietnam Olympiad (VMO) and youth science fairs",
   "Virtual NSLI-Y",
@@ -339,11 +462,16 @@
   "Zooniverse (citizen science)"
  ],
  "gaps": [
-  "Sub-Saharan Africa (6), North Africa (1), Central Asia & Caucasus (2) and Northern Europe (5) are thin; next pass should search in fr/ar/sw/pt for Africa and ru/kk/uz for Central Asia.",
-  "Pacific Islands beyond Fiji, Bangladesh, Nepal, Sri Lanka, Vietnam, Philippines and Andean countries outside Peru have few or no records.",
-  "Categories under-covered: winter programs, mentorship, leadership, public service/government youth programmes, writing publication venues, art/design residencies, apprenticeships.",
-  "Subjects under-covered: finance, architecture, sociology, mental health, music/performing arts, agriculture.",
-  "US is still the largest single country (40); keep future passes non-US-weighted.",
-  "172 of 205 are unverified: each needs its official page read before being marked verified."
- ]
+  "Services are thin: only 27 hand-verified services so far (helplines in 10 countries). Food banks, legal aid, employment, refugee, adult-learning and housing services need hand verification or structured official directories (e.g. Feeding America network list, national employment services).",
+  "Places come only from countries with good open data: FR, AU, US, CA, SG, TW, AR. Africa, South Asia, Latin America outside Buenos Aires, Middle East and Central Asia have no place data yet; their portals were unreachable or lack coordinates.",
+  "Facility mix is dominated by toilets and drinking fountains (about 80% of new verified records) because that is what cities publish; libraries, community centres and cooling centres need more sources.",
+  "Existing 269 listings are still mostly high-school opportunities; 229 unverified + 36 legacy-verified records need re-checking under the evidence standard.",
+  "No new opportunities for adults were researched in this session."
+ ],
+ "goal": {
+  "target_verified": 10000,
+  "counts_only": "verified + current + evidence row from an official (non-secondary) source checked for exists/operator/location/eligibility/access/status",
+  "verified_in_database_now": 0,
+  "note": "The 36 listings marked verified before session 3 were verified under the older, looser standard and must be re-checked before they count."
+ }
 }
