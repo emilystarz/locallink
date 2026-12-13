@@ -225,7 +225,19 @@ export class PlaceLoader {
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; } // no optional layer before migration 005
       const cap = TILE_CAPS[job.z] ?? 5000;
       const countFirst = job.z < LEVELS[LEVELS.length - 1]; // coarse tiles: ask for the count before any rows
-      const file = countFirst ? await this.loadCountsFile() : null;
+      // An ancestor tile that the counts file says is empty means this finer tile is empty too: no request needed
+      // (an empty ocean or desert at zoom 8–14 otherwise costs one request per tile).
+      const anyFile = await this.loadCountsFile();
+      if (anyFile) {
+        for (const lz of anyFile.levels) {
+          if (lz >= job.z) continue;
+          const f = 2 ** (job.z - lz);
+          if ((anyFile.counts[this.key(lz, Math.floor(job.x / f), Math.floor(job.y / f), job.layer)] ?? 0) === 0) {
+            state.status = 'loaded'; this.stats.tilesLoaded++; return;
+          }
+        }
+      }
+      const file = countFirst ? anyFile : null;
       if (file && file.levels.includes(job.z)) {
         const known = file.counts[job.key] ?? 0;
         if (known === 0) { state.status = 'loaded'; this.stats.tilesLoaded++; return; }
