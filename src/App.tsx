@@ -4,6 +4,7 @@ import Header from './components/Header';
 import { AppProvider, useStore } from './lib/store';
 import Explore from './pages/Explore';
 import Discover from './pages/Discover';
+import Remote from './pages/Remote';
 import Community from './pages/Community';
 import OrganizationPage from './pages/OrganizationPage';
 import ResourcePage from './pages/ResourcePage';
@@ -48,6 +49,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Explore />} />
             <Route path="/discover" element={<Discover />} />
+            <Route path="/remote" element={<Remote />} />
             <Route path="/community" element={<Community />} />
             <Route path="/org/:id" element={<OrganizationPage />} />
             <Route path="/resource/:id" element={<ResourcePage />} />

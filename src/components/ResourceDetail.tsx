@@ -5,11 +5,30 @@ import type { Evidence, Resource } from '../lib/types';
 import { useStore } from '../lib/store';
 import { supabase } from '../lib/supabase';
 import { friendlyError } from '../lib/errors';
-import { deadlinePassed, formatDate, formatMoney, hostOf, isClosed, languageName, placeLine, safeUrl } from '../lib/format';
+import { countryName, deadlinePassed, formatDate, formatMoney, hostOf, isClosed, languageName, placeLine, safeUrl } from '../lib/format';
+import { applicationStatus, isExpired } from '../lib/opportunity';
 import { CategoryTag, SourceBadge, StatusBadge } from './Badges';
 import Reviews from './Reviews';
 import { CorrectionDialog, ReportDialog } from './Dialogs';
 import { Notice } from './ui';
+
+function FactSection({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section className="fact-section">
+      <h3>{title}</h3>
+      <dl className="facts">{children}</dl>
+    </section>
+  );
+}
+
+function Fact({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <>
+      <dt>{label}</dt>
+      <dd>{children}</dd>
+    </>
+  );
+}
 
 interface Props {
   resource: Resource;
@@ -89,6 +108,7 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
   const cost =
     r.cost_amount != null && r.cost_currency ? `${t(`cost.${r.cost_type}`)} · ${formatMoney(Number(r.cost_amount), r.cost_currency, lang)}` : t(`cost.${r.cost_type}`);
   const np = <span className="muted">{t('detail.notProvided')}</span>;
+  const appStatus = applicationStatus(r);
 
   return (
     <article className="detail">
@@ -105,6 +125,7 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
       <div className="detail__status">
         <span className="kv"><span className="muted small">{t('detail.sourceLabel')}</span> <SourceBadge source={r.source_type} /></span>
         <span className="kv"><span className="muted small">{t('detail.statusLabel')}</span> <StatusBadge status={r.verification_status} /></span>
+        {isExpired(r) && <span className="badge badge--expired">{t('opp.expired')}</span>}
       </div>
       <p className="hint">{t(`status.${r.verification_status}_help`)}</p>
 
@@ -120,75 +141,108 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
 
       <p className="detail__desc" lang={r.language} dir="auto">{r.description}</p>
 
-      <dl className="facts">
-        {org && (
-          <>
-            <dt>{t('detail.organization')}</dt>
-            <dd><a href={`#/org/${org.id}`}>{org.name}</a></dd>
-          </>
-        )}
-        <dt>{t('detail.location')}</dt>
-        <dd>
-          {placeLine(r, lang) || np}
-          {r.address_public && <div lang={r.language} dir="auto">{r.address_public}</div>}
-          {r.postal_code && <div>{r.postal_code}</div>}
-          <div className="muted small">{t(`precision.${r.location_precision}`)}</div>
-        </dd>
-        <dt>{t('detail.format')}</dt>
-        <dd>
+      <FactSection title={t('opp.secOverview')}>
+        {org && <Fact label={t('detail.organization')}><a href={`#/org/${org.id}`}>{org.name}</a></Fact>}
+        <Fact label={t('opp.type')}>{t(`category.${r.category}`)}{r.subcategory && <span lang={r.language} dir="auto"> · {r.subcategory}</span>}</Fact>
+        <Fact label={t('opp.subjects')}>{r.subjects.length ? r.subjects.map((x) => t(`subject.${x}`, { defaultValue: x })).join(', ') : np}</Fact>
+      </FactSection>
+
+      <FactSection title={t('opp.secEligibility')}>
+        <Fact label={t('detail.ages')}>{ages ?? <span className="muted">{t('opp.noAgeRestriction')}</span>}</Fact>
+        <Fact label={t('opp.grades')}>{r.grade_min != null || r.grade_max != null ? t('opp.gradesLong', { min: r.grade_min ?? '…', max: r.grade_max ?? '…' }) : np}</Fact>
+        <Fact label={t('detail.education')}>
+          {r.education_levels.length ? r.education_levels.map((e) => t(`education.${e}`)).join(', ') : np}
+          {r.education_text && <div lang={r.language} dir="auto">{r.education_text}</div>}
+        </Fact>
+        <Fact label={t('opp.whoCanApply')}>
+          {t(`scope.${r.eligibility_scope}`)}
+          {r.eligible_countries.length > 0 && <div>{r.eligible_countries.map((c) => countryName(c, lang)).join(', ')}</div>}
+          {r.international_applicants !== 'unknown' && <div className="muted small">{t(`opp.intl_${r.international_applicants}`)}</div>}
+        </Fact>
+        {r.residency_requirements && <Fact label={t('opp.residency')}><span lang={r.language} dir="auto">{r.residency_requirements}</span></Fact>}
+        {r.academic_requirements && <Fact label={t('opp.academic')}><span lang={r.language} dir="auto">{r.academic_requirements}</span></Fact>}
+        {r.experience_requirements && <Fact label={t('opp.experience')}><span lang={r.language} dir="auto">{r.experience_requirements}</span></Fact>}
+        <Fact label={t('detail.eligibility')}><span lang={r.language} dir="auto">{r.eligibility || t('detail.notProvided')}</span></Fact>
+      </FactSection>
+
+      <FactSection title={t('opp.secFormat')}>
+        <Fact label={t('detail.format')}>
           {t(`mode.${r.mode}`)}
-          {r.mode === 'remote' && r.lat != null && <div className="muted small">{t('detail.remoteNote')}</div>}
-        </dd>
-        <dt>{t('detail.eligibility')}</dt>
-        <dd lang={r.language} dir="auto">{r.eligibility || np}</dd>
-        <dt>{t('detail.ages')}</dt>
-        <dd>{ages ?? np}</dd>
-        <dt>{t('detail.education')}</dt>
-        <dd>{r.education_levels.length ? r.education_levels.map((e) => t(`education.${e}`)).join(', ') : np}</dd>
-        <dt>{t('detail.cost')}</dt>
-        <dd>{cost}</dd>
-        <dt>{t('detail.deadline')}</dt>
-        <dd>
-          {r.deadline ? (
-            <>
-              {formatDate(r.deadline, lang)}
-              {deadlinePassed(r) && <span className="pill pill--muted"> {t('detail.deadlinePassed')}</span>}
-            </>
-          ) : np}
-        </dd>
-        <dt>{t('detail.availability')}</dt>
-        <dd>{isClosed(r) && r.availability !== 'closed' ? t('detail.closed') : t(`availability.${r.availability}`)}</dd>
-        {website && (
-          <>
-            <dt>{t('detail.website')}</dt>
-            <dd><a href={website} target="_blank" rel={relLinks}>{hostOf(website)} <ExternalLink size={12} aria-hidden /></a></dd>
-          </>
+          {r.mode === 'remote' && <div className="muted small">{r.eligibility_scope === 'worldwide' ? t('scope.worldwide') : t('opp.remoteNotGlobal')}</div>}
+        </Fact>
+        {r.mode !== 'remote' && (
+          <Fact label={t('detail.location')}>
+            {placeLine(r, lang) || np}
+            {r.address_public && <div lang={r.language} dir="auto">{r.address_public}</div>}
+            {r.postal_code && <div>{r.postal_code}</div>}
+            <div className="muted small">{t(`precision.${r.location_precision}`)}</div>
+          </Fact>
         )}
-        <dt>{t('detail.source')}</dt>
-        <dd>{source ? <a href={source} target="_blank" rel={relLinks}>{hostOf(source)} <ExternalLink size={12} aria-hidden /></a> : np}</dd>
+        {r.mode === 'remote' && r.country_code && <Fact label={t('opp.organizerBased')}>{placeLine(r, lang)}</Fact>}
+        <Fact label={t('opp.travel')}>{r.travel_required === 'unknown' ? np : t(`common.${r.travel_required}`)}</Fact>
+      </FactSection>
+
+      <FactSection title={t('opp.secMoney')}>
+        <Fact label={t('opp.compensation')}>
+          {t(`comp.${r.compensation}`)}
+          {r.compensation_amount != null && r.compensation_currency && (
+            <> · {formatMoney(Number(r.compensation_amount), r.compensation_currency, lang)}{r.compensation_period ? ` ${t(`period.${r.compensation_period}`)}` : ''}</>
+          )}
+        </Fact>
+        <Fact label={t('opp.participationCost')}>{cost}</Fact>
+        <Fact label={t('opp.applicationFee')}>
+          {t(`appFee.${r.application_fee}`)}
+          {r.application_fee_amount != null && r.application_fee_currency && <> · {formatMoney(Number(r.application_fee_amount), r.application_fee_currency, lang)}</>}
+        </Fact>
+        <Fact label={t('opp.funding')}>{r.funding_available === 'unknown' ? np : t(`common.${r.funding_available}`)}</Fact>
+      </FactSection>
+
+      <FactSection title={t('opp.secDates')}>
+        <Fact label={t('opp.applicationStatus')}><span className={`pill pill--status-${appStatus}`}>{t(`appStatus.${appStatus}`)}</span></Fact>
+        {r.application_opens && <Fact label={t('opp.opens')}>{formatDate(r.application_opens, lang)}</Fact>}
+        <Fact label={t('detail.deadline')}>
+          {r.deadline ? <>{formatDate(r.deadline, lang)}{deadlinePassed(r) && <span className="pill pill--muted"> {t('detail.deadlinePassed')}</span>}</> : np}
+        </Fact>
+        <Fact label={t('opp.programDates')}>
+          {r.program_start || r.program_end ? [r.program_start && formatDate(r.program_start, lang), r.program_end && formatDate(r.program_end, lang)].filter(Boolean).join(' – ') : np}
+        </Fact>
+        <Fact label={t('opp.duration')}>{r.duration_text ? <span lang={r.language} dir="auto">{r.duration_text}</span> : np}</Fact>
+        <Fact label={t('opp.timeCommitment')}>
+          {t(`time.${r.time_commitment}`)}{r.hours_per_week != null && <> · {t('opp.hoursPerWeek', { n: r.hours_per_week })}</>}
+        </Fact>
+        <Fact label={t('detail.availability')}>{isClosed(r) && r.availability !== 'closed' ? t('detail.closed') : t(`availability.${r.availability}`)}</Fact>
+      </FactSection>
+
+      <FactSection title={t('opp.secLinks')}>
+        {safeUrl(r.application_url) && (
+          <Fact label={t('opp.apply')}><a href={safeUrl(r.application_url)!} target="_blank" rel={relLinks}>{hostOf(r.application_url)} <ExternalLink size={12} aria-hidden /></a></Fact>
+        )}
+        {website && <Fact label={t('detail.website')}><a href={website} target="_blank" rel={relLinks}>{hostOf(website)} <ExternalLink size={12} aria-hidden /></a></Fact>}
+        <Fact label={t('detail.source')}>{source ? <a href={source} target="_blank" rel={relLinks}>{hostOf(source)} <ExternalLink size={12} aria-hidden /></a> : np}</Fact>
+        {r.additional_sources.filter((u) => safeUrl(u)).length > 0 && (
+          <Fact label={t('opp.moreSources')}>
+            {r.additional_sources.map((u) => safeUrl(u)).filter(Boolean).map((u) => (
+              <div key={u}><a href={u!} target="_blank" rel={relLinks}>{hostOf(u)} <ExternalLink size={12} aria-hidden /></a></div>
+            ))}
+          </Fact>
+        )}
         {(r.contact_email || r.contact_phone) && (
-          <>
-            <dt>{t('detail.contact')}</dt>
-            <dd>
-              {r.contact_phone && <div><a href={`tel:${r.contact_phone.replace(/[^+\d]/g, '')}`}>{r.contact_phone}</a></div>}
-              {r.contact_email && <div><a href={`mailto:${r.contact_email}`}>{r.contact_email}</a></div>}
-            </dd>
-          </>
+          <Fact label={t('detail.contact')}>
+            {r.contact_phone && <div><a href={`tel:${r.contact_phone.replace(/[^+\d]/g, '')}`}>{r.contact_phone}</a></div>}
+            {r.contact_email && <div><a href={`mailto:${r.contact_email}`}>{r.contact_email}</a></div>}
+          </Fact>
         )}
-        {r.details && (
-          <>
-            <dt>{t('detail.details')}</dt>
-            <dd lang={r.language} dir="auto">{r.details}</dd>
-          </>
-        )}
-        <dt>{t('detail.lastChecked')}</dt>
-        <dd>{r.last_checked_at ? formatDate(r.last_checked_at, lang) : <span className="muted">{t('detail.neverChecked')}</span>}</dd>
-        <dt>{t('detail.added')}</dt>
-        <dd>
+      </FactSection>
+
+      <FactSection title={t('opp.secRecord')}>
+        {r.details && <Fact label={t('detail.details')}><span lang={r.language} dir="auto">{r.details}</span></Fact>}
+        {r.verification_note && <Fact label={t('opp.notVerified')}><span lang="en" dir="auto">{r.verification_note}</span></Fact>}
+        <Fact label={t('detail.lastChecked')}>{r.last_checked_at ? formatDate(r.last_checked_at, lang) : <span className="muted">{t('detail.neverChecked')}</span>}</Fact>
+        <Fact label={t('detail.added')}>
           {formatDate(r.created_at, lang)}
           {peopleSent && <div className="muted small">{t('detail.sentBy', { name: (r.submitted_by && displayNames[r.submitted_by]) || t('detail.aMember') })}</div>}
-        </dd>
-      </dl>
+        </Fact>
+      </FactSection>
 
       <p className="detail__counts muted small">
         {t('detail.reviewCount', { count: r.review_count })} · {t('detail.recommendations', { count: r.recommendation_count })}

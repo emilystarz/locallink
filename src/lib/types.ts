@@ -3,16 +3,33 @@ export type VerificationStatus = 'verified' | 'people_sent' | 'unverified' | 'ne
 export type Mode = 'in_person' | 'remote' | 'hybrid';
 export type CostType = 'free' | 'paid' | 'varies' | 'unknown';
 export type Availability = 'open' | 'rolling' | 'ongoing' | 'closed' | 'unknown';
-export type EducationLevel = 'primary' | 'secondary' | 'undergraduate' | 'graduate' | 'adult';
+export type EducationLevel = 'primary' | 'middle' | 'secondary' | 'recent_graduate' | 'undergraduate' | 'graduate' | 'adult';
 export type LocationPrecision = 'exact' | 'approximate' | 'city' | 'country';
 
 export const CATEGORIES = [
-  'internship', 'research', 'volunteering', 'scholarship', 'competition',
-  'education_program', 'tutoring', 'community_resource', 'support_service', 'event',
+  'internship', 'research', 'summer_program', 'competition', 'olympiad', 'scholarship', 'volunteering',
+  'mentorship', 'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship',
+  'career_development', 'workshop', 'conference', 'education_program', 'tutoring', 'exchange',
+  'community_project', 'grant_award', 'community_resource', 'support_service', 'event',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 
-export const EDUCATION_LEVELS: EducationLevel[] = ['primary', 'secondary', 'undergraduate', 'graduate', 'adult'];
+export const EDUCATION_LEVELS: EducationLevel[] = ['primary', 'middle', 'secondary', 'recent_graduate', 'undergraduate', 'graduate', 'adult'];
+
+/** Mirrors the public.subjects table (migration 003). */
+export const SUBJECTS = [
+  'psychology', 'neuroscience', 'mental_health', 'biology', 'medicine', 'public_health', 'chemistry', 'physics',
+  'mathematics', 'engineering', 'computer_science', 'artificial_intelligence', 'technology', 'business', 'finance',
+  'economics', 'law', 'political_science', 'international_relations', 'social_science', 'sociology', 'education',
+  'environmental_science', 'sustainability', 'architecture', 'arts', 'design', 'writing_journalism', 'humanities',
+  'history', 'languages', 'entrepreneurship', 'astronomy_space', 'general',
+] as const;
+export type Subject = (typeof SUBJECTS)[number];
+
+export type EligibilityScope = 'worldwide' | 'specific_countries' | 'national' | 'local' | 'unknown';
+export type YesNoUnknown = 'yes' | 'no' | 'unknown';
+export type Compensation = 'paid' | 'stipend' | 'unpaid' | 'not_applicable' | 'unknown';
+export type TimeCommitment = 'full_time' | 'part_time' | 'flexible' | 'unknown';
 
 export interface Resource {
   id: string;
@@ -55,6 +72,37 @@ export interface Resource {
   submitted_by: string | null;
   created_at: string;
   updated_at: string;
+  // migration 003
+  subcategory: string | null;
+  subjects: string[];
+  grade_min: number | null;
+  grade_max: number | null;
+  education_text: string | null;
+  eligibility_scope: EligibilityScope;
+  eligible_countries: string[];
+  residency_requirements: string | null;
+  academic_requirements: string | null;
+  experience_requirements: string | null;
+  international_applicants: YesNoUnknown;
+  travel_required: YesNoUnknown;
+  compensation: Compensation;
+  compensation_amount: number | null;
+  compensation_currency: string | null;
+  compensation_period: 'hour' | 'week' | 'month' | 'year' | 'total' | null;
+  funding_available: YesNoUnknown;
+  application_fee: 'none' | 'required' | 'unknown';
+  application_fee_amount: number | null;
+  application_fee_currency: string | null;
+  application_opens: string | null;
+  program_start: string | null;
+  program_end: string | null;
+  duration_text: string | null;
+  time_commitment: TimeCommitment;
+  hours_per_week: number | null;
+  application_url: string | null;
+  additional_sources: string[];
+  verification_note: string | null;
+  research_key: string | null;
 }
 
 export interface Organization {

@@ -6,7 +6,7 @@ import { supabase, isConfigured } from '../lib/supabase';
 import { useStore } from '../lib/store';
 import { friendlyError, type FriendlyError } from '../lib/errors';
 import { currencyCodes, sortedCountries } from '../lib/format';
-import { CATEGORIES, EDUCATION_LEVELS, type Category, type EducationLevel, type Organization, type Resource } from '../lib/types';
+import { CATEGORIES, EDUCATION_LEVELS, SUBJECTS, type Category, type EducationLevel, type Organization, type Resource } from '../lib/types';
 import { CATEGORY_META, CategoryIcon } from '../lib/categories';
 import { LANGUAGES } from '../i18n';
 import LocationPicker from '../components/LocationPicker';
@@ -20,6 +20,10 @@ const emptyResource = {
   title: '', description: '', organization_id: '', country_code: '', region: '', city: '', postal_code: '', address_public: '',
   mode: 'in_person', eligibility: '', min_age: '', max_age: '', education_levels: [] as EducationLevel[], cost_type: 'unknown',
   cost_amount: '', cost_currency: '', deadline: '', availability: 'open', website_url: '', contact_email: '', contact_phone: '', details: '', language: 'en',
+  subcategory: '', subjects: [] as string[], grade_min: '', grade_max: '', education_text: '', eligibility_scope: 'unknown', eligible_countries: [] as string[],
+  international_applicants: 'unknown', travel_required: 'unknown', compensation: 'unknown', compensation_amount: '', compensation_currency: '',
+  compensation_period: '', funding_available: 'unknown', application_fee: 'unknown', application_opens: '', program_start: '', program_end: '',
+  duration_text: '', time_commitment: 'unknown', hours_per_week: '', application_url: '', residency_requirements: '', academic_requirements: '',
 };
 const emptyOrg = {
   name: '', description: '', services: '', get_involved: '', website_url: '', contact_email: '', contact_phone: '',
@@ -78,6 +82,14 @@ export default function Contribute() {
       max_age: res.max_age?.toString() ?? '', education_levels: res.education_levels, cost_type: res.cost_type, cost_amount: res.cost_amount?.toString() ?? '',
       cost_currency: res.cost_currency ?? '', deadline: res.deadline ?? '', availability: res.availability, website_url: res.website_url ?? res.source_url ?? '',
       contact_email: res.contact_email ?? '', contact_phone: res.contact_phone ?? '', details: res.details ?? '', language: res.language,
+      subcategory: res.subcategory ?? '', subjects: res.subjects, grade_min: res.grade_min?.toString() ?? '', grade_max: res.grade_max?.toString() ?? '',
+      education_text: res.education_text ?? '', eligibility_scope: res.eligibility_scope, eligible_countries: res.eligible_countries,
+      international_applicants: res.international_applicants, travel_required: res.travel_required, compensation: res.compensation,
+      compensation_amount: res.compensation_amount?.toString() ?? '', compensation_currency: res.compensation_currency ?? '', compensation_period: res.compensation_period ?? '',
+      funding_available: res.funding_available, application_fee: res.application_fee, application_opens: res.application_opens ?? '',
+      program_start: res.program_start ?? '', program_end: res.program_end ?? '', duration_text: res.duration_text ?? '', time_commitment: res.time_commitment,
+      hours_per_week: res.hours_per_week?.toString() ?? '', application_url: res.application_url ?? '', residency_requirements: res.residency_requirements ?? '',
+      academic_requirements: res.academic_requirements ?? '',
     });
     setLoc({ lat: res.lat, lng: res.lng });
     setAddressOk(Boolean(res.address_public));
@@ -130,6 +142,14 @@ export default function Contribute() {
           cost_type: r.cost_type, cost_amount: r.cost_amount ? Number(r.cost_amount) : null, cost_currency: r.cost_amount ? n(r.cost_currency) : null,
           deadline: n(r.deadline), availability: r.availability, website_url: n(r.website_url), source_url: n(r.website_url),
           contact_email: n(r.contact_email), contact_phone: n(r.contact_phone), details: n(r.details), language: r.language,
+          subcategory: n(r.subcategory), subjects: r.subjects, grade_min: r.grade_min ? Number(r.grade_min) : null, grade_max: r.grade_max ? Number(r.grade_max) : null,
+          education_text: n(r.education_text), eligibility_scope: r.eligibility_scope, eligible_countries: r.eligible_countries,
+          international_applicants: r.international_applicants, travel_required: r.travel_required, compensation: r.compensation,
+          compensation_amount: r.compensation_amount ? Number(r.compensation_amount) : null, compensation_currency: r.compensation_amount ? n(r.compensation_currency) : null,
+          compensation_period: r.compensation_amount ? n(r.compensation_period) : null, funding_available: r.funding_available, application_fee: r.application_fee,
+          application_opens: n(r.application_opens), program_start: n(r.program_start), program_end: n(r.program_end), duration_text: n(r.duration_text),
+          time_commitment: r.time_commitment, hours_per_week: r.hours_per_week ? Number(r.hours_per_week) : null, application_url: n(r.application_url),
+          residency_requirements: n(r.residency_requirements), academic_requirements: n(r.academic_requirements),
         };
         const q = editId ? supabase.from('resources').update(payload).eq('id', editId) : supabase.from('resources').insert(payload);
         const { data, error } = await q.select('*').single();
@@ -319,6 +339,115 @@ export default function Contribute() {
                   <input type="checkbox" required checked={contactOk} onChange={(e) => setContactOk(e.target.checked)} />
                   {t('contribute.contactConfirm')}
                 </label>
+              )}
+
+              {!isOrg && (
+                <details className="fgroup fgroup--form">
+                  <summary>{t('contribute.moreDetails')}</summary>
+                  <div className="fgroup__body form">
+                    <p className="hint">{t('contribute.moreDetailsHint')}</p>
+                    <Field label={t('contribute.subcategory')} htmlFor="r-subcat">
+                      <input id="r-subcat" maxLength={80} placeholder={t('contribute.subcategoryPlaceholder')} value={r.subcategory} onChange={ur('subcategory')} />
+                    </Field>
+                    <fieldset className="checks">
+                      <legend>{t('opp.subjects')}</legend>
+                      {SUBJECTS.map((x) => (
+                        <label key={x} className="checkbox">
+                          <input type="checkbox" checked={r.subjects.includes(x)} onChange={(e) => setR((st) => ({ ...st, subjects: e.target.checked ? [...st.subjects, x] : st.subjects.filter((y) => y !== x) }))} />
+                          {t(`subject.${x}`)}
+                        </label>
+                      ))}
+                    </fieldset>
+                    <div className="grid-3">
+                      <Field label={t('contribute.gradeMin')} htmlFor="r-gmin"><input id="r-gmin" type="number" min={1} max={13} value={r.grade_min} onChange={ur('grade_min')} /></Field>
+                      <Field label={t('contribute.gradeMax')} htmlFor="r-gmax"><input id="r-gmax" type="number" min={1} max={13} value={r.grade_max} onChange={ur('grade_max')} /></Field>
+                      <Field label={t('opp.opens')} htmlFor="r-opens"><input id="r-opens" type="date" value={r.application_opens} onChange={ur('application_opens')} /></Field>
+                    </div>
+                    <p className="hint">{t('finder.gradeHint')}</p>
+                    <Field label={t('contribute.educationText')} htmlFor="r-edutext">
+                      <input id="r-edutext" maxLength={500} placeholder={t('contribute.educationTextPlaceholder')} value={r.education_text} onChange={ur('education_text')} />
+                    </Field>
+                    <div className="grid-2">
+                      <Field label={t('opp.whoCanApply')} htmlFor="r-scope">
+                        <select id="r-scope" value={r.eligibility_scope} onChange={ur('eligibility_scope')}>
+                          {['unknown', 'worldwide', 'specific_countries', 'national', 'local'].map((x) => <option key={x} value={x}>{t(`scope.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                      <Field label={t('contribute.internationalApplicants')} htmlFor="r-intl">
+                        <select id="r-intl" value={r.international_applicants} onChange={ur('international_applicants')}>
+                          {['unknown', 'yes', 'no'].map((x) => <option key={x} value={x}>{t(`common.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                    </div>
+                    {r.eligibility_scope === 'specific_countries' && (
+                      <Field label={t('contribute.eligibleCountries')} htmlFor="r-countries" hint={t('contribute.eligibleCountriesHint')}>
+                        <select id="r-countries" multiple size={6} value={r.eligible_countries}
+                          onChange={(e) => setR((st) => ({ ...st, eligible_countries: [...e.target.selectedOptions].map((o) => o.value) }))}>
+                          {countries.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
+                        </select>
+                      </Field>
+                    )}
+                    <Field label={t('opp.residency')} htmlFor="r-res"><input id="r-res" maxLength={500} value={r.residency_requirements} onChange={ur('residency_requirements')} /></Field>
+                    <Field label={t('opp.academic')} htmlFor="r-acad"><input id="r-acad" maxLength={500} value={r.academic_requirements} onChange={ur('academic_requirements')} /></Field>
+                    <div className="grid-3">
+                      <Field label={t('opp.compensation')} htmlFor="r-comp">
+                        <select id="r-comp" value={r.compensation} onChange={ur('compensation')}>
+                          {['unknown', 'paid', 'stipend', 'unpaid', 'not_applicable'].map((x) => <option key={x} value={x}>{t(`comp.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                      <Field label={t('contribute.costAmount')} htmlFor="r-camt">
+                        <input id="r-camt" type="number" min={0} step="0.01" value={r.compensation_amount} onChange={ur('compensation_amount')} disabled={!['paid', 'stipend'].includes(r.compensation)} />
+                      </Field>
+                      <Field label={t('contribute.currency')} htmlFor="r-ccur">
+                        <select id="r-ccur" value={r.compensation_currency} onChange={ur('compensation_currency')} disabled={!r.compensation_amount} required={Boolean(r.compensation_amount)}>
+                          <option value="">—</option>
+                          {currencies.map((c) => <option key={c} value={c}>{c}</option>)}
+                        </select>
+                      </Field>
+                    </div>
+                    {r.compensation_amount && (
+                      <Field label={t('contribute.period')} htmlFor="r-cper">
+                        <select id="r-cper" value={r.compensation_period} onChange={ur('compensation_period')}>
+                          <option value="">—</option>
+                          {['hour', 'week', 'month', 'year', 'total'].map((x) => <option key={x} value={x}>{t(`period.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                    )}
+                    <div className="grid-3">
+                      <Field label={t('opp.applicationFee')} htmlFor="r-afee">
+                        <select id="r-afee" value={r.application_fee} onChange={ur('application_fee')}>
+                          {['unknown', 'none', 'required'].map((x) => <option key={x} value={x}>{t(`appFee.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                      <Field label={t('opp.funding')} htmlFor="r-fund">
+                        <select id="r-fund" value={r.funding_available} onChange={ur('funding_available')}>
+                          {['unknown', 'yes', 'no'].map((x) => <option key={x} value={x}>{t(`common.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                      <Field label={t('opp.travel')} htmlFor="r-travel">
+                        <select id="r-travel" value={r.travel_required} onChange={ur('travel_required')}>
+                          {['unknown', 'yes', 'no'].map((x) => <option key={x} value={x}>{t(`common.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                    </div>
+                    <div className="grid-2">
+                      <Field label={t('contribute.programStart')} htmlFor="r-pstart"><input id="r-pstart" type="date" value={r.program_start} onChange={ur('program_start')} /></Field>
+                      <Field label={t('contribute.programEnd')} htmlFor="r-pend"><input id="r-pend" type="date" value={r.program_end} onChange={ur('program_end')} /></Field>
+                    </div>
+                    <div className="grid-3">
+                      <Field label={t('opp.duration')} htmlFor="r-dur"><input id="r-dur" maxLength={120} placeholder={t('contribute.durationPlaceholder')} value={r.duration_text} onChange={ur('duration_text')} /></Field>
+                      <Field label={t('opp.timeCommitment')} htmlFor="r-time">
+                        <select id="r-time" value={r.time_commitment} onChange={ur('time_commitment')}>
+                          {['unknown', 'part_time', 'full_time', 'flexible'].map((x) => <option key={x} value={x}>{t(`time.${x}`)}</option>)}
+                        </select>
+                      </Field>
+                      <Field label={t('contribute.hoursPerWeek')} htmlFor="r-hours"><input id="r-hours" type="number" min={0} max={100} value={r.hours_per_week} onChange={ur('hours_per_week')} /></Field>
+                    </div>
+                    <Field label={t('opp.apply')} htmlFor="r-apply" hint={t('contribute.applyHint')}>
+                      <input id="r-apply" type="url" inputMode="url" placeholder="https://" maxLength={500} value={r.application_url} onChange={ur('application_url')} />
+                    </Field>
+                  </div>
+                </details>
               )}
 
               {!isOrg && (

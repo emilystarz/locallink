@@ -50,6 +50,7 @@ export default function Header() {
   const links = [
     ['/', 'nav.explore'],
     ['/discover', 'nav.discover'],
+    ['/remote', 'nav.remote'],
     ['/community', 'nav.community'],
     ['/missing', 'nav.missing'],
     ['/contribute', 'nav.contribute'],

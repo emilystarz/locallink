@@ -10,6 +10,8 @@ import { CATEGORIES, type Category } from '../lib/types';
 import { CATEGORY_META, CategoryIcon } from '../lib/categories';
 import { distanceKm, searchPlaces, type Place } from '../lib/geo';
 import { isClosed } from '../lib/format';
+import { isMappable } from '../lib/opportunity';
+import { Globe2 } from 'lucide-react';
 
 function inBounds(lat: number, lng: number, b: Bounds): boolean {
   if (lat < b.south || lat > b.north) return false;
@@ -56,7 +58,7 @@ export default function Explore() {
   const markers = useMemo(
     () =>
       filtered
-        .filter((r) => r.lat != null && r.lng != null)
+        .filter(isMappable)
         .map((r) => ({ id: r.id, lat: r.lat!, lng: r.lng!, color: CATEGORY_META[r.category]?.color ?? '#475569', title: r.title, hollow: r.source_type === 'people_sent' })),
     [filtered],
   );
@@ -64,12 +66,12 @@ export default function Explore() {
   const inView = useMemo(() => {
     if (!bounds) return [];
     return filtered
-      .filter((r) => r.lat != null && r.lng != null && inBounds(r.lat, r.lng, bounds))
+      .filter((r) => isMappable(r) && inBounds(r.lat!, r.lng!, bounds))
       .map((r) => ({ r, d: distanceKm(bounds.centerLat, bounds.centerLng, r.lat!, r.lng!) }))
       .sort((a, b) => a.d - b.d);
   }, [filtered, bounds]);
 
-  const remoteNoPin = useMemo(() => filtered.filter((r) => r.lat == null || r.lng == null), [filtered]);
+  const remoteCount = useMemo(() => filtered.filter((r) => r.mode === 'remote').length, [filtered]);
   const selected = selectedId ? all.find((r) => r.id === selectedId) ?? null : null;
 
   function select(id: string | null, fly = false) {
@@ -224,15 +226,11 @@ export default function Explore() {
               </div>
               {inView.length > 80 && <p className="hint">{t('explore.zoomHint')}</p>}
 
-              {remoteNoPin.length > 0 && (
-                <>
-                  <h2 className="results-title">{t('explore.remoteTitle')}</h2>
-                  <div className="card-list">
-                    {remoteNoPin.slice(0, 30).map((r) => (
-                      <ResourceCard key={r.id} resource={r} onClick={() => select(r.id)} />
-                    ))}
-                  </div>
-                </>
+              {remoteCount > 0 && (
+                <a className="remote-link" href="#/remote">
+                  <Globe2 size={18} aria-hidden />
+                  <span><strong>{t('explore.remoteLink', { count: remoteCount })}</strong><br /><span className="hint">{t('explore.remoteLinkHint')}</span></span>
+                </a>
               )}
             </>
           )}

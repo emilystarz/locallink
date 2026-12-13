@@ -89,6 +89,12 @@ async function main() {
     ok(again.rows[0].n === rows[0].n, 'seed can be re-run without duplicating');
   }
 
+  const m3 = readFileSync(new URL('../supabase/migrations/003_expanded_listings.sql', import.meta.url), 'utf8');
+  await db.exec(m3);
+  await db.exec(m3);
+  ok(true, 'migration 003 loads and can be re-run');
+  await db.exec(`grant all on all tables in schema public to service_role;`);
+
   for (const [id, name] of [[A, 'alice'], [B, 'bob'], [C, 'carol'], [D, 'dan'], [ADMIN, 'admin']]) {
     await db.query(`insert into auth.users (id, raw_user_meta_data) values ($1, $2)`, [id, JSON.stringify({ user_name: name })]);
   }
@@ -210,7 +216,33 @@ async function main() {
   const revs = await db.query(`select count(*)::int n from public.revisions`).catch(() => ({ rows: [{ n: 0 }] }));
   ok(revs.rows[0].n === 0, 'revision history is hidden from non-admins');
 
+  console.log('\nExpanded fields (migration 003)');
+  await asRole('authenticated', D);
+  const rich = await db.query(`insert into public.resources (title, description, category, subcategory, subjects, country_code, mode, website_url, application_url,
+      grade_min, grade_max, education_levels, eligibility_scope, eligible_countries, compensation, compensation_amount, compensation_currency, compensation_period,
+      application_fee, time_commitment, hours_per_week, program_start, program_end, research_key, verification_note)
+    values ('Online neuroscience mentorship', 'Weekly online mentorship pairing secondary students with neuroscience researchers for a project.', 'mentorship', 'Research mentorship',
+      array['neuroscience','psychology'], 'gb', 'remote', 'https://example.org/neuro', 'https://example.org/neuro/apply',
+      9, 12, array['secondary'], 'specific_countries', array['gb','ie'], 'stipend', 300, 'gbp', 'total', 'none', 'part_time', 4, '2027-06-01', '2027-08-01',
+      'sneaky-key', 'I verified myself') returning *`);
+  const rr = rich.rows[0];
+  ok(rr.subjects.length === 2 && rr.eligible_countries.join() === 'GB,IE' && rr.compensation_currency === 'GBP', 'new fields saved and normalized (subjects, countries, currency)');
+  ok(rr.research_key === null && rr.verification_note === null, 'visitors cannot set research-only fields');
+  ok(rr.app_url_key === 'example.org/neuro/apply', 'application link normalized for duplicate checks');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, subjects) values ('Bad subject test', 'Testing that an unknown subject slug is rejected by the database.', 'research', 'GB', 'remote', 'https://example.org/b', array['astrology'])`, [], /BAD_SUBJECT/, 'unknown subjects are rejected');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, application_url) values ('Another different title', 'Same application link as an existing listing should be flagged as duplicate.', 'research', 'GB', 'remote', 'https://example.org/c', 'http://www.example.org/neuro/apply/')`, [], /DUPLICATE:/, 'same application link (any URL form) is a duplicate');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, grade_min, grade_max) values ('Bad grades listing', 'Grade range is backwards and should be rejected by a constraint.', 'research', 'GB', 'remote', 'https://example.org/d', 12, 9)`, [], /resources_x_grades|check constraint/, 'invalid grade range rejected');
+  await asRole('service_role');
+  const svc = await db.query(`update public.resources set research_key = 'batch-001:neuro', verification_note = 'Deadline not yet announced' where id = $1 returning research_key`, [rr.id]);
+  ok(svc.rows[0].research_key === 'batch-001:neuro', 'research import (service role) can set research keys and notes');
+  await asRole('anon');
+  const subj = await db.query(`select count(*)::int n from public.subjects`);
+  ok(subj.rows[0].n >= 30, 'subject taxonomy readable by visitors');
+  const cats = await db.query(`select count(*)::int n from public.categories`);
+  ok(cats.rows[0].n === 24, '24 opportunity types available');
+
   console.log('\nProfiles');
+  await asRole('authenticated', B);
   const pUpd = await db.query(`update public.profiles set display_name = 'evil' where id = $1 returning id`, [A]);
   ok(pUpd.rows.length === 0, "cannot rename someone else's profile");
   const pOwn = await db.query(`update public.profiles set display_name = 'Bob B.' where id = $1 returning display_name`, [B]);

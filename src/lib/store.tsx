@@ -47,7 +47,22 @@ async function fetchAll<T>(table: string, order = 'created_at'): Promise<T[]> {
   return out;
 }
 
-const offlineResources = offline.resources as unknown as Resource[];
+/** Fills in defaults so listings saved before the expanded fields existed still work everywhere. */
+export function normalizeResource(r: Partial<Resource>): Resource {
+  return {
+    subcategory: null, subjects: [], grade_min: null, grade_max: null, education_text: null, eligibility_scope: 'unknown',
+    eligible_countries: [], residency_requirements: null, academic_requirements: null, experience_requirements: null,
+    international_applicants: 'unknown', travel_required: 'unknown', compensation: 'unknown', compensation_amount: null,
+    compensation_currency: null, compensation_period: null, funding_available: 'unknown', application_fee: 'unknown',
+    application_fee_amount: null, application_fee_currency: null, application_opens: null, program_start: null, program_end: null,
+    duration_text: null, time_commitment: 'unknown', hours_per_week: null, application_url: null, additional_sources: [],
+    verification_note: null, research_key: null,
+    ...r,
+    education_levels: r.education_levels ?? [],
+  } as Resource;
+}
+
+const offlineResources = (offline.resources as unknown as Partial<Resource>[]).map(normalizeResource);
 const offlineOrganizations = offline.organizations as unknown as Organization[];
 
 export function AppProvider({ children }: { children: ReactNode }) {
@@ -66,7 +81,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (!supabase) return;
     try {
       const [res, orgs, nds] = await Promise.all([
-        fetchAll<Resource>('resources'),
+        fetchAll<Resource>('resources').then((list) => list.map(normalizeResource)),
         fetchAll<Organization>('organizations'),
         fetchAll<CommunityNeed>('community_needs'),
       ]);
@@ -182,7 +197,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [displayNames],
   );
 
-  const upsertResource = useCallback((r: Resource) => setResources((list) => [r, ...list.filter((x) => x.id !== r.id)]), []);
+  const upsertResource = useCallback((r: Resource) => setResources((list) => [normalizeResource(r), ...list.filter((x) => x.id !== r.id)]), []);
   const upsertOrganization = useCallback((o: Organization) => setOrganizations((list) => [o, ...list.filter((x) => x.id !== o.id)]), []);
   const upsertNeed = useCallback((n: CommunityNeed) => setNeeds((list) => [n, ...list.filter((x) => x.id !== n.id)]), []);
   const removeNeed = useCallback((id: string) => setNeeds((list) => list.filter((x) => x.id !== id)), []);

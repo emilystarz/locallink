@@ -13,7 +13,8 @@
     "about": "About",
     "admin": "Moderation",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "remote": "Remote"
   },
   "auth": {
     "signIn": "Sign in with GitHub",
@@ -61,12 +62,15 @@
     "inView_other": "{{count}} in this map area",
     "zoomHint": "Move or zoom the map to see listings in other places.",
     "nothingHere": "No resources currently listed here with these filters.",
-    "remoteTitle": "Online or remote without a map location",
     "back": "Back to results",
     "results": "Results",
     "showList": "Show list",
     "showMap": "Show map",
-    "legend": "Solid markers are AI Found; markers with a white center are People Sent."
+    "legend": "Solid markers are AI Found; markers with a white center are People Sent.",
+    "remoteLinkHint": "Remote listings have no real-world location, so they are on their own page.",
+    "remoteLink": "{{count}} remote opportunities match these filters",
+    "remoteLink_one": "1 remote opportunity matches these filters",
+    "remoteLink_other": "{{count}} remote opportunities match these filters"
   },
   "filters": {
     "keyword": "Keyword",
@@ -117,7 +121,21 @@
     "tutoring": "Tutoring & learning",
     "community_resource": "Community resources",
     "support_service": "Support services",
-    "event": "Events"
+    "event": "Events",
+    "olympiad": "Olympiads & academic contests",
+    "summer_program": "Summer programs",
+    "mentorship": "Mentorship",
+    "fellowship": "Fellowships",
+    "apprenticeship": "Apprenticeships",
+    "youth_council": "Youth councils & advisory boards",
+    "leadership": "Leadership programs",
+    "entrepreneurship": "Entrepreneurship",
+    "career_development": "Career development",
+    "workshop": "Workshops",
+    "conference": "Conferences",
+    "community_project": "Community projects",
+    "grant_award": "Grants & awards",
+    "exchange": "Exchanges & international programs"
   },
   "source": {
     "ai_found": "AI Found",
@@ -142,7 +160,7 @@
   },
   "cost": {
     "free": "Free",
-    "paid": "Paid",
+    "paid": "Fee required",
     "varies": "Varies",
     "unknown": "Cost not provided"
   },
@@ -158,7 +176,9 @@
     "secondary": "Secondary / high school",
     "undergraduate": "Undergraduate",
     "graduate": "Graduate",
-    "adult": "Adults / all"
+    "adult": "Adults / all",
+    "middle": "Middle school",
+    "recent_graduate": "Recent secondary graduates"
   },
   "precision": {
     "exact": "Exact public address",
@@ -381,7 +401,24 @@
     "needTitle": "Short title",
     "needDescription": "What is missing or needed, and who would it help?",
     "needCategory": "Related category (optional)",
-    "needLocationHelp": "Set an approximate location. It is rounded to about 100 m before saving."
+    "needLocationHelp": "Set an approximate location. It is rounded to about 100 m before saving.",
+    "moreDetails": "More details (optional)",
+    "moreDetailsHint": "Fill in what you know from the official source. Leave anything you are unsure about blank.",
+    "subcategory": "Subcategory",
+    "subcategoryPlaceholder": "e.g. Lab research, Math olympiad, Online volunteering",
+    "gradeMin": "Lowest grade",
+    "gradeMax": "Highest grade",
+    "educationText": "Education requirement as stated by the source",
+    "educationTextPlaceholder": "e.g. High-school juniors and seniors",
+    "internationalApplicants": "International applicants accepted?",
+    "eligibleCountries": "Eligible countries",
+    "eligibleCountriesHint": "Hold Ctrl (Cmd on Mac) to choose several.",
+    "period": "Paid per",
+    "programStart": "Program starts",
+    "programEnd": "Program ends",
+    "durationPlaceholder": "e.g. 6 weeks",
+    "hoursPerWeek": "Hours per week",
+    "applyHint": "The page where people actually apply, if different from the website above."
   },
   "about": {
     "title": "About LocalLink",
@@ -455,7 +492,8 @@
     "alreadyReported": "You've already reported this.",
     "network": "Couldn't connect. Check your internet connection and try again.",
     "generic": "Something went wrong. Please try again.",
-    "offline": "This needs the database, which isn't connected yet."
+    "offline": "This needs the database, which isn't connected yet.",
+    "badSubject": "Please choose subjects from the list."
   },
   "fieldNames": {
     "title": "Title",
@@ -468,7 +506,10 @@
     "review": "Review",
     "response": "Response",
     "correction": "Correction",
-    "city": "City"
+    "city": "City",
+    "subcategory": "Subcategory",
+    "sources": "Sources",
+    "subjects": "Subjects"
   },
   "common": {
     "loading": "Loading…",
@@ -481,6 +522,163 @@
     "notFoundPage": "Page not found.",
     "goHome": "Go to Explore",
     "viewOnMap": "View on map",
-    "attribution": "Map data © OpenStreetMap contributors"
+    "attribution": "Map data © OpenStreetMap contributors",
+    "unknown": "Not known"
+  },
+  "remote": {
+    "title": "Remote opportunities",
+    "intro": "Online and remote programs you can join without travelling. Remote does not always mean worldwide: check who can apply on each listing, or use \"Open to applicants in\"."
+  },
+  "finder": {
+    "type": "Opportunity type",
+    "subject": "Subject",
+    "ageAndEducation": "Age & education",
+    "ageFrom": "Age from",
+    "ageTo": "Age to",
+    "ageInfo": "Age information",
+    "ageInfoAny": "Any",
+    "ageInfoPublished": "Published age limits only",
+    "ageInfoNone": "No published age restriction",
+    "grade": "School grade",
+    "anyGrade": "Any grade",
+    "gradeN": "Grade {{n}}",
+    "grade13": "Finished secondary school",
+    "gradeHint": "Grades use the common 1–12 scale (grade 9 ≈ age 14–15). Check each listing for local equivalents.",
+    "location": "Location & eligibility",
+    "openTo": "Open to applicants in",
+    "openToAny": "Any country",
+    "openToHint": "Hides listings that say they are not open to people living in that country. Listings with unknown eligibility stay visible.",
+    "worldwideOnly": "Open worldwide only",
+    "region": "Region / state",
+    "money": "Pay & costs",
+    "status": "Application status",
+    "time": "Time commitment",
+    "maxHours": "At most hours per week",
+    "listing": "Listing source & status"
+  },
+  "opp": {
+    "secOverview": "Overview",
+    "secEligibility": "Who can apply",
+    "secFormat": "Format & location",
+    "secMoney": "Pay & costs",
+    "secDates": "Dates & time",
+    "secLinks": "Links",
+    "secRecord": "About this listing",
+    "type": "Type",
+    "subjects": "Subjects",
+    "noAgeRestriction": "No age restriction published",
+    "grades": "Grades",
+    "gradesLong": "Grades {{min}}–{{max}} (1–12 scale)",
+    "gradesShort": "Grades {{min}}–{{max}}",
+    "agesShort": "Ages {{v}}",
+    "whoCanApply": "Where applicants can live",
+    "intl_yes": "International applicants accepted",
+    "intl_no": "International applicants not accepted",
+    "residency": "Residency or citizenship",
+    "academic": "Academic requirements",
+    "experience": "Experience required",
+    "remoteNotGlobal": "Remote, but not necessarily open worldwide; see who can apply.",
+    "organizerBased": "Organizer based in",
+    "travel": "Travel required",
+    "compensation": "Pay",
+    "participationCost": "Cost to take part",
+    "applicationFee": "Application fee",
+    "funding": "Scholarships or funding available",
+    "applicationStatus": "Applications",
+    "opens": "Applications open",
+    "programDates": "Program dates",
+    "duration": "Duration",
+    "timeCommitment": "Time commitment",
+    "hoursPerWeek": "{{n}} hours/week",
+    "apply": "Apply",
+    "moreSources": "More sources",
+    "notVerified": "Not yet confirmed",
+    "expired": "Expired"
+  },
+  "scope": {
+    "worldwide": "Open worldwide",
+    "specific_countries": "Specific countries only",
+    "national": "Residents of the host country",
+    "local": "Local residents (city or region)",
+    "unknown": "Not stated",
+    "unknownShort": "eligibility not stated"
+  },
+  "money": {
+    "paid": "Paid",
+    "stipend": "Stipend",
+    "unpaid": "Unpaid",
+    "free": "Free to take part",
+    "fee": "Fee required",
+    "funding": "Funding available",
+    "unknown": "Costs not specified"
+  },
+  "comp": {
+    "paid": "Paid",
+    "stipend": "Stipend provided",
+    "unpaid": "Unpaid",
+    "not_applicable": "Not applicable",
+    "unknown": "Not stated"
+  },
+  "period": {
+    "hour": "per hour",
+    "week": "per week",
+    "month": "per month",
+    "year": "per year",
+    "total": "in total"
+  },
+  "appFee": {
+    "none": "No application fee",
+    "required": "Application fee required",
+    "unknown": "Not stated"
+  },
+  "appStatus": {
+    "open": "Accepting applications",
+    "closing_soon": "Deadline approaching",
+    "rolling": "Rolling applications",
+    "upcoming": "Opening soon",
+    "closed": "Closed",
+    "unknown": "Status unknown"
+  },
+  "time": {
+    "full_time": "Full-time",
+    "part_time": "Part-time",
+    "flexible": "Flexible",
+    "unknown": "Not stated"
+  },
+  "subject": {
+    "psychology": "Psychology",
+    "neuroscience": "Neuroscience",
+    "mental_health": "Mental health",
+    "biology": "Biology",
+    "medicine": "Medicine & health sciences",
+    "public_health": "Public health",
+    "chemistry": "Chemistry",
+    "physics": "Physics",
+    "mathematics": "Mathematics",
+    "engineering": "Engineering",
+    "computer_science": "Computer science",
+    "artificial_intelligence": "Artificial intelligence",
+    "technology": "Technology",
+    "business": "Business",
+    "finance": "Finance",
+    "economics": "Economics",
+    "law": "Law",
+    "political_science": "Political science",
+    "international_relations": "International relations",
+    "social_science": "Social sciences",
+    "sociology": "Sociology",
+    "education": "Education",
+    "environmental_science": "Environmental science",
+    "sustainability": "Sustainability",
+    "architecture": "Architecture",
+    "arts": "Arts",
+    "design": "Design",
+    "writing_journalism": "Writing & journalism",
+    "humanities": "Humanities",
+    "history": "History",
+    "languages": "Languages",
+    "entrepreneurship": "Entrepreneurship",
+    "astronomy_space": "Astronomy & space",
+    "general": "Multidisciplinary"
   }
 }

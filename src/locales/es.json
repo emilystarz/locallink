@@ -13,7 +13,8 @@
     "about": "Acerca de",
     "admin": "Moderación",
     "menu": "Menú",
-    "language": "Idioma"
+    "language": "Idioma",
+    "remote": "A distancia"
   },
   "auth": {
     "signIn": "Iniciar sesión con GitHub",
@@ -62,12 +63,16 @@
     "inView_other": "{{count}} en esta zona del mapa",
     "zoomHint": "Mueve o amplía el mapa para ver publicaciones en otros lugares.",
     "nothingHere": "No hay recursos publicados aquí con estos filtros.",
-    "remoteTitle": "En línea o a distancia, sin ubicación en el mapa",
     "back": "Volver a los resultados",
     "results": "Resultados",
     "showList": "Ver lista",
     "showMap": "Ver mapa",
-    "legend": "Los marcadores sólidos son «Encontrado por IA»; los de centro blanco son «Enviado por la comunidad»."
+    "legend": "Los marcadores sólidos son «Encontrado por IA»; los de centro blanco son «Enviado por la comunidad».",
+    "remoteLinkHint": "Las oportunidades a distancia no tienen ubicación física, así que están en su propia página.",
+    "remoteLink": "{{count}} oportunidades a distancia coinciden",
+    "remoteLink_one": "1 oportunidad a distancia coincide",
+    "remoteLink_many": "{{count}} oportunidades a distancia coinciden",
+    "remoteLink_other": "{{count}} oportunidades a distancia coinciden"
   },
   "filters": {
     "keyword": "Palabra clave",
@@ -119,7 +124,21 @@
     "tutoring": "Tutorías y aprendizaje",
     "community_resource": "Recursos comunitarios",
     "support_service": "Servicios de apoyo",
-    "event": "Eventos"
+    "event": "Eventos",
+    "olympiad": "Olimpiadas y concursos académicos",
+    "summer_program": "Programas de verano",
+    "mentorship": "Mentoría",
+    "fellowship": "Becas de formación (fellowships)",
+    "apprenticeship": "Aprendizajes (formación dual)",
+    "youth_council": "Consejos juveniles",
+    "leadership": "Programas de liderazgo",
+    "entrepreneurship": "Emprendimiento",
+    "career_development": "Desarrollo profesional",
+    "workshop": "Talleres",
+    "conference": "Conferencias",
+    "community_project": "Proyectos comunitarios",
+    "grant_award": "Subvenciones y premios",
+    "exchange": "Intercambios y programas internacionales"
   },
   "source": {
     "ai_found": "Encontrado por IA",
@@ -144,7 +163,7 @@
   },
   "cost": {
     "free": "Gratis",
-    "paid": "De pago",
+    "paid": "Requiere pago",
     "varies": "Variable",
     "unknown": "Costo no indicado"
   },
@@ -160,7 +179,9 @@
     "secondary": "Secundaria / bachillerato",
     "undergraduate": "Grado universitario",
     "graduate": "Posgrado",
-    "adult": "Adultos / todos"
+    "adult": "Adultos / todos",
+    "middle": "Secundaria inicial / media",
+    "recent_graduate": "Recién egresados de secundaria"
   },
   "precision": {
     "exact": "Dirección pública exacta",
@@ -387,7 +408,24 @@
     "needTitle": "Título breve",
     "needDescription": "¿Qué falta o se necesita, y a quién ayudaría?",
     "needCategory": "Categoría relacionada (opcional)",
-    "needLocationHelp": "Indica una ubicación aproximada. Se redondea a unos 100 m antes de guardarla."
+    "needLocationHelp": "Indica una ubicación aproximada. Se redondea a unos 100 m antes de guardarla.",
+    "moreDetails": "Más detalles (opcional)",
+    "moreDetailsHint": "Completa lo que sepas por la fuente oficial. Deja en blanco lo que no tengas claro.",
+    "subcategory": "Subcategoría",
+    "subcategoryPlaceholder": "p. ej., Investigación en laboratorio, Olimpiada de matemáticas",
+    "gradeMin": "Grado mínimo",
+    "gradeMax": "Grado máximo",
+    "educationText": "Requisito educativo según la fuente",
+    "educationTextPlaceholder": "p. ej., Estudiantes de los dos últimos años de secundaria",
+    "internationalApplicants": "¿Se aceptan postulantes internacionales?",
+    "eligibleCountries": "Países elegibles",
+    "eligibleCountriesHint": "Mantén Ctrl (Cmd en Mac) para elegir varios.",
+    "period": "Frecuencia del pago",
+    "programStart": "Inicio del programa",
+    "programEnd": "Fin del programa",
+    "durationPlaceholder": "p. ej., 6 semanas",
+    "hoursPerWeek": "Horas por semana",
+    "applyHint": "La página donde se postula, si es distinta del sitio de arriba."
   },
   "about": {
     "title": "Acerca de LocalLink",
@@ -461,7 +499,8 @@
     "alreadyReported": "Ya denunciaste esto.",
     "network": "No se pudo conectar. Revisa tu conexión a internet e inténtalo de nuevo.",
     "generic": "Algo salió mal. Inténtalo de nuevo.",
-    "offline": "Esto necesita la base de datos, que aún no está conectada."
+    "offline": "Esto necesita la base de datos, que aún no está conectada.",
+    "badSubject": "Elige materias de la lista."
   },
   "fieldNames": {
     "title": "Título",
@@ -474,7 +513,10 @@
     "review": "Reseña",
     "response": "Respuesta",
     "correction": "Corrección",
-    "city": "Ciudad"
+    "city": "Ciudad",
+    "subcategory": "Subcategoría",
+    "sources": "Fuentes",
+    "subjects": "Materias"
   },
   "common": {
     "loading": "Cargando…",
@@ -487,6 +529,163 @@
     "notFoundPage": "Página no encontrada.",
     "goHome": "Ir a Explorar",
     "viewOnMap": "Ver en el mapa",
-    "attribution": "Datos del mapa © colaboradores de OpenStreetMap"
+    "attribution": "Datos del mapa © colaboradores de OpenStreetMap",
+    "unknown": "No se sabe"
+  },
+  "remote": {
+    "title": "Oportunidades a distancia",
+    "intro": "Programas en línea y a distancia que puedes hacer sin viajar. A distancia no siempre significa en todo el mundo: revisa quién puede postularse o usa «Abierto a postulantes de»."
+  },
+  "finder": {
+    "type": "Tipo de oportunidad",
+    "subject": "Materia",
+    "ageAndEducation": "Edad y educación",
+    "ageFrom": "Edad desde",
+    "ageTo": "Edad hasta",
+    "ageInfo": "Información de edad",
+    "ageInfoAny": "Cualquiera",
+    "ageInfoPublished": "Solo con límites de edad publicados",
+    "ageInfoNone": "Sin restricción de edad publicada",
+    "grade": "Grado escolar",
+    "anyGrade": "Cualquier grado",
+    "gradeN": "Grado {{n}}",
+    "grade13": "Secundaria terminada",
+    "gradeHint": "Los grados usan la escala 1–12 (grado 9 ≈ 14–15 años). Revisa cada oportunidad para equivalencias locales.",
+    "location": "Ubicación y elegibilidad",
+    "openTo": "Abierto a postulantes de",
+    "openToAny": "Cualquier país",
+    "openToHint": "Oculta las oportunidades que indican no estar abiertas a residentes de ese país. Las de elegibilidad desconocida siguen visibles.",
+    "worldwideOnly": "Solo abiertas a todo el mundo",
+    "region": "Región / estado",
+    "money": "Pago y costos",
+    "status": "Estado de la convocatoria",
+    "time": "Dedicación",
+    "maxHours": "Máximo de horas por semana",
+    "listing": "Origen y estado"
+  },
+  "opp": {
+    "secOverview": "Resumen",
+    "secEligibility": "Quién puede postularse",
+    "secFormat": "Formato y lugar",
+    "secMoney": "Pago y costos",
+    "secDates": "Fechas y tiempo",
+    "secLinks": "Enlaces",
+    "secRecord": "Sobre esta publicación",
+    "type": "Tipo",
+    "subjects": "Materias",
+    "noAgeRestriction": "No se publica restricción de edad",
+    "grades": "Grados",
+    "gradesLong": "Grados {{min}}–{{max}} (escala 1–12)",
+    "gradesShort": "Grados {{min}}–{{max}}",
+    "agesShort": "Edades {{v}}",
+    "whoCanApply": "Dónde pueden vivir los postulantes",
+    "intl_yes": "Se aceptan postulantes internacionales",
+    "intl_no": "No se aceptan postulantes internacionales",
+    "residency": "Residencia o ciudadanía",
+    "academic": "Requisitos académicos",
+    "experience": "Experiencia requerida",
+    "remoteNotGlobal": "A distancia, pero no necesariamente abierto a todo el mundo; revisa quién puede postularse.",
+    "organizerBased": "Organizador con sede en",
+    "travel": "Requiere viajar",
+    "compensation": "Remuneración",
+    "participationCost": "Costo de participación",
+    "applicationFee": "Tarifa de solicitud",
+    "funding": "Becas o financiación disponibles",
+    "applicationStatus": "Convocatoria",
+    "opens": "Apertura de solicitudes",
+    "programDates": "Fechas del programa",
+    "duration": "Duración",
+    "timeCommitment": "Dedicación",
+    "hoursPerWeek": "{{n}} horas/semana",
+    "apply": "Postularse",
+    "moreSources": "Más fuentes",
+    "notVerified": "Aún sin confirmar",
+    "expired": "Vencida"
+  },
+  "scope": {
+    "worldwide": "Abierta a todo el mundo",
+    "specific_countries": "Solo países específicos",
+    "national": "Residentes del país anfitrión",
+    "local": "Residentes locales (ciudad o región)",
+    "unknown": "No indicado",
+    "unknownShort": "elegibilidad no indicada"
+  },
+  "money": {
+    "paid": "Remunerada",
+    "stipend": "Estipendio",
+    "unpaid": "No remunerada",
+    "free": "Gratis",
+    "fee": "Requiere pago",
+    "funding": "Financiación disponible",
+    "unknown": "Costos no especificados"
+  },
+  "comp": {
+    "paid": "Remunerada",
+    "stipend": "Con estipendio",
+    "unpaid": "No remunerada",
+    "not_applicable": "No aplica",
+    "unknown": "No indicado"
+  },
+  "period": {
+    "hour": "por hora",
+    "week": "por semana",
+    "month": "por mes",
+    "year": "por año",
+    "total": "en total"
+  },
+  "appFee": {
+    "none": "Sin tarifa de solicitud",
+    "required": "Tarifa de solicitud requerida",
+    "unknown": "No indicado"
+  },
+  "appStatus": {
+    "open": "Convocatoria abierta",
+    "closing_soon": "Cierre próximo",
+    "rolling": "Admisión continua",
+    "upcoming": "Abrirá pronto",
+    "closed": "Cerrada",
+    "unknown": "Estado desconocido"
+  },
+  "time": {
+    "full_time": "Tiempo completo",
+    "part_time": "Tiempo parcial",
+    "flexible": "Flexible",
+    "unknown": "No indicado"
+  },
+  "subject": {
+    "psychology": "Psicología",
+    "neuroscience": "Neurociencia",
+    "mental_health": "Salud mental",
+    "biology": "Biología",
+    "medicine": "Medicina y ciencias de la salud",
+    "public_health": "Salud pública",
+    "chemistry": "Química",
+    "physics": "Física",
+    "mathematics": "Matemáticas",
+    "engineering": "Ingeniería",
+    "computer_science": "Informática",
+    "artificial_intelligence": "Inteligencia artificial",
+    "technology": "Tecnología",
+    "business": "Negocios",
+    "finance": "Finanzas",
+    "economics": "Economía",
+    "law": "Derecho",
+    "political_science": "Ciencia política",
+    "international_relations": "Relaciones internacionales",
+    "social_science": "Ciencias sociales",
+    "sociology": "Sociología",
+    "education": "Educación",
+    "environmental_science": "Ciencias ambientales",
+    "sustainability": "Sostenibilidad",
+    "architecture": "Arquitectura",
+    "arts": "Artes",
+    "design": "Diseño",
+    "writing_journalism": "Escritura y periodismo",
+    "humanities": "Humanidades",
+    "history": "Historia",
+    "languages": "Idiomas",
+    "entrepreneurship": "Emprendimiento",
+    "astronomy_space": "Astronomía y espacio",
+    "general": "Multidisciplinar"
   }
 }

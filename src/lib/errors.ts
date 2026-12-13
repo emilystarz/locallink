@@ -45,6 +45,8 @@ export function friendlyError(err: unknown, t: TFunction): FriendlyError {
       return { message: t('errors.evidenceRequired') };
     case 'ADMIN_ONLY':
       return { message: t('errors.adminOnly') };
+    case 'BAD_SUBJECT':
+      return { message: t('errors.badSubject') };
     case 'NOT_FOUND':
       return { message: t('errors.notFound') };
   }
