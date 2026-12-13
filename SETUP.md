@@ -40,7 +40,7 @@ Your website will live at: **https://emilystarz.github.io/locallink/**
 7. In Supabase, open **Project Settings** (gear icon) → **API** (it may be called **Data API** / **API Keys**).
 8. Copy and keep these two values for Part 4:
    - **Project URL** — looks like `https://abcdefghijklm.supabase.co`
-   - **anon public** key (or the **Publishable key**, starting with `sb_publishable_`). This one is safe to put in a website.
+   - **Publishable key** (starts with `sb_publishable_`), or the legacy **anon public** key. This one is safe to put in a website.
 9. Also copy the **service_role** key (or **Secret key**, starting with `sb_secret_`). ⚠️ **This one is private.** It only goes into a GitHub *secret* in Part 4, never anywhere else.
 
 ---

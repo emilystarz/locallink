@@ -1188,6 +1188,11 @@ grant delete on public.resources, public.organizations, public.community_needs, 
 grant insert on public.recommendations, public.need_supports, public.need_responses, public.reports, public.corrections to authenticated;
 grant update (display_name) on public.profiles to authenticated;
 
+-- The monthly GitHub Action uses the service role. New Supabase projects may not grant it table access automatically.
+grant usage on schema public to service_role;
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
+
 revoke execute on function public.admin_set_status(uuid, text, text, text) from public, anon;
 revoke execute on function public.admin_set_hidden(text, uuid, boolean) from public, anon;
 revoke execute on function public.admin_resolve_report(uuid, text) from public, anon;
