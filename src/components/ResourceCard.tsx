@@ -43,7 +43,8 @@ export default function ResourceCard({ resource: r, onClick, href, distanceKm, a
         <span>{where}</span>
         {distanceKm != null && distanceKm < 20000 && <span className="muted"> · {t('common.km', { n: Math.round(distanceKm) })}</span>}
       </p>
-      <p className="card__desc" lang={r.language} dir="auto">{r.description}</p>
+      {r.description ? <p className="card__desc" lang={r.language} dir="auto">{r.description}</p>
+        : r.address_public ? <p className="card__desc card__desc--muted" dir="auto">{r.address_public}</p> : null}
       <p className="card__foot">
         {isOpp ? (
           <span className={`pill pill--status-${status}`}>

@@ -24,13 +24,13 @@ const MAX_RECORDS = 12000; // evict tiles away from the view above this many pla
 const DEBOUNCE_MS = 250;
 const LEVELS = [3, 6, 9, 12];
 // Columns the map, list cards and filters need. The full record is fetched when a listing is opened.
-const MAP_COLUMNS = ['id', 'title', 'description', 'category', 'subcategory', 'subjects', 'lat', 'lng', 'mode', 'listing_type', 'map_layer',
-  'source_type', 'verification_status', 'availability', 'is_expired', 'hidden', 'deadline', 'application_opens', 'program_start', 'program_end',
-  'event_date', 'event_end', 'cost_type', 'accessibility', 'open_24_7', 'audiences', 'access_methods', 'recurrence', 'appointment',
-  'country_code', 'region', 'city', 'address_public', 'hours_text', 'min_age', 'max_age', 'grade_min', 'grade_max', 'education_levels',
-  'compensation', 'funding_available', 'application_fee', 'time_commitment', 'hours_per_week', 'eligibility_scope', 'eligible_countries',
-  'international_applicants', 'organization_id', 'location_precision', 'submitted_by', 'created_at', 'source_key', 'source_license',
-  'review_count', 'recommendation_count', 'language'].join(',');
+// Marker payload: only what the map, the filters and a list card's first line need. Descriptions and every
+// opportunity-only field stay on the server; the visible list fetches descriptions in one small request
+// (`fetchSummaries`) and a selected place fetches its full record (`fetchOne`).
+const MAP_COLUMNS = ['id', 'title', 'category', 'subcategory', 'lat', 'lng', 'mode', 'listing_type', 'map_layer',
+  'source_type', 'verification_status', 'availability', 'is_expired', 'hidden', 'cost_type', 'accessibility', 'open_24_7',
+  'audiences', 'access_methods', 'recurrence', 'appointment', 'country_code', 'region', 'city', 'address_public', 'hours_text',
+  'organization_id', 'location_precision', 'source_key', 'language', 'created_at', 'recommendation_count'].join(',');
 
 export type Layer = 'main' | 'optional';
 export interface DenseTile { key: string; layer: Layer; count: number; south: number; north: number; west: number; east: number; lat: number; lng: number }
@@ -233,6 +233,26 @@ export class PlaceLoader {
     }
     for (const t of this.tiles.values()) t.ids.forEach((id) => keep.add(id));
     for (const id of [...this.records.keys()]) if (!keep.has(id)) this.records.delete(id);
+  }
+
+  /** Descriptions for the places a list is about to show (one request for up to 80 ids). */
+  summaries = new Set<string>();
+  private summaryInFlight = new Set<string>();
+  async fetchSummaries(ids: string[]) {
+    if (!supabase || !this.lightColumns) return;
+    const need = ids.filter((id) => this.records.has(id) && !this.full.has(id) && !this.summaries.has(id) && !this.summaryInFlight.has(id)).slice(0, 80);
+    if (!need.length) return;
+    need.forEach((id) => this.summaryInFlight.add(id));
+    try {
+      this.stats.requests++;
+      const { data } = await supabase.from('resources').select('id,description').in('id', need);
+      for (const row of (data ?? []) as { id: string; description: string }[]) {
+        const rec = this.records.get(row.id);
+        if (rec) this.records.set(row.id, { ...rec, description: row.description });
+        this.summaries.add(row.id);
+      }
+      this.emit();
+    } finally { need.forEach((id) => this.summaryInFlight.delete(id)); }
   }
 
   /** The complete record of a place (map tiles hold only the columns the map needs). */

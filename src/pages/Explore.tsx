@@ -113,6 +113,14 @@ export default function Explore() {
       .sort((a, b) => a.d - b.d);
   }, [filtered, bounds]);
 
+  // the list shows up to 80 nearby places: fetch their descriptions in one request (tiles carry marker fields only)
+  const listIds = useMemo(() => inView.slice(0, 80).filter(({ r }) => r.listing_type === 'place').map(({ r }) => r.id).join(','), [inView]);
+  useEffect(() => {
+    if (!listIds) return;
+    const t = setTimeout(() => void placeLoader.fetchSummaries(listIds.split(',')), 300);
+    return () => clearTimeout(t);
+  }, [listIds]);
+
   const selected = selectedId ? all.find((r) => r.id === selectedId) ?? null : null;
   // a place opened from a link may be outside the loaded area: fetch it on its own
   // map tiles carry only the columns the map needs: fetch the full place record when one is opened

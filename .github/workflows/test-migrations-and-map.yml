@@ -46,13 +46,24 @@ jobs:
           VITE_SUPABASE_ANON_KEY: ${{ env.ANON_KEY }}
       - name: Migration tests (004, 005, 006 on a copy of the live schema; site checked on old, rolled-back and new schema)
         run: SITE_URL=http://localhost:4173/ node tests/migration/run.mjs
+      - name: Load real official records into the disposable database (Toronto, NYC, Taipei, Melbourne fountains)
+        env:
+          SUPABASE_URL: ${{ env.API_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ env.SERVICE_ROLE_KEY }}
+        run: |
+          node scripts/harvest-open-data.mjs toronto-libraries,nyc-computer-centers,taipei-toilets,melbourne-fountains > /tmp/harvest.log || (tail -30 /tmp/harvest.log; exit 1)
+          for f in research/harvest/toronto-libraries.json research/harvest/nyc-computer-centers.json research/harvest/taipei-toilets.json research/harvest/melbourne-fountains.json; do
+            echo "== $f"; node scripts/import-batch.mjs "$f" --apply --limit 5000 | grep -E "^Batch:|^\| (create|update|duplicate|review|invalid|skip) \||written|Wrote|error" | head -12
+          done
+      - name: Map load test with real records only
+        run: PERF_SET=real BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Seed ~32,000 synthetic places for the map test
         run: psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/perf/seed-places.sql
       - name: Map load test (desktop, mobile Fast 3G with slow CPU, Slow 3G)
         run: BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Print reports
         if: always()
-        run: cat tests/migration/report.md tests/perf/report.md 2>/dev/null || true
+        run: cat tests/migration/report.md tests/perf/report-real.md tests/perf/report.md 2>/dev/null || true
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -60,4 +71,5 @@ jobs:
           path: |
             tests/migration/report.md
             tests/perf/report.md
+            tests/perf/report-real.md
           retention-days: 30

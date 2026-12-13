@@ -30,7 +30,9 @@ const log = (s = '') => { console.log(s); out.push(s); };
 const fail = (m) => { console.log(`::error::${m}`); process.exit(1); };
 
 if (!file) fail('Give the batch file, e.g. research/batches/2026-12-hs-01.json');
-if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(URL_)) fail('SUPABASE_URL is missing or not a valid project URL.');
+// A local disposable database (tests only) is allowed when the URL is on this machine; anything else must be a Supabase project URL.
+const LOCAL_TEST_DB = /^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(URL_);
+if (!LOCAL_TEST_DB && !/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(URL_)) fail('SUPABASE_URL is missing or not a valid project URL.');
 if (!KEY || /\s/.test(KEY)) fail('SUPABASE_SERVICE_ROLE_KEY is missing or contains spaces/line breaks.');
 if (APPLY && !Number.isFinite(LIMIT)) fail('--apply needs --limit N, so large batches are never published by accident.');
 
