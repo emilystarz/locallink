@@ -1,0 +1,4 @@
+{
+  "_help": "Public RSS or Atom feeds the monthly job reads to discover new listings. Only add feeds you are allowed to reuse. Each feed needs a category and a location because feeds rarely include them. Example entry is shown in automation/README.md.",
+  "feeds": []
+}

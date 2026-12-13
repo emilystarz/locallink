@@ -1,0 +1,23 @@
+# Supabase's free plan pauses projects after about a week without activity.
+# This makes one tiny read request twice a week so the database stays awake.
+name: Keep database awake
+
+on:
+  schedule:
+    - cron: '41 3 * * 1,4'   # Mondays and Thursdays
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase
+        env:
+          URL: ${{ vars.VITE_SUPABASE_URL }}
+          KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Supabase variables not set yet; skipping."; exit 0; fi
+          curl -fsS "$URL/rest/v1/categories?select=slug&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" > /dev/null && echo "Database is awake."

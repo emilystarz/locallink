@@ -1,0 +1,172 @@
+import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import L from 'leaflet';
+import { MarkerClusterGroup } from 'leaflet.markercluster';
+import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
+import { TILE_ATTRIBUTION, TILE_URL } from '../lib/geo';
+
+export interface MapMarker {
+  id: string;
+  lat: number;
+  lng: number;
+  color: string;
+  title: string;
+  hollow?: boolean; // People Sent style
+}
+
+export interface Bounds {
+  south: number;
+  west: number;
+  north: number;
+  east: number;
+  centerLat: number;
+  centerLng: number;
+  zoom: number;
+}
+
+export interface MapHandle {
+  flyTo: (lat: number, lng: number, zoom?: number) => void;
+  fitBox: (south: number, north: number, west: number, east: number) => void;
+  invalidate: () => void;
+}
+
+interface Props {
+  markers: MapMarker[];
+  selectedId?: string | null;
+  onSelect?: (id: string) => void;
+  onBoundsChange?: (b: Bounds) => void;
+  onMapClick?: (lat: number, lng: number) => void;
+  initialCenter?: [number, number];
+  initialZoom?: number;
+  cluster?: boolean;
+  className?: string;
+  ariaLabel?: string;
+}
+
+function iconFor(m: MapMarker, selected: boolean) {
+  const size = selected ? 26 : 18;
+  return L.divIcon({
+    className: 'll-pin-wrap',
+    html: `<span class="ll-pin${m.hollow ? ' ll-pin--hollow' : ''}${selected ? ' ll-pin--selected' : ''}" style="--c:${m.color};width:${size}px;height:${size}px"></span>`,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
+  });
+}
+
+const MapView = forwardRef<MapHandle, Props>(function MapView(
+  { markers, selectedId, onSelect, onBoundsChange, onMapClick, initialCenter = [20, 10], initialZoom = 2, cluster = true, className, ariaLabel },
+  ref,
+) {
+  const el = useRef<HTMLDivElement>(null);
+  const map = useRef<L.Map | null>(null);
+  const layer = useRef<L.LayerGroup | null>(null);
+  const markerRefs = useRef(new Map<string, { marker: L.Marker; data: MapMarker }>());
+  const handlers = useRef({ onSelect, onBoundsChange, onMapClick });
+  handlers.current = { onSelect, onBoundsChange, onMapClick };
+
+  useImperativeHandle(ref, () => ({
+    flyTo: (lat, lng, zoom = 12) => map.current?.flyTo([lat, lng], zoom, { duration: 0.8 }),
+    fitBox: (s, n, w, e) => map.current?.fitBounds([[s, w], [n, e]], { maxZoom: 15, padding: [20, 20] }),
+    invalidate: () => map.current?.invalidateSize(),
+  }));
+
+  useEffect(() => {
+    if (!el.current || map.current) return;
+    const m = L.map(el.current, {
+      center: initialCenter,
+      zoom: initialZoom,
+      minZoom: 2,
+      maxZoom: 18,
+      worldCopyJump: true,
+      zoomControl: true,
+    });
+    L.tileLayer(TILE_URL, { attribution: TILE_ATTRIBUTION, maxZoom: 19 }).addTo(m);
+    const group: L.LayerGroup = cluster
+      ? (new MarkerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true }) as unknown as L.LayerGroup)
+      : L.layerGroup();
+    group.addTo(m);
+    layer.current = group;
+    let alive = true;
+    const emit = () => {
+      if (!alive) return;
+      const b = m.getBounds();
+      const c = m.getCenter();
+      handlers.current.onBoundsChange?.({
+        south: b.getSouth(), west: b.getWest(), north: b.getNorth(), east: b.getEast(),
+        centerLat: c.lat, centerLng: c.lng, zoom: m.getZoom(),
+      });
+    };
+    m.on('moveend', emit);
+    m.on('click', (e: L.LeafletMouseEvent) => handlers.current.onMapClick?.(e.latlng.lat, e.latlng.lng));
+    map.current = m;
+    const first = setTimeout(() => {
+      if (!alive) return;
+      m.invalidateSize();
+      emit();
+    }, 0);
+    const ro = new ResizeObserver(() => alive && m.invalidateSize());
+    ro.observe(el.current);
+    return () => {
+      alive = false;
+      clearTimeout(first);
+      ro.disconnect();
+      m.off();
+      m.stop();
+      m.remove();
+      map.current = null;
+      markerRefs.current.clear();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Sync markers
+  useEffect(() => {
+    const group = layer.current;
+    if (!group) return;
+    const existing = markerRefs.current;
+    const next = new Set(markers.map((m) => m.id));
+    const toRemove: L.Marker[] = [];
+    for (const [id, { marker }] of existing) {
+      if (!next.has(id)) {
+        toRemove.push(marker);
+        existing.delete(id);
+      }
+    }
+    const toAdd: L.Marker[] = [];
+    for (const m of markers) {
+      const prev = existing.get(m.id);
+      if (prev && prev.data.lat === m.lat && prev.data.lng === m.lng && prev.data.color === m.color && prev.data.hollow === m.hollow) continue;
+      if (prev) {
+        toRemove.push(prev.marker);
+      }
+      const marker = L.marker([m.lat, m.lng], { icon: iconFor(m, m.id === selectedId), title: m.title, alt: m.title, keyboard: true, riseOnHover: true });
+      marker.on('click', () => handlers.current.onSelect?.(m.id));
+      existing.set(m.id, { marker, data: m });
+      toAdd.push(marker);
+    }
+    const g = group as unknown as { removeLayers?: (l: L.Layer[]) => void; addLayers?: (l: L.Layer[]) => void };
+    if (g.removeLayers && g.addLayers) {
+      if (toRemove.length) g.removeLayers(toRemove);
+      if (toAdd.length) g.addLayers(toAdd);
+    } else {
+      toRemove.forEach((x) => group.removeLayer(x));
+      toAdd.forEach((x) => group.addLayer(x));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [markers]);
+
+  // Highlight the selected marker
+  const prevSelected = useRef<string | null>(null);
+  useEffect(() => {
+    const ids = [prevSelected.current, selectedId].filter(Boolean) as string[];
+    for (const id of ids) {
+      const ref = markerRefs.current.get(id);
+      if (ref) ref.marker.setIcon(iconFor(ref.data, id === selectedId));
+    }
+    prevSelected.current = selectedId ?? null;
+  }, [selectedId]);
+
+  return <div ref={el} className={className ?? 'map'} role="region" aria-label={ariaLabel ?? 'Map'} />;
+});
+
+export default MapView;
