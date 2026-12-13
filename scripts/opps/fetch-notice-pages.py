@@ -9,9 +9,17 @@ def allowed(url):
     host = re.match(r'https?://[^/]+', url).group(0)
     if host not in robots:
         rp = urllib.robotparser.RobotFileParser(host + '/robots.txt')
-        try: rp.read()
-        except Exception: rp = None
+        try:
+            req = urllib.request.Request(host + '/robots.txt', headers={'User-Agent': UA})
+            rp.parse(urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore').splitlines())
+        except Exception as e:
+            # Some federal sites refuse robots.txt to datacentre clients (403). Use a copy of the site's robots.txt read
+            # in a normal browser, stored in research/sources/robots/<host>.txt, so the site's own rules still apply.
+            local = os.path.join('research/sources/robots', re.sub(r'^https?://', '', host) + '.txt')
+            if os.path.exists(local): rp.parse(open(local).read().splitlines()); print('robots.txt from stored copy', host, e)
+            else: rp = None; print('robots.txt unavailable, skipping host', host, e); robots[host] = 'skip'; return False
         robots[host] = rp
+    if robots[host] == 'skip': return False
     return robots[host] is None or robots[host].can_fetch(UA, url)
 def text(h):
     h = re.sub(r'(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>', ' ', h)

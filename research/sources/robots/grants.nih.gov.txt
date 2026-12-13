@@ -1,0 +1,17 @@
+# Copy of https://grants.nih.gov/robots.txt read in a browser on 2026-12-13 (the site returns 403 to GitHub runners).
+User-agent: *
+Disallow: /core/
+Disallow: /profiles/
+Disallow: /README.md
+Disallow: /admin/
+Disallow: /comment/reply/
+Disallow: /filter/tips
+Disallow: /node/add/
+Disallow: /search/
+Disallow: /search?
+Disallow: /user/register
+Disallow: /user/password
+Disallow: /user/login
+Disallow: /user/logout
+Disallow: /media/oembed
+Disallow: /index.php/
