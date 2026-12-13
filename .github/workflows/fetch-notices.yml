@@ -16,11 +16,14 @@ concurrency: staging-fetch-notices
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
       - run: git fetch -q origin research-staging && git show origin/research-staging:staging/grantsgov.json > /tmp/gg.json
-      - run: python3 scripts/opps/fetch-notice-pages.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" '${{ inputs.pattern }}' | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: |
+          if [ '${{ inputs.pattern }}' = 'grantsgov-nofos' ]; then python3 scripts/opps/fetch-grantsgov-nofos.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
+          else python3 scripts/opps/fetch-notice-pages.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" '${{ inputs.pattern }}' | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"; fi
       - name: Commit to research-staging
         run: |
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
