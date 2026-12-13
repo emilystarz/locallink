@@ -1,0 +1,52 @@
+name: Harvest open data
+# Manual. Builds batches from official open-data sources and checks them against the database.
+# mode=dry-run (default) writes nothing; mode=apply imports with the same checks as "Import research batch".
+on:
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: 'Comma-separated source names from scripts/harvest/sources.mjs, or "all"'
+        required: true
+      mode:
+        description: 'dry-run or apply'
+        default: 'dry-run'
+        type: choice
+        options: [dry-run, apply]
+      limit:
+        description: 'Maximum listings to write per source when applying'
+        default: '5000'
+permissions:
+  contents: read
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Harvest
+        run: node scripts/harvest-open-data.mjs "${{ inputs.sources }}"
+      - name: Check against the database (and import when applying)
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          MODE: ${{ inputs.mode }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          status=0
+          for f in research/harvest/*.json; do
+            ARGS=("$f")
+            if [ "$MODE" = "apply" ]; then ARGS+=(--apply --limit "$LIMIT"); fi
+            node scripts/import-batch.mjs "${ARGS[@]}" > /dev/null || status=1
+          done
+          exit $status
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: harvest
+          path: research/harvest/
+          retention-days: 90

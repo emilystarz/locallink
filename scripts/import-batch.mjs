@@ -51,7 +51,7 @@ async function fetchAll(table, cols) {
 }
 const orgs = await fetchAll('organizations', 'id,name,source_type,website_url,country_code');
 const orgById = new Map(orgs.map((o) => [o.id, o]));
-const existing = (await fetchAll('resources', 'id,research_key,title,description,country_code,city,source_url,website_url,application_url,source_type,organization_id'))
+const existing = (await fetchAll('resources', 'id,research_key,title,description,country_code,city,source_url,website_url,application_url,source_type,organization_id,category,lat,lng'))
   .map((r) => ({ ...r, _org_name: orgById.get(r.organization_id)?.name ?? '' }));
 const peopleSentBefore = existing.filter((r) => r.source_type === 'people_sent').length;
 
@@ -74,7 +74,10 @@ log('| Plan | Count |'); log('|---|---|');
 for (const [k, v] of Object.entries(counts)) log(`| ${k} | ${v} |`);
 log('');
 log('| Action | Key | Status | Title | Reason |'); log('|---|---|---|---|---|');
-for (const p of plan) log(`| ${p.action} | ${p.listing.key ?? ''} | ${p.listing.status ?? ''} | ${(p.listing.title ?? '').replace(/\|/g, '/')} | ${(p.reason ?? '').replace(/\|/g, '/')} |`);
+// large batches: list every non-create row (duplicates, rejects…) but only the first 100 creates
+const shown = [...plan.filter((p) => p.action !== 'create').slice(0, 400), ...plan.filter((p) => p.action === 'create').slice(0, 100)];
+for (const p of shown) log(`| ${p.action} | ${p.listing.key ?? ''} | ${p.listing.status ?? ''} | ${(p.listing.title ?? '').replace(/\|/g, '/')} | ${(p.reason ?? '').replace(/\|/g, '/')} |`);
+if (shown.length < plan.length) log(`| … | ${plan.length - shown.length} more rows not shown | | | |`);
 
 const writable = plan.filter((p) => p.action === 'create' || p.action === 'update');
 const sample = writable.slice(0, 3).map((p) => toRow(p.listing, '(org id)', today));

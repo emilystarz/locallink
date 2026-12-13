@@ -196,13 +196,30 @@ export function buildPlan(listings, existing, { strict = false } = {}) {
   const byKey = new Map(existing.filter((r) => r.research_key).map((r) => [r.research_key, r]));
   const plan = [];
   const seenInBatch = [];
+  // spatial index (~1 km cells) so large place batches don't compare every pair
+  const cell = (lat, lng) => `${Math.floor(lat * 100)}:${Math.floor(lng * 100)}`;
+  const near = (grid, l) => {
+    const out = [];
+    const cy = Math.floor(l.lat * 100), cx = Math.floor(l.lng * 100);
+    for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) out.push(...(grid.get(`${cy + dy}:${cx + dx}`) ?? []));
+    return out;
+  };
+  const existingPlaces = new Map(), batchPlaces = new Map();
+  const existingOther = [];
+  for (const r of existing) {
+    const x = rowAsListing(r);
+    if (typeof r.lat === 'number' && KIND[r.category] === 'place') { const k = cell(r.lat, r.lng); existingPlaces.set(k, [...(existingPlaces.get(k) ?? []), [r, x]]); }
+    else existingOther.push([r, x]);
+  }
   for (const l of listings) {
     if (l.status === 'rejected') { plan.push({ action: 'reject', listing: l, reason: l.rejection_reason }); continue; }
     const problems = validateListing(l, { strict });
     if (problems.length) { plan.push({ action: 'invalid', listing: l, reason: problems.join('; ') }); continue; }
-    const inBatch = seenInBatch.find((o) => duplicateReason(l, o));
+    const place = isPlace(l);
+    const inBatch = place ? near(batchPlaces, l).find((o) => o.key !== l.key && duplicateReason(l, o)) : seenInBatch.find((o) => duplicateReason(l, o));
     if (inBatch) { plan.push({ action: 'duplicate', listing: l, reason: `duplicate of ${inBatch.key} in this batch (${duplicateReason(l, inBatch)})` }); continue; }
-    seenInBatch.push(l);
+    if (place) { const k = cell(l.lat, l.lng); batchPlaces.set(k, [...(batchPlaces.get(k) ?? []), l]); }
+    else seenInBatch.push(l);
 
     const own = byKey.get(l.key) ?? byId.get(listingId(l.key));
     if (own) {
@@ -211,8 +228,8 @@ export function buildPlan(listings, existing, { strict = false } = {}) {
       continue;
     }
     let match = null, why = '';
-    for (const r of existing) {
-      const reason = duplicateReason(l, rowAsListing(r));
+    for (const [r, x] of place ? near(existingPlaces, l) : existingOther) {
+      const reason = duplicateReason(l, x);
       if (reason) { match = r; why = reason; break; }
     }
     if (match) {
@@ -228,13 +245,32 @@ export function buildPlan(listings, existing, { strict = false } = {}) {
 
 function rowAsListing(r) {
   return { key: r.research_key ?? r.id, title: r.title, description: r.description, country_code: r.country_code, city: r.city,
+    category: r.category, lat: r.lat, lng: r.lng,
     source_url: r.source_url, website_url: r.website_url, application_url: r.application_url, organization: { name: r._org_name ?? '' } };
 }
 
 /** Why two listings look like the same opportunity, or '' if they don't.
  *  A shared *source* page is not enough on its own (one news article or directory can list many programmes),
  *  so it only counts together with a similar title. A shared specific *application* link is strong evidence. */
+/** Distance in metres between two points. */
+export function metres(aLat, aLng, bLat, bLng) {
+  const R = 6371000, r = Math.PI / 180;
+  const dLat = (bLat - aLat) * r, dLng = (bLng - aLng) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(aLat * r) * Math.cos(bLat * r) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+const isPlace = (l) => KIND[l.category] === 'place' && typeof l.lat === 'number' && typeof l.lng === 'number';
+/** Physical places are compared by position: same kind of place within 25 m is the same place.
+ *  Text similarity is not used for them (two toilets on the same street have near-identical names). */
+export function placeDuplicateReason(a, b) {
+  if (a.category !== b.category || typeof b.lat !== 'number') return '';
+  const d = metres(a.lat, a.lng, b.lat, b.lng);
+  return d <= 25 ? `same kind of place ${Math.round(d)} m away` : '';
+}
+
 export function duplicateReason(a, b) {
+  if (isPlace(a) && (isPlace(b) || (typeof b.lat === 'number' && KIND[b.category] === 'place'))) return placeDuplicateReason(a, b);
+  if (a.external_id && b.external_id) return a.external_id === b.external_id ? 'same source record' : '';
   const titleSim = similarity(a.title, b.title);
   if (isSpecificUrl(a.application_url) && normUrl(a.application_url) === normUrl(b.application_url)) return 'same application link';
   for (const [ka, kb] of [['source_url', 'source_url'], ['application_url', 'source_url'], ['source_url', 'application_url']]) {
