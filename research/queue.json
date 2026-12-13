@@ -64,5 +64,5 @@
     "start_from": ["national agencies for each group", "UNHCR country help pages", "established national nonprofits' own pages"],
     "evidence": "operator, service, who it serves, access route, coverage, status; location_confidential where needed" }
  ],
- "held_from_open_data": "research/harvest/<source>.queue.json lists records from approved datasets that were held back (stale data, placeholder hours, unstated access rules). They need a check on the operator's own page before import."
+ "held_from_open_data": "research/harvest/<source>.held.json lists records from approved datasets that were held back (stale data, placeholder hours, unstated access rules). They need a check on the operator's own page before import."
 }

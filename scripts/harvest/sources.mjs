@@ -155,7 +155,8 @@ export const SOURCES = {
       const audiences = /older/i.test(pop) ? ['older_adults'] : /youth|teen/i.test(pop) ? ['teens', 'young_adults'] : ['all_ages'];
       const ws = num(r.workstation_number);
       return {
-        key: `nyc-pcc-${tidy(r.oid).toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+        // oid is the dataset's id; a few rows have none, so fall back to the name + coordinates (stable across runs)
+        key: `nyc-pcc-${(tidy(r.oid) || `${tidy(r.location_name)}-${Number(r.latitude).toFixed(4)}-${Number(r.longitude).toFixed(4)}`).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '')}`,
         title: `Public computers & Wi-Fi – ${tidy(r.location_name)}`.slice(0, 150), category: 'free_wifi_computers',
         description: `Public computer access${ws ? ` (${ws} workstations)` : ''} at ${tidy(r.location_name)}, run by ${tidy(r.operator_name)} under ${tidy(r.oversight_agency)}.${services.length ? ` Also offers ${services.join(', ')}.` : ''}${pop ? ` Intended for: ${pop}.` : ''}`,
         city: 'New York', region: tidy(r.borough_name), postal_code: tidy(r.zipcode), address_public: tidy(r.full_location_address).replace(/, USA$/, ''),
