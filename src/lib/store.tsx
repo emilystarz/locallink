@@ -89,7 +89,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setOrganizations(orgs);
       setNeeds(nds);
       setMode('live');
-      const { data: runs } = await supabase.from('update_runs').select('*').order('started_at', { ascending: false }).limit(1);
+      const { data: runs } = await supabase.from('update_runs').select('*').is('summary->>kind', null).order('started_at', { ascending: false }).limit(1);
       setLastRun((runs?.[0] as UpdateRun) ?? null);
     } catch (e) {
       console.error('LocalLink: could not load data from Supabase', e);
