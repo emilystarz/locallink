@@ -1,8 +1,8 @@
 {
  "batch": "2026-12-services-01",
- "format": 2,
+ "format": 3,
  "created": "2026-12-13",
- "focus": "Hand-verified national helplines and support services (official pages opened)",
+ "focus": "Hand-verified national helplines and support services (official pages opened) — re-assessed 2026-12-13 against the helpline checklist (research/VERIFICATION.md)",
  "listings": [
   {
    "key": "us-988-lifeline",
@@ -51,19 +51,25 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.samhsa.gov/mental-health/988/faqs",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "SAMHSA 988 FAQ (federal agency page) opened 2026-12-13: administrator, call/text/chat, 24/7, free, Spanish + interpretation, US coverage."
    },
    "access_requirements": "No payment, insurance or personal information required. Spanish: press 2 or text AYUDA. Veterans: press 1 or text 838255. Deaf/hard of hearing: 988 by videophone (ASL).",
-   "details": "Interpreters are available in more than 240 languages on calls."
+   "details": "Interpreters are available in more than 240 languages on calls.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "gb-samaritans-116123",
@@ -109,22 +115,28 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Samaritans contact page opened: 116 123 free from any phone, any time; UK coverage."
    },
-   "details": "Online chat is a pilot and was not available when checked; the UK email service has closed."
+   "details": "Online chat is a pilot and was not available when checked; the UK email service has closed.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "gb-samaritans-welsh-line",
-   "status": "verified",
+   "status": "unverified",
    "title": "Samaritans Welsh Language Line (Llinell Gymraeg)",
    "category": "crisis_helpline",
    "country_code": "GB",
@@ -165,20 +177,28 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "unconfirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Contact page lists the number; hours seen only in a search snippet of the Samaritans Cymru page."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Contact page lists the number; hours seen only in a search snippet of the Samaritans Cymru page.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "au-lifeline-131114",
-   "status": "verified",
+   "status": "unverified",
    "title": "Lifeline Australia crisis support (13 11 14)",
    "category": "crisis_helpline",
    "country_code": "AU",
@@ -221,17 +241,25 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://www.lifeline.org.au/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "unconfirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Homepage opened: 13 11 14, text, chat, 24/7. The page does not say whether calls are free; provider FAQ not yet checked."
    },
-   "details": "Text line: 0477 13 11 14."
+   "details": "Text line: 0477 13 11 14.",
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Homepage opened: 13 11 14, text, chat, 24/7. The page does not say whether calls are free; provider FAQ not yet checked.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "ca-kids-help-phone",
@@ -281,22 +309,28 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://kidshelpphone.ca/call/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "kidshelpphone.ca/call opened: number, 24/7, free, ages, English/French + interpreters, Canada-wide."
    },
-   "access_requirements": "Indigenous callers can press 3; text FIRST NATIONS, INUIT or METIS to 686868 to ask for an Indigenous crisis responder when available."
+   "access_requirements": "Indigenous callers can press 3; text FIRST NATIONS, INUIT or METIS to 686868 to ask for an Indigenous crisis responder when available.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "br-cvv-188",
-   "status": "verified",
+   "status": "unverified",
    "title": "CVV – Centro de Valorização da Vida (188)",
    "category": "crisis_helpline",
    "country_code": "BR",
@@ -340,21 +374,28 @@
    "evidence": {
     "source_kind": "official_document",
     "url": "https://cvv.org.br/wp-content/uploads/2025/05/RelatorioCVV_1Tri_2025.pdf",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Official CVV report covers Q1 2025 (about 19 months old); current operation not confirmed on a current page."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Official CVV report covers Q1 2025 (about 19 months old); current operation not confirmed on a current page.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "in-tele-manas-14416",
-   "status": "verified",
+   "status": "unverified",
    "title": "Tele MANAS national mental health helpline (14416)",
    "category": "mental_health_service",
    "country_code": "IN",
@@ -393,18 +434,25 @@
    "evidence": {
     "source_kind": "official_document",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2100593",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Government press release dated February 2025; current operation not confirmed on a current official page."
    },
-   "details": "Available in 20 languages based on the languages chosen by each state (as of February 2025). Alternative number 1-800-89-14416."
+   "details": "Available in 20 languages based on the languages chosen by each state (as of February 2025). Alternative number 1-800-89-14416.",
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Government press release dated February 2025; current operation not confirmed on a current official page.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "es-linea-024",
@@ -451,17 +499,23 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://www.sanidad.gob.es/linea024/home.htm",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Ministerio de Sanidad 024 page opened: free, 24/7, national, chat and sign-language video access."
+   },
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-3114",
@@ -506,17 +560,23 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr (Ministry of Health portal, updated July 2026) opened: 3114, 24/7, free, national, audiences."
+   },
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-sos-amitie",
@@ -564,18 +624,24 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr directory opened: number, 24/7 phone, chat 13:00–03:00, free and anonymous, English line."
    },
-   "details": "Ligne en anglais : 01 46 21 46 46."
+   "details": "Ligne en anglais : 01 46 21 46 46.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-fil-sante-jeunes",
@@ -622,23 +688,29 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr directory opened: number, daily 9:00–23:00, chat 9:00–22:00, free, ages 12–25."
    },
    "min_age": 12,
-   "max_age": 25
+   "max_age": 25,
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-suicide-ecoute",
-   "status": "verified",
+   "status": "unverified",
    "title": "Suicide Écoute",
    "category": "crisis_helpline",
    "country_code": "FR",
@@ -679,20 +751,28 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "unconfirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr lists number and 24/7 hours but not the cost; provider page not yet checked."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: santé.fr lists number and 24/7 hours but not the cost; provider page not yet checked.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-sos-suicide-phenix",
-   "status": "verified",
+   "status": "unverified",
    "title": "SOS Suicide Phénix",
    "category": "crisis_helpline",
    "country_code": "FR",
@@ -734,20 +814,28 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "unconfirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr lists number and hours but not the cost; provider page not yet checked."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: santé.fr lists number and hours but not the cost; provider page not yet checked.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "fr-phare-enfants-parents",
-   "status": "verified",
+   "status": "unverified",
    "title": "Phare Enfants-Parents",
    "category": "family_childcare",
    "country_code": "FR",
@@ -790,20 +878,28 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "unconfirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "santé.fr lists number and hours but not the cost; provider page not yet checked."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: santé.fr lists number and hours but not the cost; provider page not yet checked.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-telefonseelsorge",
-   "status": "verified",
+   "status": "unverified",
    "title": "TelefonSeelsorge",
    "category": "crisis_helpline",
    "country_code": "DE",
@@ -847,25 +943,32 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Only an undated federal-government archive page was opened; current government pages were seen in search results only."
    },
    "details": "Weitere Nummern: 0800 111 0 222 und 116 123.",
    "additional_sources": [
     "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/seelische-gesundheit/krisenhilfe"
-   ]
+   ],
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Only an undated federal-government archive page was opened; current government pages were seen in search results only.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-hilfetelefon-gewalt-gegen-frauen",
-   "status": "verified",
+   "status": "unverified",
    "title": "Hilfetelefon „Gewalt gegen Frauen“",
    "category": "family_violence_support",
    "country_code": "DE",
@@ -907,24 +1010,31 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Only the undated archive page was opened; familienportal.de seen in search results only."
    },
    "additional_sources": [
     "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618"
-   ]
+   ],
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Only the undated archive page was opened; familienportal.de seen in search results only.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-nummer-gegen-kummer-116111",
-   "status": "verified",
+   "status": "unverified",
    "title": "Nummer gegen Kummer – Kinder- und Jugendtelefon (116 111)",
    "category": "youth_service",
    "country_code": "DE",
@@ -968,21 +1078,28 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Only the undated archive page was opened; gesund.bund.de seen in search results only."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Only the undated archive page was opened; gesund.bund.de seen in search results only.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-elterntelefon",
-   "status": "verified",
+   "status": "unverified",
    "title": "Elterntelefon (Nummer gegen Kummer)",
    "category": "family_childcare",
    "country_code": "DE",
@@ -1024,17 +1141,24 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Only the undated archive page was opened; gesund.bund.de seen in search results only."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Only the undated archive page was opened; gesund.bund.de seen in search results only.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-silbernetz",
@@ -1079,17 +1203,24 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Undated archive page only."
    },
-   "verification_note": "Listed on an undated German federal government archive page; current operation and hours not confirmed on a current official page."
+   "verification_note": "Not yet verified under the checklist standard: Undated archive page only.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "de-krisenchat",
@@ -1135,21 +1266,28 @@
    "evidence": {
     "source_kind": "government_directory",
     "url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "confirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "unconfirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Undated archive page only."
    },
-   "verification_note": "Listed on an undated German federal government archive page; not yet confirmed on its own current website."
+   "verification_note": "Not yet verified under the checklist standard: Undated archive page only.",
+   "checklist_type": "helpline",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-sadag-suicide-crisis",
-   "status": "verified",
+   "status": "unverified",
    "title": "Suicide Crisis Helpline (SADAG)",
    "category": "crisis_helpline",
    "country_code": "ZA",
@@ -1188,24 +1326,31 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "sadag.org opened: number listed as a 24-hour toll-free line, but the page does not explicitly say who operates each line."
    },
    "additional_sources": [
     "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf"
-   ]
+   ],
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: sadag.org opened: number listed as a 24-hour toll-free line, but the page does not explicitly say who operates each line.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-dsd-substance-abuse-helpline",
-   "status": "verified",
+   "status": "unverified",
    "title": "Department of Social Development Substance Abuse Helpline",
    "category": "substance_use_support",
    "country_code": "ZA",
@@ -1245,25 +1390,32 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "sadag.org lists it; operator (Department of Social Development with SADAG) not confirmed on a page that says so."
    },
    "details": "SMS 32312.",
    "additional_sources": [
     "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf"
-   ]
+   ],
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: sadag.org lists it; operator (Department of Social Development with SADAG) not confirmed on a page that says so.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-cipla-mental-health-helpline",
-   "status": "verified",
+   "status": "unverified",
    "title": "Cipla Mental Health Helpline (SADAG)",
    "category": "mental_health_service",
    "country_code": "ZA",
@@ -1304,22 +1456,29 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Sponsor-branded line listed on sadag.org; operator not stated."
    },
-   "details": "SMS 31393; WhatsApp 076 882 2775 (8am–5pm)."
+   "details": "SMS 31393; WhatsApp 076 882 2775 (8am–5pm).",
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Sponsor-branded line listed on sadag.org; operator not stated.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-healthcare-workers-care-network",
-   "status": "verified",
+   "status": "unverified",
    "title": "Healthcare Workers Care Network Helpline (SADAG)",
    "category": "mental_health_service",
    "country_code": "ZA",
@@ -1359,22 +1518,29 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Listed on sadag.org; operator not stated."
    },
-   "details": "SMS 43001."
+   "details": "SMS 43001.",
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Listed on sadag.org; operator not stated.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-dr-reddys-mental-health-helpline",
-   "status": "verified",
+   "status": "unverified",
    "title": "Dr Reddy's Mental Health Helpline (SADAG)",
    "category": "mental_health_service",
    "country_code": "ZA",
@@ -1413,21 +1579,28 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Sponsor-branded line listed on sadag.org (8am–8pm); operator not stated."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Sponsor-branded line listed on sadag.org (8am–8pm); operator not stated.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-adhd-helpline",
-   "status": "verified",
+   "status": "unverified",
    "title": "ADHD Helpline (SADAG)",
    "category": "disability_support",
    "country_code": "ZA",
@@ -1467,21 +1640,28 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Listed on sadag.org (8am–8pm); operator not stated."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Listed on sadag.org (8am–8pm); operator not stated.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   },
   {
    "key": "za-police-trauma-helpline",
-   "status": "verified",
+   "status": "unverified",
    "title": "Pharma Dynamics Police & Trauma Helpline (SADAG)",
    "category": "mental_health_service",
    "country_code": "ZA",
@@ -1521,17 +1701,24 @@
    "evidence": {
     "source_kind": "official_site",
     "url": "https://sadag.org/",
-    "checked_fields": [
-     "exists",
-     "operator",
-     "location_or_coverage",
-     "eligibility",
-     "access",
-     "status",
-     "hours",
-     "cost"
-    ]
-   }
+    "checklist": {
+     "operator": "unconfirmed",
+     "access_channel": "confirmed",
+     "coverage": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "cost": "confirmed",
+     "audience": "confirmed",
+     "languages": "confirmed"
+    },
+    "process": "hand:2026-12-13",
+    "note": "Sponsor-branded line listed on sadag.org (8am–8pm); operator not stated."
+   },
+   "checklist_type": "helpline",
+   "verification_note": "Not yet verified under the checklist standard: Sponsor-branded line listed on sadag.org (8am–8pm); operator not stated.",
+   "source_key": "official-pages",
+   "source_license": "Facts from the provider's official page; LocalLink summary",
+   "documents_status": "none_required"
   }
  ]
 }

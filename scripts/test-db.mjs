@@ -97,6 +97,10 @@ async function main() {
   await db.exec(m4);
   await db.exec(m4);
   ok(true, 'migration 004 loads and can be re-run');
+  const m5 = readFileSync(new URL('../supabase/migrations/005_documents_funding_provenance.sql', import.meta.url), 'utf8');
+  await db.exec(m5);
+  await db.exec(m5);
+  ok(true, 'migration 005 loads and can be re-run');
   await db.exec(`grant all on all tables in schema public to service_role;`);
   {
     const kinds = await db.query(`select r.listing_type, c.kind from public.resources r join public.categories c on c.slug = r.category where r.listing_type <> c.kind`);
@@ -277,6 +281,21 @@ async function main() {
   await asRole('authenticated', C);
   const corr = await db.query(`insert into public.corrections (resource_id, field, suggested_value) values ($1, 'hours', 'Now open until 22:00') returning status`, [helpline.rows.length ? (await db.query(`select id from public.resources where category='public_toilet' limit 1`)).rows[0].id : null]);
   ok(corr.rows[0].status === 'open', 'visitors can report changed hours (reviewed before use)');
+
+  console.log('\nDocuments, funding, provenance, parent facilities (migration 005)');
+  await asRole('service_role');
+  await asRole('authenticated', D);
+  const parentRow = (await db.query(`select id from public.resources where category='public_toilet' limit 1`)).rows[0];
+  const sub = await db.query(`insert into public.resources (title, description, category, country_code, mode, website_url, source_key, source_license, map_layer, documents_status, required_documents, application_steps)
+    values ('Free tax filing clinic (test)', 'Volunteers help people on low incomes file their tax return for free, by appointment.', 'tax_help', 'PT', 'remote', 'https://example.org/tax', 'paris-sanisettes', 'ODbL', 'optional', 'specified',
+      '[{"name":"Proof of identity","stage":"application"},{"name":"Last year''s tax statement","stage":"at_visit","note":"original or copy"}]'::jsonb, array['Book an appointment','Bring the documents']) returning source_key, source_license, map_layer, jsonb_array_length(required_documents) n`);
+  ok(sub.rows[0].source_key === null && sub.rows[0].source_license === null && sub.rows[0].map_layer === 'main', 'public submissions cannot claim a research source, licence or hidden map layer');
+  ok(sub.rows[0].n === 2, 'required documents are stored as a structured list');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, required_documents) values ('Bad documents list', 'Documents must be objects with a name and a known stage.', 'tax_help', 'PT', 'remote', 'https://example.org/t2', '[{"stage":"whenever"}]'::jsonb)`, [], /BAD_DOCUMENTS/, 'malformed document lists are refused');
+  const child = await db.query(`insert into public.resources (title, description, category, country_code, city, lat, lng, mode, parent_id, facility_features)
+    values ('Baby change room in the square', 'Baby change room next to the toilets in the square; free and open during park hours.', 'public_toilet', 'PT', 'Lisbon', 38.7077, -9.1366, 'in_person', $1, array['baby_change']) returning parent_id`, [parentRow.id]);
+  ok(child.rows[0].parent_id === parentRow.id, 'a facility can be linked to its parent location');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, funding_covers) values ('Bad funding listing', 'Funding coverage values must come from the allowed list.', 'scholarship', 'PT', 'remote', 'https://example.org/s', array['yachts'])`, [], /funding_covers|check constraint/, 'unknown funding coverage values are refused');
 
   console.log('\nProfiles');
   await asRole('authenticated', B);

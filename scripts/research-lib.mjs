@@ -93,7 +93,7 @@ export function similarity(a, b) {
 const isUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s/$.?#][^\s]*$/i.test(u) && u.length <= 500;
 
 /** Returns a list of problems; empty means the listing can be imported. */
-export function validateListing(l, { strict = false } = {}) {
+export function validateListing(l, { strict = false, format = strict ? 2 : 1 } = {}) {
   const p = [];
   const req = (k) => { if (l[k] == null || l[k] === '') p.push(`missing ${k}`); };
   ['key', 'status', 'title', 'description', 'category', 'country_code', 'mode', 'source_url', 'checked_at'].forEach(req);
@@ -139,11 +139,22 @@ export function validateListing(l, { strict = false } = {}) {
       else {
         if (!EVIDENCE_KINDS.includes(ev.source_kind) || ev.source_kind === 'secondary') p.push('verified listings need an official source (evidence.source_kind)');
         if (!isUrl(ev.url)) p.push('evidence.url must be the official page that was opened');
-        const miss = REQUIRED_CHECKS.filter((c) => !(ev.checked_fields ?? []).includes(c));
+        const miss = format >= 3 ? [] : REQUIRED_CHECKS.filter((c) => !(ev.checked_fields ?? []).includes(c));
         if (miss.length) p.push(`evidence.checked_fields missing ${miss.join(', ')}`);
       }
     }
     if (ev?.source_kind && !EVIDENCE_KINDS.includes(ev.source_kind)) p.push(`bad evidence.source_kind ${ev.source_kind}`);
+  }
+  if (format >= 3) {
+    const type = checklistTypeFor(l);
+    const cl = l.evidence?.checklist;
+    if (!cl) p.push('format-3 records need evidence.checklist');
+    else {
+      for (const [k, v] of Object.entries(cl)) if (!CHECK_VALUES.includes(v)) p.push(`checklist ${k}: bad value ${v}`);
+      const r = checklistResult(type, cl);
+      if (l.status === 'verified' && !r.ok) p.push(`verified but checklist "${type}" incomplete: ${r.missing.join(', ')}`);
+    }
+    if (!l.source_key) p.push('format-3 records need source_key (research/sources/registry.json)');
   }
   return p;
 }
@@ -186,6 +197,19 @@ export function toRow(l, orgId, today) {
       accessibility: l.accessibility ?? 'unknown', accessibility_text: l.accessibility_text ?? null,
       languages_served: l.languages_served ?? [], location_confidential: Boolean(l.location_confidential),
     } : {}),
+    // migration 005 fields (only sent when the batch uses them)
+    ...(l.source_key ? {
+      source_key: l.source_key, source_record_id: l.external_id ?? null, source_license: l.source_license ?? null,
+      source_attribution: l.source_attribution ?? null, next_review_at: l.next_review_at ?? null, tags: l.tags ?? [],
+      map_layer: l.map_layer ?? 'main', facility_features: l.facility_features ?? [], public_access: l.public_access ?? 'unknown',
+      location_note: l.location_note ?? null, seasonal_note: l.seasonal_note ?? null,
+      parent_id: l.parent_key ? listingId(l.parent_key) : null,
+      documents_status: l.documents_status ?? 'unknown', required_documents: l.required_documents ?? [], document_rules: l.document_rules ?? null,
+      application_steps: l.application_steps ?? [], waiting_list: l.waiting_list ?? null, appeal_info: l.appeal_info ?? null, renewal_info: l.renewal_info ?? null,
+      applicant_type: l.applicant_type ?? 'unknown', award_text: l.award_text ?? null, award_min: l.award_min ?? null, award_max: l.award_max ?? null,
+      award_currency: l.award_currency ?? null, funding_covers: l.funding_covers ?? [], need_based: l.need_based ?? null, merit_based: l.merit_based ?? null,
+      selection_criteria: l.selection_criteria ?? null, next_cycle: l.next_cycle ?? null,
+    } : {}),
   };
 }
 
@@ -193,7 +217,7 @@ export function toRow(l, orgId, today) {
  * Decides, for each listing, whether to create it, update an existing AI Found listing, or skip it.
  * Community (People Sent) listings are never modified.
  */
-export function buildPlan(listings, existing, { strict = false } = {}) {
+export function buildPlan(listings, existing, { strict = false, format = strict ? 2 : 1 } = {}) {
   const byId = new Map(existing.map((r) => [r.id, r]));
   const byKey = new Map(existing.filter((r) => r.research_key).map((r) => [r.research_key, r]));
   const plan = [];
@@ -215,7 +239,7 @@ export function buildPlan(listings, existing, { strict = false } = {}) {
   }
   for (const l of listings) {
     if (l.status === 'rejected') { plan.push({ action: 'reject', listing: l, reason: l.rejection_reason }); continue; }
-    const problems = validateListing(l, { strict });
+    const problems = validateListing(l, { strict, format });
     if (problems.length) { plan.push({ action: 'invalid', listing: l, reason: problems.join('; ') }); continue; }
     const place = isPlace(l);
     const inBatch = place ? near(batchPlaces, l).find((o) => o.key !== l.key && duplicateReason(l, o)) : seenInBatch.find((o) => duplicateReason(l, o));
@@ -289,4 +313,48 @@ export function duplicateReason(a, b) {
   if (sameOrg && titleSim >= 0.85) return 'same organization, near-identical title';
   if (sameOrg && titleSim >= 0.4 && similarity(a.description, b.description) >= 0.55) return 'same organization, very similar title and description';
   return '';
+}
+
+// ---------------------------------------------------------------------------------------------
+// Type-specific verification checklists (research/VERIFICATION.md explains each check).
+// core:   must be "confirmed" from an official source for the record to count toward the goal.
+// detail: must be "confirmed", "not_published" (the provider's own source was checked and does not
+//         say) or "not_applicable". "unconfirmed" anywhere means the record does not count yet.
+export const CHECK_VALUES = ['confirmed', 'not_published', 'not_applicable', 'unconfirmed'];
+export const CHECKLISTS = {
+  restroom:        { core: ['exists', 'exact_location', 'public_access', 'status'], detail: ['operator', 'hours', 'cost', 'accessibility', 'seasonal'] },
+  drinking_water:  { core: ['exists', 'exact_location', 'public_access', 'status'], detail: ['operator', 'hours', 'seasonal'] },
+  public_place:    { core: ['exists', 'operator', 'exact_location', 'public_access', 'status'], detail: ['hours', 'cost', 'services', 'accessibility'] },
+  computer_access: { core: ['exists', 'operator', 'exact_location', 'public_access', 'services', 'status'], detail: ['hours', 'cost', 'accessibility', 'access_requirements'] },
+  helpline:        { core: ['operator', 'access_channel', 'coverage', 'status'], detail: ['hours', 'cost', 'audience', 'languages'] },
+  service:         { core: ['operator', 'service_offered', 'coverage', 'access_route', 'status'], detail: ['eligibility', 'cost', 'hours', 'documents', 'appointment', 'languages'] },
+  scholarship:     { core: ['provider', 'eligibility', 'funding', 'application_route', 'official_link', 'status_or_cycle'], detail: ['deadline', 'documents', 'education_level', 'nationality_residency', 'selection_criteria'] },
+  grant:           { core: ['provider', 'applicant_type', 'eligibility', 'funding', 'application_route', 'status_or_cycle'], detail: ['deadline', 'documents'] },
+  program:         { core: ['provider', 'eligibility', 'format_location', 'application_route', 'status_or_cycle'], detail: ['dates_deadline', 'cost_compensation', 'documents', 'age_education'] },
+  organization:    { core: ['exists', 'public_offering', 'participation_route', 'coverage', 'status'], detail: ['membership', 'contact'] },
+};
+/** Which checklist applies to a listing (a batch can override with `checklist_type`). */
+export function checklistTypeFor(l) {
+  if (l.checklist_type) return l.checklist_type;
+  const c = l.category;
+  if (c === 'public_toilet' || c === 'public_shower') return 'restroom';
+  if (c === 'drinking_water') return 'drinking_water';
+  if (c === 'free_wifi_computers') return 'computer_access';
+  if (c === 'scholarship') return 'scholarship';
+  if (c === 'grant_award') return 'grant';
+  if (c === 'community_organization') return 'organization';
+  if (c === 'crisis_helpline') return 'helpline';
+  if (KIND[c] === 'place') return 'public_place';
+  if (KIND[c] === 'service') return (l.mode === 'remote' && (l.access_methods ?? []).some((a) => ['phone', 'text', 'chat'].includes(a)) && !(l.access_methods ?? []).includes('in_person')) ? 'helpline' : 'service';
+  return 'program';
+}
+/** Does the checklist allow this record to count toward the verified goal? Returns { ok, missing }. */
+export function checklistResult(type, checklist = {}) {
+  const def = CHECKLISTS[type];
+  if (!def) return { ok: false, missing: [`unknown checklist ${type}`] };
+  const missing = [
+    ...def.core.filter((k) => checklist[k] !== 'confirmed').map((k) => `${k} (core)`),
+    ...def.detail.filter((k) => !['confirmed', 'not_published', 'not_applicable'].includes(checklist[k])).map((k) => k),
+  ];
+  return { ok: missing.length === 0, missing };
 }

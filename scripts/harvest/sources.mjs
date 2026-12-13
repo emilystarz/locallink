@@ -48,8 +48,13 @@ const yes = (v) => /^(1|y|yes|oui|true|si|sí)$/i.test(tidy(v));
 export const monthsSince = (d, today) => (d ? (new Date(today) - new Date(d)) / (30.44 * 86400000) : null);
 
 // ---------------------------------------------------------------------------------------------
+// ---- licence metadata readers (the licence is read from the publisher's own catalogue, per dataset) ----
+const odsLicence = async (domain, id) => { const { data } = await getJson(`https://${domain}/api/explore/v2.1/catalog/datasets/${id}`); const m = data?.metas?.default ?? {}; return { licence: m.license ?? null, url: m.license_url ?? null, publisher: m.publisher ?? null }; };
+const ckanLicence = async (api, id) => { const { data } = await getJson(`${api}/api/3/action/package_show?id=${id}`); const r = data.result; return { licence: r.license_title ?? r.license_id ?? null, url: r.license_url ?? null, publisher: r.organization?.title ?? null }; };
+
 export const SOURCES = {
   'paris-toilets': {
+    profile: ['type','statut','acces_pmr','relais_bebe','horaire','arrondissement'],
     country: 'FR', label: 'Paris public toilets (Ville de Paris open data)',
     page: 'https://opendata.paris.fr/explore/dataset/sanisettesparis/',
     async load() { return ods('opendata.paris.fr', 'sanisettesparis'); },
@@ -60,20 +65,22 @@ export const SOURCES = {
       const kind = /sanisette/i.test(r.type) ? 'Sanisette (toilette publique automatique)' : 'Toilettes publiques';
       const addr = title(r.adresse);
       const h = tidy(r.horaire);
+      const paid = /lavatory|payant/i.test(r.type ?? '');
       return {
         key: `paris-wc-${Math.round(p.lat * 1e5)}-${Math.round(p.lon * 1e5)}`,
         title: `${kind} – ${addr}, Paris ${arr}e`, language: 'fr', category: 'public_toilet', subcategory: r.type,
-        description: `${kind} gérée par la Ville de Paris, ${addr} (${r.arrondissement}). Accès gratuit et ouvert à tous.${yes(r.acces_pmr) ? ' Accessible aux personnes à mobilité réduite.' : ''}${yes(r.relais_bebe) ? ' Avec espace bébé.' : ''}`,
+        description: `${kind} gérée par la Ville de Paris, ${addr} (${r.arrondissement}).${paid ? '' : ' Accès gratuit (Ville de Paris).'}${yes(r.acces_pmr) ? ' Accessible aux personnes à mobilité réduite.' : ''}${yes(r.relais_bebe) ? ' Avec espace bébé.' : ''}`,
         city: 'Paris', region: 'Île-de-France', postal_code: r.arrondissement, address_public: `${addr}, ${r.arrondissement} Paris`, lat: p.lat, lng: p.lon,
         location_precision: 'exact', hours_text: h || null, open_24_7: /24\s*\/\s*24/.test(h) || null,
         accessibility: yes(r.acces_pmr) ? 'accessible' : /^non$/i.test(r.acces_pmr ?? '') ? 'not_accessible' : 'unknown',
-        accessibility_text: yes(r.relais_bebe) ? 'Espace bébé / baby changing' : null, cost_type: 'free',
+        accessibility_text: yes(r.relais_bebe) ? 'Espace bébé / baby changing' : null, cost_type: paid ? 'paid' : 'free',
         website_url: r.url_fiche_equipement || null, external_id: `paris-sanisettes:${p.lat},${p.lon}`,
         organization: { name: 'Ville de Paris', website_url: 'https://www.paris.fr/', country_code: 'FR', city: 'Paris' },
       };
     },
   },
   'paris-fountains': {
+    profile: ['dispo','type_objet','modele'],
     country: 'FR', label: 'Paris drinking fountains (Eau de Paris, updated daily)',
     page: 'https://opendata.paris.fr/explore/dataset/fontaines-a-boire/',
     async load() { return ods('opendata.paris.fr', 'fontaines-a-boire'); },
@@ -89,9 +96,9 @@ export const SOURCES = {
         key: `paris-fontaine-${r.gid}`,
         title: `Fontaine à boire – ${where}${arr ? `, Paris ${Number(arr)}e` : ''}`, language: 'fr', category: 'drinking_water',
         subcategory: title(r.type_objet?.replace(/_/g, ' ')),
-        description: `Point d'eau potable public géré par Eau de Paris${model ? ` (${model})` : ''}, ${where}${arr ? `, Paris ${Number(arr)}e` : ''}. Eau gratuite pour tous ; on peut y remplir une gourde.`,
+        description: `Point d'eau potable public géré par Eau de Paris${model ? ` (${model})` : ''}, ${where}${arr ? `, Paris ${Number(arr)}e` : ''}. On peut y remplir une gourde.`,
         city: 'Paris', region: 'Île-de-France', address_public: where, lat: p.lat, lng: p.lon, location_precision: 'exact',
-        cost_type: 'free', external_id: `paris-fontaines:${r.gid}`,
+        cost_type: 'unknown', external_id: `paris-fontaines:${r.gid}`,
         organization: { name: 'Eau de Paris', website_url: 'https://www.eaudeparis.fr/', country_code: 'FR', city: 'Paris' },
       };
     },
@@ -107,8 +114,8 @@ export const SOURCES = {
       return {
         key: `melbourne-wc-${Math.round(lat * 1e5)}-${Math.round(lng * 1e5)}`,
         title: name.replace(/^Public Toilet - /i, 'Public toilet – '), category: 'public_toilet',
-        description: `Public toilet operated by ${tidy(r.operator) || 'the City of Melbourne'}${feats.length ? ` (${feats.join(', ')})` : ''}. Free to use. Location: ${name.replace(/^Public Toilet - /i, '')}.`,
-        city: 'Melbourne', region: 'Victoria', lat, lng, location_precision: 'exact', cost_type: 'free',
+        description: `Public toilet operated by ${tidy(r.operator) || 'the City of Melbourne'}${feats.length ? ` (${feats.join(', ')})` : ''}. Location: ${name.replace(/^Public Toilet - /i, '')}.`,
+        city: 'Melbourne', region: 'Victoria', lat, lng, location_precision: 'exact', cost_type: 'unknown',
         accessibility: yes(r.wheelchair) ? 'accessible' : /^no$/i.test(r.wheelchair ?? '') ? 'not_accessible' : 'unknown',
         accessibility_text: yes(r.baby_facil) ? 'Baby change facilities' : null, external_id: `melbourne-toilets:${lat},${lng}`,
         organization: { name: tidy(r.operator) || 'City of Melbourne', website_url: 'https://www.melbourne.vic.gov.au/', country_code: 'AU', city: 'Melbourne' },
@@ -126,13 +133,14 @@ export const SOURCES = {
       return {
         key: `melbourne-fountain-${r.assetid}`,
         title: `Drinking fountain${refill ? ' with bottle refill' : ''} – ${where || 'Melbourne'}`.slice(0, 150), category: 'drinking_water',
-        description: `Free public drinking fountain${refill ? ' with a bottle refill tap' : ''} maintained by the City of Melbourne. Location: ${tidy(r.locationdescription) || [tidy(r.propertyname), tidy(r.roadsegmentdescription)].filter(Boolean).join(', ') || 'see map'}.`.slice(0, 600),
-        city: 'Melbourne', region: 'Victoria', lat, lng, location_precision: 'exact', cost_type: 'free', external_id: `melbourne-fountains:${r.assetid}`,
+        description: `Public drinking fountain${refill ? ' with a bottle refill tap' : ''} maintained by the City of Melbourne. Location: ${tidy(r.locationdescription) || [tidy(r.propertyname), tidy(r.roadsegmentdescription)].filter(Boolean).join(', ') || 'see map'}.`.slice(0, 600),
+        city: 'Melbourne', region: 'Victoria', lat, lng, location_precision: 'exact', cost_type: 'unknown', external_id: `melbourne-fountains:${r.assetid}`,
         organization: { name: 'City of Melbourne', website_url: 'https://www.melbourne.vic.gov.au/', country_code: 'AU', city: 'Melbourne' },
       };
     },
   },
   'nyc-computer-centers': {
+    profile: ['status','access_requirements','target_population','oversight_agency','wheelchair_accessible'],
     country: 'US', label: 'NYC Citywide Public Computer Centers (Office of Technology and Innovation)',
     page: 'https://data.cityofnewyork.us/d/sejx-2gn3',
     async load() {
@@ -151,9 +159,9 @@ export const SOURCES = {
       return {
         key: `nyc-pcc-${tidy(r.oid).toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
         title: `Public computers & Wi-Fi – ${tidy(r.location_name)}`.slice(0, 150), category: 'free_wifi_computers',
-        description: `Free public computer access${ws ? ` (${ws} workstations)` : ''} at ${tidy(r.location_name)}, run by ${tidy(r.operator_name)} under ${tidy(r.oversight_agency)}.${services.length ? ` Also offers ${services.join(', ')}.` : ''}${pop ? ` Intended for: ${pop}.` : ''}`,
+        description: `Public computer access${ws ? ` (${ws} workstations)` : ''} at ${tidy(r.location_name)}, run by ${tidy(r.operator_name)} under ${tidy(r.oversight_agency)}.${services.length ? ` Also offers ${services.join(', ')}.` : ''}${pop ? ` Intended for: ${pop}.` : ''}`,
         city: 'New York', region: tidy(r.borough_name), postal_code: tidy(r.zipcode), address_public: tidy(r.full_location_address).replace(/, USA$/, ''),
-        lat, lng, location_precision: 'exact', hours_text: hours || null, contact_phone: tidy(r.full_location_phone_number) || null, cost_type: 'free',
+        lat, lng, location_precision: 'exact', hours_text: hours || null, contact_phone: tidy(r.full_location_phone_number) || null, cost_type: 'unknown',
         audiences, access_requirements: tidy(r.access_requirements) || null, website_url: /^https?:/.test(r.url?.url ?? r.url ?? '') ? (r.url?.url ?? r.url) : null,
         accessibility: /^y/i.test(r.wheelchair_accessible ?? '') ? 'accessible' : /^n$|^no$/i.test(r.wheelchair_accessible ?? '') ? 'not_accessible' : 'unknown',
         accessibility_text: tidy(r.wheelchair_access_notes) || (tidy(r.assistive_technology) && !/^n/i.test(r.assistive_technology) ? `Assistive technology: ${tidy(r.assistive_technology)}` : null),
@@ -185,6 +193,7 @@ export const SOURCES = {
     },
   },
   'toronto-libraries': {
+    profile: ['PhysicalBranch','PublicWashroom','Service Tier'],
     country: 'CA', label: 'Toronto Public Library branches (City of Toronto open data)',
     page: 'https://open.toronto.ca/dataset/library-branch-general-information/',
     async load() {
@@ -197,9 +206,9 @@ export const SOURCES = {
       const extras = [r.YouthHub == 1 && 'a Youth Hub for teens', r.AdultLiteracyProgram == 1 && 'an adult literacy program', r.DIH == 1 && 'a Digital Innovation Hub', r.KidsStop == 1 && 'a KidsStop early literacy centre', r.PublicWashroom == 1 && 'public washrooms'].filter(Boolean);
       return {
         key: `tpl-${tidy(r.BranchCode).toLowerCase()}`, title: `Toronto Public Library – ${tidy(r.BranchName)}`, category: 'library',
-        description: `Toronto Public Library branch in ${tidy(r.NBHDName) || 'Toronto'}. Free library card, borrowing, computers and Wi-Fi${extras.length ? `; this branch has ${extras.join(', ')}` : ''}.`,
+        description: `Toronto Public Library branch in ${tidy(r.NBHDName) || 'Toronto'}. Library branch with borrowing, computers and Wi-Fi${extras.length ? `; this branch has ${extras.join(', ')}` : ''}.`,
         city: 'Toronto', region: 'Ontario', postal_code: tidy(r.PostalCode), address_public: tidy(r.Address), lat, lng, location_precision: 'exact',
-        hours_text: tidy(r.Hours) || null, contact_phone: tidy(r.Telephone) || null, website_url: tidy(r.Website) || null, cost_type: 'free', audiences: ['all_ages'],
+        hours_text: tidy(r.Hours) || null, contact_phone: tidy(r.Telephone) || null, website_url: tidy(r.Website) || null, cost_type: 'unknown', audiences: ['all_ages'],
         external_id: `tpl:${r.BranchCode}`,
         organization: { name: 'Toronto Public Library', website_url: 'https://www.tpl.ca/', country_code: 'CA', city: 'Toronto' },
       };
@@ -233,6 +242,7 @@ export const SOURCES = {
     },
   },
   'australia-toilets': {
+    profile: ['FacilityType','Accessible','ChangingPlaces','KeyRequired','State'],
     country: 'AU', label: 'National Public Toilet Map (Australian Government Department of Health, Disability and Ageing)',
     page: 'https://data.gov.au/data/dataset/national-public-toilet-map', big: true,
     async load() {
@@ -313,6 +323,7 @@ export const SOURCES = {
     },
   },
   'taipei-toilets': {
+    profile: ['公廁類別','行政區'],
     country: 'TW', label: '臺北市公廁點位資訊 (Taipei City Department of Environmental Protection)', big: true,
     page: 'https://data.gov.tw/dataset/138798',
     async load() {
@@ -333,7 +344,7 @@ export const SOURCES = {
         key: `taipei-wc-${Math.round(lat * 1e5)}-${Math.round(lng * 1e5)}`,
         title: `公廁 – ${name}`.slice(0, 150), language: 'zh', category: 'public_toilet', subcategory: kind || null,
         description: `臺北市環境保護局列管之公共廁所（${kind || '公廁'}），位於${tidy(r['行政區'])}${tidy(r['公廁地址'])}。管理單位：${tidy(r['管理單位']) || '未提供'}。${seats ? `共 ${seats} 座` : ''}${a11y ? `，無障礙廁座 ${a11y} 座` : ''}${family ? `，親子廁座 ${family} 座` : ''}。`,
-        city: '臺北市', region: tidy(r['行政區']) || null, address_public: tidy(r['公廁地址']) || null, lat, lng, location_precision: 'exact', cost_type: 'free',
+        city: '臺北市', region: tidy(r['行政區']) || null, address_public: tidy(r['公廁地址']) || null, lat, lng, location_precision: 'exact', cost_type: 'unknown',
         accessibility: a11y > 0 ? 'accessible' : 'unknown', accessibility_text: [a11y && `無障礙廁座 ${a11y}`, family && `親子廁座 ${family}`].filter(Boolean).join('；') || null,
         external_id: `taipei-toilets:${lat},${lng}:${name}`,
         organization: { name: '臺北市政府環境保護局', website_url: 'https://www.dep.gov.taipei/', country_code: 'TW', city: '臺北市' },

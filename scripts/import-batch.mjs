@@ -14,7 +14,7 @@
 //    counted as imported.
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, appendFileSync } from 'node:fs';
-import { buildPlan, toRow, orgIdFromName, normKey, normUrl, KIND } from './research-lib.mjs';
+import { buildPlan, toRow, orgIdFromName, normKey, normUrl, KIND, checklistTypeFor, checklistResult, listingId } from './research-lib.mjs';
 
 const args = process.argv.slice(2);
 const file = args.find((a) => a.endsWith('.json'));
@@ -56,7 +56,7 @@ const existing = (await fetchAll('resources', 'id,research_key,title,description
 const peopleSentBefore = existing.filter((r) => r.source_type === 'people_sent').length;
 
 const strict = (batch.format ?? 1) >= 2;
-const plan = buildPlan(listings, existing, { strict });
+const plan = buildPlan(listings, existing, { strict, format: batch.format ?? 1 });
 const counts = plan.reduce((c, p) => ((c[p.action] = (c[p.action] ?? 0) + 1), c), {});
 log(`## LocalLink import — ${APPLY ? `APPLY (limit ${LIMIT})` : 'DRY RUN (nothing written)'}`);
 log(`Batch: \`${file}\` — ${listings.length} candidates. Database before: ${existing.length} listings (${peopleSentBefore} from the community).`);
@@ -80,6 +80,8 @@ for (const p of shown) log(`| ${p.action} | ${p.listing.key ?? ''} | ${p.listing
 if (shown.length < plan.length) log(`| … | ${plan.length - shown.length} more rows not shown | | | |`);
 
 const writable = plan.filter((p) => p.action === 'create' || p.action === 'update');
+const existingIds = new Set(existing.map((r) => r.id));
+const batchIds = new Set(listings.map((l) => listingId(l.key)));
 const sample = writable.slice(0, 3).map((p) => toRow(p.listing, '(org id)', today));
 log(''); log('<details><summary>Sample rows that would be written</summary>'); log(''); log('```json'); log(JSON.stringify(sample, null, 2)); log('```'); log('</details>');
 
@@ -102,6 +104,8 @@ if (APPLY) {
         org = data; orgs.push(org);
       }
       const row = toRow(l, org.id, today);
+      // link to a parent facility only if the parent exists (in the database or earlier in this batch)
+      if (row.parent_id && !existingIds.has(row.parent_id) && !batchIds.has(row.parent_id)) row.parent_id = null;
       if (p.action === 'update') row.id = p.targetId;
       // never touch a community row, even if something above went wrong
       const target = existing.find((r) => r.id === row.id);
@@ -114,7 +118,12 @@ if (APPLY) {
       if (l.evidence) {
         const ev = { resource_id: row.id, status_set: l.status === 'expired' ? 'expired' : row.verification_status, evidence_url: l.evidence.url,
           note: l.evidence.note ?? l.verification_note ?? null, source_kind: l.evidence.source_kind ?? null,
-          checked_fields: l.evidence.checked_fields ?? [], checked_at: l.checked_at };
+          checked_fields: l.evidence.checked_fields ?? Object.keys(l.evidence.checklist ?? {}).filter((k) => l.evidence.checklist[k] === 'confirmed'),
+          checked_at: l.checked_at,
+          ...(l.evidence.checklist ? {
+            checklist_type: checklistTypeFor(l), checklist: l.evidence.checklist, process: l.evidence.process ?? null,
+            counts_toward_goal: l.status === 'verified' && (l.map_layer ?? 'main') === 'main' && checklistResult(checklistTypeFor(l), l.evidence.checklist).ok,
+          } : {}) };
         const { data: prior } = await db.from('verification_evidence').select('id').eq('resource_id', row.id).eq('evidence_url', ev.evidence_url).eq('checked_at', ev.checked_at).limit(1);
         if (!prior?.length) {
           const { error: e3 } = await db.from('verification_evidence').insert(ev);

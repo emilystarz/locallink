@@ -19,7 +19,7 @@ for (const f of files) {
   for (const l of batch.listings) {
     total++;
     counts[l.status] = (counts[l.status] ?? 0) + 1;
-    const problems = l.status === 'rejected' ? (l.rejection_reason ? [] : ['rejected listings need rejection_reason']) : validateListing(l, { strict: (batch.format ?? 1) >= 2 });
+    const problems = l.status === 'rejected' ? (l.rejection_reason ? [] : ['rejected listings need rejection_reason']) : validateListing(l, { strict: (batch.format ?? 1) >= 2, format: batch.format ?? 1 });
     if (keys.has(l.key)) problems.push('key used twice');
     keys.add(l.key);
     if (l.status !== 'rejected') {

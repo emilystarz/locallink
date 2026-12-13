@@ -1,20 +1,13 @@
 name: Harvest open data
 # Manual. Builds batches from official open-data sources and checks them against the database.
-# mode=dry-run (default) writes nothing; mode=apply imports with the same checks as "Import research batch".
+# Dry run only: writes nothing to the database. Importing a harvested dataset needs the owner's
+# explicit approval for that dataset and goes through "Import research batch" afterwards.
 on:
   workflow_dispatch:
     inputs:
       sources:
         description: 'Comma-separated source names from scripts/harvest/sources.mjs, or "all"'
         required: true
-      mode:
-        description: 'dry-run or apply'
-        default: 'dry-run'
-        type: choice
-        options: [dry-run, apply]
-      limit:
-        description: 'Maximum listings to write per source when applying'
-        default: '5000'
 permissions:
   contents: read
 jobs:
@@ -28,19 +21,17 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Harvest
+      - name: Harvest (dry run)
         run: node scripts/harvest-open-data.mjs "${{ inputs.sources }}"
-      - name: Check against the database (and import when applying)
+      - name: Check against the database (dry run, nothing written)
         env:
           SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-          MODE: ${{ inputs.mode }}
-          LIMIT: ${{ inputs.limit }}
         run: |
           status=0
           for f in research/harvest/*.json; do
+            case "$f" in *.queue.json) continue;; esac
             ARGS=("$f")
-            if [ "$MODE" = "apply" ]; then ARGS+=(--apply --limit "$LIMIT"); fi
             echo "== $f"
             node scripts/import-batch.mjs "${ARGS[@]}" > /tmp/import.log || status=1
             grep -E "^Batch:|^By listing type|^\| (create|update|duplicate|invalid|reject|skip) \| [0-9]|^Saved and read back|::error" /tmp/import.log || true
