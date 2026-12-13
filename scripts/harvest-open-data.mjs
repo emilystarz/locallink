@@ -169,9 +169,12 @@ for (const [name, s] of Object.entries(perSource)) {
   const cur = (t) => s.tiers[t].filter((l) => l._tier === t);
   const main = cur('main'), opt = cur('optional'), held = s.tiers.held, exc = s.tiers.excluded;
   log(`| ${name} | ${s.reg?.approval ?? '—'} | ${s.total} | ${main.length} | ${opt.length} | ${held.length} | ${exc.length} | ${s.dups} | ${main.filter((l) => l._existence).length} | 0 |`);
-  if (s.importable) {
+  if (s.importable || s.reg?.approval === 'pending_review') {
+    // pending-review sources are written to research/harvest/pending/ for review samples only (never imported by the workflow)
+    const dir = s.importable ? outDir : new URL('pending/', outDir);
+    mkdirSync(dir, { recursive: true });
     const batch = [...main, ...opt].map(strip);
-    writeFileSync(new URL(`${name}.json`, outDir), JSON.stringify({ batch: `harvest-${name}-${today}`, format: 3, created: today, source: SOURCES[name].label, source_key: POLICY[name].registry, dataset: s.meta, listings: batch }, null, 1));
+    writeFileSync(new URL(`${name}.json`, dir), JSON.stringify({ batch: `harvest-${name}-${today}`, format: 3, created: today, source: SOURCES[name].label, source_key: POLICY[name].registry, dataset: s.meta, listings: batch }, null, 1));
     const bad = batch.map((l) => [l.key, validateListing(l, { strict: true, format: 3 })]).filter(([, p]) => p.length);
     if (bad.length) log(`\n> ${name}: ${bad.length} records failed validation, e.g. ${bad[0][0]}: ${bad[0][1].join('; ')}`);
   }

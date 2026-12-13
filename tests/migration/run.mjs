@@ -225,7 +225,8 @@ check(Object.values(d3).every((v) => !v.added.length && !v.removed.length && !v.
 
 log('\n## 4. Behaviour after migration\n');
 await behaviour('new', A, B, ADM);
-await newRules(A);
+// a fresh user: the existing 5-per-hour contribution limit would otherwise stop user A (that limit is working as designed)
+await newRules(await user('c@test.local'));
 
 log('\n## 5. ODbL extract\n');
 {

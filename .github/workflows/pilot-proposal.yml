@@ -1,0 +1,41 @@
+name: Pilot proposal (dry run)
+# Manual. Harvests Toronto, NYC and Paris (dry run), selects a small pilot sample, runs record-specific checks on the
+# operators' own pages (robots.txt respected, 2 s per host), and checks duplicates against the live database WITHOUT
+# writing anything. Output: run summary + "pilot" artifact. Importing needs the owner's explicit approval.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/harvest-open-data.mjs toronto-libraries,nyc-computer-centers,paris-toilets > /tmp/harvest.log
+      - run: node scripts/build-pilot.mjs select
+      - name: Record-specific page checks
+        run: |
+          node scripts/check-pages.mjs research/pilot/candidates.json --out /tmp/c1.json
+          node scripts/check-pages.mjs research/pilot/paris-addon-candidates.json --out /tmp/c2.json
+          node -e "const f=require('fs');f.writeFileSync('/tmp/checks.json',JSON.stringify([...JSON.parse(f.readFileSync('/tmp/c1.json')),...JSON.parse(f.readFileSync('/tmp/c2.json'))]))"
+      - run: node scripts/build-pilot.mjs finalize /tmp/checks.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Duplicate check against the live database (dry run, nothing written)
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          for f in research/pilot/pilot-batch.json research/pilot/paris-addon.json; do
+            echo "== $f"; node scripts/import-batch.mjs "$f" | grep -E "^Batch:|^\| (create|update|duplicate|review|invalid|skip) \||^\| Plan|^\|---" | head -60
+          done
+      - run: cat research/pilot/pilot-report.md
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pilot
+          path: research/pilot/
+          retention-days: 30
