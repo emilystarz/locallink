@@ -60,6 +60,7 @@ with tarfile.open(tgz) as tf:
         ok = not why
         amt = re.search(r'Anticipated Funding Amount:?\s*\$([\d,]+)', t)
         nawards = re.search(r'Estimated Number of Awards:?\s*([^\n]{1,80})', t)
+        base_desc = base.get('description')
         rec = base
         rec.update({
             'key': f"nsf-{num.lower().replace(' ', '-')}" if num else key, 'status': 'verified' if ok else 'unverified',
@@ -87,6 +88,7 @@ with tarfile.open(tgz) as tf:
                          'sources': [{'url': src, 'publisher': 'U.S. National Science Foundation', 'accessed': today.isoformat(), 'updated': None, 'claims': ['who may submit', 'who may serve as PI', 'award information', 'deadlines', 'proposal preparation'], 'level': 'confirmed', 'contradictions': None}],
                          'note': 'Individual award: applicant submits directly.' if individual else 'Organisation applies; PI eligibility as stated.'},
         })
+        if len(rec['description']) < 80: rec['description'] = (rec['description'] + ' ' + (base_desc or '')).strip()[:600]
         rec.pop('_conditions_excerpt', None)
         if ok: rec.pop('verification_note', None)
         else: rec['verification_note'] = 'Not verified: ' + '; '.join(why) + '.'
