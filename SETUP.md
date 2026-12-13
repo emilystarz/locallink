@@ -79,11 +79,10 @@ Your website will live at: **https://emilystarz.github.io/locallink/**
    |---|---|
    | `VITE_SUPABASE_URL` | your Project URL from Part 2 |
    | `VITE_SUPABASE_ANON_KEY` | your anon / publishable key from Part 2 |
-3. Switch to the **Secrets** tab (https://github.com/emilystarz/locallink/settings/secrets/actions) and click **New repository secret** twice:
+3. Switch to the **Secrets** tab (https://github.com/emilystarz/locallink/settings/secrets/actions) and click **New repository secret**:
    | Name | Value |
    |---|---|
-   | `SUPABASE_URL` | your Project URL (same as above) |
-   | `SUPABASE_SERVICE_ROLE_KEY` | your **service_role / secret** key |
+   | `SUPABASE_SERVICE_ROLE_KEY` | your **secret** key (`sb_secret_…`) |
 4. Go to **Actions** → **Deploy to GitHub Pages** → **Run workflow**. When it's green, the site is fully live.
 5. Go to **Actions** → **Monthly update** → **Run workflow** once now. This checks every starter listing's link and fills in the "Last checked" dates. After that it runs by itself on the 1st of every month.
 

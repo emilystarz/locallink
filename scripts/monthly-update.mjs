@@ -20,12 +20,16 @@
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, existsSync } from 'node:fs';
 
-const URL_ = process.env.SUPABASE_URL;
-const KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const URL_ = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
+const KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
 const DRY = process.argv.includes('--dry-run');
 const UA = `LocalLinkBot/1.0 (+${process.env.SITE_URL || 'https://github.com/' + (process.env.GITHUB_REPOSITORY || 'locallink')}; monthly link check)`;
 const FAILS_BEFORE_REVIEW = 3;
 
+if (URL_ && !/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(URL_)) {
+  console.log('::error::The Supabase project URL is not valid. It should look like https://abcdefgh.supabase.co (check the VITE_SUPABASE_URL repository variable).');
+  process.exit(1);
+}
 if (!URL_ || !KEY) {
   console.log('::notice::SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are not set. Skipping the monthly update (the website keeps working).');
   process.exit(0);
