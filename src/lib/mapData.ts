@@ -19,7 +19,7 @@ const PAGE = 1000; // Supabase's default maximum rows per request
 // More places than this in one tile → count bubble instead of pins. Coarse tiles (zoomed far out) only fetch
 // counts unless the area is nearly empty, so a world view never downloads tens of thousands of rows.
 export const TILE_CAPS: Record<number, number> = { 3: 50, 6: 800, 9: 3000, 12: 5000 };
-const MAX_PARALLEL = 4;
+const MAX_PARALLEL = 6;
 const MAX_RECORDS = 12000; // evict tiles away from the view above this many places in memory
 const DEBOUNCE_MS = 250;
 const LEVELS = [3, 6, 9, 12];
@@ -38,7 +38,7 @@ interface TileState { status: 'loading' | 'loaded' | 'dense' | 'error'; ids: str
 export interface LoaderStats { requests: number; rows: number; tilesLoaded: number; tilesDense: number; tilesError: number; inFlight: number; queued: number }
 
 export function fetchLevel(zoom: number): number {
-  return zoom <= 4 ? LEVELS[0] : zoom <= 7 ? LEVELS[1] : zoom <= 10 ? LEVELS[2] : LEVELS[3];
+  return zoom <= 4 ? LEVELS[0] : zoom <= 7 ? LEVELS[1] : zoom <= 11 ? LEVELS[2] : LEVELS[3];
 }
 const lon2x = (lng: number, z: number) => Math.floor(((lng + 180) / 360) * 2 ** z);
 const lat2y = (lat: number, z: number) => {
@@ -174,9 +174,23 @@ export class PlaceLoader {
     }
   }
 
+  /** Once per page: which columns does this database have? (HEAD count requests carry no error text to adapt on.) */
+  private schemaProbe: Promise<void> | null = null;
+  private ensureSchema() {
+    this.schemaProbe ??= (async () => {
+      const a = await supabase!.from('resources').select('id,map_layer').limit(1);
+      this.hasLayerColumn = !a.error;
+      const b = await supabase!.from('resources').select(MAP_COLUMNS).limit(1);
+      this.lightColumns = !b.error;
+      this.stats.requests += 2;
+    })().catch(() => { this.hasLayerColumn = false; this.lightColumns = false; });
+    return this.schemaProbe;
+  }
+
   private async load(job: { key: string; z: number; x: number; y: number; layer: Layer }) {
     const state = this.tiles.get(job.key)!;
     try {
+      await this.ensureSchema();
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; } // no optional layer before migration 005
       const cap = TILE_CAPS[job.z] ?? 5000;
       const countFirst = job.z < LEVELS[LEVELS.length - 1]; // coarse tiles: ask for the count before any rows

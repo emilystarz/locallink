@@ -159,6 +159,30 @@ async function newRules(A) {
   log(`- Query plan for a map bounds query: ${JSON.stringify(plan['QUERY PLAN'][0].Plan['Node Type'])}${plan['QUERY PLAN'][0].Plan['Index Name'] ? ' on ' + plan['QUERY PLAN'][0].Plan['Index Name'] : ''} (small tables may use a sequential scan; see the map test for timings at 30k rows)`);
 }
 
+// ---------------- the built site against the current schema (SITE_URL: preview of a build pointed at this DB) ----------------
+async function siteSmoke(label) {
+  if (!process.env.SITE_URL) return;
+  const { chromium } = await import('playwright');
+  const browser = await chromium.launch({ channel: 'chrome', args: ['--no-sandbox'] }).catch(() => chromium.launch());
+  const ctx = await browser.newContext({ viewport: { width: 1300, height: 850 } });
+  await ctx.addInitScript(() => { window.__LL_TEST__ = true; });
+  await ctx.route(/tile\.openstreetmap\.org|nominatim/, (r) => r.abort());
+  const page = await ctx.newPage(); const errs = []; page.on('pageerror', (e) => errs.push(e.message));
+  await page.goto(process.env.SITE_URL + '#/');
+  await page.waitForFunction(() => window.__llLoader && window.__llMap, null, { timeout: 60000 });
+  for (const [lat, lng, z] of [[20, 10, 2], [42.35, -71.06, 12], [42.35, -71.06, 6]]) {
+    await page.evaluate(([a, b, c]) => window.__llMap.setView([a, b], c, { animate: false }), [lat, lng, z]);
+    await page.waitForTimeout(500);
+    await page.waitForFunction(() => window.__llLoader.stats.inFlight === 0 && window.__llLoader.stats.queued === 0, null, { timeout: 60000 });
+  }
+  const st = await page.evaluate(() => ({ ...window.__llLoader.stats, banner: document.querySelector('.banner')?.textContent ?? null, cards: document.querySelectorAll('.card-list > *').length }));
+  check(st.tilesError === 0 && !errs.length && !st.banner, `${label}: the site loads, the map loads places by area with no errors`, `${st.requests} requests, ${st.tilesLoaded} tiles, ${st.cards} listings in view${st.banner ? `, banner: ${st.banner}` : ''}${errs.length ? `, errors: ${errs.join(' | ')}` : ''}`);
+  await page.goto(process.env.SITE_URL + '#/resource/00000000-0000-4000-8000-000000000001');
+  await page.waitForTimeout(1500);
+  check(await page.locator('h2.detail__title').count() === 1, `${label}: a listing page opens`);
+  await browser.close();
+}
+
 // =====================================================================
 log('# Migration test report (disposable local Supabase)\n');
 log(`Run: ${new Date().toISOString()}`);
@@ -168,6 +192,7 @@ const A = await user('a@test.local'), B = await user('b@test.local'), ADM = awai
 psql('tests/migration/seed.sql', { user_a: A.id, user_b: B.id, admin_id: ADM.id });
 log('- seeded: 62 listings (60 AI Found incl. 15 remote, 1 community, 1 hidden), organisation, reviews, recommendation, report, correction, need, evidence');
 await behaviour('old', A, B, ADM);
+await siteSmoke('Old schema (as live today) with the new site code');
 
 const before = await catalog();
 const colsBefore = await columnsNow();
@@ -217,6 +242,7 @@ check([...dataBefore].every(([t, b]) => { const c = compareRows(b, dataRolled.ge
 const [{ ok: snapOk }] = await q(`select (select md5(string_agg(x, '|' order by x)) from (select row(r.*)::text x from backup_before_004.resources r) s)
   = (select md5(string_agg(x, '|' order by x)) from (select row(r.*)::text x from public.resources r) s) ok`);
 check(snapOk, 'the recovery snapshot (000) matches the rolled-back resources table exactly');
+await siteSmoke('After rollback');
 for (const f of ['004_all_ages_directory', '005_documents_funding_provenance', '006_map_indexes']) apply(`supabase/migrations/${f}.sql`);
 check(await waitForColumn('required_documents', true), 'the API sees the columns again after re-applying');
 const reapplied = await catalog();
@@ -225,6 +251,7 @@ check(Object.values(d3).every((v) => !v.added.length && !v.removed.length && !v.
 
 log('\n## 4. Behaviour after migration\n');
 await behaviour('new', A, B, ADM);
+await siteSmoke('New schema (004–006)');
 // a fresh user: the existing 5-per-hour contribution limit would otherwise stop user A (that limit is working as designed)
 await newRules(await user('c@test.local'));
 

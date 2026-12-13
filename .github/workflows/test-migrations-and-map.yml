@@ -35,21 +35,21 @@ jobs:
             const t=require('fs').readFileSync('/tmp/sb/env.txt','utf8'); const g=(k)=>(t.match(new RegExp('^'+k+'=\"?([^\"\\n]+)','m'))||[])[1];
             const v={API_URL:g('API_URL'),DB_URL:g('DB_URL'),ANON_KEY:g('ANON_KEY')||g('PUBLISHABLE_KEY'),SERVICE_ROLE_KEY:g('SERVICE_ROLE_KEY')||g('SECRET_KEY')};
             for (const [k,x] of Object.entries(v)) { if(!x) { console.error('missing '+k); process.exit(1);} if(/KEY/.test(k)) console.log('::add-mask::'+x); require('fs').appendFileSync(process.env.GITHUB_ENV, k+'='+x+'\n'); }"
-      - name: Migration tests (004, 005, 006 on a copy of the live schema)
-        run: node tests/migration/run.mjs
-      - name: Seed ~32,000 synthetic places for the map test
-        run: psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/perf/seed-places.sql
-      - name: Build the site against the disposable database
-        run: npm run build
-        env:
-          VITE_SUPABASE_URL: ${{ env.API_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ env.ANON_KEY }}
-      - name: Map load test (desktop, mobile Fast 3G with slow CPU, Slow 3G)
+      - name: Build the site against the disposable database and serve it
         run: |
+          npm run build
           (npx vite preview --port 4173 --strictPort > /tmp/preview.log 2>&1 &)
           for i in $(seq 1 30); do curl -sf http://localhost:4173/ > /dev/null && break; sleep 1; done
           which google-chrome || npx playwright install chromium
-          BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
+        env:
+          VITE_SUPABASE_URL: ${{ env.API_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ env.ANON_KEY }}
+      - name: Migration tests (004, 005, 006 on a copy of the live schema; site checked on old, rolled-back and new schema)
+        run: SITE_URL=http://localhost:4173/ node tests/migration/run.mjs
+      - name: Seed ~32,000 synthetic places for the map test
+        run: psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/perf/seed-places.sql
+      - name: Map load test (desktop, mobile Fast 3G with slow CPU, Slow 3G)
+        run: BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Print reports
         if: always()
         run: cat tests/migration/report.md tests/perf/report.md 2>/dev/null || true
