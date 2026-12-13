@@ -28,6 +28,7 @@ for (const url of urls) {
         arr.slice(0, 2).forEach((x) => console.log('  ' + short(x)));
       } else console.log('json keys: ' + Object.keys(j).join(', ') + '\n  ' + short(j));
     } else {
+      if (/<html/i.test(text)) { const i = text.search(/Food Bank of Alaska/i); console.log('  html excerpt: ' + text.slice(Math.max(0, i - 1500), i + 2500).replace(/\s+/g, ' ')); }
       const lines = text.split(/\r?\n/);
       console.log(`lines: ${lines.length}`);
       lines.slice(0, 4).forEach((l) => console.log('  ' + l.slice(0, 900)));
