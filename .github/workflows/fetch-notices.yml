@@ -1,0 +1,28 @@
+name: Fetch full announcements for staged grants (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      pattern:
+        description: 'Regex on website_url (e.g. grants.nih.gov/grants/guide)'
+        required: true
+        default: 'grants\.nih\.gov/grants/guide'
+      name:
+        description: 'Output name'
+        required: true
+        default: 'nih-notices'
+permissions:
+  contents: write
+concurrency: opps-staging
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - run: git fetch -q origin research-staging && git show origin/research-staging:staging/grantsgov.json > /tmp/gg.json
+      - run: python3 scripts/opps/fetch-notice-pages.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" '${{ inputs.pattern }}' | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit to research-staging
+        run: |
+          git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout -q research-staging && mkdir -p staging && cp "/tmp/${{ inputs.name }}.tar.gz" staging/
+          git add staging && git commit -qm "Notices: ${{ inputs.name }} $(date -u +%F)" && git push -q origin research-staging

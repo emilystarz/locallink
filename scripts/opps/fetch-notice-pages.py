@@ -1,0 +1,36 @@
+"""Fetches the full announcement pages linked from staged Grants.gov records (NIH Guide notices, NSF pages) and stores
+their text in a tarball for per-notice verification. US federal public-domain pages. Read-only; respects robots.txt;
+1 request/second per host."""
+import json, os, re, sys, tarfile, time, html, urllib.request, urllib.robotparser, io
+src, out, pattern = sys.argv[1], sys.argv[2], sys.argv[3]
+UA = 'LocalLink research (github.com/emilystarz/locallink)'
+robots = {}
+def allowed(url):
+    host = re.match(r'https?://[^/]+', url).group(0)
+    if host not in robots:
+        rp = urllib.robotparser.RobotFileParser(host + '/robots.txt')
+        try: rp.read()
+        except Exception: rp = None
+        robots[host] = rp
+    return robots[host] is None or robots[host].can_fetch(UA, url)
+def text(h):
+    h = re.sub(r'(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>', ' ', h)
+    h = re.sub(r'(?i)<(br|/p|/div|/h\d|/li|/tr|h\d[^>]*)>', '\n', h)
+    h = re.sub(r'(?i)</t[dh]>', ' | ', h)
+    return re.sub(r'[ \t\r\f\v]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).replace('\n ', '\n')
+recs = json.load(open(src))['listings']
+tf = tarfile.open(out, 'w:gz'); n = fail = 0
+for r in recs:
+    url = (r.get('website_url') or '').replace('http://', 'https://')
+    if not re.search(pattern, url): continue
+    if not allowed(url): print('robots disallow', url); continue
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': UA})
+        resp = urllib.request.urlopen(req, timeout=60)
+        body = text(resp.read().decode('utf-8', 'ignore'))
+        data = f'# source: {resp.geturl()}\n# record: {r["key"]}\n{body}'.encode()
+        info = tarfile.TarInfo(r['key'] + '.txt'); info.size = len(data); tf.addfile(info, io.BytesIO(data)); n += 1
+    except Exception as e:
+        fail += 1; print('fail', url, e)
+    time.sleep(1)
+tf.close(); print(f'notice pages fetched: {n}, failed: {fail}')
