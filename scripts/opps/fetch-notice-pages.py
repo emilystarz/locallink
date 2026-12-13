@@ -30,7 +30,12 @@ recs = json.load(open(src))['listings']
 tf = tarfile.open(out, 'w:gz'); n = fail = 0
 for r in recs:
     url = (r.get('website_url') or '').replace('http://', 'https://')
-    if not re.search(pattern, url): continue
+    if pattern == 'nih-fon':
+        # NIH notices whose Grants.gov record links only to Grants.gov: derive the NIH Guide URL from the FON in the title.
+        fm = re.search(r'\b((PA[RS]?|RFA)-[A-Z]{0,2}-?\d{2}-\d{3})\)\s*$', r.get('title', ''))
+        if 'Institutes of Health' not in r['organization']['name'] or 'grants.nih.gov' in url or not fm: continue
+        url = f"https://grants.nih.gov/grants/guide/{'rfa-files' if fm.group(2) == 'RFA' else 'pa-files'}/{fm.group(1)}.html"
+    elif not re.search(pattern, url): continue
     if not allowed(url): print('robots disallow', url); continue
     try:
         req = urllib.request.Request(url, headers={'User-Agent': UA})
