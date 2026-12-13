@@ -12,7 +12,7 @@ const db = createClient(URL_, KEY, { auth: { persistSession: false } });
 const rows = [];
 for (let from = 0; ; from += 1000) {
   const { data, error } = await db.from('resources')
-    .select('source_type,verification_status,is_expired,availability,mode,country_code,category_id,status')
+    .select('source_type,verification_status,is_expired,availability,mode,country_code,category')
     .range(from, from + 999);
   if (error) { console.error(error.message); process.exit(1); }
   rows.push(...data);
@@ -30,7 +30,7 @@ table('By verification status', tally((r) => r.verification_status));
 table('Expired', tally((r) => (r.is_expired ? 'expired' : 'current')));
 table('By availability', tally((r) => r.availability));
 table('By format', tally((r) => r.mode));
-table('By category', tally((r) => r.category_id));
+table('By category', tally((r) => r.category));
 table('By country', tally((r) => r.country_code));
 const text = out.join('\n');
 console.log(text);
