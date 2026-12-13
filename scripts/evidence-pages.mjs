@@ -64,6 +64,7 @@ for (const t of targets) {
     r.blocks = {
       hours: block('Hours & Information', 520) ?? block('Regular Hours', 260),
       notice: block('Please note:', 400),
+      amenities: block('Amenities', 500) ?? block('Computers for Public Use', 300) ?? block('Technology', 300),
       accessibility: block('Accessibility Equipment', 300) ?? block('Partially Accessible', 220) ?? block('Fully Accessible', 220),
       history_starts_at: text.indexOf('History Year Details'),
     };

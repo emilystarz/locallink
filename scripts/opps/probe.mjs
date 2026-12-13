@@ -32,3 +32,11 @@ if (which === 'erasmus') {
     console.log(u, r.status, t.length); console.log(t.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 2500));
   }
 }
+if (which === 'toronto-dataset') {
+  const pkg = await (await fetch('https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=library-branch-general-information')).json();
+  const res = pkg.result.resources.find((r) => /2023\.json$/.test(r.name) || (r.format === 'JSON' && /general-information/.test(r.name)));
+  console.log('resource', res.name, res.url, res.last_modified);
+  const rows = await (await fetch(res.url)).json();
+  const list = Array.isArray(rows) ? rows : rows.records ?? Object.values(rows)[0];
+  for (const r of list) if (/^(ACD|AH|AN|EB)$/.test(r.BranchCode ?? r.branch_code ?? '')) console.log(JSON.stringify(r));
+}
