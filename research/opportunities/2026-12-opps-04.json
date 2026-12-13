@@ -1,0 +1,278 @@
+{
+ "batch": "2026-12-opps-04",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "Grants.gov notices that individuals can apply for, checked against the full NOFO text.",
+ "listings": [
+  {
+   "status": "verified",
+   "language": "en",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "checked_at": "2026-12-13",
+   "source_key": "grants-gov",
+   "source_license": "US federal notice of funding opportunity (public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "education_levels": [],
+   "recurrence": "recurring",
+   "key": "us-noaa-bluefin-tuna-research-2027",
+   "title": "NOAA Bluefin Tuna Research Program grants (open to individuals and organizations)",
+   "category": "grant_award",
+   "subcategory": "Research grant (US federal)",
+   "subjects": [
+    "biology",
+    "environmental_science"
+   ],
+   "organization": {
+    "name": "NOAA Fisheries — Southeast Fisheries Science Center",
+    "website_url": "https://www.fisheries.noaa.gov/",
+    "country_code": "US",
+    "city": "Miami"
+   },
+   "description": "NOAA Fisheries funds research on Atlantic bluefin tuna to support science-based management, as cooperative agreements of $25,000–$300,000 (about five projects, roughly $600,000 in total). Individuals, universities, nonprofits, companies and state, local and tribal governments can apply; foreign governments and international organizations cannot.",
+   "country_code": "US",
+   "city": "Miami",
+   "location_precision": "country",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Individuals, institutions of higher education, nonprofits, commercial organizations, and state, local and Indian tribal governments. Not federal agencies, foreign governments or organizations under their jurisdiction, or international organizations. Applicants must register in SAM.gov (UEI), Grants.gov and eRA Commons first; NOAA warns this can take six weeks or more.",
+   "award_text": "$25,000–$300,000 per project (average about $125,000), single-year up to 18 months or multi-year up to 4 years; about 5 awards from about $600,000.",
+   "compensation_amount": 300000,
+   "compensation_currency": "USD",
+   "availability": "open",
+   "deadline": "2026-12-31",
+   "time_commitment": "unknown",
+   "application_url": "https://simpler.grants.gov/opportunity/363729",
+   "website_url": "https://simpler.grants.gov/opportunity/363729",
+   "source_url": "https://files.simpler.grants.gov/opportunities/9e1fb21e-b96a-4daf-a0ad-0b3b2f53cbbe/attachments/6eff2ca9-c3b3-44a3-822f-16612dfb0a21/Foa_Content_of_NOAA-NMFS-SE-2027-33642_1.pdf",
+   "required_documents": [
+    {
+     "name": "SF-424 signed by the authorized representative",
+     "stage": "application"
+    },
+    {
+     "name": "Project Synopsis (1 page)",
+     "stage": "application"
+    },
+    {
+     "name": "Project Description (6 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Data Management Plan (2 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Budget (SF-424A) and budget justification",
+     "stage": "application"
+    },
+    {
+     "name": "Resumes (2 pages per major participant)",
+     "stage": "application"
+    },
+    {
+     "name": "SF-424B, CD-511 and NOAA NEPA Questionnaire",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Register in SAM.gov (UEI), Grants.gov and eRA Commons — allow six weeks or more.",
+    "Submit the full application through Grants.gov by 11:59 p.m. ET on 31 December 2026."
+   ],
+   "external_id": "grantsgov:363729",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://files.simpler.grants.gov/opportunities/9e1fb21e-b96a-4daf-a0ad-0b3b2f53cbbe/attachments/6eff2ca9-c3b3-44a3-822f-16612dfb0a21/Foa_Content_of_NOAA-NMFS-SE-2027-33642_1.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://files.simpler.grants.gov/opportunities/9e1fb21e-b96a-4daf-a0ad-0b3b2f53cbbe/attachments/6eff2ca9-c3b3-44a3-822f-16612dfb0a21/Foa_Content_of_NOAA-NMFS-SE-2027-33642_1.pdf",
+      "publisher": "NOAA via Grants.gov (NOFO NOAA-NMFS-SE-2027-33642)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligible applicants incl. individuals",
+       "award range and count",
+       "deadline",
+       "required documents",
+       "registration"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://simpler.grants.gov/opportunity/363729",
+      "publisher": "Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "open status",
+       "closing date 2026-12-31"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.fisheries.noaa.gov/funding-financial-services/bluefin-tuna-research-program-btrp-selected-projects",
+      "publisher": "NOAA Fisheries",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "competition has run in many fiscal years (selected projects listed by year)"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Grant for a research project, not a personal award. Registration lead time makes this deadline hard to meet for first-time applicants."
+   },
+   "next_cycle": "Run in past fiscal years (NOAA lists projects by year); a future round is not announced."
+  },
+  {
+   "status": "verified",
+   "language": "en",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "checked_at": "2026-12-13",
+   "source_key": "grants-gov",
+   "source_license": "US federal notice of funding opportunity (public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "education_levels": [],
+   "recurrence": "recurring",
+   "key": "ma-us-embassy-english-speakers-job-fair-2027",
+   "title": "US Mission Morocco: award to organise the English Speakers Job Fair (Casablanca, 2027)",
+   "category": "grant_award",
+   "subcategory": "Project delivery award (public diplomacy)",
+   "subjects": [
+    "education",
+    "languages"
+   ],
+   "organization": {
+    "name": "U.S. Mission to Morocco — Public Diplomacy Section",
+    "website_url": "https://ma.usembassy.gov/",
+    "country_code": "MA",
+    "city": "Rabat"
+   },
+   "description": "One award of up to $25,000 to plan and run the third English Speakers Job Fair in Casablanca, linking US education and EdTech companies with Moroccan schools and universities and helping them hire English-speaking teachers. A 3–6 month project starting around March 2027.",
+   "country_code": "MA",
+   "city": "Casablanca",
+   "location_precision": "city",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "mode": "in_person",
+   "coverage_level": "city",
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Not-for-profit organisations (including think tanks and NGOs), individuals, public international organisations and governmental institutions. Organisations need a SAM.gov UEI; individuals do not. Applicants must be able to manage a professional event.",
+   "award_text": "One cooperative agreement of up to $25,000; no cost sharing; 3–6 months.",
+   "compensation_amount": 25000,
+   "compensation_currency": "USD",
+   "availability": "open",
+   "deadline": "2027-02-02",
+   "time_commitment": "unknown",
+   "application_url": "https://ma.usembassy.gov/education/funding-opportunities/",
+   "website_url": "https://simpler.grants.gov/opportunity/364333",
+   "source_url": "https://files.simpler.grants.gov/opportunities/8d7f5a68-bcfd-412f-bbfc-181c50a8bb23/attachments/9a2676b0-ff6f-44b4-b6de-8b84b53a7101/NOFO_English_Speakers_Job_Fair.pdf",
+   "required_documents": [
+    {
+     "name": "SF-424-I (individuals) or SF-424 (organisations)",
+     "stage": "application"
+    },
+    {
+     "name": "SF-424A budget information; SF-424B assurances",
+     "stage": "application"
+    },
+    {
+     "name": "Proposal (max 10 pages, in English)",
+     "stage": "application"
+    },
+    {
+     "name": "Detailed line-item budget and budget justification (USD)",
+     "stage": "application"
+    },
+    {
+     "name": "Summary/cover page (optional)",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Download the forms from Grants.gov or the embassy funding page.",
+    "Email all application materials to Rabatgrants@state.gov by 2 February 2027, 23:59:59 GMT.",
+    "Unsuccessful applicants are told by 30 April 2027."
+   ],
+   "external_id": "grantsgov:364333",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://files.simpler.grants.gov/opportunities/8d7f5a68-bcfd-412f-bbfc-181c50a8bb23/attachments/9a2676b0-ff6f-44b4-b6de-8b84b53a7101/NOFO_English_Speakers_Job_Fair.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://files.simpler.grants.gov/opportunities/8d7f5a68-bcfd-412f-bbfc-181c50a8bb23/attachments/9a2676b0-ff6f-44b4-b6de-8b84b53a7101/NOFO_English_Speakers_Job_Fair.pdf",
+      "publisher": "U.S. Department of State via Grants.gov (NOFO PAS-MOROCCO-FY27-01)",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-03",
+      "claims": [
+       "eligibility incl. individuals",
+       "award",
+       "deadline",
+       "documents",
+       "email submission"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://simpler.grants.gov/opportunity/364333",
+      "publisher": "Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "open status",
+       "closing date"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Open to individuals, but it is a contract-like award to deliver an event, not a personal grant. Shown under organisation/project funding."
+   },
+   "next_cycle": "Third edition of a fair first held in 2024; a future award is not announced."
+  }
+ ]
+}

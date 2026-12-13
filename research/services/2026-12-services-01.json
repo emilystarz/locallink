@@ -1,0 +1,1286 @@
+{
+ "batch": "2026-12-services-01",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "Community services (tax help, benefits, ID, legal aid). Tracked separately from opportunities.",
+ "listings": [
+  {
+   "key": "us-irs-vita-tce",
+   "status": "verified",
+   "title": "Free tax return preparation — IRS VITA and TCE volunteer sites",
+   "category": "tax_help",
+   "subcategory": "Free tax filing help",
+   "subjects": [],
+   "language": "en",
+   "organization": {
+    "name": "Internal Revenue Service (IRS)",
+    "website_url": "https://www.irs.gov/",
+    "country_code": "US",
+    "city": "Washington"
+   },
+   "description": "IRS-certified volunteers prepare and e-file basic federal (and often state) tax returns for free at community sites across the US. VITA focuses on people with low to moderate incomes, people with disabilities and limited-English speakers; TCE focuses on people 60 and over. Some sites offer supervised self-preparation.",
+   "country_code": "US",
+   "city": "Washington",
+   "location_precision": "country",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "service_area": "United States",
+   "access_methods": [
+    "in_person",
+    "phone"
+   ],
+   "audiences": [
+    "adults",
+    "older_adults",
+    "low_income",
+    "people_with_disabilities"
+   ],
+   "eligibility": "VITA: generally people earning about $70,244 or less, people with disabilities and limited-English speakers (sites may set their own limits). TCE: mainly people aged 60+. Services vary by site and cover basic returns only.",
+   "cost_type": "free",
+   "award_text": "Free. Both spouses must attend to e-file a joint return.",
+   "hours_text": "Varies by site; most sites operate during filing season. Find each site’s days and hours with the IRS locator or at 800-906-9887.",
+   "contact_phone": "800-906-9887",
+   "languages_served": [
+    "en",
+    "es"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://freetaxassistance.for.irs.gov/s/sitelocator",
+   "website_url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+   "source_url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Internal Revenue Service (IRS) official pages; LocalLink summary",
+   "checklist_type": "service",
+   "required_documents": [
+    {
+     "name": "Original photo ID (you and spouse)",
+     "stage": "visit"
+    },
+    {
+     "name": "Social Security cards or ITIN notices for everyone on the return",
+     "stage": "visit"
+    },
+    {
+     "name": "Birth dates for everyone on the return",
+     "stage": "visit"
+    },
+    {
+     "name": "All income statements (W-2, 1099s, SSA-1099)",
+     "stage": "visit"
+    },
+    {
+     "name": "Last year’s returns, if available",
+     "stage": "visit"
+    },
+    {
+     "name": "Bank routing and account numbers for direct deposit",
+     "stage": "visit"
+    },
+    {
+     "name": "Childcare provider total and tax ID; Form 1095-A, if applicable",
+     "stage": "visit"
+    }
+   ],
+   "application_steps": [
+    "Find a site with the IRS locator or by calling 800-906-9887.",
+    "Check the site’s days, hours and services.",
+    "Bring the documents on the IRS checklist."
+   ],
+   "documents_status": "specified",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "not_applicable",
+     "documents": "confirmed",
+     "appointment": "not_published",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+      "publisher": "IRS",
+      "accessed": "2026-12-13",
+      "updated": "2026-10-19",
+      "claims": [
+       "programs",
+       "eligibility groups",
+       "cost",
+       "locator and phone",
+       "self-prep option"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation",
+      "publisher": "IRS",
+      "accessed": "2026-12-13",
+      "updated": "2026-10-24",
+      "claims": [
+       "documents to bring",
+       "joint returns need both spouses"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.irs.gov/pub/irs-pdf/p3676a.pdf",
+      "publisher": "IRS",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "Spanish-language materials (irs.gov/es/vita)"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Hours are site-specific (not applicable at programme level). Whether a site takes walk-ins or appointments is not stated on the IRS pages read."
+   },
+   "education_levels": []
+  },
+  {
+   "key": "ca-cra-cvitp",
+   "status": "verified",
+   "title": "Free tax clinics — Community Volunteer Income Tax Program (CVITP)",
+   "category": "tax_help",
+   "subcategory": "Free tax filing help",
+   "subjects": [],
+   "language": "en",
+   "organization": {
+    "name": "Canada Revenue Agency (CRA)",
+    "website_url": "https://www.canada.ca/en/revenue-agency.html",
+    "country_code": "CA",
+    "city": "Ottawa"
+   },
+   "description": "Community organizations across Canada run free tax clinics where CRA-trained volunteers complete returns for people with a modest income and a simple tax situation — in person, by video or phone, or as drop-off. In Quebec the equivalent is the Income Tax Assistance – Volunteer Program run with Revenu Québec.",
+   "country_code": "CA",
+   "city": "Ottawa",
+   "location_precision": "country",
+   "lat": 45.4215,
+   "lng": -75.6972,
+   "mode": "hybrid",
+   "coverage_level": "country",
+   "service_area": "Canada",
+   "access_methods": [
+    "in_person",
+    "phone",
+    "online"
+   ],
+   "audiences": [
+    "adults",
+    "low_income",
+    "older_adults",
+    "students",
+    "refugees_migrants"
+   ],
+   "eligibility": "Modest income (suggested family income: $40,000 for one person up to $70,000 for five, +$5,000 per extra person; clinics may adjust) and a simple tax situation. Not for self-employment, rental income, capital gains, bankruptcy, foreign income/property or deceased persons’ returns.",
+   "cost_type": "free",
+   "award_text": "Free outside Quebec (fees not stated); in Quebec federal returns are free and small fees may apply to provincial returns.",
+   "hours_text": "Varies by clinic; find hours in the CRA tax clinic directory.",
+   "contact_phone": null,
+   "languages_served": [
+    "en",
+    "fr"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html",
+   "website_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Canada Revenue Agency (CRA) official pages; LocalLink summary",
+   "checklist_type": "service",
+   "required_documents": [
+    {
+     "name": "Government-issued photo ID",
+     "stage": "visit"
+    },
+    {
+     "name": "Social Insurance Number (or temporary SIN)",
+     "stage": "visit"
+    },
+    {
+     "name": "Tax slips and receipts",
+     "stage": "visit"
+    },
+    {
+     "name": "Last Notice of Assessment, if possible",
+     "stage": "visit"
+    }
+   ],
+   "application_steps": [
+    "Check you meet the income and simple-tax-situation criteria.",
+    "Find a clinic in the CRA tax clinic directory (confirm the location; some run from private homes).",
+    "Walk in, drop off, or book an in-person or virtual appointment, as the clinic offers."
+   ],
+   "documents_status": "specified",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "not_applicable",
+     "documents": "confirmed",
+     "appointment": "confirmed",
+     "languages": "not_published"
+    },
+    "sources": [
+     {
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html",
+      "publisher": "Canada Revenue Agency",
+      "accessed": "2026-12-13",
+      "updated": "2026-10-26",
+      "claims": [
+       "eligibility and income table",
+       "simple tax situation",
+       "clinic types (walk-in, drop-off, appointment, virtual)",
+       "documents",
+       "Quebec programme"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Languages: the clinic languages are not published on the CRA page (the page itself is English/French). Hours are clinic-specific."
+   },
+   "education_levels": []
+  },
+  {
+   "key": "gb-dwp-pension-credit",
+   "status": "verified",
+   "title": "Pension Credit — top-up for people over State Pension age on a low income (Great Britain)",
+   "category": "public_benefits",
+   "subcategory": "Income support",
+   "subjects": [],
+   "language": "en",
+   "organization": {
+    "name": "Department for Work and Pensions (The Pension Service)",
+    "website_url": "https://www.gov.uk/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "A UK government benefit for people in England, Scotland or Wales who have reached State Pension age, topping weekly income up to a minimum. Getting it can also unlock other help. Apply online, by phone or by post; a friend or relative can call for you.",
+   "country_code": "GB",
+   "region": "Great Britain",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "region",
+   "service_area": "England, Scotland and Wales (Northern Ireland has separate rules)",
+   "access_methods": [
+    "online",
+    "phone"
+   ],
+   "audiences": [
+    "older_adults",
+    "low_income"
+   ],
+   "eligibility": "Live in England, Scotland or Wales and have reached State Pension age (couples: both, or one getting Housing Benefit and over State Pension age). Tops weekly income up to £238 (single) or £363.25 (couple); higher incomes may qualify with disability, caring, savings or housing costs. Savings over £10,000 count as income. EU/EEA/Swiss nationals usually need settled or pre-settled status. Apply up to 4 months before State Pension age; backdating up to 3 months.",
+   "cost_type": "free",
+   "award_text": "No fee to claim.",
+   "hours_text": "Claim line Mon–Fri 8am–6pm",
+   "contact_phone": "0800 99 1234",
+   "languages_served": [
+    "en"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://www.gov.uk/pension-credit/how-to-claim",
+   "website_url": "https://www.gov.uk/pension-credit",
+   "source_url": "https://www.gov.uk/pension-credit/how-to-claim",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Department for Work and Pensions (The Pension Service) official pages; LocalLink summary",
+   "checklist_type": "service",
+   "required_documents": [
+    {
+     "name": "National Insurance number",
+     "stage": "application"
+    },
+    {
+     "name": "Details of income, savings and investments",
+     "stage": "application"
+    },
+    {
+     "name": "Bank account details",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility (gov.uk has a calculator).",
+    "Apply online if you already claim State Pension, or call 0800 99 1234, or post the claim form (Freepost DWP Pensions Service 3).",
+    "Citizens Advice or Age UK can help with the form."
+   ],
+   "documents_status": "specified",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.gov.uk/pension-credit/how-to-claim",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "confirmed",
+     "appointment": "not_applicable",
+     "languages": "not_published"
+    },
+    "sources": [
+     {
+      "url": "https://www.gov.uk/pension-credit/how-to-claim",
+      "publisher": "GOV.UK (DWP)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "online/phone/post routes",
+       "phone hours",
+       "relay and BSL services",
+       "information needed",
+       "timing and backdating"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.gov.uk/pensioncredit/eligibility",
+      "publisher": "GOV.UK (DWP)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "residence",
+       "age",
+       "couples",
+       "weekly thresholds",
+       "savings rule",
+       "EU nationals",
+       "time abroad"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Phone help covers Relay UK (18001 then 0800 99 1234) and a BSL video relay; other spoken languages are not published. No appointment is involved (claims are made online, by phone or post). Thresholds are for the current year and must be re-checked each April."
+   },
+   "education_levels": []
+  },
+  {
+   "key": "in-uidai-aadhaar-enrolment",
+   "status": "verified",
+   "title": "Aadhaar enrolment — free national ID number enrolment (India)",
+   "category": "paperwork_help",
+   "subcategory": "Identity documents (national ID enrolment)",
+   "subjects": [],
+   "language": "en",
+   "organization": {
+    "name": "Unique Identification Authority of India (UIDAI)",
+    "website_url": "https://uidai.gov.in/",
+    "country_code": "IN",
+    "city": "New Delhi"
+   },
+   "description": "Free enrolment for Aadhaar, India’s 12-digit identity number, at authorised enrolment centres and camps across India. Your details, photo, fingerprints and iris are captured once and you receive an enrolment ID; appointments can be booked online.",
+   "country_code": "IN",
+   "city": "New Delhi",
+   "location_precision": "country",
+   "lat": 28.6139,
+   "lng": 77.209,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "service_area": "India",
+   "access_methods": [
+    "in_person",
+    "online",
+    "phone"
+   ],
+   "audiences": [
+    "all_ages"
+   ],
+   "eligibility": "Enrol only once. Bring one valid proof of identity and one proof of address (document-based), or be introduced by an already-enrolled head of family with proof of relationship. Rules for foreign residents are on UIDAI’s FAQ.",
+   "cost_type": "free",
+   "award_text": "Enrolment is free of charge.",
+   "hours_text": "Varies by enrolment centre; book at bookappointment.uidai.gov.in.",
+   "contact_phone": "1947",
+   "languages_served": [
+    "hi",
+    "en"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://bookappointment.uidai.gov.in/",
+   "website_url": "https://uidai.gov.in/en/aadhaar-enrolment",
+   "source_url": "https://uidai.gov.in/en/aadhaar-enrolment",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Unique Identification Authority of India (UIDAI) official pages; LocalLink summary",
+   "checklist_type": "service",
+   "required_documents": [
+    {
+     "name": "Proof of identity (e.g. voter ID, passport, driving licence)",
+     "stage": "visit"
+    },
+    {
+     "name": "Proof of address (e.g. ration card, passport, utility bill under 3 months)",
+     "stage": "visit"
+    },
+    {
+     "name": "Proof of relationship, for head-of-family enrolment",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Find a centre or book an appointment online.",
+    "Fill in the enrolment form at the centre.",
+    "Have demographic and biometric details captured and documents scanned.",
+    "Keep the acknowledgement slip with your enrolment ID."
+   ],
+   "documents_status": "specified",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://uidai.gov.in/en/aadhaar-enrolment",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "not_applicable",
+     "documents": "confirmed",
+     "appointment": "confirmed",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://uidai.gov.in/en/aadhaar-enrolment",
+      "publisher": "UIDAI",
+      "accessed": "2026-12-13",
+      "updated": "2026-07-03 (footer says reviewed 2026-12-02)",
+      "claims": [
+       "free",
+       "centres and camps",
+       "appointment booking",
+       "process",
+       "PoI/PoA examples",
+       "document-based and head-of-family routes",
+       "helpline 1947",
+       "Hindi/English site"
+      ],
+      "level": "confirmed",
+      "contradictions": "Page shows two different update dates."
+     },
+     {
+      "url": "https://uidai.gov.in/en/ecosystem/enrolment-ecosystem/enrolment-agencies/913-common-category.html",
+      "publisher": "UIDAI",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "originals required",
+       "free; nothing to pay at the centre"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Centre hours vary (not applicable at programme level). Website languages are Hindi and English; languages at centres are not published."
+   },
+   "education_levels": []
+  },
+  {
+   "key": "ca-on-legal-aid-ontario",
+   "status": "verified",
+   "title": "Legal Aid Ontario — legal aid certificates, duty counsel and clinic referrals",
+   "category": "legal_aid",
+   "subcategory": "Government-funded legal aid",
+   "subjects": [
+    "law"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Legal Aid Ontario",
+    "website_url": "https://www.legalaid.on.ca/",
+    "country_code": "CA",
+    "city": "Toronto"
+   },
+   "description": "Provincial legal aid for people with low incomes in Ontario: certificates that pay a private lawyer for a set number of hours (family, criminal, immigration/refugee and other serious matters), free duty counsel at court, and referrals to community legal clinics. Phone help in over 300 languages.",
+   "country_code": "CA",
+   "region": "Ontario",
+   "city": "Toronto",
+   "location_precision": "approximate",
+   "lat": 43.6532,
+   "lng": -79.3832,
+   "mode": "hybrid",
+   "coverage_level": "region",
+   "service_area": "Ontario",
+   "access_methods": [
+    "phone",
+    "online",
+    "in_person"
+   ],
+   "audiences": [
+    "adults",
+    "families"
+   ],
+   "eligibility": "Financial test. Certificates: family income below about $18,795 (1 person) to $50,803 (5 people) for family/immigration/refugee matters, below $45,440 (1–4 people) for criminal matters; duty counsel: below $45,440 (1–4) and assets under $15,000 for one person. Legal clinics use separate criteria.",
+   "cost_type": "varies",
+   "award_text": "Free for eligible people; some clients sign a contribution agreement to repay part of the fees. Phone interpretation in over 300 languages.",
+   "hours_text": "Phone Mon–Fri 8 a.m.–5 p.m. ET; live chat Mon–Fri 9 a.m.–5 p.m. ET",
+   "contact_phone": "1-800-668-8258",
+   "languages_served": [
+    "en",
+    "fr"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://www.legalaid.on.ca/",
+   "website_url": "https://www.legalaid.on.ca/",
+   "source_url": "https://www.legalaid.on.ca/?p=2255863",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Legal Aid Ontario’s site; LocalLink summary",
+   "checklist_type": "service",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.legalaid.on.ca/?p=2255863",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "confirmed",
+     "appointment": "not_published",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.legalaid.on.ca/?p=2255863",
+      "publisher": "Legal Aid Ontario",
+      "accessed": "2026-12-13",
+      "updated": "not stated (© 2026)",
+      "claims": [
+       "services",
+       "income thresholds",
+       "contribution agreements",
+       "phone and chat hours",
+       "300+ languages"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.legalaid.on.ca/?p=2710",
+      "publisher": "Legal Aid Ontario",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "three application routes",
+       "online-portal conditions",
+       "documents needed before applying",
+       "TTY"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Community service; not counted toward the opportunity target. Appointment practice is not published on the pages read (applications are by phone/online)."
+   },
+   "education_levels": [],
+   "required_documents": [
+    {
+     "name": "Any documents about your legal case",
+     "stage": "application"
+    },
+    {
+     "name": "Proof of income, if any (pay stubs, social assistance or EI statements)",
+     "stage": "application"
+    },
+    {
+     "name": "Information on family assets and property",
+     "stage": "application"
+    }
+   ],
+   "documents_status": "specified",
+   "application_steps": [
+    "Call 1-800-668-8258 (Mon–Fri 8 a.m.–5 p.m. ET; TTY via 711 Bell Relay), or apply online if you own no property and meet the portal conditions.",
+    "In custody or hospital: apply through a legal aid worker, rights adviser or patient advocate.",
+    "Send proof of income and assets if asked; if approved, find a lawyer who accepts certificates."
+   ]
+  },
+  {
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "specified",
+   "key": "au-ato-tax-help",
+   "status": "verified",
+   "title": "ATO Tax Help — free help lodging your tax return online (Australia)",
+   "category": "tax_help",
+   "subcategory": "Free tax filing help",
+   "language": "en",
+   "organization": {
+    "name": "Australian Taxation Office (ATO)",
+    "website_url": "https://www.ato.gov.au/",
+    "country_code": "AU",
+    "city": "Canberra"
+   },
+   "description": "ATO-trained volunteers help people with simple tax affairs and an income of around $70,000 or less lodge their tax return online, free, from July to October. Help is available online, by phone or in person at Tax Help centres; volunteers can also set up myGov, lodge amendments or tell the ATO you don’t need to lodge.",
+   "country_code": "AU",
+   "city": "Canberra",
+   "location_precision": "country",
+   "lat": -35.2809,
+   "lng": 149.13,
+   "mode": "hybrid",
+   "coverage_level": "country",
+   "service_area": "Australia",
+   "access_methods": [
+    "in_person",
+    "phone",
+    "online"
+   ],
+   "audiences": [
+    "adults",
+    "low_income",
+    "older_adults",
+    "students"
+   ],
+   "eligibility": "Income around $70,000 or less and simple tax affairs. Not for people who worked as contractors, ran a business, had partnership/trust matters, sold shares or investment property, owned rental property, had capital gains, royalties, trust distributions (other than managed funds) or foreign income (other than a foreign pension/annuity).",
+   "cost_type": "free",
+   "award_text": "Free. People who are not eligible may get help from the National Tax Clinic program.",
+   "hours_text": "Runs July to October each year; book a time by phone.",
+   "contact_phone": "13 28 61",
+   "languages_served": [
+    "en"
+   ],
+   "recurrence": "seasonal",
+   "application_url": "https://ato.gov.au/TaxHelp",
+   "website_url": "https://ato.gov.au/TaxHelp",
+   "source_url": "https://ato.gov.au/TaxHelp",
+   "source_license": "Facts from the ATO website; LocalLink summary",
+   "required_documents": [
+    {
+     "name": "myGov login and your mobile phone (for the SMS code)",
+     "stage": "visit"
+    },
+    {
+     "name": "Bank account details (BSB and account number)",
+     "stage": "visit"
+    },
+    {
+     "name": "Tax file number",
+     "stage": "visit"
+    },
+    {
+     "name": "A notice of assessment from the last 5 years",
+     "stage": "visit"
+    },
+    {
+     "name": "Income statements or payment summaries",
+     "stage": "visit"
+    },
+    {
+     "name": "Receipts for gifts, donations and work expenses; child support details; spouse’s taxable income",
+     "stage": "visit"
+    }
+   ],
+   "application_steps": [
+    "Check the eligibility list.",
+    "Book by phoning 13 28 61 (option 2, then option 3), July to October.",
+    "Bring the listed documents."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://ato.gov.au/TaxHelp",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "confirmed",
+     "appointment": "confirmed",
+     "languages": "not_published"
+    },
+    "sources": [
+     {
+      "url": "https://ato.gov.au/TaxHelp",
+      "publisher": "Australian Taxation Office",
+      "accessed": "2026-12-13",
+      "updated": "2026-04-17",
+      "claims": [
+       "service",
+       "July–October season",
+       "eligibility and exclusions",
+       "cost",
+       "online/phone/in-person",
+       "booking line",
+       "documents"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Languages: the page links to an “Other languages” page that was not read; spoken languages at centres are not published on the page read."
+   }
+  },
+  {
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "unknown",
+   "key": "es-imv-ingreso-minimo-vital",
+   "status": "unverified",
+   "title": "Ingreso Mínimo Vital — Spain’s minimum income benefit",
+   "category": "public_benefits",
+   "subcategory": "Income support",
+   "language": "es",
+   "organization": {
+    "name": "Instituto Nacional de la Seguridad Social (INSS)",
+    "website_url": "https://www.seg-social.es/",
+    "country_code": "ES",
+    "city": "Madrid"
+   },
+   "description": "Spain’s Social Security benefit that tops household income up to a guaranteed minimum for people in economic vulnerability, with an extra monthly child supplement. Apply online (with or without a digital certificate); free information line 020.",
+   "country_code": "ES",
+   "city": "Madrid",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "service_area": "Spain",
+   "access_methods": [
+    "online",
+    "phone"
+   ],
+   "audiences": [
+    "adults",
+    "families",
+    "low_income"
+   ],
+   "eligibility": "Main applicant aged 23+, with legal and effective residence in Spain for the past year; household income and assets below set limits (e.g. €734/month for one adult; assets excluding the home under €23,717.16 for one adult).",
+   "cost_type": "free",
+   "award_text": "Difference between the guaranteed income and household income, plus a child supplement per minor.",
+   "hours_text": null,
+   "contact_phone": "020",
+   "languages_served": [
+    "es"
+   ],
+   "recurrence": "ongoing",
+   "application_url": "https://imv.seg-social.es/",
+   "website_url": "https://www.inclusion.gob.es/es/web/policy-lab/ingreso-minimo-vital",
+   "source_url": "https://www.inclusion.gob.es/es/web/policy-lab/ingreso-minimo-vital",
+   "source_license": "Facts from Spanish government pages; LocalLink summary",
+   "verification_note": "Unverified: the ministry page confirms eligibility, thresholds and online routes but gives no itemised document list; office/appointment options and the 020 line hours are not on the page read.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.inclusion.gob.es/es/web/policy-lab/ingreso-minimo-vital",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "unknown",
+     "documents": "unknown",
+     "appointment": "unknown",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.inclusion.gob.es/es/web/policy-lab/ingreso-minimo-vital",
+      "publisher": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "requirements",
+       "2026 thresholds",
+       "online routes",
+       "020",
+       "employment incentive"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   }
+  },
+  {
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "unknown",
+   "key": "fr-france-services",
+   "status": "unverified",
+   "title": "France services — free in-person help with public-service paperwork (France)",
+   "category": "paperwork_help",
+   "subcategory": "Administrative help",
+   "language": "fr",
+   "organization": {
+    "name": "Agence nationale de la cohésion des territoires (ANCT) — France services",
+    "website_url": "https://www.france-services.gouv.fr/",
+    "country_code": "FR",
+    "city": "Paris"
+   },
+   "description": "A national network of local offices (and buses) where trained advisers help anyone with procedures for tax, family allowances, health insurance, pensions, employment, ID documents and legal aid, with computers and printers available.",
+   "country_code": "FR",
+   "city": "Paris",
+   "location_precision": "country",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "service_area": "France",
+   "access_methods": [
+    "in_person"
+   ],
+   "audiences": [
+    "all_ages"
+   ],
+   "eligibility": "Open to anyone.",
+   "cost_type": "free",
+   "award_text": "Free (stated on government pages).",
+   "languages_served": [
+    "fr"
+   ],
+   "recurrence": "ongoing",
+   "application_url": "https://anct-carto.github.io/france_services/",
+   "website_url": "https://www.france-services.gouv.fr/",
+   "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A16204?lang=en",
+   "source_license": "Facts from French government pages; LocalLink summary",
+   "verification_note": "Unverified: the Service-Public page read dates from January 2023 and carries a warning that it may be out of date; needs the current france-services.gouv.fr page or the ANCT directory before Verified. The ANCT site list (open data) is a candidate source for individual offices.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16204?lang=en",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "unknown",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "unknown",
+     "documents": "unknown",
+     "appointment": "unknown",
+     "languages": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16204?lang=en",
+      "publisher": "Service-Public.fr (DILA)",
+      "accessed": "2026-12-13",
+      "updated": "2023-01-10",
+      "claims": [
+       "partners",
+       "services",
+       "about 2,500 sites",
+       "directory"
+      ],
+      "level": "confirmed",
+      "contradictions": "Page warns its information may no longer be accurate."
+     },
+     {
+      "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/beneficier-daides-et-de-reductions-dimpots/france-services-les",
+      "publisher": "Ministère de l’Économie",
+      "accessed": "2026-12-13",
+      "updated": "2025-04-30",
+      "claims": [
+       "free personalised help"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   }
+  },
+  {
+   "status": "verified",
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "none_required",
+   "required_documents": [],
+   "mode": "remote",
+   "location_precision": "country",
+   "cost_type": "free",
+   "open_24_7": true,
+   "hours_text": "24 hours a day, 7 days a week",
+   "language": "en",
+   "key": "gb-eng-nhs-111",
+   "title": "NHS 111 — urgent medical help and advice, online or by phone (England)",
+   "category": "health_clinic",
+   "subcategory": "Urgent health advice line",
+   "organization": {
+    "name": "NHS England",
+    "website_url": "https://www.nhs.uk/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "The NHS non-emergency service for when you think you need medical help right now: answer questions online or in the NHS App, or call 111 free, 24/7, and be told where to go or get a call back from a nurse or doctor. Covers physical and mental health. In an emergency call 999.",
+   "country_code": "GB",
+   "region": "England",
+   "city": "London",
+   "coverage_level": "region",
+   "service_area": "England (Scotland: NHS 24 111; Wales: NHS 111 Wales; Northern Ireland: nidirect)",
+   "access_methods": [
+    "phone",
+    "online",
+    "video"
+   ],
+   "audiences": [
+    "all_ages"
+   ],
+   "eligibility": "Anyone in England who needs urgent but not life-threatening medical help. 111 online is for people aged 5 and over; call 111 for a child under 5.",
+   "award_text": "Free from landlines and mobiles.",
+   "contact_phone": "111",
+   "languages_served": [
+    "en"
+   ],
+   "application_url": "https://111.nhs.uk/",
+   "website_url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/",
+   "source_url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/",
+   "source_license": "Facts from NHS England pages; LocalLink summary",
+   "access_requirements": "Interpreters: call 111 and ask. BSL: signvideo.co.uk/nhs111. Text relay: 18001 111.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "not_applicable",
+     "appointment": "not_applicable",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/",
+      "publisher": "NHS (nhs.uk)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "online/app/phone routes",
+       "when to call",
+       "text relay 24h",
+       "interpreter on request",
+       "other UK nations"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://england.nhs.uk/urgent-emergency-care/nhs-111/accessing-nhs-111",
+      "publisher": "NHS England",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "24/7",
+       "free from landline or mobile",
+       "online for ages 5+",
+       "BSL and Relay UK",
+       "physical and mental health"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Languages: English, with interpreters in other languages on request and a BSL video service (count of languages not published)."
+   }
+  },
+  {
+   "status": "verified",
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "none_required",
+   "required_documents": [],
+   "mode": "remote",
+   "location_precision": "country",
+   "cost_type": "free",
+   "open_24_7": true,
+   "hours_text": "24 hours a day, 7 days a week",
+   "language": "en",
+   "key": "us-988-lifeline",
+   "title": "988 Suicide & Crisis Lifeline — call, text or chat 988 (United States)",
+   "category": "crisis_helpline",
+   "subcategory": "Crisis line",
+   "organization": {
+    "name": "988 Suicide & Crisis Lifeline (SAMHSA-funded network)",
+    "website_url": "https://988lifeline.org/",
+    "country_code": "US",
+    "city": "Washington"
+   },
+   "description": "Free, confidential support 24/7 for anyone in the US in emotional distress, a suicidal crisis, or a mental health or substance-use crisis, or worried about someone else. Call or text 988 or chat online; Spanish by phone, text and chat; videophone for Deaf and hard-of-hearing callers.",
+   "country_code": "US",
+   "city": "Washington",
+   "coverage_level": "country",
+   "service_area": "United States",
+   "access_methods": [
+    "phone",
+    "text",
+    "chat",
+    "video"
+   ],
+   "audiences": [
+    "all_ages"
+   ],
+   "eligibility": "Anyone in the United States. No personal information is required to get help.",
+   "award_text": "Free and confidential.",
+   "contact_phone": "988",
+   "languages_served": [
+    "en",
+    "es"
+   ],
+   "application_url": "https://988lifeline.org/chat/",
+   "website_url": "https://988lifeline.org/",
+   "source_url": "https://988lifeline.org/faq/",
+   "source_license": "Facts from 988lifeline.org and the FCC; LocalLink summary",
+   "access_requirements": "Spanish: call 988 and press 2, text AYUDA to 988, or chat at 988lifeline.org/es/chat. Interpretation in over 240 languages by phone. Veterans: press 1.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://988lifeline.org/faq/",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "not_applicable",
+     "appointment": "not_applicable",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://988lifeline.org/pertenencia-y-accesibilidad",
+      "publisher": "988 Lifeline",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "Spanish and Deaf/HoH centres",
+       "translation in 240+ languages"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://988lifeline.org/faq/",
+      "publisher": "988 Lifeline",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "free",
+       "confidential",
+       "no personal information required"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.fcc.gov/988-suicide-and-crisis-lifeline",
+      "publisher": "Federal Communications Commission",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "Spanish call/text/chat routes",
+       "Veterans Crisis Line option"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The LGBTQ+ youth option (press 3) is reported by secondary sources as restored in Oct 2026; not included until confirmed on an official page."
+   }
+  },
+  {
+   "status": "verified",
+   "subjects": [],
+   "education_levels": [],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "checklist_type": "service",
+   "documents_status": "none_required",
+   "required_documents": [],
+   "mode": "remote",
+   "location_precision": "country",
+   "cost_type": "free",
+   "open_24_7": true,
+   "hours_text": "24 hours a day, 7 days a week",
+   "language": "en",
+   "key": "au-healthdirect-helpline",
+   "title": "healthdirect — free 24/7 nurse health advice line (Australia)",
+   "category": "health_clinic",
+   "subcategory": "Health advice line",
+   "organization": {
+    "name": "Healthdirect Australia",
+    "website_url": "https://www.healthdirect.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "A government-funded helpline where registered nurses advise whether to see a GP, manage at home or go to an emergency department; they may arrange a GP call back after hours. Available 24/7 across Australia (NURSE-ON-CALL in Victoria), plus an online symptom checker. In an emergency call 000.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "coverage_level": "country",
+   "service_area": "Australia (Victoria: NURSE-ON-CALL 1300 60 60 24)",
+   "access_methods": [
+    "phone",
+    "online",
+    "video"
+   ],
+   "audiences": [
+    "all_ages"
+   ],
+   "eligibility": "Anyone in Australia.",
+   "award_text": "Free; call charges may apply from mobiles.",
+   "contact_phone": "1800 022 222",
+   "languages_served": [
+    "en",
+    "ar",
+    "bn",
+    "zh",
+    "vi"
+   ],
+   "application_url": "https://www.healthdirect.gov.au/symptom-checker",
+   "website_url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+   "source_url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+   "source_license": "Facts from Healthdirect Australia pages; LocalLink summary",
+   "access_requirements": "Interpreter: call TIS National on 131 450 and ask for healthdirect. Hearing or speech impairment: National Relay Service 1800 555 677.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "not_applicable",
+     "appointment": "not_applicable",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+      "publisher": "Healthdirect Australia",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "free helpline",
+       "registered nurses 24/7",
+       "GP call back after hours",
+       "mobile charges",
+       "relay service"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://about.healthdirect.gov.au/what-we-do/portfolio/healthdirect",
+      "publisher": "Healthdirect Australia",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "government-funded",
+       "all states and territories",
+       "helpline numbers"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.healthdirect.gov.au/after-hours-gp-helpline",
+      "publisher": "Healthdirect Australia",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "interpreter via TIS 131 450"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.healthdirect.gov.au/multicultural-health-connect",
+      "publisher": "Healthdirect Australia",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "information in Arabic, Bengali, Chinese, Vietnamese"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Written information is offered in Arabic, Bengali, Simplified/Traditional Chinese and Vietnamese; spoken help in other languages is through the TIS interpreter service."
+   }
+  }
+ ]
+}

@@ -1,0 +1,697 @@
+{
+ "batch": "2026-12-opps-03",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "US federal fellowships open to individuals (NSF), checked against their own solicitations. Supersedes the matching Grants.gov staging records.",
+ "listings": [
+  {
+   "key": "us-nsf-msprf",
+   "status": "verified",
+   "title": "NSF Mathematical Sciences Postdoctoral Research Fellowships (MSPRF)",
+   "category": "fellowship",
+   "subcategory": "Individual research fellowship (US federal)",
+   "subjects": [
+    "mathematics"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "U.S. National Science Foundation (NSF)",
+    "website_url": "https://www.nsf.gov/",
+    "country_code": "US",
+    "city": "Alexandria"
+   },
+   "description": "NSF fellowships for early-career mathematicians and statisticians to do research at a host of their choice: $190,000 over a 48-month period (24 months of stipend), as a research fellowship or a research instructorship. The candidate applies directly to NSF.",
+   "country_code": "US",
+   "city": "Alexandria",
+   "location_precision": "country",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "audiences": [
+    "adults"
+   ],
+   "eligibility": "US citizens, nationals or permanent residents; doctorate conferred before the start and held no more than 2 years by 1 January of the award year; research in mathematics or statistics; not previously a PI/co-PI on an NSF award (except GRFP or conference awards) or an MSPRF awardee; one proposal per year.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 70000,
+   "compensation_currency": "USD",
+   "compensation_period": "year",
+   "award_text": "$190,000 total: stipend $5,833/month full-time (up to $70,000/year) and a $50,000 research/fringe allowance; about 35–45 awards.",
+   "applicant_type": "individual",
+   "availability": "open",
+   "deadline": "2027-10-20",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "Deadline is the third Wednesday in October each year; the 2026 round closed 21 October 2026, proposals for the next deadline can be submitted now in Research.gov; deadline 20 October 2027 (Grants.gov posting).",
+   "duration_text": "48 months (24 months of stipend)",
+   "application_url": "https://www.research.gov/",
+   "website_url": "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/nsf23-603/solicitation",
+   "source_url": "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/nsf23-603/solicitation",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "NSF cover sheet with start date",
+     "stage": "application"
+    },
+    {
+     "name": "Project Description (5 pages, with Broader Impacts section)",
+     "stage": "application"
+    },
+    {
+     "name": "Data Management Plan (2 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Sponsoring Scientist Statement (3 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "3–4 reference letters (one from doctoral adviser), sent by the writers",
+     "stage": "application"
+    },
+    {
+     "name": "Plan for long-term absence (1 page), if applicable",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Register in Research.gov as an individual.",
+    "Arrange a sponsoring scientist and host institution.",
+    "Submit the proposal yourself in Research.gov by the October deadline; referees submit letters separately.",
+    "Panel review; notification by email in late January or early February."
+   ],
+   "selection_criteria": "Intellectual merit and broader impacts, plus applicant ability, sponsor/host suitability, impact on development and quality of the research.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSF solicitations (US federal, public domain); LocalLink summary",
+   "checklist_type": "scholarship",
+   "external_id": "grantsgov:349280",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/nsf23-603/solicitation",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/nsf23-603/solicitation",
+      "publisher": "U.S. National Science Foundation (program solicitation)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "award amounts",
+       "deadline pattern",
+       "submission route",
+       "required components",
+       "review criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": "The solicitation lists \"October 18, 2024\" next to a third-Wednesday rule (that date was a Friday); current dates taken from the Grants.gov posting."
+     },
+     {
+      "url": "https://www.grants.gov/search-results-detail/grantsgov-349280",
+      "publisher": "NSF via Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "posted status",
+       "closing date"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+   }
+  },
+  {
+   "key": "us-nsf-aapf",
+   "status": "verified",
+   "title": "NSF Astronomy and Astrophysics Postdoctoral Fellowships (AAPF)",
+   "category": "fellowship",
+   "subcategory": "Individual research fellowship (US federal)",
+   "subjects": [
+    "astronomy_space"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "U.S. National Science Foundation (NSF)",
+    "website_url": "https://www.nsf.gov/",
+    "country_code": "US",
+    "city": "Alexandria"
+   },
+   "description": "NSF fellowships for recent PhDs to carry out an integrated programme of independent research and education in astronomy or astrophysics at an eligible US host: up to 3 years at $110,000 a year. Candidates apply directly to NSF.",
+   "country_code": "US",
+   "city": "Alexandria",
+   "location_precision": "country",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "audiences": [
+    "adults"
+   ],
+   "eligibility": "US citizens, nationals or permanent residents; doctorate within 5 years before the deadline or completed by 1 October after it; one proposal per competition and at most two competitions; host must be an eligible US institution (not centers funded mainly by NASA or DOE).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 75000,
+   "compensation_currency": "USD",
+   "compensation_period": "year",
+   "award_text": "Up to $110,000 a year for up to 36 months ($75,000 stipend + $35,000 allowance); about 8–9 awards a year.",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "deadline": "2027-10-15",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "Submission window 15 August – 15 October each year; the 2026 window has closed; the next window opens 15 August 2027 (deadline 15 October 2027).",
+   "duration_text": "Up to 36 months within 48",
+   "application_url": "https://www.research.gov/",
+   "website_url": "https://www.nsf.gov/funding/opportunities/aapf-nsf-astronomy-astrophysics-postdoctoral-fellowships/nsf22-621/solicitation",
+   "source_url": "https://www.nsf.gov/funding/opportunities/aapf-nsf-astronomy-astrophysics-postdoctoral-fellowships/nsf22-621/solicitation",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Project Summary (1 page, naming mentor and host)",
+     "stage": "application"
+    },
+    {
+     "name": "Project Description (10 pages, with Broader Impacts heading)",
+     "stage": "application"
+    },
+    {
+     "name": "Host institution letter(s) signed by department chair and mentor",
+     "stage": "application"
+    },
+    {
+     "name": "Data Management Plan",
+     "stage": "application"
+    },
+    {
+     "name": "Letters of collaboration from educational partners, if applicable",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Register as an individual in Research.gov (or use Grants.gov).",
+    "Name a mentor and host institution.",
+    "Submit between 15 August and 15 October.",
+    "Notification around 1 February; tenure starts by 1 October."
+   ],
+   "selection_criteria": "Intellectual merit and broader impacts, the candidate’s qualifications and growth potential, host suitability and collaborations.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSF solicitations (US federal, public domain); LocalLink summary",
+   "checklist_type": "scholarship",
+   "external_id": "grantsgov:342747",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.nsf.gov/funding/opportunities/aapf-nsf-astronomy-astrophysics-postdoctoral-fellowships/nsf22-621/solicitation",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nsf.gov/funding/opportunities/aapf-nsf-astronomy-astrophysics-postdoctoral-fellowships/nsf22-621/solicitation",
+      "publisher": "U.S. National Science Foundation (program solicitation)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "award amounts",
+       "deadline pattern",
+       "submission route",
+       "required components",
+       "review criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": "Solicitation does not say whether reference letters are required (listed documents are those it states)."
+     },
+     {
+      "url": "https://www.grants.gov/search-results-detail/grantsgov-342747",
+      "publisher": "NSF via Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "posted status",
+       "closing date"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+   }
+  },
+  {
+   "key": "us-nsf-ags-prf",
+   "status": "verified",
+   "title": "NSF Atmospheric and Geospace Sciences Postdoctoral Research Fellowships (AGS-PRF)",
+   "category": "fellowship",
+   "subcategory": "Individual research fellowship (US federal)",
+   "subjects": [
+    "environmental_science"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "U.S. National Science Foundation (NSF)",
+    "website_url": "https://www.nsf.gov/",
+    "country_code": "US",
+    "city": "Alexandria"
+   },
+   "description": "Two-year NSF fellowships for early-career scientists in atmospheric and geospace sciences, taken to a US host of their choice: $100,000 in year one and $102,000 in year two. Applications are accepted at any time.",
+   "country_code": "US",
+   "city": "Alexandria",
+   "location_precision": "country",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "audiences": [
+    "adults"
+   ],
+   "eligibility": "US citizens, nationals or permanent residents; a current graduate student, or PhD held no more than 2 years at submission (or under 18 months of full-time work since the PhD); host rules apply (no NASA/NOAA/EPA/DOE-funded centers; NCAR cannot be primary host); one proposal per year.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 70000,
+   "compensation_currency": "USD",
+   "compensation_period": "year",
+   "award_text": "$202,000 over two years: stipend $70,000 then $72,000, plus a $30,000 yearly allowance; up to 10 awards a year.",
+   "applicant_type": "individual",
+   "availability": "rolling",
+   "deadline": null,
+   "recurrence": "ongoing",
+   "time_commitment": "full_time",
+   "next_cycle": "Proposals accepted anytime; NSF aims to decide within six months.",
+   "duration_text": "Up to 24 months",
+   "application_url": "https://www.research.gov/",
+   "website_url": "https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research/nsf22-639/solicitation",
+   "source_url": "https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research/nsf22-639/solicitation",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Project Summary (1 page)",
+     "stage": "application"
+    },
+    {
+     "name": "Project Description (10 pages, with Broader Impacts heading)",
+     "stage": "application"
+    },
+    {
+     "name": "Data Management Plan (2 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Host institution letter(s) signed by chair and mentor",
+     "stage": "application"
+    },
+    {
+     "name": "Budget and budget justification with allowance plan",
+     "stage": "application"
+    },
+    {
+     "name": "Current and pending support; biographical sketch",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Register as an individual in Research.gov (or Grants.gov with an NSF ID).",
+    "Agree a host and mentor.",
+    "Submit at any time.",
+    "Ad hoc review; decision targeted within six months."
+   ],
+   "selection_criteria": "Intellectual merit and broader impacts, proposer qualifications and growth, host suitability, benefits to proposer and discipline.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSF solicitations (US federal, public domain); LocalLink summary",
+   "checklist_type": "scholarship",
+   "external_id": "grantsgov:343875",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research/nsf22-639/solicitation",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_applicable",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research/nsf22-639/solicitation",
+      "publisher": "U.S. National Science Foundation (program solicitation)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "award amounts",
+       "deadline pattern",
+       "submission route",
+       "required components",
+       "review criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.grants.gov/search-results-detail/grantsgov-343875",
+      "publisher": "NSF via Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "posted status",
+       "closing date"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+   }
+  },
+  {
+   "key": "us-nsf-grfp",
+   "status": "verified",
+   "title": "NSF Graduate Research Fellowship Program (GRFP)",
+   "category": "fellowship",
+   "subcategory": "Individual research fellowship (US federal)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "U.S. National Science Foundation (NSF)",
+    "website_url": "https://www.nsf.gov/",
+    "country_code": "US",
+    "city": "Alexandria"
+   },
+   "description": "NSF’s fellowship for students starting research-based master’s or PhD study in STEM fields: three years of support within five years, with a $37,000 annual stipend and a $16,000 cost-of-education allowance to the institution. Students apply directly to NSF.",
+   "country_code": "US",
+   "city": "Alexandria",
+   "location_precision": "country",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "undergraduate",
+    "graduate"
+   ],
+   "audiences": [
+    "students",
+    "young_adults",
+    "adults"
+   ],
+   "eligibility": "US citizens, nationals or permanent residents; final-year undergraduates, graduates with no graduate enrollment, or first-year graduate students in their first degree programme (less than one academic year completed); must enrol in a research-based master’s or doctoral programme in an eligible STEM field; never previously accepted a GRFP; one application per competition.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 37000,
+   "compensation_currency": "USD",
+   "compensation_period": "year",
+   "award_text": "$37,000 stipend a year for 3 years plus $16,000/year cost of education to the institution; about 1,500 awards.",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "deadline": "2026-10-23",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "FY2027 competition deadlines were 19–23 October 2026 by field (reference letters 16 October); notifications in early April 2027. Next competition expected October 2027 (not yet announced).",
+   "duration_text": "3 years of support within 5 years",
+   "application_url": "https://www.research.gov/",
+   "website_url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+   "source_url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Personal, Relevant Background and Future Goals Statement (3 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Graduate Research Plan Statement (2 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Official undergraduate transcripts",
+     "stage": "application"
+    },
+    {
+     "name": "At least three reference letters (2 pages each)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Apply in the Research.gov GRFP Application Module.",
+    "Arrange 3–5 reference letters (due before the application deadline).",
+    "Submit by your field’s deadline.",
+    "Panel review; notifications in early April."
+   ],
+   "selection_criteria": "Intellectual merit and broader impacts; demonstrated potential for significant research achievements.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSF solicitations (US federal, public domain); LocalLink summary",
+   "checklist_type": "scholarship",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "publisher": "U.S. National Science Foundation (program solicitation)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "award amounts",
+       "deadline pattern",
+       "submission route",
+       "required components",
+       "review criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+   }
+  },
+  {
+   "key": "us-nsf-prfb",
+   "status": "verified",
+   "title": "NSF Postdoctoral Research Fellowships in Biology (PRFB) — AI and biology",
+   "category": "fellowship",
+   "subcategory": "Individual research fellowship (US federal)",
+   "subjects": [
+    "biology",
+    "artificial_intelligence"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "U.S. National Science Foundation (NSF)",
+    "website_url": "https://www.nsf.gov/",
+    "country_code": "US",
+    "city": "Alexandria"
+   },
+   "description": "Two-year NSF fellowships for new PhDs whose research uses AI to study biological systems, held at a US or international host: $110,000 a year ($85,000 stipend plus $25,000 for research and training). The candidate applies directly to NSF.",
+   "country_code": "US",
+   "city": "Alexandria",
+   "location_precision": "country",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "audiences": [
+    "adults"
+   ],
+   "eligibility": "US citizens, nationals or permanent residents; doctorate earned before the fellowship starts and no more than 15 full-time months in doctoral-level posts before the deadline; research in BIO’s scope focused on AI and biology; must name a US or international host (for-profit hosts need approval); at most two PRFB submissions in total, one per year.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 85000,
+   "compensation_currency": "USD",
+   "compensation_period": "year",
+   "award_text": "$110,000 a year for 24 months ($220,000): $85,000 stipend plus a $25,000 research and training allowance.",
+   "applicant_type": "individual",
+   "availability": "open",
+   "deadline": "2027-09-28",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "Due the fourth Tuesday in September each year; the 2026 round closed 29 September 2026, proposals for the next deadline can be submitted now in Research.gov; deadline 28 September 2027.",
+   "duration_text": "24 months",
+   "application_url": "https://www.research.gov/",
+   "website_url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation",
+   "source_url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Project Summary (1 page)",
+     "stage": "application"
+    },
+    {
+     "name": "Project Description (6 pages, with Intellectual Merit and Broader Impacts sections)",
+     "stage": "application"
+    },
+    {
+     "name": "Doctoral Research Abstract (1 page)",
+     "stage": "application"
+    },
+    {
+     "name": "Sponsoring Scientist Statement (3 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Up to two reference letters (3 pages each), sent by referees",
+     "stage": "application"
+    },
+    {
+     "name": "Biographical sketch, current and pending support, collaborators list (candidate and sponsors)",
+     "stage": "application"
+    },
+    {
+     "name": "References cited; Data Management and Sharing Plan",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Register in Research.gov as an individual.",
+    "Arrange a sponsoring scientist and host institution.",
+    "Submit in Research.gov by 5 p.m. local time on the deadline; referees upload letters directly."
+   ],
+   "selection_criteria": "Intellectual merit and broader impacts, the candidate’s record, research and training plans, sponsor statement and host suitability, and fit with the AI-biology focus.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSF solicitations (US federal, public domain); LocalLink summary",
+   "checklist_type": "scholarship",
+   "external_id": "grantsgov:361249",
+   "evidence": {
+    "source_kind": "official_document",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation",
+      "publisher": "U.S. National Science Foundation (NSF 26-504)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "individual submission",
+       "eligibility",
+       "award",
+       "deadlines",
+       "documents",
+       "review criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Individual award; candidate submits directly. Current solicitation narrows the programme to AI-biology research.",
+    "url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation"
+   }
+  }
+ ]
+}

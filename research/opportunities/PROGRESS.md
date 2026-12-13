@@ -1,58 +1,84 @@
-# Opportunity research progress (Stream A) — cumulative
+# Research progress — cumulative
 
-Updated 2026-12-13 (session 2). Research records only: **nothing has been imported or published.**
+Updated 2026-12-13 (session 3). Research records only: **nothing has been imported or published.** Opportunities count
+toward the 25,000 target; community services are tracked separately and never counted toward it.
 
 ## Headline
 
 | | Count |
 |---|---|
 | **Verified opportunities counted toward 25,000** | **0** (none imported) |
-| Verified research records ready for an import decision | **4** |
+| Verified opportunity research records ready for an import decision | **11** |
+| Verified community-service research records (not counted toward 25,000) | **9** |
 
-## All stages
+## Opportunities — all stages
 
 | Stage | Hand-researched | Bulk-staged (official sources) | Total |
 |---|---|---|---|
-| Discovered | 23 | 1,992 | 2,015 |
-| Researched (official source read) | 18 | 1,639 | 1,657 |
-| Sufficient evidence for Verified | 4 | 0 | 4 |
-| Verified (research record) | 4 | 0 | 4 |
-| Unverified | 11 | 1,639 | 1,650 |
+| Discovered | 29 | 1,986 | 2,015 |
+| Researched (official source read) | 24 | 1,633 | 1,657 |
+| Verified (research record) | 11 | 0 | 11 |
+| Unverified | 10 | 1,631 | 1,641 |
 | Needs review | 2 | 0 | 2 |
-| Expired / past deadline (not staged) | 0 | 268 | 268 |
+| Expired / closed to new applicants | 0 | 269 | 269 |
 | Duplicate (not staged) | 0 | 85 | 85 |
-| Rejected | 1 | 0 | 1 |
+| Rejected | 1 | 1 | 2 |
 | Legally blocked | 0 | 0 | 0 |
 | Approved for import / imported / published | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 
-Discovered = researched + not yet researched (5 hand: Jean Monnet Türkiye, Stipendium Hungaricum PhD call, HELB Kenya,
-Beca Rita Cetina Mexico, Chinese Government Scholarship — embassy page unreachable) + bulk records excluded before staging
-(268 past deadline, 85 duplicates) + rejected (1).
+Hand-researched now includes the six bulk records checked by hand this session. Discovered = researched + 5 not yet
+researched (hand) + 268 past-deadline and 85 duplicate bulk records excluded before staging.
 
-## Verified research records
+Changes this session: six NSF/Grants.gov records and two Grants.gov notices moved from bulk Unverified to Verified after
+their full solicitations were read; NSF GRFP added by hand; one notice closed to new applicants (BREP), one rejected
+(non-financial land-use agreement), one reclassified from "individuals" to organisations/businesses. Legal Aid Ontario
+was moved out of the opportunity counts into community services, as instructed.
 
-| Record | Country | Type | Evidence |
+### Verified opportunity records
+
+| Record | Country | Type | Applicant | Evidence | File |
+|---|---|---|---|---|---|
+| Stipendium Hungaricum 2027/28 | HU | scholarship | individual | official 2027/28 call | 2026-12-opps-01 |
+| Humboldt Research Fellowship | DE | fellowship | individual | Humboldt Foundation page | 2026-12-opps-01 |
+| MEXT Research Students | JP | scholarship | individual | 2027 guidelines (Embassy of Japan) | 2026-12-opps-01 |
+| NSFAS bursary | ZA | bursary | individual | NSFAS 2027 FAQ booklet | 2026-12-opps-02 |
+| NSF Mathematical Sciences Postdoctoral Fellowships | US | fellowship | individual | NSF 23-603 + Grants.gov | 2026-12-opps-03 |
+| NSF Astronomy & Astrophysics Postdoctoral Fellowships | US | fellowship | individual | NSF 22-621 + Grants.gov | 2026-12-opps-03 |
+| NSF Atmospheric & Geospace Sciences Postdoctoral Fellowships | US | fellowship | individual | NSF 22-639 + Grants.gov | 2026-12-opps-03 |
+| NSF Postdoctoral Research Fellowships in Biology | US | fellowship | individual | NSF 26-504 + Grants.gov | 2026-12-opps-03 |
+| NSF Graduate Research Fellowship Program | US | fellowship | individual | NSF 26-526 | 2026-12-opps-03 |
+| NOAA Bluefin Tuna Research Program | US | research grant | individuals and organisations | NOFO NOAA-NMFS-SE-2027-33642 | 2026-12-opps-04 |
+| US Mission Morocco: English Speakers Job Fair award | MA | project award | individuals and organisations | NOFO PAS-MOROCCO-FY27-01 | 2026-12-opps-04 |
+
+All US federal fellowships above require US citizenship, nationality or permanent residence; records say so.
+
+## Community services (separate count, file `research/services/2026-12-services-01.json`)
+
+| Record | Country | Category | Status |
 |---|---|---|---|
-| Stipendium Hungaricum 2027/28 | HU | scholarship | official 2027/28 call PDF |
-| Humboldt Research Fellowship | DE | fellowship | Humboldt Foundation programme page |
-| MEXT Research Students (Embassy Recommendation) | JP | scholarship | 2027 official guidelines (Embassy of Japan) |
-| NSFAS bursary | ZA | need-based bursary | NSFAS 2027 FAQ booklet |
+| IRS VITA / TCE free tax preparation | US | tax help | Verified |
+| CRA free tax clinics (CVITP) | CA | tax help | Verified |
+| ATO Tax Help | AU | tax help | Verified |
+| Pension Credit | GB (England, Scotland, Wales) | public benefits | Verified |
+| Aadhaar enrolment | IN | ID paperwork | Verified |
+| Legal Aid Ontario | CA-ON | legal aid | Verified (documents page read this session) |
+| NHS 111 | GB (England) | health advice line | Verified |
+| 988 Suicide & Crisis Lifeline | US | crisis line | Verified |
+| healthdirect helpline | AU | health advice line | Verified |
+| Ingreso Mínimo Vital | ES | public benefits | Unverified — no itemised document list on the page read |
+| France services | FR | paperwork help | Unverified — the page read dates from 2023 and warns it may be out of date |
 
-## Bulk staging (branch `research-staging`, folder `staging/`)
+## Bulk staging (branch `research-staging`)
 
-| Source | Licence | Staged | Core claims confirmed | Missing for Verified |
-|---|---|---|---|---|
-| Grants.gov — all 787 posted US federal opportunities | US federal data, public domain | 787 (6 also open to individuals) | provider, applicant types, eligibility text, instrument, award range (384), close date (741) | required documents (full announcement) |
-| EU Funding & Tenders — open + forthcoming calls | EC reuse decision (CC BY 4.0); third-party calls: facts only | 852 (794 EU topics, 58 third-party calls; 276 open, 576 forthcoming) | title, status, deadlines, budget | applicant type, eligibility, documents (in call conditions) |
+| Source | Licence | Staged | Status of verification |
+|---|---|---|---|
+| Grants.gov (787 posted US federal notices) | public domain | 787 | Individual-eligibility review done for the six coded notices and the main "other" notices (see `GRANTSGOV-INDIVIDUALS.md`). The rest are organisation funding: Unverified until each NOFO's documents section is read. |
+| EU Funding & Tenders (852 open/forthcoming calls) | CC BY 4.0 (EC); third-party calls facts only | 852 | Horizon Europe General Annexes 2026–27 (Annex B) read; default rule is a consortium of 3 legal entities from 3 Member/Associated countries, with call-specific exceptions. Full conditions of every open topic are now being staged (`sedia-conditions.json`) so each call can be checked against its own conditions. None Verified yet. |
 
 ## Coverage so far
 
-- **Countries:** HU, DE, CH, TR, IN, KR, ES, MX, FR, CA, GB, JP, AU, ZA, BR, US (bulk), EU (bulk), global (1).
-- **Languages:** en, es, fr, pt, tr, id (LPDP sources read, not yet recorded).
-- **Categories:** scholarships, fellowships, individual arts grants, paid training, legal aid, research and organisation grants (bulk).
-- **Gaps:**
-  - Africa beyond South Africa (Kenya found but news-only)
-  - Arabic- and Chinese-language sources (one Chinese source unreachable)
-  - Indonesia (LPDP: many sub-programmes; the 2027 round is not yet open)
-  - benefits, tax help, ID paperwork, food and housing — not yet started
-  - individual-focused grants at scale
+- **Countries (opportunities):** HU, DE, CH, TR, IN, KR, ES, MX, FR, CA, GB, JP, AU, ZA, BR, US, MA, EU (bulk).
+- **Countries (services):** US, CA, AU, GB, IN, ES, FR.
+- **Languages read:** en, es, fr, pt, tr, id, hi (UIDAI site).
+- **Gaps:** Africa beyond South Africa and Morocco; Arabic- and Chinese-language sources; food and housing services;
+  individual grants outside the US; EU calls not yet checked call by call.
