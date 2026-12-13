@@ -115,9 +115,10 @@ export default function Explore() {
 
   const selected = selectedId ? all.find((r) => r.id === selectedId) ?? null : null;
   // a place opened from a link may be outside the loaded area: fetch it on its own
+  // map tiles carry only the columns the map needs: fetch the full place record when one is opened
   useEffect(() => {
-    if (selectedId && !selected) void placeLoader.fetchOne(selectedId);
-  }, [selectedId, selected]);
+    if (selectedId && (!selected || (selected.listing_type === 'place' && !placeLoader.full.has(selectedId) && !stored.some((r) => r.id === selectedId)))) void placeLoader.fetchOne(selectedId);
+  }, [selectedId, selected, stored]);
   const bubbleLabel = useMemo(() => (n: number) => t('map.denseBubble', { count: n }), [t]);
 
   function select(id: string | null, fly = false) {

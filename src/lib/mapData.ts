@@ -18,11 +18,19 @@ export { PLACE_CATEGORIES };
 const PAGE = 1000; // Supabase's default maximum rows per request
 // More places than this in one tile → count bubble instead of pins. Coarse tiles (zoomed far out) only fetch
 // counts unless the area is nearly empty, so a world view never downloads tens of thousands of rows.
-export const TILE_CAPS: Record<number, number> = { 3: 300, 6: 1500, 9: 5000 };
+export const TILE_CAPS: Record<number, number> = { 3: 50, 6: 800, 9: 3000, 12: 5000 };
 const MAX_PARALLEL = 4;
-const MAX_RECORDS = 20000; // evict tiles away from the view above this many places in memory
+const MAX_RECORDS = 12000; // evict tiles away from the view above this many places in memory
 const DEBOUNCE_MS = 250;
-const LEVELS = [3, 6, 9];
+const LEVELS = [3, 6, 9, 12];
+// Columns the map, list cards and filters need. The full record is fetched when a listing is opened.
+const MAP_COLUMNS = ['id', 'title', 'description', 'category', 'subcategory', 'subjects', 'lat', 'lng', 'mode', 'listing_type', 'map_layer',
+  'source_type', 'verification_status', 'availability', 'is_expired', 'hidden', 'deadline', 'application_opens', 'program_start', 'program_end',
+  'event_date', 'event_end', 'cost_type', 'accessibility', 'open_24_7', 'audiences', 'access_methods', 'recurrence', 'appointment',
+  'country_code', 'region', 'city', 'address_public', 'hours_text', 'min_age', 'max_age', 'grade_min', 'grade_max', 'education_levels',
+  'compensation', 'funding_available', 'application_fee', 'time_commitment', 'hours_per_week', 'eligibility_scope', 'eligible_countries',
+  'international_applicants', 'organization_id', 'location_precision', 'submitted_by', 'created_at', 'source_key', 'source_license',
+  'review_count', 'recommendation_count', 'language'].join(',');
 
 export type Layer = 'main' | 'optional';
 export interface DenseTile { key: string; layer: Layer; count: number; south: number; north: number; west: number; east: number; lat: number; lng: number }
@@ -30,7 +38,7 @@ interface TileState { status: 'loading' | 'loaded' | 'dense' | 'error'; ids: str
 export interface LoaderStats { requests: number; rows: number; tilesLoaded: number; tilesDense: number; tilesError: number; inFlight: number; queued: number }
 
 export function fetchLevel(zoom: number): number {
-  return zoom <= 4 ? LEVELS[0] : zoom <= 7 ? LEVELS[1] : LEVELS[2];
+  return zoom <= 4 ? LEVELS[0] : zoom <= 7 ? LEVELS[1] : zoom <= 10 ? LEVELS[2] : LEVELS[3];
 }
 const lon2x = (lng: number, z: number) => Math.floor(((lng + 180) / 360) * 2 ** z);
 const lat2y = (lat: number, z: number) => {
@@ -65,6 +73,8 @@ export class PlaceLoader {
   tiles = new Map<string, TileState>();
   stats: LoaderStats = { requests: 0, rows: 0, tilesLoaded: 0, tilesDense: 0, tilesError: 0, inFlight: 0, queued: 0 };
   private hasLayerColumn: boolean | null = null;
+  private lightColumns = true; // falls back to * on a database without the newer columns
+  full = new Set<string>(); // ids whose complete record has been fetched
   private queue: { key: string; z: number; x: number; y: number; layer: Layer }[] = [];
   private listeners = new Set<Listener>();
   private version = 0;
@@ -142,7 +152,7 @@ export class PlaceLoader {
 
   private query(job: { z: number; x: number; y: number; layer: Layer }, from: number, withLayer: boolean, countOnly = false) {
     const box = tileBox(job.z, job.x, job.y);
-    let q = supabase!.from('resources').select(countOnly ? 'id' : '*', { count: from === 0 ? 'exact' : undefined, head: countOnly })
+    let q = supabase!.from('resources').select(countOnly ? 'id' : this.lightColumns ? MAP_COLUMNS : '*', { count: from === 0 ? 'exact' : undefined, head: countOnly })
       .in('category', PLACE_CATEGORIES as unknown as string[])
       .gte('lat', box.south).lt('lat', box.north).gte('lng', box.west).lt('lng', box.east)
       .neq('mode', 'remote');
@@ -150,35 +160,36 @@ export class PlaceLoader {
     return countOnly ? q : q.order('id').range(from, from + PAGE - 1);
   }
 
+  /** Runs a tile query, adapting once to an older database: first drop the light column list (missing newer
+   *  columns), then drop the map_layer filter (no optional layer before migration 005). */
+  private async run(job: { z: number; x: number; y: number; layer: Layer }, from: number, countOnly: boolean) {
+    for (;;) {
+      this.stats.requests++;
+      const res = await this.query(job, from, this.hasLayerColumn !== false, countOnly);
+      if (!res.error) { if (this.hasLayerColumn === null) this.hasLayerColumn = true; return res; }
+      const msg = res.error.message ?? '';
+      if (/map_layer/.test(msg) && this.hasLayerColumn !== false) { this.hasLayerColumn = false; this.lightColumns = false; continue; }
+      if (/column/i.test(msg) && this.lightColumns && !countOnly) { this.lightColumns = false; continue; }
+      throw res.error;
+    }
+  }
+
   private async load(job: { key: string; z: number; x: number; y: number; layer: Layer }) {
     const state = this.tiles.get(job.key)!;
     try {
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; } // no optional layer before migration 005
-      let withLayer = this.hasLayerColumn !== false;
       const cap = TILE_CAPS[job.z] ?? 5000;
       const countFirst = job.z < LEVELS[LEVELS.length - 1]; // coarse tiles: ask for the count before any rows
-      this.stats.requests++;
-      let res = await this.query(job, 0, withLayer, countFirst);
-      if (res.error && withLayer && /map_layer/.test(res.error.message ?? '')) {
-        this.hasLayerColumn = false; withLayer = false;
-        if (job.layer === 'optional') { state.status = 'loaded'; return; }
-        this.stats.requests++;
-        res = await this.query(job, 0, false, countFirst);
-      } else if (!res.error && withLayer) this.hasLayerColumn = true;
-      if (res.error) throw res.error;
+      let res = await this.run(job, 0, countFirst);
+      if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; }
       const count = res.count ?? (res.data ?? []).length;
-      if (count > cap) {
-        state.status = 'dense'; state.count = count; this.stats.tilesDense++;
-        return;
-      }
-      if (countFirst && count > 0) { this.stats.requests++; res = await this.query(job, 0, withLayer); if (res.error) throw res.error; }
-      const rows = countFirst && count === 0 ? [] : [...(res.data ?? [])];
+      if (count > cap) { state.status = 'dense'; state.count = count; this.stats.tilesDense++; return; }
+      if (countFirst) res = count > 0 ? await this.run(job, 0, false) : res;
+      const rows = count === 0 ? [] : [...((res.data as unknown[] | null) ?? [])];
       for (let from = PAGE; rows.length < count; from += PAGE) {
-        this.stats.requests++;
-        const more = await this.query(job, from, withLayer);
-        if (more.error) throw more.error;
+        const more = await this.run(job, from, false);
         if (!more.data?.length) break;
-        rows.push(...more.data);
+        rows.push(...(more.data as unknown[]));
       }
       for (const r of rows) {
         const rec = normalizeResource(r as Partial<Resource>);
@@ -210,14 +221,15 @@ export class PlaceLoader {
     for (const id of [...this.records.keys()]) if (!keep.has(id)) this.records.delete(id);
   }
 
-  /** A place outside the loaded tiles (opened from a link): fetch it alone. */
+  /** The complete record of a place (map tiles hold only the columns the map needs). */
   async fetchOne(id: string): Promise<Resource | null> {
     const hit = this.records.get(id);
-    if (hit || !supabase) return hit ?? null;
+    if ((hit && this.full.has(id)) || !supabase) return hit ?? null;
     const { data } = await supabase.from('resources').select('*').eq('id', id).maybeSingle();
     if (!data) return null;
     const rec = normalizeResource(data as Partial<Resource>);
     this.records.set(rec.id, rec);
+    this.full.add(rec.id);
     this.emit();
     return rec;
   }

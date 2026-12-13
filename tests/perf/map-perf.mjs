@@ -32,7 +32,9 @@ async function session({ viewport, network = 'none', cpu = 1, label }) {
   page.on('response', async (res) => {
     const u = res.url();
     if (!u.includes('/rest/v1/resources')) return;
-    try { const b = await res.body(); net.bytes += b.length; if (u.includes('lat=gte')) { net.req++; const j = JSON.parse(b.toString()); net.rows += Array.isArray(j) ? j.length : 0; net.urls.push(u); } } catch { /* aborted */ }
+    if (!u.includes('lat=gte')) return;
+    net.req++; net.urls.push(u);
+    try { const b = await res.body(); net.bytes += b.length; const j = JSON.parse(b.toString() || '[]'); net.rows += Array.isArray(j) ? j.length : 0; } catch { /* head request or aborted */ }
   });
   const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   const t0 = Date.now();
@@ -58,7 +60,7 @@ async function session({ viewport, network = 'none', cpu = 1, label }) {
     const t = Date.now();
     await page.evaluate(([a, b, c]) => window.__llMap.setView([a, b], c, { animate: false }), [lat, lng, z]);
     const wait = await settle();
-    return { ms: Date.now() - t, settleMs: wait, requests: net.req - r0, kb: +((net.bytes - b0) / 1024).toFixed(0), rows: net.rows - rows0, ...(await metrics()) };
+    return { ...(await metrics()), ms: Date.now() - t, settleMs: wait, requests: net.req - r0, kb: +((net.bytes - b0) / 1024).toFixed(0), rows: net.rows - rows0 };
   };
   const firstLoad = await settle();
   return { browser, page, go, net, errors, metrics, label, firstMs: Date.now() - t0, firstLoad };
@@ -96,7 +98,7 @@ log('# Map load test (disposable database, ~32,000 synthetic places)\n');
   for (const [i, [a, b]] of [[48.87, 2.38], [48.84, 2.30], [48.88, 2.28], [48.83, 2.40], [48.86, 2.33]].entries()) row(`Desktop: pan ${i + 1} (Paris)`, await s.go(a, b, 13));
   const back = row('Desktop: back to the first Paris view', await s.go(48.857, 2.35, 13));
   check(back.requests === 0, 'returning to an area already loaded makes no new requests');
-  row('Desktop: NYC zoom 12 (2,500 places in one tile → 3 pages)', await s.go(40.72, -73.95, 12));
+  row('Desktop: NYC zoom 12 (2,500 places, paged)', await s.go(40.72, -73.95, 12));
   row('Desktop: empty area (Pacific, zoom 8)', await s.go(0, -140, 8));
   const filt = row('Desktop: Paris with filters (toilets + accessible)', await s.go(48.857, 2.35, 13, '#/?types=public_toilet&accessible=1'));
   check(filt.requests === 0, 'filters apply to loaded places without new requests');
