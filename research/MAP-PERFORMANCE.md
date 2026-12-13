@@ -82,3 +82,22 @@ Test run 49166464388, gzip proxy:
 | Mobile Fast 3G CPU×4, first load | 4.1 s | 3.9 s |
 
 **Remaining cost.** Most of the Slow 3G first load is now downloading the app itself. The build warns that one JavaScript chunk is over 900 kB. The next step is code splitting: load the map and admin code only when they are needed.
+
+## Addendum 2026-12-13 (session 3) — run 49170976967, all checks passed
+
+- **Places added after a deploy now show at far zoom without a redeploy.** The counts file is topped up with one small
+  request for places created since it was written. Test: a place inserted after the file was built appears in the world
+  view (PASS).
+- **Sparse areas load as one larger tile.** When the deploy-time counts show a coarse tile holds ≤ 500 places, that tile
+  is loaded once instead of up to 64 finer tiles. Pacific at zoom 8 (synthetic scatter): **78 requests → 4**, 70 rows,
+  2.5 s to finished. Dense areas (Paris, NYC) are unchanged because their coarse tiles exceed the threshold.
+- **Bundle:** first load 311 → 289 KB gzip (pages and non-English translations lazy-loaded; vendor chunks cached).
+  Slow 3G first load is still ~10 s; most of it is React, the router and supabase-js, not map data.
+
+| Scenario | Before | Now |
+|---|---|---|
+| Mobile Fast 3G, Paris z14, first useful | 12.8 s | 1.1 s |
+| Slow 3G, Toronto z11, first useful | 27.2 s | 0.75 s (finished 2.2 s) |
+| World view, database requests | 56 | 0 |
+| Sparse area z8, requests | 78 | 4 |
+| Slow 3G, first load | 14.6 s | 10.0 s |

@@ -1,6 +1,12 @@
 # Discover and Remote: server-side pagination plan
 
-**Status: Prepared (plan only). Not implemented.**
+**Status (2026-12-13): steps 1–3 done, switched off.** Migration 007 is prepared and tested (not applied). The query
+builder (`src/lib/serverQuery.ts`) shares the browser filter's definitions; an equivalence test on 3,346 listings and
+~40 filter combinations × Discover/Remote (484 checks) passed: same results as the browser filter, exact counts where
+the plan is exact, every row exactly once when paging. The paged finder (`src/lib/usePagedResults.ts`) is wired in
+behind `VITE_PAGED_FINDER=1` and is off in production. Remaining: relevance sort is still computed in the browser
+(it reads the whole filtered set), filter option counts still come from the store, and the store still loads every
+listing — those change together in step 5.
 
 ## How it works today
 
