@@ -1,0 +1,337 @@
+{
+ "batch": "2026-12-opps-02",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "Gap regions and community services: South Africa (NSFAS), Brazil (Prouni, Portuguese), Canada/Ontario legal aid.",
+ "listings": [
+  {
+   "key": "za-nsfas-bursary",
+   "status": "verified",
+   "title": "NSFAS bursary — South Africa (public universities and TVET colleges)",
+   "category": "scholarship",
+   "subcategory": "Need-based government bursary",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "National Student Financial Aid Scheme (NSFAS)",
+    "website_url": "https://www.nsfas.org.za/",
+    "country_code": "ZA",
+    "city": "Cape Town"
+   },
+   "description": "South Africa’s government student-aid bursary for students from lower-income households at public universities and TVET colleges. It pays registration and tuition and, where applicable, accommodation, learning materials, living, personal-care and transport allowances. Applications are free, online or through the NSFAS app.",
+   "country_code": "ZA",
+   "city": "Cape Town",
+   "location_precision": "country",
+   "lat": -33.9249,
+   "lng": 18.4241,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "international_applicants": "no",
+   "education_levels": [
+    "secondary",
+    "recent_graduate",
+    "undergraduate"
+   ],
+   "audiences": [
+    "teens",
+    "young_adults",
+    "adults",
+    "students"
+   ],
+   "eligibility": "South African citizens and permanent residents studying (or planning to study) an approved undergraduate qualification at a public university or TVET college. Combined gross household income of R350,000 a year or less (R600,000 for persons with disabilities); SASSA grant recipients meet the income requirement. Meeting the threshold does not guarantee funding.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "funding_covers": [
+    "tuition",
+    "living",
+    "accommodation",
+    "books",
+    "transport"
+   ],
+   "award_text": "Registration and tuition; learning-material allowance; living, personal-care and transport allowances; accommodation where applicable. (A separate NSFAS loan covers incomes R350,000–R600,000 without living allowances.)",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "deadline": "2026-10-31",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "2027-year applications ran 18 September – 31 October 2026. The next round is expected around September 2027 (not yet announced).",
+   "application_url": "https://my.nsfas.org.za/",
+   "website_url": "https://www.nsfas.org.za/",
+   "source_url": "https://www.uj.ac.za/wp-content/uploads/2026/05/nsfas_2027_applications_faq_booklet_v2.pdf",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Signed NSFAS consent form (application is rejected without it)",
+     "stage": "application"
+    },
+    {
+     "name": "Declaration form (where applicable; not for financially independent applicants over 34)",
+     "stage": "application"
+    },
+    {
+     "name": "Disability Assessment Questionnaire (applicants with a disability)",
+     "stage": "application"
+    },
+    {
+     "name": "Orphan or Vulnerable Child form (under-18s without usual parent information)",
+     "stage": "application"
+    },
+    {
+     "name": "Parent ID copies, only if details differ from Home Affairs records",
+     "stage": "optional"
+    },
+    {
+     "name": "SARS ITA34, where proof of income is required at appeal",
+     "stage": "after_selection"
+    }
+   ],
+   "application_steps": [
+    "Create a myNSFAS profile (my.nsfas.org.za or the NSFAS app).",
+    "Log in, click APPLY, complete the form and attach the required documents.",
+    "NSFAS checks financial eligibility using third-party data (e.g. SARS, SASSA).",
+    "Track the status on myNSFAS; appeals are possible."
+   ],
+   "selection_criteria": "Household income (verified through third-party data) and admission to an approved programme at a public institution.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from NSFAS’s 2027 FAQ booklet; LocalLink summary",
+   "checklist_type": "scholarship",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.uj.ac.za/wp-content/uploads/2026/05/nsfas_2027_applications_faq_booklet_v2.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.uj.ac.za/wp-content/uploads/2026/05/nsfas_2027_applications_faq_booklet_v2.pdf",
+      "publisher": "NSFAS (booklet hosted by the University of Johannesburg)",
+      "accessed": "2026-12-13",
+      "updated": "2026-05 (upload folder)",
+      "claims": [
+       "eligibility and income limits",
+       "coverage",
+       "18 Sep – 31 Oct 2026",
+       "documents",
+       "third-party verification"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.uj.ac.za/wp-content/uploads/2026/05/nsfas_2027_applications_a4_posters-final.pdf",
+      "publisher": "NSFAS poster",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "applications free",
+       "dates"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "NSFAS’s own 2027 booklet, distributed by a public university; nsfas.org.za itself not read this session."
+   }
+  },
+  {
+   "key": "br-prouni",
+   "status": "unverified",
+   "title": "Prouni — Programa Universidade para Todos (bolsas em faculdades privadas)",
+   "category": "scholarship",
+   "subcategory": "Government tuition scholarship",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "Ministério da Educação (MEC), Brasil",
+    "website_url": "https://acessounico.mec.gov.br/prouni",
+    "country_code": "BR",
+    "city": "Brasília"
+   },
+   "description": "Brazilian federal programme offering full or 50% scholarships for undergraduate courses at private higher-education institutions, chosen by Enem score and family income. Twice-yearly online selection through the MEC access portal with a gov.br account.",
+   "country_code": "BR",
+   "city": "Brasília",
+   "location_precision": "country",
+   "lat": -15.7939,
+   "lng": -47.8828,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "BR"
+   ],
+   "education_levels": [
+    "secondary",
+    "recent_graduate",
+    "undergraduate"
+   ],
+   "audiences": [
+    "young_adults",
+    "adults",
+    "students"
+   ],
+   "eligibility": "Took one of the two most recent Enem exams with an average of at least 450 and a non-zero essay (not as a practice taker); school background rules (public school, private-school scholarship holder, etc.), or a person with disability, or a permanent public-school teacher (teaching degrees only). Per-capita family income up to 1.5 minimum wages (full) or 3 minimum wages (partial); teachers exempt.",
+   "cost_type": "free",
+   "funding_available": "yes",
+   "award_text": "Full (100%) or partial (50%) scholarship; exactly what is covered not read in the edital (the law governs).",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "recurrence": "recurring",
+   "next_cycle": "Two selections a year; the 2026 second-semester window was 7–10 July 2026. The 2027 first-semester dates were not yet published on an official page read.",
+   "application_url": "https://acessounico.mec.gov.br/prouni",
+   "website_url": "https://acessounico.mec.gov.br/prouni",
+   "source_url": "https://www.unisinos.br/graduacao/images/2026/prouni/Edital_n_51_2026_SESu_PROUNI.pdf",
+   "verification_note": "Unverified: the official edital (SESu/MEC nº 51/2026) confirms eligibility, income limits, online route and schedule, but does not list the documents or what the scholarship covers; next cycle dates not yet published.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from the official edital; LocalLink summary",
+   "checklist_type": "scholarship",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.unisinos.br/graduacao/images/2026/prouni/Edital_n_51_2026_SESu_PROUNI.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.unisinos.br/graduacao/images/2026/prouni/Edital_n_51_2026_SESu_PROUNI.pdf",
+      "publisher": "SESu/MEC (edital hosted by Unisinos)",
+      "accessed": "2026-12-13",
+      "updated": "2026-07-01",
+      "claims": [
+       "eligibility",
+       "income limits",
+       "registration window",
+       "schedule"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   }
+  },
+  {
+   "key": "ca-on-legal-aid-ontario",
+   "status": "unverified",
+   "title": "Legal Aid Ontario — legal aid certificates, duty counsel and clinic referrals",
+   "category": "legal_aid",
+   "subcategory": "Government-funded legal aid",
+   "subjects": [
+    "law"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Legal Aid Ontario",
+    "website_url": "https://www.legalaid.on.ca/",
+    "country_code": "CA",
+    "city": "Toronto"
+   },
+   "description": "Provincial legal aid for people with low incomes in Ontario: certificates that pay a private lawyer for a set number of hours (family, criminal, immigration/refugee and other serious matters), free duty counsel at court, and referrals to community legal clinics. Phone help in over 300 languages.",
+   "country_code": "CA",
+   "region": "Ontario",
+   "city": "Toronto",
+   "location_precision": "approximate",
+   "lat": 43.6532,
+   "lng": -79.3832,
+   "mode": "hybrid",
+   "coverage_level": "region",
+   "service_area": "Ontario",
+   "access_methods": [
+    "phone",
+    "online",
+    "in_person"
+   ],
+   "audiences": [
+    "adults",
+    "families"
+   ],
+   "eligibility": "Financial test. Certificates: family income below about $18,795 (1 person) to $50,803 (5 people) for family/immigration/refugee matters, below $45,440 (1–4 people) for criminal matters; duty counsel: below $45,440 (1–4) and assets under $15,000 for one person. Legal clinics use separate criteria.",
+   "cost_type": "varies",
+   "award_text": "Free for eligible people; some clients sign a contribution agreement to repay part of the fees. Phone interpretation in over 300 languages.",
+   "hours_text": "Phone Mon–Fri 8 a.m.–5 p.m. ET; live chat Mon–Fri 9 a.m.–5 p.m. ET",
+   "contact_phone": "1-800-668-8258",
+   "languages_served": [
+    "en",
+    "fr"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://www.legalaid.on.ca/",
+   "website_url": "https://www.legalaid.on.ca/",
+   "source_url": "https://www.legalaid.on.ca/?p=2255863",
+   "verification_note": "Unverified: LAO’s page confirms services, income limits, contact routes and hours, but the documents needed to apply and the application steps are on other pages not yet read.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Legal Aid Ontario’s site; LocalLink summary",
+   "checklist_type": "service",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.legalaid.on.ca/?p=2255863",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "confirmed",
+     "documents": "unknown",
+     "appointment": "unknown",
+     "languages": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.legalaid.on.ca/?p=2255863",
+      "publisher": "Legal Aid Ontario",
+      "accessed": "2026-12-13",
+      "updated": "not stated (© 2026)",
+      "claims": [
+       "services",
+       "income thresholds",
+       "contribution agreements",
+       "phone and chat hours",
+       "300+ languages"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "education_levels": []
+  }
+ ]
+}

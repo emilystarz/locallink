@@ -7,3 +7,9 @@ dist
 .DS_Store
 public/data/paris-odbl-extract.json
 public/tile-counts.json
+
+# database backups must never be committed
+*.dump
+backup-*/
+roles.sql
+data.sql
