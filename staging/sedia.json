@@ -29605,6 +29605,85 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
+   "key": "sedia-horizon-widera-2027-05-era-03",
+   "status": "unverified",
+   "type_code": "1",
+   "call_status": "open",
+   "title": "Pillar III: Science comes to town 2029 (HORIZON-WIDERA-2027-05-ERA-03)",
+   "category": "grant_award",
+   "subcategory": "EU call for proposals",
+   "language": "en",
+   "organization": {
+    "name": "European Commission / EU funding body",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+    "country_code": "BE",
+    "city": "Brussels"
+   },
+   "description": "EU funding call HORIZON-WIDERA-2027-05-ERA-03: Pillar III: Science comes to town 2029. Next deadline 2027-03-11. Details and conditions on the EU Funding & Tenders Portal.",
+   "country_code": "BE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "applicant_type": "unknown",
+   "funding_available": "yes",
+   "award_text": "Not stated in the search index",
+   "deadline": "2027-03-11",
+   "availability": "open",
+   "recurrence": "unknown",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+   "checked_at": "2026-12-13",
+   "source_key": "eu-funding-tenders",
+   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
+   "checklist_type": "grant",
+   "external_id": "sedia:HORIZON-WIDERA-2027-05-ERA-03",
+   "_conditions_excerpt": "\"> General conditions 1. Admissibility Conditions: Proposal page limit and layout described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes. Proposal page limits and layout: described in Part B of the Application Form available in the Submission System. 2. Eligible Countries described in Annex B of the Work Programme General Annexes. A number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon",
+   "_info_excerpt": "",
+   "evidence": {
+    "source_kind": "official_dataset",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+    "process": "api:sedia 2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+      "publisher": "EU Funding & Tenders Portal",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-08T00:01:34.198+0100",
+      "claims": [
+       "title",
+       "status",
+       "deadlines",
+       "budget"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
+   },
+   "subjects": [
+    "general"
+   ],
+   "audiences": [
+    "professionals"
+   ],
+   "city": "Brussels",
+   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
+   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
+  },
+  {
    "key": "sedia-horizon-widera-2027-05-era-04",
    "status": "unverified",
    "type_code": "1",
@@ -29898,85 +29977,6 @@
       "publisher": "EU Funding & Tenders Portal",
       "accessed": "2026-12-13",
       "updated": "2026-12-08T00:01:46.426+0100",
-      "claims": [
-       "title",
-       "status",
-       "deadlines",
-       "budget"
-      ],
-      "level": "confirmed",
-      "contradictions": null
-     }
-    ],
-    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
-   },
-   "subjects": [
-    "general"
-   ],
-   "audiences": [
-    "professionals"
-   ],
-   "city": "Brussels",
-   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
-   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
-  },
-  {
-   "key": "sedia-horizon-widera-2027-05-era-03",
-   "status": "unverified",
-   "type_code": "1",
-   "call_status": "open",
-   "title": "Pillar III: Science comes to town 2029 (HORIZON-WIDERA-2027-05-ERA-03)",
-   "category": "grant_award",
-   "subcategory": "EU call for proposals",
-   "language": "en",
-   "organization": {
-    "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-    "country_code": "BE",
-    "city": "Brussels"
-   },
-   "description": "EU funding call HORIZON-WIDERA-2027-05-ERA-03: Pillar III: Science comes to town 2029. Next deadline 2027-03-11. Details and conditions on the EU Funding & Tenders Portal.",
-   "country_code": "BE",
-   "location_precision": "country",
-   "mode": "remote",
-   "coverage_level": "multi_country",
-   "eligibility_scope": "unknown",
-   "applicant_type": "unknown",
-   "funding_available": "yes",
-   "award_text": "Not stated in the search index",
-   "deadline": "2027-03-11",
-   "availability": "open",
-   "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-   "checked_at": "2026-12-13",
-   "source_key": "eu-funding-tenders",
-   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
-   "checklist_type": "grant",
-   "external_id": "sedia:HORIZON-WIDERA-2027-05-ERA-03",
-   "_conditions_excerpt": "\"> General conditions 1. Admissibility Conditions: Proposal page limit and layout described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes. Proposal page limits and layout: described in Part B of the Application Form available in the Submission System. 2. Eligible Countries described in Annex B of the Work Programme General Annexes. A number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon",
-   "_info_excerpt": "",
-   "evidence": {
-    "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-    "process": "api:sedia 2026-12-13",
-    "checklist": {
-     "provider": "confirmed",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "confirmed",
-     "status_or_cycle": "confirmed",
-     "deadline": "confirmed",
-     "documents": "unknown"
-    },
-    "sources": [
-     {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-      "publisher": "EU Funding & Tenders Portal",
-      "accessed": "2026-12-13",
-      "updated": "2026-12-08T00:01:34.198+0100",
       "claims": [
        "title",
        "status",
@@ -37994,6 +37994,85 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
+   "key": "sedia-euba-efsa-2027-enrel-01",
+   "status": "unverified",
+   "type_code": "1",
+   "call_status": "open",
+   "title": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme (EUBA-EFSA-2027-ENREL-01)",
+   "category": "grant_award",
+   "subcategory": "EU call for proposals",
+   "language": "en",
+   "organization": {
+    "name": "European Commission / EU funding body",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+    "country_code": "BE",
+    "city": "Brussels"
+   },
+   "description": "EU funding call EUBA-EFSA-2027-ENREL-01: Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme. Next deadline 2027-02-24. Details and conditions on the EU Funding & Tenders Portal.",
+   "country_code": "BE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "applicant_type": "unknown",
+   "funding_available": "yes",
+   "award_text": "Not stated in the search index",
+   "deadline": "2027-02-24",
+   "availability": "open",
+   "recurrence": "unknown",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+   "checked_at": "2026-12-13",
+   "source_key": "eu-funding-tenders",
+   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
+   "checklist_type": "grant",
+   "external_id": "sedia:EUBA-EFSA-2027-ENREL-01",
+   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout 1. Eligibility criteria: as described in section 2.2 of the call for proposals document 2. Eligible countries 2. Eligibility criteria: as described in section 2.2 of the call for proposals document. o be eligible, applicants must be on the list of competent organisations designated by the Member States in accordance with Article 36 of Regulation (EC) 178/2002 and Commission Regulation (EC) 2230/2004. This list is regularly updated by EFSA Management Board and is available for consultation using this link https://efsa.my.",
+   "_info_excerpt": "",
+   "evidence": {
+    "source_kind": "official_dataset",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+    "process": "api:sedia 2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+      "publisher": "EU Funding & Tenders Portal",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-03T09:48:24.778+0100",
+      "claims": [
+       "title",
+       "status",
+       "deadlines",
+       "budget"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
+   },
+   "subjects": [
+    "general"
+   ],
+   "audiences": [
+    "professionals"
+   ],
+   "city": "Brussels",
+   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
+   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
+  },
+  {
    "key": "sedia-crea-media-2027-cinnet",
    "status": "unverified",
    "type_code": "1",
@@ -38074,21 +38153,21 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
-   "key": "sedia-euba-efsa-2027-enrel-01",
+   "key": "sedia-erasmus-edu-2027-cbhe-cross-regional",
    "status": "unverified",
    "type_code": "1",
    "call_status": "open",
-   "title": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme (EUBA-EFSA-2027-ENREL-01)",
+   "title": "Capacity Building in Higher Education: Cross-Regional (ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL)",
    "category": "grant_award",
    "subcategory": "EU call for proposals",
    "language": "en",
    "organization": {
     "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
     "country_code": "BE",
     "city": "Brussels"
    },
-   "description": "EU funding call EUBA-EFSA-2027-ENREL-01: Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme. Next deadline 2027-02-24. Details and conditions on the EU Funding & Tenders Portal.",
+   "description": "EU funding call ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL: Capacity Building in Higher Education: Cross-Regional. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
    "country_code": "BE",
    "location_precision": "country",
    "mode": "remote",
@@ -38097,22 +38176,22 @@
    "applicant_type": "unknown",
    "funding_available": "yes",
    "award_text": "Not stated in the search index",
-   "deadline": "2027-02-24",
+   "deadline": "2027-02-09",
    "availability": "open",
    "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
    "checked_at": "2026-12-13",
    "source_key": "eu-funding-tenders",
    "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
    "checklist_type": "grant",
-   "external_id": "sedia:EUBA-EFSA-2027-ENREL-01",
-   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout 1. Eligibility criteria: as described in section 2.2 of the call for proposals document 2. Eligible countries 2. Eligibility criteria: as described in section 2.2 of the call for proposals document. o be eligible, applicants must be on the list of competent organisations designated by the Member States in accordance with Article 36 of Regulation (EC) 178/2002 and Commission Regulation (EC) 2230/2004. This list is regularly updated by EFSA Management Board and is available for consultation using this link https://efsa.my.",
+   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
    "_info_excerpt": "",
    "evidence": {
     "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
     "process": "api:sedia 2026-12-13",
     "checklist": {
      "provider": "confirmed",
@@ -38126,10 +38205,10 @@
     },
     "sources": [
      {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
       "publisher": "EU Funding & Tenders Portal",
       "accessed": "2026-12-13",
-      "updated": "2026-12-03T09:48:24.778+0100",
+      "updated": "2026-12-09T11:28:40.345+0100",
       "claims": [
        "title",
        "status",
@@ -38232,21 +38311,21 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
-   "key": "sedia-erasmus-edu-2027-cbhe-cross-regional",
+   "key": "sedia-erasmus-edu-2027-cbhe-region-1",
    "status": "unverified",
    "type_code": "1",
    "call_status": "open",
-   "title": "Capacity Building in Higher Education: Cross-Regional (ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL)",
+   "title": "Capacity Building in Higher Education: Western Balkans (ERASMUS-EDU-2027-CBHE-REGION-1)",
    "category": "grant_award",
    "subcategory": "EU call for proposals",
    "language": "en",
    "organization": {
     "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
     "country_code": "BE",
     "city": "Brussels"
    },
-   "description": "EU funding call ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL: Capacity Building in Higher Education: Cross-Regional. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
+   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-1: Capacity Building in Higher Education: Western Balkans. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
    "country_code": "BE",
    "location_precision": "country",
    "mode": "remote",
@@ -38258,19 +38337,19 @@
    "deadline": "2027-02-09",
    "availability": "open",
    "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
    "checked_at": "2026-12-13",
    "source_key": "eu-funding-tenders",
    "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
    "checklist_type": "grant",
-   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-1",
    "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
    "_info_excerpt": "",
    "evidence": {
     "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
     "process": "api:sedia 2026-12-13",
     "checklist": {
      "provider": "confirmed",
@@ -38284,10 +38363,10 @@
     },
     "sources": [
      {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
       "publisher": "EU Funding & Tenders Portal",
       "accessed": "2026-12-13",
-      "updated": "2026-12-09T11:28:40.345+0100",
+      "updated": "2026-12-09T11:28:37.683+0100",
       "claims": [
        "title",
        "status",
@@ -38548,6 +38627,85 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
+   "key": "sedia-erasmus-edu-2027-cbhe-region-8a",
+   "status": "unverified",
+   "type_code": "1",
+   "call_status": "open",
+   "title": "Capacity Building in Higher Education: Pacific (ERASMUS-EDU-2027-CBHE-REGION-8a)",
+   "category": "grant_award",
+   "subcategory": "EU call for proposals",
+   "language": "en",
+   "organization": {
+    "name": "European Commission / EU funding body",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+    "country_code": "BE",
+    "city": "Brussels"
+   },
+   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-8a: Capacity Building in Higher Education: Pacific. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
+   "country_code": "BE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "applicant_type": "unknown",
+   "funding_available": "yes",
+   "award_text": "Not stated in the search index",
+   "deadline": "2027-02-09",
+   "availability": "open",
+   "recurrence": "unknown",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+   "checked_at": "2026-12-13",
+   "source_key": "eu-funding-tenders",
+   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
+   "checklist_type": "grant",
+   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-8a",
+   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
+   "_info_excerpt": "",
+   "evidence": {
+    "source_kind": "official_dataset",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+    "process": "api:sedia 2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+      "publisher": "EU Funding & Tenders Portal",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-09T11:29:13.600+0100",
+      "claims": [
+       "title",
+       "status",
+       "deadlines",
+       "budget"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
+   },
+   "subjects": [
+    "general"
+   ],
+   "audiences": [
+    "professionals"
+   ],
+   "city": "Brussels",
+   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
+   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
+  },
+  {
    "key": "sedia-erasmus-edu-2027-cbhe-region-9",
    "status": "unverified",
    "type_code": "1",
@@ -38706,21 +38864,21 @@
    "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
   },
   {
-   "key": "sedia-erasmus-edu-2027-cbhe-region-1",
+   "key": "sedia-erasmus-edu-2027-cbhe-region-7a",
    "status": "unverified",
    "type_code": "1",
    "call_status": "open",
-   "title": "Capacity Building in Higher Education: Western Balkans (ERASMUS-EDU-2027-CBHE-REGION-1)",
+   "title": "Capacity Building in Higher Education: Middle East (ERASMUS-EDU-2027-CBHE-REGION-7a)",
    "category": "grant_award",
    "subcategory": "EU call for proposals",
    "language": "en",
    "organization": {
     "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
     "country_code": "BE",
     "city": "Brussels"
    },
-   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-1: Capacity Building in Higher Education: Western Balkans. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
+   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-7a: Capacity Building in Higher Education: Middle East. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
    "country_code": "BE",
    "location_precision": "country",
    "mode": "remote",
@@ -38732,19 +38890,19 @@
    "deadline": "2027-02-09",
    "availability": "open",
    "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
+   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
    "checked_at": "2026-12-13",
    "source_key": "eu-funding-tenders",
    "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
    "checklist_type": "grant",
-   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-1",
+   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-7a",
    "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
    "_info_excerpt": "",
    "evidence": {
     "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
     "process": "api:sedia 2026-12-13",
     "checklist": {
      "provider": "confirmed",
@@ -38758,10 +38916,10 @@
     },
     "sources": [
      {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
       "publisher": "EU Funding & Tenders Portal",
       "accessed": "2026-12-13",
-      "updated": "2026-12-09T11:28:37.683+0100",
+      "updated": "2026-12-09T11:29:10.846+0100",
       "claims": [
        "title",
        "status",
@@ -38841,164 +38999,6 @@
       "publisher": "EU Funding & Tenders Portal",
       "accessed": "2026-12-13",
       "updated": "2026-12-09T11:29:28.169+0100",
-      "claims": [
-       "title",
-       "status",
-       "deadlines",
-       "budget"
-      ],
-      "level": "confirmed",
-      "contradictions": null
-     }
-    ],
-    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
-   },
-   "subjects": [
-    "general"
-   ],
-   "audiences": [
-    "professionals"
-   ],
-   "city": "Brussels",
-   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
-   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
-  },
-  {
-   "key": "sedia-erasmus-edu-2027-cbhe-region-8a",
-   "status": "unverified",
-   "type_code": "1",
-   "call_status": "open",
-   "title": "Capacity Building in Higher Education: Pacific (ERASMUS-EDU-2027-CBHE-REGION-8a)",
-   "category": "grant_award",
-   "subcategory": "EU call for proposals",
-   "language": "en",
-   "organization": {
-    "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-    "country_code": "BE",
-    "city": "Brussels"
-   },
-   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-8a: Capacity Building in Higher Education: Pacific. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
-   "country_code": "BE",
-   "location_precision": "country",
-   "mode": "remote",
-   "coverage_level": "multi_country",
-   "eligibility_scope": "unknown",
-   "applicant_type": "unknown",
-   "funding_available": "yes",
-   "award_text": "Not stated in the search index",
-   "deadline": "2027-02-09",
-   "availability": "open",
-   "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-   "checked_at": "2026-12-13",
-   "source_key": "eu-funding-tenders",
-   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
-   "checklist_type": "grant",
-   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-8a",
-   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
-   "_info_excerpt": "",
-   "evidence": {
-    "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-    "process": "api:sedia 2026-12-13",
-    "checklist": {
-     "provider": "confirmed",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "confirmed",
-     "status_or_cycle": "confirmed",
-     "deadline": "confirmed",
-     "documents": "unknown"
-    },
-    "sources": [
-     {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-      "publisher": "EU Funding & Tenders Portal",
-      "accessed": "2026-12-13",
-      "updated": "2026-12-09T11:29:13.600+0100",
-      "claims": [
-       "title",
-       "status",
-       "deadlines",
-       "budget"
-      ],
-      "level": "confirmed",
-      "contradictions": null
-     }
-    ],
-    "note": "Search-index fields only. Eligibility, applicant type and documents are in the call conditions/documents and are not yet checked."
-   },
-   "subjects": [
-    "general"
-   ],
-   "audiences": [
-    "professionals"
-   ],
-   "city": "Brussels",
-   "eligibility": "Not yet checked: eligibility is set in the call conditions on the EU Funding & Tenders Portal (usually legal entities in EU Member States and associated countries).",
-   "verification_note": "Unverified: EU portal search data confirms title, status, deadlines and budget; applicant type, eligibility and required documents are in the call conditions and have not been checked."
-  },
-  {
-   "key": "sedia-erasmus-edu-2027-cbhe-region-7a",
-   "status": "unverified",
-   "type_code": "1",
-   "call_status": "open",
-   "title": "Capacity Building in Higher Education: Middle East (ERASMUS-EDU-2027-CBHE-REGION-7a)",
-   "category": "grant_award",
-   "subcategory": "EU call for proposals",
-   "language": "en",
-   "organization": {
-    "name": "European Commission / EU funding body",
-    "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-    "country_code": "BE",
-    "city": "Brussels"
-   },
-   "description": "EU funding call ERASMUS-EDU-2027-CBHE-REGION-7a: Capacity Building in Higher Education: Middle East. Next deadline 2027-02-09. Details and conditions on the EU Funding & Tenders Portal.",
-   "country_code": "BE",
-   "location_precision": "country",
-   "mode": "remote",
-   "coverage_level": "multi_country",
-   "eligibility_scope": "unknown",
-   "applicant_type": "unknown",
-   "funding_available": "yes",
-   "award_text": "Not stated in the search index",
-   "deadline": "2027-02-09",
-   "availability": "open",
-   "recurrence": "unknown",
-   "application_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-   "website_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-   "checked_at": "2026-12-13",
-   "source_key": "eu-funding-tenders",
-   "source_license": "European Commission, Funding & Tenders Portal — reuse under Commission Decision 2011/833/EU (CC BY 4.0); third-party calls © their publishers (facts only, original summary)",
-   "checklist_type": "grant",
-   "external_id": "sedia:ERASMUS-EDU-2027-CBHE-REGION-7a",
-   "_conditions_excerpt": "\"> Conditions 1. Admissibility conditions: Proposal page limit and layout As described in the Erasmus+ Programme Guide . Proposal page limits and layout : 40 pages As described in the Erasmus+ Programme Guide (Part C) & Part B of the standard proposal template. 2. Eligible countries As described in the Erasmus+ Programme Guide . 3. Other eligibility conditions As described in the Erasmus+ Programme Guide . 4. Financial and operational capacity and exclusion As described in the Erasmus+ Programme Guide . 5a. Evaluation and award: Submission and evaluation processes As described in the Erasmus+ ",
-   "_info_excerpt": "",
-   "evidence": {
-    "source_kind": "official_dataset",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-    "process": "api:sedia 2026-12-13",
-    "checklist": {
-     "provider": "confirmed",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "confirmed",
-     "status_or_cycle": "confirmed",
-     "deadline": "confirmed",
-     "documents": "unknown"
-    },
-    "sources": [
-     {
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-      "publisher": "EU Funding & Tenders Portal",
-      "accessed": "2026-12-13",
-      "updated": "2026-12-09T11:29:10.846+0100",
       "claims": [
        "title",
        "status",
