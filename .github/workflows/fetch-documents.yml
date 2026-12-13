@@ -28,7 +28,8 @@ jobs:
             case "$url" in https://*) ;; *) echo "skip non-https $url"; continue;; esac
             sleep 2
             curl -sSL -A "LocalLink research (github.com/emilystarz/locallink)" -o "/tmp/$name.bin" "$url" || { echo "FAIL $name"; continue; }
-            if file "/tmp/$name.bin" | grep -q PDF; then pdftotext -layout "/tmp/$name.bin" "docs/$name.txt"; else python3 -c "import sys,html,re;t=open(sys.argv[1],errors='ignore').read();t=re.sub(r'(?s)<(script|style).*?</\1>','',t);print(html.unescape(re.sub(r'<[^>]+>',' ',t)))" "/tmp/$name.bin" > "docs/$name.txt"; fi
+            if file "/tmp/$name.bin" | grep -q PDF; then pdftotext -layout "/tmp/$name.bin" "docs/$name.txt";
+            elif file "/tmp/$name.bin" | grep -qi "Word 2007\|Zip archive\|OOXML"; then python3 -c "import sys,zipfile,re,html;x=zipfile.ZipFile(sys.argv[1]).read('word/document.xml').decode();x=re.sub(r'</w:p>','\n',x);print(html.unescape(re.sub(r'<[^>]+>','',x)))" "/tmp/$name.bin" > "docs/$name.txt"; else python3 -c "import sys,html,re;t=open(sys.argv[1],errors='ignore').read();t=re.sub(r'(?s)<(script|style).*?</\1>','',t);print(html.unescape(re.sub(r'<[^>]+>',' ',t)))" "/tmp/$name.bin" > "docs/$name.txt"; fi
             printf '# source: %s\n# fetched: %s\n' "$url" "$(date -u +%FT%TZ)" | cat - "docs/$name.txt" > /tmp/t && mv /tmp/t "docs/$name.txt"
             echo "$name $(wc -c < docs/$name.txt) bytes" | tee -a "$GITHUB_STEP_SUMMARY"
           done
