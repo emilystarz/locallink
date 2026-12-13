@@ -1,0 +1,24 @@
+{
+ "rejected": [
+  {
+   "key": "grantsgov-324456",
+   "title": "Expeditions in Computing (20-544)",
+   "reason": "NSF page says the solicitation is archived"
+  },
+  {
+   "key": "grantsgov-352339",
+   "title": "Established Program to Stimulate Competitive Research (EPSCoR):  Workshop Opportunities (24-540)",
+   "reason": "NSF page says the solicitation is archived"
+  },
+  {
+   "key": "grantsgov-352500",
+   "title": "Plant Genome Research Program (24-547)",
+   "reason": "NSF page says the solicitation is archived"
+  },
+  {
+   "key": "grantsgov-353475",
+   "title": "Cyberinfrastructure for Public Access and Open Science (PD-24-7414)",
+   "reason": "NSF page says the solicitation is archived"
+  }
+ ]
+}

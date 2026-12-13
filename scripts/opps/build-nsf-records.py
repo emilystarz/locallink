@@ -8,9 +8,28 @@ tgz, ggpath, out = sys.argv[1:4]
 today = datetime.date.today()
 MON = {m: i for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'], 1)}
 DATE = r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s+(\d{4})'
+ORD = {'first': 1, 'second': 2, 'third': 3, 'fourth': 4}
+WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+def rule_dates(s):
+    """Next dates from the solicitation's own 'Annually Thereafter' rules, e.g. 'Third Wednesday in October' or
+    'Last Thursday in August' or 'October 15, Annually Thereafter'."""
+    outd = []
+    for o, w, mon in re.findall(r'(First|Second|Third|Fourth|Last) (Monday|Tuesday|Wednesday|Thursday|Friday) (?:in|of) (January|February|March|April|May|June|July|August|September|October|November|December),? Annually Thereafter', s, re.I):
+        for y in (today.year, today.year + 1):
+            mo = MON[mon.lower()]; wd = WD.index(w.lower())
+            days = [datetime.date(y, mo, d) for d in range(1, 32) if _ok(y, mo, d) and datetime.date(y, mo, d).weekday() == wd]
+            outd.append(days[-1] if o.lower() == 'last' else days[ORD[o.lower()] - 1])
+    for mon, d in re.findall(r'(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}),? Annually Thereafter', s):
+        for y in (today.year, today.year + 1): outd.append(datetime.date(y, MON[mon.lower()], int(d)))
+    return sorted(d for d in outd if d >= today)
+def _ok(y, m, d):
+    try: datetime.date(y, m, d); return True
+    except ValueError: return False
 def dates(s): return [datetime.date(int(y), MON[m.lower()], int(d)) for m, d, y in re.findall(DATE, s)]
 def seg(t, a, bs, n=1500):
-    i = t.find(a)
+    # prefer the occurrence in the Eligibility Information section (revision notes mention the same headings)
+    k = t.find('Eligibility Information')
+    i = t.find(a, k) if k >= 0 and t.find(a, k) >= 0 else t.find(a)
     if i < 0: return ''
     ends = [t.find(b, i + len(a)) for b in bs]; ends = [e for e in ends if e > 0]
     return re.sub(r'\s+', ' ', t[i + len(a): min(ends) if ends else i + n]).strip(' :')[:n]
@@ -30,7 +49,7 @@ with tarfile.open(tgz) as tf:
         prep = seg(t, 'Full Proposals', ['B. Budgetary Information', 'Budgetary Information'], 500) if 'Proposal Preparation' in t else ''
         dd = seg(t, 'Full Proposal Deadline', ['Proposal Review Information', 'Important Information', 'Revision Notes', 'Summary Of Program'], 800) or seg(t, 'Full Proposal Target Date', ['Proposal Review', 'Important'], 800)
         anytime = bool(re.search(r'Proposals Accepted Anytime', t))
-        fut = sorted(d for d in dates(dd) if d >= today)
+        fut = sorted(set(d for d in dates(dd) if d >= today) | set(rule_dates(dd)))
         annually = bool(re.search(r'Annually Thereafter', dd))
         if not who_sub: why.append('who may submit not found')
         if not who_pi: why.append('who may serve as PI not found')
