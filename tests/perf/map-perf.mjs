@@ -86,6 +86,18 @@ const rowsTable = [];
 const row = (scenario, r) => { rowsTable.push(`| ${scenario} | ${r.first} | ${r.ms} | ${r.requests}${r.summaries ? ` + ${r.summaries}` : ''} | ${r.rows} | ${r.kb} | ${r.gzkb} | ${r.wirekb} | ${r.records} | ${r.dense} | ${r.pins} | ${r.clusters} | ${r.heapMB} |`); return r; };
 const firstRow = (label, s, m) => rowsTable.push(`| ${label} | – | ${s.firstMs} | ${s.net.req}${s.net.sum ? ` + ${s.net.sum}` : ''} | ${s.net.rows} | ${(s.net.bytes / 1024).toFixed(0)} | ${(s.net.gz / 1024).toFixed(0)} | ${(s.net.wire / 1024).toFixed(0)} | ${m.records} | ${m.dense} | ${m.pins} | ${m.clusters} | ${m.heapMB} |`);
 if (SET === 'real') {
+  // A place added AFTER tile-counts.json was written (like a community submission between deploys) must still show at
+  // far zoom. Insert one in an empty area of the world view, then check the world view loads it.
+  const SVC = process.env.SERVICE_ROLE_KEY;
+  if (SVC) {
+    const ins = await fetch(`${API}/rest/v1/resources`, { method: 'POST', headers: { apikey: SVC, Authorization: `Bearer ${SVC}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ title: 'Perf test new place (after deploy)', description: 'Synthetic place added after the counts file, used only by the map test.', category: 'library', country_code: 'NZ', city: 'Test', lat: -45.0, lng: 170.5, mode: 'in_person', source_type: 'ai_found', verification_status: 'unverified', cost_type: 'unknown', availability: 'ongoing', source_key: 'perf-test' }) });
+    const s0 = await session({ viewport: { width: 1300, height: 850 }, label: 'desktop' });
+    const found = await s0.page.evaluate(() => [...window.__llLoader.records.values()].some((r) => r.title === 'Perf test new place (after deploy)'));
+    check(ins.ok && found, 'a place added after the counts file was written appears in the world view (no new deploy needed)', `insert HTTP ${ins.status}`);
+    await s0.browser.close();
+  }
+
   // Realistic set: official records harvested from Toronto, NYC, Taipei and Melbourne, imported into the throwaway database.
   const s = await session({ viewport: { width: 1300, height: 850 }, label: 'desktop' });
   firstRow('Real data — desktop: first load, world view', s, await s.metrics());

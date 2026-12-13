@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Globe, LogOut, Menu, Shield, X } from 'lucide-react';
-import { LANGUAGES } from '../i18n';
+import { LANGUAGES, setLanguage } from '../i18n';
 import { useStore } from '../lib/store';
 import { isConfigured } from '../lib/supabase';
 import { friendlyError } from '../lib/errors';
@@ -78,7 +78,7 @@ export default function Header() {
           <label className="lang">
             <Globe size={16} aria-hidden />
             <span className="sr-only">{t('nav.language')}</span>
-            <select value={i18n.language} onChange={(e) => void i18n.changeLanguage(e.target.value)} aria-label={t('nav.language')}>
+            <select value={i18n.language} onChange={(e) => void setLanguage(e.target.value)} aria-label={t('nav.language')}>
               {LANGUAGES.map((l) => (
                 <option key={l.code} value={l.code}>{l.label}</option>
               ))}

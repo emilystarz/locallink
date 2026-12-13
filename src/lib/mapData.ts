@@ -119,8 +119,28 @@ export class PlaceLoader {
     if (!this.countsFile) this.countsFile = fetch(`${import.meta.env.BASE_URL ?? '/'}tile-counts.json`, { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => (j && Date.now() - Date.parse(j.generated) < 7 * 86400e3 ? j : null))
+      .then((j) => (j ? this.addRecentPlaces(j) : null))
       .catch(() => null);
     return this.countsFile;
+  }
+
+  /** Places added since the counts file was written (e.g. a community submission) are counted in with one small
+   *  request, so they show at far zoom before the next deploy. If that request fails the file is not trusted. */
+  private async addRecentPlaces(file: { generated: string; levels: number[]; counts: Record<string, number> }) {
+    if (!supabase) return file;
+    this.stats.requests++;
+    const { data, error } = await supabase.from('resources').select('lat,lng' + (this.hasLayerColumn === false ? '' : ',map_layer'))
+      .in('category', PLACE_CATEGORIES as unknown as string[]).neq('mode', 'remote').not('lat', 'is', null)
+      .gt('created_at', file.generated).limit(1000);
+    if (error) return null;
+    const rows = (data ?? []) as unknown as { lat: number; lng: number; map_layer?: Layer }[];
+    if (rows.length >= 1000) return null; // too many changes since the deploy: count live instead
+    const counts = { ...file.counts };
+    for (const r of rows) for (const z of file.levels) {
+      const k = this.key(z, lon2x(r.lng, z), lat2y(r.lat, z), r.map_layer ?? 'main');
+      counts[k] = (counts[k] ?? 0) + 1;
+    }
+    return { ...file, counts };
   }
 
   /** Make sure the places for these bounds are loaded (or counted). */

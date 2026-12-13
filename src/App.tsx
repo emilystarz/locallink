@@ -1,19 +1,20 @@
+import { lazy, Suspense } from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Header from './components/Header';
 import { AppProvider, useStore } from './lib/store';
 import Explore from './pages/Explore';
-import Discover from './pages/Discover';
-import Remote from './pages/Remote';
-import Community from './pages/Community';
-import OrganizationPage from './pages/OrganizationPage';
-import ResourcePage from './pages/ResourcePage';
-import Missing from './pages/Missing';
-import NeedPage from './pages/NeedPage';
-import Contribute from './pages/Contribute';
-import Admin from './pages/Admin';
-import About from './pages/About';
-import Sources from './pages/Sources';
+const Discover = lazy(() => import('./pages/Discover'));
+const Remote = lazy(() => import('./pages/Remote'));
+const Community = lazy(() => import('./pages/Community'));
+const OrganizationPage = lazy(() => import('./pages/OrganizationPage'));
+const ResourcePage = lazy(() => import('./pages/ResourcePage'));
+const Missing = lazy(() => import('./pages/Missing'));
+const NeedPage = lazy(() => import('./pages/NeedPage'));
+const Contribute = lazy(() => import('./pages/Contribute'));
+const Admin = lazy(() => import('./pages/Admin'));
+const About = lazy(() => import('./pages/About'));
+const Sources = lazy(() => import('./pages/Sources'));
 
 function Banner() {
   const { t } = useTranslation();
@@ -47,6 +48,7 @@ export default function App() {
         <Header />
         <Banner />
         <main id="main" className="main">
+          <Suspense fallback={<div className="page page--narrow" aria-busy="true" />}>
           <Routes>
             <Route path="/" element={<Explore />} />
             <Route path="/discover" element={<Discover />} />
@@ -62,6 +64,7 @@ export default function App() {
             <Route path="/sources" element={<Sources />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
         </main>
       </HashRouter>
     </AppProvider>

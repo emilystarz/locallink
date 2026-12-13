@@ -1,6 +1,6 @@
 # Toronto Public Library: final 10-record review package
 
-**Status: Prepared. Your decisions of 2026-12-13: keep the 8 suitable branches; leave out Annette Street and Elmbrook Park; do not substitute automatically; Toronto import stays blocked until the dataset licence and TPL website terms are clarified. Nothing imported or published.**
+**Status: Prepared. Your decisions of 2026-12-13: the proposed pilot is 10 branches — the 8 suitable branches plus Albert Campbell and Armour Heights (added at your instruction after their check, below); Annette Street and Elmbrook Park stay excluded; the Toronto import stays blocked until the dataset licence and TPL website terms are clarified. Nothing imported or published.**
 
 All operator pages were read on 2026-12-13 between 21:11 and 21:12 UTC (Sunday 16:11 Toronto time) by the "Gather record evidence (read-only)" workflow, run 49164379998. robots.txt was respected.
 
@@ -94,4 +94,4 @@ Nothing has been imported.
 | Albert Campbell, 496 Birchmount Road | Open today; Mon–Fri 9–8:30, Sat 9–5, Sun 12–5; Wheelchair Accessible | identical | Yes | None current (renovation 2019–2022 is in the history section) |
 | Armour Heights, 2140 Avenue Road | Open today; Mon 10–8:30, Tue 12:30–8:30, Wed 10–6, Thu 12:30–8:30, Fri 10–6, Sat 9–5, Sun 12–5; Wheelchair Accessible | identical | Yes | None current (renovation 2022–2023 is in the history section) |
 
-Both now meet the same standard as the 8 kept branches. They are **not** added to the pilot; that is your decision.
+Both meet the same standard as the other 8. **Added to the proposed pilot on your instruction (2026-12-13).** Proposed status: Verified (same claims and evidence levels as the other branches: hours, accessibility badge, address, phone, open status from the branch page; cost Unknown).

@@ -6,5 +6,19 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: process.env.VITE_BASE || '/',
   plugins: [react()],
-  build: { chunkSizeWarningLimit: 900 },
+  build: {
+    chunkSizeWarningLimit: 600,
+    rollupOptions: {
+      output: {
+        // Long-lived vendor chunks: they change rarely, so returning visitors keep them cached across deploys.
+        manualChunks(id: string) {
+          if (!id.includes('node_modules')) return undefined;
+          if (/[\\/](leaflet|react-leaflet|leaflet\.markercluster|@react-leaflet)[\\/]/.test(id)) return 'map';
+          if (/[\\/]@supabase[\\/]/.test(id)) return 'supabase';
+          if (/[\\/](react|react-dom|scheduler|react-router|react-router-dom|i18next|react-i18next)[\\/]/.test(id)) return 'react';
+          return 'vendor';
+        },
+      },
+    },
+  },
 });
