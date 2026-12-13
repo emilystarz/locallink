@@ -20,6 +20,8 @@ const PAGE = 1000; // Supabase's default maximum rows per request
 // counts unless the area is nearly empty, so a world view never downloads tens of thousands of rows.
 export const TILE_CAPS: Record<number, number> = { 3: 50, 6: 800, 9: 3000, 12: 5000 };
 const MAX_PARALLEL = 6;
+/** A coarse tile with at most this many places (per the counts file) is loaded whole instead of as finer tiles. */
+const SPARSE_ROWS = 500;
 const MAX_RECORDS = 12000; // evict tiles away from the view above this many places in memory
 const DEBOUNCE_MS = 250;
 const LEVELS = [3, 6, 9, 12];
@@ -114,13 +116,16 @@ export class PlaceLoader {
 
   /** Precomputed counts for coarse tiles (written at deploy by scripts/build-tile-counts.mjs). Saves one count request
    *  per tile on far-out views. Ignored when missing or older than 7 days; finer levels always query the database. */
+  /** The counts file once loaded (undefined while loading, null when missing or not trusted). */
+  private counts: { levels: number[]; counts: Record<string, number> } | null | undefined = undefined;
   private countsFile: Promise<{ levels: number[]; counts: Record<string, number> } | null> | null = null;
   private loadCountsFile() {
     if (!this.countsFile) this.countsFile = fetch(`${import.meta.env.BASE_URL ?? '/'}tile-counts.json`, { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => (j && Date.now() - Date.parse(j.generated) < 7 * 86400e3 ? j : null))
       .then((j) => (j ? this.addRecentPlaces(j) : null))
-      .catch(() => null);
+      .then((j) => { this.counts = j; return j; })
+      .catch(() => { this.counts = null; return null; });
     return this.countsFile;
   }
 
@@ -149,12 +154,23 @@ export class PlaceLoader {
     if (!supabase) return;
     const z = fetchLevel(b.zoom);
     for (const layer of layers) {
-      for (const [x, y] of tilesFor(b, z)) {
+      for (const [x0, y0] of tilesFor(b, z)) {
         // a dense parent means this area must be loaded at a finer level, which is what z already is
-        if (this.covered(z, x, y, layer)) continue;
-        const key = this.key(z, x, y, layer);
-        this.tiles.set(key, { status: 'loading', ids: [], layer, z, x, y });
-        this.queue.push({ key, z, x, y, layer });
+        if (this.covered(z, x0, y0, layer)) continue;
+        // Sparse areas: when the counts file shows that a larger tile holds only a few places, load that tile once
+        // instead of dozens of small ones (oceans, deserts, rural areas at zoom 8–14).
+        let [tz, x, y] = [z, x0, y0];
+        if (this.counts) {
+          for (const lz of [...this.counts.levels].sort((a, c) => a - c)) {
+            if (lz >= z) break;
+            const f = 2 ** (z - lz), ax = Math.floor(x0 / f), ay = Math.floor(y0 / f);
+            if ((this.counts.counts[this.key(lz, ax, ay, layer)] ?? 0) <= SPARSE_ROWS) { [tz, x, y] = [lz, ax, ay]; break; }
+          }
+        }
+        if (tz !== z && this.covered(tz, x, y, layer)) continue;
+        const key = this.key(tz, x, y, layer);
+        this.tiles.set(key, { status: 'loading', ids: [], layer, z: tz, x, y });
+        this.queue.push({ key, z: tz, x, y, layer });
       }
     }
     this.stats.queued = this.queue.length;
@@ -243,11 +259,12 @@ export class PlaceLoader {
         if (known === 0) { state.status = 'loaded'; this.stats.tilesLoaded++; return; }
         if (known > cap) { state.status = 'dense'; state.count = known; this.stats.tilesDense++; return; }
       }
-      let res = await this.run(job, 0, countFirst);
+      const knownCount = file && file.levels.includes(job.z) ? (file.counts[job.key] ?? 0) : null;
+      let res = await this.run(job, 0, countFirst && knownCount == null);
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; }
-      const count = res.count ?? (res.data ?? []).length;
+      const count = knownCount != null && countFirst ? Math.max(knownCount, (res.data ?? []).length) : res.count ?? (res.data ?? []).length;
       if (count > cap) { state.status = 'dense'; state.count = count; this.stats.tilesDense++; return; }
-      if (countFirst) res = count > 0 ? await this.run(job, 0, false) : res;
+      if (countFirst && knownCount == null) res = count > 0 ? await this.run(job, 0, false) : res;
       const rows = count === 0 ? [] : [...((res.data as unknown[] | null) ?? [])];
       for (let from = PAGE; rows.length < count; from += PAGE) {
         const more = await this.run(job, from, false);
