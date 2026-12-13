@@ -55,6 +55,15 @@ jobs:
           for f in research/harvest/toronto-libraries.json research/harvest/nyc-computer-centers.json research/harvest/taipei-toilets.json research/harvest/melbourne-fountains.json; do
             echo "== $f"; node scripts/import-batch.mjs "$f" --apply --limit 5000 | grep -E "^Batch:|^\| (create|update|duplicate|review|invalid|skip) \||written|Wrote|error" | head -12
           done
+      - name: Serve the API through a gzip proxy (the live API compresses responses) and rebuild the site against it
+        run: |
+          (PORT=54399 TARGET=$API_URL node tests/perf/gzip-proxy.mjs > /tmp/proxy.log 2>&1 &)
+          sleep 1; curl -s -o /dev/null -w "proxy: %{http_code} %{size_download} bytes\n" -H "apikey: $ANON_KEY" -H "Accept-Encoding: gzip" "http://127.0.0.1:54399/rest/v1/resources?select=id&limit=5"
+          pkill -f "vite preview" || true
+          VITE_SUPABASE_URL=http://127.0.0.1:54399 VITE_SUPABASE_ANON_KEY=$ANON_KEY npm run build > /dev/null
+          (npx vite preview --port 4173 --strictPort > /tmp/preview.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf http://localhost:4173/ > /dev/null && break; sleep 1; done
+          echo "API_URL=http://127.0.0.1:54399" >> "$GITHUB_ENV"
       - name: Map load test with real records only
         run: PERF_SET=real BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Seed ~32,000 synthetic places for the map test
