@@ -24,24 +24,31 @@ const norm = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const lastHit = new Map(); const robotsCache = new Map();
 
+// robots.txt: the "*" group (or a LocalLink group), Allow/Disallow with * and $ wildcards, longest match wins.
 async function allowed(u) {
-  const { origin, pathname } = new URL(u);
+  const { origin, pathname, search } = new URL(u);
   if (!robotsCache.has(origin)) {
-    let rules = [];
+    const rules = [];
     try {
       const r = await fetch(origin + '/robots.txt', { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
       if (r.ok) {
-        let applies = false;
-        for (const line of (await r.text()).split(/\r?\n/)) {
-          const [k, ...v] = line.split(':'); const val = v.join(':').trim(); const key = k.trim().toLowerCase();
-          if (key === 'user-agent') applies = val === '*' || /locallink/i.test(val);
-          else if (applies && key === 'disallow' && val) rules.push(val);
+        let applies = false, lastWasAgent = false;
+        for (const raw of (await r.text()).split(/\r?\n/)) {
+          const line = raw.replace(/#.*$/, '').trim(); if (!line) continue;
+          const i = line.indexOf(':'); if (i < 0) continue;
+          const key = line.slice(0, i).trim().toLowerCase(), val = line.slice(i + 1).trim();
+          if (key === 'user-agent') { applies = (lastWasAgent && applies) || val === '*' || /locallink/i.test(val); lastWasAgent = true; continue; }
+          lastWasAgent = false;
+          if (applies && (key === 'allow' || key === 'disallow') && val) rules.push({ allow: key === 'allow', len: val.length,
+            re: new RegExp('^' + val.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$')) });
         }
       }
-    } catch { rules = []; }
+    } catch { /* no robots.txt reachable: treat as allowed */ }
     robotsCache.set(origin, rules);
   }
-  return !robotsCache.get(origin).some((p) => pathname.startsWith(p.replace(/\*.*$/, '')));
+  const path = pathname + search;
+  const hits = robotsCache.get(origin).filter((x) => x.re.test(path)).sort((a, b) => b.len - a.len || Number(b.allow) - Number(a.allow));
+  return !hits.length || hits[0].allow;
 }
 async function polite(u) {
   const host = new URL(u).host; const wait = (lastHit.get(host) ?? 0) + 2000 - Date.now();
@@ -74,7 +81,7 @@ for (const l of batch.listings) {
     r.closure_words = closure ? closure[0] : null;
     r.confirms = res.ok && r.operator_domain && r.name_found && (r.address_found || r.postal_found) && !closure;
     r.outcome = r.confirms ? 'confirmed: operator page live, name and address match, no closure notice'
-      : !res.ok ? `page returned HTTP ${res.status}` : !r.operator_domain ? `page is not on the operator's domain (${host})`
+      : !res.ok ? `page returned HTTP ${res.status}` : !domains.length ? 'the only page is the park page; it does not describe the toilet, so it cannot confirm it' : !r.operator_domain ? `page is not on the operator's domain (${host})`
       : closure ? `closure words on the page: "${closure[0]}"` : !r.name_found ? 'facility name not found on the page' : 'address / postal code not found on the page';
   } catch (e) { r.outcome = `fetch failed: ${e.message}`; }
   results.push(r);
