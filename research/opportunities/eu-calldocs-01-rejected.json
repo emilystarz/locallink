@@ -1,0 +1,164 @@
+{
+ "rejected": [
+  {
+   "key": "eu-edf-2023-ra-sens-optd",
+   "title": "Optronics detector technologies",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ls-da-sme-nt",
+   "title": "Non-thematic development actions by SMEs",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ls-ra-smero-nt",
+   "title": "Non-thematic research actions by SMEs and research organisations",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-si-enerenv-ips",
+   "title": "Innovative propulsion systems for defence applications",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-air-sps",
+   "title": "Self-protection systems",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-naval-mmpc",
+   "title": "Modular and multirole patrol corvette",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-space-ssa",
+   "title": "Initial operational capacity for Space situational awareness C2 and sensors",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-c4isr-lcom",
+   "title": "Laser communications",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-uww-mcmc",
+   "title": "Future maritime mine countermeasures capability",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-si-cyber-aspt",
+   "title": "Automation of security penetration tests",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-sens-emsp",
+   "title": "Electromagnetic signal propagation",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-c4isr-trpas",
+   "title": "Tactical RPAS",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-dis-ldew",
+   "title": "Laser-based directed energy weapons",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-space-psa",
+   "title": "Threat surveillance and protection of space-based assets",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-airdef-cuas",
+   "title": "Counter unmanned aerial systems",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-mcbrn-fcs",
+   "title": "Federating CBRN systems",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-c4isr-daa",
+   "title": "Detect and avoid",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ls-ra-dis-nt",
+   "title": "Non-thematic research actions targeting disruptive technologies for defence",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-protmob-dexplo",
+   "title": "Demonstrators and technologies to defeat threats posed by Unexploded Explosives Ordnances (UXO) and Improvised Explosive Devices (IED)",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-protmob-satoc",
+   "title": "Strategic air transportation of outsized cargo",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-si-matcomp-hpm",
+   "title": "High performance materials for Defence applications",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ls-ra-challenge-digit-hlto",
+   "title": "Agile and robust human language technologies for defence – Organisation of a technological challenge",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-ground-mbt",
+   "title": "Main battle tank platform systems",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-cyber-csa",
+   "title": "Full-Spectrum Cyber Situational Awareness for enhanced Cyberspace Operations Support",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-ground-ifs",
+   "title": "Long-range indirect fire support capabilities for precision and high efficiency strikes",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-sens-grid",
+   "title": "Sensor grid",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-matcomp-mjr-cbdin",
+   "title": "Technologies and processes for maintenance, joining and repair through an innovation test hub",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-air-stfs",
+   "title": "Smart technologies for next generation fighter systems",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-uww-asw",
+   "title": "Unmanned anti-submarine and seabed warfare",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ls-ra-challenge-digit-hltp",
+   "title": "Agile and robust human language technologies for defence – Participation to a technological challenge",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-da-cyber-daai",
+   "title": "Deployable Autonomous AI Agent",
+   "reason": "deadline passed (2023-11-22)"
+  },
+  {
+   "key": "eu-edf-2023-ra-digit-haai",
+   "title": "Dedicated hardware architectures for energy-efficient AI",
+   "reason": "deadline passed (2023-11-22)"
+  }
+ ]
+}
