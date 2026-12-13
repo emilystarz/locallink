@@ -1,6 +1,6 @@
 # Toronto Public Library: final 10-record review package
 
-**Status: Prepared, for your review. Nothing has been imported or published.**
+**Status: Prepared. Your decisions of 2026-12-13: keep the 8 suitable branches; leave out Annette Street and Elmbrook Park; do not substitute automatically; Toronto import stays blocked until the dataset licence and TPL website terms are clarified. Nothing imported or published.**
 
 All operator pages were read on 2026-12-13 between 21:11 and 21:12 UTC (Sunday 16:11 Toronto time) by the "Gather record evidence (read-only)" workflow, run 49164379998. robots.txt was respected.
 
@@ -26,15 +26,14 @@ Where the two disagree, the branch page is used and the disagreement is recorded
 
 **Exact public wording.** This goes on each listing's "Source and licence" section and on the Sources page:
 
-> Location data: *Library Branch General Information*, Toronto Public Library, published on the City of Toronto Open Data Portal (open.toronto.ca), downloaded 2026-02-20 version.
+> Location data: *Library Branch General Information*, Toronto Public Library, published on the City of Toronto Open Data Portal (open.toronto.ca), version of 22 September 2026.
 > Contains information licensed under the Open Government Licence – Toronto. [link to the licence]
 > Contains information licensed under the Open Government Licence – Toronto Public Library. [link to TPL's open data policy]
 > Hours, accessibility and status checked on the branch's page at tpl.ca on 13 December 2026. LocalLink is not affiliated with or endorsed by Toronto Public Library.
 
 **Dataset:**
 - Library Branch General Information (City portal, package `library-branch-general-information`).
-- Resource used: `tpl-branch-general-information-2023` (JSON), last modified **2026-02-20T20:55**.
-- The portal also lists a geospatial version updated 2026-09-22, which was not used.
+- Resource the harvester actually uses: **`tpl-branch-general-information - 4326.geojson`, last modified 2026-09-22 19:02 GMT** (correction: the earlier draft named the 2023 JSON file of 2026-02-20, which has no hours field).
 - Download URL: as recorded in the harvest output, CKAN resource for that file.
 - Refresh rate "Annually". Maintainer email planning@tpl.ca.
 
@@ -87,3 +86,12 @@ Notes:
 3. Optionally, TPL's answer on which licence governs.
 
 Nothing has been imported.
+
+## Albert Campbell and Armour Heights: checked, not substituted (2026-12-13)
+
+| Branch | Branch page today (tpl.ca/locations/ACD, /AH) | Dataset hours (GeoJSON 2026-09-22) | Agree? | Notices |
+|---|---|---|---|---|
+| Albert Campbell, 496 Birchmount Road | Open today; Mon–Fri 9–8:30, Sat 9–5, Sun 12–5; Wheelchair Accessible | identical | Yes | None current (renovation 2019–2022 is in the history section) |
+| Armour Heights, 2140 Avenue Road | Open today; Mon 10–8:30, Tue 12:30–8:30, Wed 10–6, Thu 12:30–8:30, Fri 10–6, Sat 9–5, Sun 12–5; Wheelchair Accessible | identical | Yes | None current (renovation 2022–2023 is in the history section) |
+
+Both now meet the same standard as the 8 kept branches. They are **not** added to the pilot; that is your decision.

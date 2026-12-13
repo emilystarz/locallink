@@ -1,0 +1,236 @@
+{
+ "batch": "nyc-pilot-verified-2026-12-13",
+ "format": 3,
+ "created": "2026-12-13",
+ "focus": "NYC: the two records with current NYPL evidence. Not imported.",
+ "listings": [
+  {
+   "key": "nyc-pcc-nypl-53rd-street",
+   "status": "verified",
+   "title": "Public computers & Wi-Fi – 53rd Street Library",
+   "category": "free_wifi_computers",
+   "language": "en",
+   "organization": {
+    "name": "The New York Public Library (NYPL)",
+    "website_url": "https://www.nypl.org/",
+    "country_code": "US",
+    "city": "New York"
+   },
+   "description": "Public computers and free Wi-Fi at NYPL’s 53rd Street Library. The branch provides 68 computers, including 46 laptops for in-library use. A free NYPL library card is needed to use the computers.",
+   "country_code": "US",
+   "region": "NY",
+   "city": "New York",
+   "address_public": "18 West 53rd Street, New York, NY 10019",
+   "lat": 40.76077,
+   "lng": -73.97701,
+   "location_precision": "exact",
+   "mode": "in_person",
+   "coverage_level": "address",
+   "hours_text": "Mon–Sat 11 AM–6 PM; Sun closed",
+   "contact_phone": "212-714-8400",
+   "contact_email": "53stbranch@nypl.org",
+   "accessibility": "accessible",
+   "accessibility_text": "Fully accessible (NYPL)",
+   "cost_type": "free",
+   "access_requirements": "Free public computers and Wi-Fi. A valid NYPL library card is required to use a computer (one 45-minute session a day, extended in 15-minute steps if no one is waiting; book at pcreserve.nypl.org, by phone or in person). Free NYPL cards: anyone 13+ who lives, works, attends school or pays property tax in New York State; children 12 and under with a parent’s signature. Visitors from outside New York State get only a temporary card for holds. Printing $0.20 a page (children and teens: 10 free pages a day).",
+   "public_access": "conditional",
+   "audiences": [
+    "all_ages"
+   ],
+   "website_url": "https://www.nypl.org/locations/53rd-street",
+   "source_url": "https://www.nypl.org/locations/53rd-street",
+   "checked_at": "2026-12-13",
+   "source_key": "nyc-pcc",
+   "source_license": "Location from NYC Open Data “Citywide Public Computer Centers” (Office of Technology and Innovation; NYC Open Data terms). Hours, access rules and computer details: facts from nypl.org pages, LocalLink summary.",
+   "checklist_type": "computer_access",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.nypl.org/locations/53rd-street",
+    "process": "hand+browser:2026-12-13",
+    "checklist": {
+     "exists": "confirmed",
+     "exact_location": "confirmed",
+     "operator": "confirmed",
+     "public_access": "confirmed",
+     "services": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "accessibility": "confirmed",
+     "cost": "confirmed",
+     "access_restrictions": "confirmed",
+     "contact": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nypl.org/locations/53rd-street",
+      "publisher": "NYPL (branch page)",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "address",
+       "phone",
+       "email",
+       "weekly hours",
+       "accessibility statement",
+       "no closure notice; holiday closings listed"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nypl.org/about/locations/53rd-street",
+      "publisher": "NYPL (About this location)",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "computer provision at this branch"
+      ],
+      "level": "confirmed",
+      "contradictions": "Dataset (NYC Open Data) lists 28 workstations; NYPL says 68 computers including 46 laptops. NYPL figure used."
+     },
+     {
+      "url": "https://www.nypl.org/help/services/computers-internet-and-wireless-access/pc-use-policy",
+      "publisher": "NYPL PC Use Policy",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-07",
+      "claims": [
+       "card required",
+       "session length",
+       "booking routes",
+       "printing fees"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nypl.org/help/library-card",
+      "publisher": "NYPL library card page",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "who can get a card"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Verified only for the claims listed; claims not on these NYPL pages (e.g. languages, programmes) are not made. Branch operation and computer access confirmed separately."
+   },
+   "recurrence": "ongoing"
+  },
+  {
+   "key": "nyc-pcc-nypl-58th-street",
+   "status": "verified",
+   "title": "Public computers & Wi-Fi – 58th Street Library",
+   "category": "free_wifi_computers",
+   "language": "en",
+   "organization": {
+    "name": "The New York Public Library (NYPL)",
+    "website_url": "https://www.nypl.org/",
+    "country_code": "US",
+    "city": "New York"
+   },
+   "description": "Public computers and free Wi-Fi at NYPL’s 58th Street Library. Public computers can be reserved for 45-minute sessions, with unlimited Wi-Fi; TechConnect computer classes are held in the second-floor community space. A free NYPL library card is needed to use the computers.",
+   "country_code": "US",
+   "region": "NY",
+   "city": "New York",
+   "address_public": "127 East 58th Street, New York, NY 10022",
+   "lat": 40.76203,
+   "lng": -73.96928,
+   "location_precision": "exact",
+   "mode": "in_person",
+   "coverage_level": "address",
+   "hours_text": "Mon–Thu 10 AM–6 PM; Fri–Sat 10 AM–5 PM; Sun closed",
+   "contact_phone": "212-759-7358",
+   "contact_email": "58stbranch@nypl.org",
+   "accessibility": "partly_accessible",
+   "accessibility_text": "Partially accessible: all parts of the library except the computer classroom and the community room are wheelchair accessible (NYPL).",
+   "cost_type": "free",
+   "access_requirements": "Free public computers and Wi-Fi. A valid NYPL library card is required to use a computer (one 45-minute session a day, extended in 15-minute steps if no one is waiting; book at pcreserve.nypl.org, by phone or in person). Free NYPL cards: anyone 13+ who lives, works, attends school or pays property tax in New York State; children 12 and under with a parent’s signature. Visitors from outside New York State get only a temporary card for holds. Printing $0.20 a page (children and teens: 10 free pages a day).",
+   "public_access": "conditional",
+   "audiences": [
+    "all_ages"
+   ],
+   "website_url": "https://www.nypl.org/locations/58th-street",
+   "source_url": "https://www.nypl.org/locations/58th-street",
+   "checked_at": "2026-12-13",
+   "source_key": "nyc-pcc",
+   "source_license": "Location from NYC Open Data “Citywide Public Computer Centers” (Office of Technology and Innovation; NYC Open Data terms). Hours, access rules and computer details: facts from nypl.org pages, LocalLink summary.",
+   "checklist_type": "computer_access",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.nypl.org/locations/58th-street",
+    "process": "hand+browser:2026-12-13",
+    "checklist": {
+     "exists": "confirmed",
+     "exact_location": "confirmed",
+     "operator": "confirmed",
+     "public_access": "confirmed",
+     "services": "confirmed",
+     "status": "confirmed",
+     "hours": "confirmed",
+     "accessibility": "confirmed",
+     "cost": "confirmed",
+     "access_restrictions": "confirmed",
+     "contact": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nypl.org/locations/58th-street",
+      "publisher": "NYPL (branch page)",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "address",
+       "phone",
+       "email",
+       "weekly hours",
+       "accessibility statement",
+       "no closure notice; holiday closings listed"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nypl.org/about/locations/58th-street",
+      "publisher": "NYPL (About this location)",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "computer provision at this branch"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nypl.org/help/services/computers-internet-and-wireless-access/pc-use-policy",
+      "publisher": "NYPL PC Use Policy",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-07",
+      "claims": [
+       "card required",
+       "session length",
+       "booking routes",
+       "printing fees"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nypl.org/help/library-card",
+      "publisher": "NYPL library card page",
+      "accessed": "2026-12-13",
+      "updated": "not stated",
+      "claims": [
+       "who can get a card"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Verified only for the claims listed; claims not on these NYPL pages (e.g. languages, programmes) are not made. Branch operation and computer access confirmed separately."
+   },
+   "recurrence": "ongoing"
+  }
+ ]
+}
