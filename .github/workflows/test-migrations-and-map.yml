@@ -25,7 +25,8 @@ jobs:
         run: |
           mkdir -p /tmp/sb && cd /tmp/sb
           supabase init < /dev/null || true
-          test -f supabase/config.toml
+          find /tmp/sb -maxdepth 3 | head -20
+          ls supabase/config.toml || { echo "init wrote no config here"; find / -name config.toml -path '*supabase*' -newer /tmp/sb 2>/dev/null | head; exit 1; }
           supabase start -x realtime,storage-api,imgproxy,postgres-meta,studio,edge-runtime,logflare,vector,supavisor,mailpit \
             || supabase start -x realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector \
             || supabase start
