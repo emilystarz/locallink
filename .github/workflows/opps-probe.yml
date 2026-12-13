@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       which:
-        description: grantsgov | sedia | ukgrants | erasmus | toronto-dataset
+        description: grantsgov | sedia | sedia-topic | ukgrants | erasmus | toronto-dataset
         required: true
 permissions:
   contents: read

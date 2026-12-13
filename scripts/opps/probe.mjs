@@ -39,3 +39,14 @@ if (which === 'toronto-dataset') {
   const j = await r.json();
   for (const f of j.features) { const p = f.properties; if (/^(ACD|AH|AN|EB|AB|AG|AD|BC|BR|DA|GHP|JS)$/.test(p.BranchCode)) console.log(p.BranchCode, '|', p.BranchName, '|', p.Hours, '|', p.PublicWashroom); }
 }
+if (which === 'sedia-topic') {
+  const q = new URLSearchParams({ apiKey: 'SEDIA', text: '***', pageSize: '5', pageNumber: '1' });
+  const form = new FormData();
+  form.append('query', new Blob([JSON.stringify({ bool: { must: [{ terms: { type: ['1', '2', '8'] } }, { terms: { status: ['31094501', '31094502'] } }] } })], { type: 'application/json' }));
+  form.append('languages', new Blob([JSON.stringify(['en'])], { type: 'application/json' }));
+  const res = await (await fetch(`https://api.tech.ec.europa.eu/search-api/prod/rest/search?${q}`, { method: 'POST', body: form })).json();
+  for (const r of res.results.slice(0, 5)) { const m = r.metadata; console.log(JSON.stringify({ type: m.type, status: m.status, identifier: m.identifier, callTitle: m.callTitle, deadline: m.deadlineDate, budget: m.budget?.[0]?.slice?.(0, 300), programme: m.frameworkProgramme, url: r.url, furtherInformation: m.furtherInformation?.[0]?.slice?.(0, 200), beneficiaryAdministration: m.beneficiaryAdministration, desc: m.description?.[0]?.slice?.(0, 300) })); }
+  const id = res.results.find((r) => r.metadata.type?.[0] === '1')?.metadata.identifier?.[0];
+  console.log('topic id', id);
+  if (id) { const t = await fetch(`https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/${id.toLowerCase()}.json`); console.log('topicDetails', t.status); if (t.ok) show('topic', await t.json()); }
+}
