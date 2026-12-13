@@ -49,6 +49,12 @@
         "unverified": 13,
         "needs_review": 1,
         "rejected": 1
+      },
+      "import": {
+        "dry_run": "GitHub Actions run 49069927848 — plan: create 21, reject 1, duplicates 0",
+        "test_apply": "GitHub Actions run 49070016238 — limit 5: earth-prize-2027, technovation-2027, jugend-forscht-2027, inspire-manak, garcia-summer-research-2027; saved and read back 5, errors 0",
+        "verified_in_supabase": "2026-12-13: resources 44 → 49; community listings 0 → 0; reviews 0",
+        "remaining_awaiting_approval": 16
       }
     }
   ],
