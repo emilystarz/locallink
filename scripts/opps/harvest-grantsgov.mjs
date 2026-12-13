@@ -7,6 +7,7 @@
 // Required documents are in the full announcement / application package, which this harvester does not read →
 // `documents` stays Unknown, so every record stays Unverified until a documents check is done.
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { normalize } from './normalize-staging.mjs';
 const API = 'https://api.grants.gov/v1/api';
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -56,7 +57,7 @@ async function worker() {
         title: `${s.opportunityTitle ?? d.opportunityTitle ?? h.title} (${d.opportunityNumber ?? h.number})`.slice(0, 300),
         category: 'grant_award', subcategory: `US federal ${instrument.toLowerCase()} — ${agency}`, language: 'en',
         subjects: [...new Set(cats.map((c) => SUBJECT[(s.fundingActivityCategories ?? []).find((x) => x.description === c)?.id] ?? 'other'))],
-        organization: { name: agency + (top && top !== agency ? ` (${top})` : ''), website_url: s.fundingDescLinkUrl || 'https://www.grants.gov/', country_code: 'US', city: null },
+        organization: { name: agency + (top && top !== agency ? ` (${top})` : ''), website_url: /^https?:\/\/\S+$/.test(s.fundingDescLinkUrl ?? '') ? s.fundingDescLinkUrl : 'https://www.grants.gov/', country_code: 'US', city: null },
         description: `US federal funding opportunity ${d.opportunityNumber ?? h.number} from ${agency}${top && top !== agency ? ` (${top})` : ''}: ${instrument.toLowerCase()}${cats.length ? ` in ${cats.slice(0, 3).join(', ').toLowerCase()}` : ''}. Who can apply: ${who}. ${award ? `Award: ${award}.` : 'Award amount not stated in the Grants.gov posting.'} ${close ? `Applications close ${close}.` : (strip(s.responseDateDesc) ? `Deadline: ${strip(s.responseDateDesc).slice(0, 120)}.` : '')} Apply through Grants.gov.`.replace(/\s+/g, ' ').trim(),
         country_code: 'US', location_precision: 'country', mode: 'remote', coverage_level: 'country', eligibility_scope: 'national', eligible_countries: ['US'],
         applicant_type: applicant, audiences: individuals ? ['adults'] : ['organizations'],
@@ -64,7 +65,7 @@ async function worker() {
         cost_type: 'free', application_fee: 'none', funding_available: 'yes',
         award_min: floor, award_max: ceil, award_currency: (floor || ceil) ? 'USD' : null, award_text: award ?? 'Not stated in the Grants.gov posting (see the full announcement).',
         deadline: close, availability: 'open', recurrence: 'unknown',
-        application_url: url, website_url: s.fundingDescLinkUrl || url, source_url: url,
+        application_url: url, website_url: /^https?:\/\/\S+$/.test(s.fundingDescLinkUrl ?? '') ? s.fundingDescLinkUrl : url, source_url: url,
         documents_status: 'unknown',
         checked_at: today, source_key: 'grants-gov', source_license: 'US federal government data from Grants.gov (public domain, 17 U.S.C. §105); not endorsed by HHS or the issuing agency', checklist_type: 'grant',
         external_id: `grantsgov:${h.id}`,
@@ -82,7 +83,7 @@ async function worker() {
 await Promise.all([worker(), worker(), worker()]);
 out.sort((a, b) => a.key.localeCompare(b.key));
 mkdirSync('research/opportunities/staging', { recursive: true });
-writeFileSync('research/opportunities/staging/grantsgov.json', JSON.stringify({ batch: `staging-grantsgov-${today}`, format: 3, created: today, source: 'Grants.gov (posted opportunities)', source_key: 'grants-gov', listings: out }, null, 1));
+writeFileSync('research/opportunities/staging/grantsgov.json', JSON.stringify({ batch: `staging-grantsgov-${today}`, format: 3, created: today, source: 'Grants.gov (posted opportunities)', source_key: 'grants-gov', listings: out.map(normalize) }, null, 1));
 const c = (f) => out.filter(f).length;
 console.log(`staged ${out.length}; individuals only ${c((l) => l.applicant_type === 'individual')}; individuals + organisations ${c((l) => l.applicant_type === 'both')}; organisations ${c((l) => l.applicant_type === 'organization')}; with close date ${c((l) => l.deadline)}; with award amount ${c((l) => l.award_max || l.award_min)}; fetch problems ${problems.length}`);
 if (problems.length) console.log(problems.slice(0, 10).join('\n'));

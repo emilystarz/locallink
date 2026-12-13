@@ -5,6 +5,7 @@
 // attribution; type-8 calls are published by third-party projects, who are named as the provider.
 // Read-only. Writes research/opportunities/staging/sedia.json (format 3). Nothing is imported.
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { normalize } from './normalize-staging.mjs';
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const strip = (h) => String(h ?? '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
@@ -60,6 +61,6 @@ for (const r of all) {
   });
 }
 mkdirSync('research/opportunities/staging', { recursive: true });
-writeFileSync('research/opportunities/staging/sedia.json', JSON.stringify({ batch: `staging-sedia-${today}`, format: 3, created: today, source: 'EU Funding & Tenders Portal (open and forthcoming calls)', source_key: 'eu-funding-tenders', listings: out }, null, 1));
+writeFileSync('research/opportunities/staging/sedia.json', JSON.stringify({ batch: `staging-sedia-${today}`, format: 3, created: today, source: 'EU Funding & Tenders Portal (open and forthcoming calls)', source_key: 'eu-funding-tenders', listings: out.map(normalize) }, null, 1));
 const c = (f) => out.filter(f).length;
 console.log(`staged ${out.length}: EU topics ${c((l) => l.type_code === '1')}, JU ${c((l) => l.type_code === '6')}, third-party calls ${c((l) => l.type_code === '8')}; open ${c((l) => l.call_status === 'open')}, forthcoming ${c((l) => l.call_status === 'forthcoming')}; with topic conditions ${c((l) => l._conditions_excerpt)}; skipped ${JSON.stringify(skipped)}`);
