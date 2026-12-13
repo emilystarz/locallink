@@ -38,9 +38,13 @@ def seg(text, start, end):
     n = re.search(end, text[m.end():], re.I)
     return text[m.end(): m.end() + (n.start() if n else 600)].strip(' .:')
 
-def ms(x): return datetime.datetime.fromtimestamp(int(x) / 1000, datetime.timezone.utc).date().isoformat()
+def ms(x):
+    try: return datetime.datetime.fromtimestamp(int(x) / 1000, datetime.timezone.utc).date().isoformat()
+    except (TypeError, ValueError):
+        try: return datetime.datetime.strptime(str(x).strip(), '%d %B %Y').date().isoformat()
+        except ValueError: return '0000-00-00'
 
-records, reasons = [], {}
+records, reasons, rejected = [], {}, []
 for t in json.load(open(src))['topics']:
     tid = t['id']
     if not tid.startswith('HORIZON'): continue
@@ -49,7 +53,7 @@ for t in json.load(open(src))['topics']:
     mgas = [m['abbreviation'] for a in (t['actions'] or []) for tt in a.get('types', []) for m in tt.get('typeOfMGA', [])]
     act = types[0].split()[0].replace('HORIZON-', '') if types else ''
     lump = any(m.endswith('-LS') for m in mgas)
-    budget = [b for v in ((t.get('budget') or {}).get('budgetTopicActionMap') or {}).values() for b in v if b.get('action', '').startswith(tid + ' ')]
+    budget = [b for v in ((t.get('budget') or {}).get('budgetTopicActionMap') or {}).values() for b in (v if isinstance(v, list) else []) if isinstance(b, dict) and b.get('action', '').startswith(tid + ' ')]
     b = budget[0] if budget else None
     why = []
     if act not in NAMES: why.append(f'type of action {act or "unknown"} has its own rules')
@@ -87,6 +91,9 @@ for t in json.load(open(src))['topics']:
     nxt = next((d for d in deadlines if d >= today), None)
     if not nxt: why.append('no future deadline')
     two = (b or {}).get('deadlineModel') == 'two-stage'
+    forthcoming = t.get('status') == 'forthcoming'
+    opens = ms((b or {}).get('plannedOpeningDate')) if b and b.get('plannedOpeningDate') else None
+    if forthcoming and not opens: why.append('forthcoming topic without a planned opening date')
     base_limit = ({'RIA': 45, 'IA': 45, 'CSA': 28} if lump else {'RIA': 40, 'IA': 40, 'CSA': 25}).get(act)
     if own_limit: limit = int(own_limit.group(1))
     elif two: limit = 10
@@ -110,15 +117,15 @@ for t in json.load(open(src))['topics']:
         'subjects': subj, 'language': 'en',
         'organization': {'name': 'European Commission — Horizon Europe', 'website_url': 'https://commission.europa.eu/', 'country_code': 'BE', 'city': 'Brussels'},
         'description': (f"Horizon Europe {NAMES.get(act, act).lower()} topic. " + (f"About €{total/1e6:.1f} million in total for around {b.get('expectedGrants')} grants of up to €{b['maxContribution']/1e6:.2f} million each. " if b and total else '') +
-                        f"{'Two-stage' if two else 'Single-stage'} call; next deadline {nxt}. For organisations, usually applying together as a consortium.") if nxt else 'Horizon Europe topic.',
+                        f"{'Two-stage' if two else 'Single-stage'} call{f'; opens {opens}' if forthcoming and opens else ''}; next deadline {nxt}. For organisations, usually applying together as a consortium.") if nxt else f"Horizon Europe {NAMES.get(act, act).lower()} topic ({'forthcoming' if forthcoming else 'open'}): {t['title'][:150]}. The deadline is not yet published in the official data.",
         'country_code': 'BE', 'city': 'Brussels', 'location_precision': 'country', 'mode': 'remote', 'coverage_level': 'multi_country',
         'eligibility_scope': 'specific_countries', 'eligible_countries': restricted or sorted(set(COUNTRIES + extra)), 'international_applicants': 'yes',
         'audiences': ['professionals'], 'education_levels': [], 'applicant_type': 'organization',
         'eligibility': elig, 'cost_type': 'free', 'application_fee': 'none', 'funding_available': 'yes',
         'award_text': (f"Up to €{b['maxContribution']:,} per grant; call budget €{total:,}; about {b.get('expectedGrants')} grants" + (' (lump sum)' if lump else '')) if b else None,
         'compensation_amount': b['maxContribution'] if b else None, 'compensation_currency': 'EUR',
-        'availability': 'open', 'deadline': nxt, 'recurrence': 'temporary', 'time_commitment': 'unknown',
-        'next_cycle': f"{'Two-stage: first-stage deadline' if two else 'Deadline'} {', '.join(deadlines)} (17:00 Brussels time).",
+        'availability': 'unknown' if forthcoming else 'open', 'deadline': nxt, 'application_opens': opens if forthcoming else None, 'recurrence': 'temporary', 'time_commitment': 'unknown',
+        'next_cycle': (f'Opens for submission {opens}. ' if forthcoming and opens else '') + f"{'Two-stage: first-stage deadline' if two else 'Deadline'} {', '.join(deadlines)} (17:00 Brussels time).",
         'application_url': url, 'website_url': url, 'source_url': url, 'checked_at': today,
         'source_key': 'eu-funding-tenders', 'source_license': 'European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary',
         'checklist_type': 'grant', 'external_id': f'sedia:{tid}', 'documents_status': 'specified',
@@ -140,8 +147,11 @@ for t in json.load(open(src))['topics']:
         rec['verification_note'] = 'Unverified: ' + '; '.join(why) + '.'
         for k in ('documents_status',): rec[k] = 'unknown'
         rec['required_documents'] = []
+    if deadlines and all(d < today for d in deadlines):
+        rejected.append({'key': rec['key'], 'title': rec['title'], 'reason': 'all deadlines in the official data have passed'}); continue
     records.append(rec)
     for w in why: reasons[w] = reasons.get(w, 0) + 1
 json.dump({'batch': f'2026-12-eu-horizon-01', 'format': 3, 'created': today, 'focus': 'Open Horizon Europe topics, checked call by call against their conditions and the 2026-27 General Annexes.', 'listings': records}, open(out, 'w'), ensure_ascii=False, indent=1)
+json.dump({'rejected': rejected}, open(out.replace('.json', '-rejected.json'), 'w'), ensure_ascii=False, indent=1)
 v = sum(r['status'] == 'verified' for r in records)
-print(f'{len(records)} open Horizon topics: {v} verified, {len(records) - v} unverified'); print(json.dumps(reasons, indent=1))
+print(f'{len(rejected)} past-deadline topics rejected; {len(records)} open/forthcoming Horizon topics: {v} verified, {len(records) - v} unverified'); print(json.dumps(reasons, indent=1))
