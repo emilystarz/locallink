@@ -93,7 +93,7 @@ console.log('\n## 5. Does the live API compress map responses?\n');
   const anon = process.env.SUPABASE_ANON_KEY;
   if (!anon) console.log('- anon key not provided; skipped');
   else {
-    const q = `${url}/rest/v1/resources?select=id,title,category,lat,lng,address_public,hours_text&lat=not.is.null&limit=300`;
+    const q = `${url}/rest/v1/resources?select=id,title,category,lat,lng,description,address_public&lat=not.is.null&limit=300`;
     const r = await fetch(q, { headers: { apikey: anon, Authorization: `Bearer ${anon}`, 'Accept-Encoding': 'gzip, br' } });
     const body = Buffer.from(await r.arrayBuffer());
     console.log(`- HTTP ${r.status}; content-encoding: ${r.headers.get('content-encoding') ?? 'none'}; decoded bytes: ${body.length}; rows: ${JSON.parse(body.toString()).length}`);
