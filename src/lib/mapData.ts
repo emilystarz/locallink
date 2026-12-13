@@ -224,7 +224,7 @@ export class PlaceLoader {
 }
 
 export const placeLoader = new PlaceLoader();
-if (typeof document !== 'undefined' && document.documentElement.dataset.llTest === '1') (window as unknown as { __llLoader?: PlaceLoader }).__llLoader = placeLoader;
+if (typeof window !== 'undefined' && (window as unknown as { __LL_TEST__?: boolean }).__LL_TEST__ === true) (window as unknown as { __llLoader?: PlaceLoader }).__llLoader = placeLoader;
 
 /** Places for the visible map area. `layers` decides whether optional-layer places are fetched. */
 export function useMapPlaces(bounds: Bounds | null, showOptional: boolean) {

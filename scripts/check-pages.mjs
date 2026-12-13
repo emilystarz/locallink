@@ -14,7 +14,9 @@ const UA = 'LocalLinkVerifier/1.0 (+https://github.com/emilystarz/locallink; rec
 const OPERATOR_DOMAINS = {
   'toronto-libraries': ['tpl.ca', 'torontopubliclibrary.ca'],
   'nyc-pcc': ['nypl.org', 'bklynlibrary.org', 'queenslibrary.org', 'nycgovparks.org', 'nyc.gov'],
-  'paris-sanisettes': ['paris.fr'],
+  // Paris: the only pages are park pages (url_fiche_equipement) — they describe the park, not the toilet, so they
+  // never confirm a toilet's status. No operator domain is listed, so no Paris record is confirmed by this script.
+  'paris-sanisettes': [],
 };
 const CLOSURE = /(permanently closed|temporarily closed|closed until|closed for (renovation|construction|repairs)|branch is closed|location is closed|fermé définitivement|fermeture définitive|temporairement fermé|actuellement fermé)/i;
 const batch = JSON.parse(readFileSync(file, 'utf8'));
@@ -52,9 +54,9 @@ for (const l of batch.listings) {
   const url = l.website_url;
   const domains = OPERATOR_DOMAINS[l.source_key] ?? [];
   const r = { key: l.key, title: l.title, url: url ?? null, checked_at: new Date().toISOString() };
-  if (!url) { r.outcome = 'no operator page in the data'; results.push(r); continue; }
+  if (!url) { r.outcome = 'no operator page in the data'; results.push(r); console.log(`not confirmed · ${l.title} · ${r.outcome}`); continue; }
   try {
-    if (!(await allowed(url))) { r.outcome = 'robots.txt disallows this page; not fetched'; results.push(r); continue; }
+    if (!(await allowed(url))) { r.outcome = 'robots.txt disallows this page; not fetched'; results.push(r); console.log(`not confirmed · ${l.title} · ${r.outcome}`); continue; }
     await polite(url);
     const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
     r.http = res.status; r.final_url = res.url;

@@ -108,8 +108,8 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
     m.on('moveend', emit);
     m.on('click', (e: L.LeafletMouseEvent) => handlers.current.onMapClick?.(e.latlng.lat, e.latlng.lng));
     map.current = m;
-    // automated map tests set <html data-ll-test="1"> before the page loads; nothing is exposed otherwise
-    if (document.documentElement.dataset.llTest === '1') (window as unknown as { __llMap?: L.Map }).__llMap = m;
+    // automated map tests set window.__LL_TEST__ before the page loads; nothing is exposed otherwise
+    if ((window as unknown as { __LL_TEST__?: boolean }).__LL_TEST__ === true) (window as unknown as { __llMap?: L.Map }).__llMap = m;
     const first = setTimeout(() => {
       if (!alive) return;
       m.invalidateSize();

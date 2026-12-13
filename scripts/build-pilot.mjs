@@ -22,6 +22,7 @@ if (mode === 'select') {
     ...pick(tor, 3, (l) => l.hours_text && !(l.facility_features ?? []).length),
     ...pick(tor, 2, (l) => !l.hours_text),
     ...pick(tor, 3, (l) => /Youth Hub|Digital Innovation Hub|KidsStop/.test(l.description)),
+    ...tor.filter((_, i) => i % 9 === 4),
   ]).slice(0, 12);
   const nycSel = uniq([
     ...pick(nyc, 3, (l) => rule(l) === 'nypl-computers'), ...pick(nyc, 2, (l) => rule(l) === 'bpl-computers'),

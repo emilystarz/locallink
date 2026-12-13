@@ -21,7 +21,7 @@ const NETWORKS = {
 async function session({ viewport, network = 'none', cpu = 1, label }) {
   const browser = await chromium.launch({ channel: 'chrome', args: ['--no-sandbox', '--enable-precise-memory-info'] }).catch(() => chromium.launch());
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, isMobile: viewport.width < 500, hasTouch: viewport.width < 500 });
-  await ctx.addInitScript(() => { document.documentElement.dataset.llTest = '1'; });
+  await ctx.addInitScript(() => { window.__LL_TEST__ = true; });
   await ctx.route(/tile\.openstreetmap\.org|nominatim\.openstreetmap\.org/, (r) => r.abort());
   const page = await ctx.newPage();
   const cdp = await ctx.newCDPSession(page);
