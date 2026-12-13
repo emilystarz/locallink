@@ -1,0 +1,1537 @@
+{
+ "batch": "2026-12-services-01",
+ "format": 2,
+ "created": "2026-12-13",
+ "focus": "Hand-verified national helplines and support services (official pages opened)",
+ "listings": [
+  {
+   "key": "us-988-lifeline",
+   "status": "verified",
+   "title": "988 Suicide & Crisis Lifeline",
+   "category": "crisis_helpline",
+   "country_code": "US",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Vibrant Emotional Health (administrator), funded by SAMHSA",
+    "website_url": "https://988lifeline.org/",
+    "country_code": "US"
+   },
+   "description": "Free, confidential support 24/7 for anyone in emotional distress, a suicidal crisis or a substance-use crisis, or worried about someone else. Call or text 988, or chat online; calls are answered by a national network of more than 200 local crisis centers.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "text",
+    "chat",
+    "video"
+   ],
+   "coverage_level": "country",
+   "service_area": "All U.S. states, territories and tribal lands",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "en",
+    "es"
+   ],
+   "contact_phone": "988",
+   "website_url": "https://988lifeline.org/",
+   "source_url": "https://www.samhsa.gov/mental-health/988/faqs",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.samhsa.gov/mental-health/988/faqs",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "access_requirements": "No payment, insurance or personal information required. Spanish: press 2 or text AYUDA. Veterans: press 1 or text 838255. Deaf/hard of hearing: 988 by videophone (ASL).",
+   "details": "Interpreters are available in more than 240 languages on calls."
+  },
+  {
+   "key": "gb-samaritans-116123",
+   "status": "verified",
+   "title": "Samaritans helpline (116 123)",
+   "category": "crisis_helpline",
+   "country_code": "GB",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Samaritans",
+    "website_url": "https://www.samaritans.org/",
+    "country_code": "GB"
+   },
+   "description": "Samaritans volunteers listen without judgement to anyone who is struggling to cope, any time of day or night. Calls to 116 123 are free from landlines and mobiles, including pay-as-you-go phones with no credit. Some local branches also offer face-to-face support.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "in_person"
+   ],
+   "coverage_level": "country",
+   "service_area": "United Kingdom (branches across the UK and Ireland)",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "en"
+   ],
+   "contact_phone": "116 123",
+   "website_url": "https://www.samaritans.org/",
+   "source_url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "Online chat is a pilot and was not available when checked; the UK email service has closed."
+  },
+  {
+   "key": "gb-samaritans-welsh-line",
+   "status": "verified",
+   "title": "Samaritans Welsh Language Line (Llinell Gymraeg)",
+   "category": "crisis_helpline",
+   "country_code": "GB",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Samaritans",
+    "website_url": "https://www.samaritans.org/",
+    "country_code": "GB"
+   },
+   "description": "Free emotional support line in Welsh from Samaritans, for anyone who would rather talk in Welsh about whatever is troubling them. Part of the Samaritans listening service.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "Wales / United Kingdom",
+   "hours_text": null,
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "cy"
+   ],
+   "contact_phone": "0808 164 0123",
+   "website_url": "https://www.samaritans.org/",
+   "source_url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "au-lifeline-131114",
+   "status": "verified",
+   "title": "Lifeline Australia crisis support (13 11 14)",
+   "category": "crisis_helpline",
+   "country_code": "AU",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Lifeline Australia",
+    "website_url": "https://www.lifeline.org.au/",
+    "country_code": "AU"
+   },
+   "description": "24-hour crisis support and suicide prevention for all Australians experiencing emotional distress: call 13 11 14, text 0477 13 11 14, or chat online at any time. In a life-threatening emergency, call Triple Zero (000).",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "AU"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "text",
+    "chat"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of Australia",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "unknown",
+   "languages_served": [
+    "en"
+   ],
+   "contact_phone": "13 11 14",
+   "website_url": "https://www.lifeline.org.au/",
+   "source_url": "https://www.lifeline.org.au/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.lifeline.org.au/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours"
+    ]
+   },
+   "details": "Text line: 0477 13 11 14."
+  },
+  {
+   "key": "ca-kids-help-phone",
+   "status": "verified",
+   "title": "Kids Help Phone",
+   "category": "crisis_helpline",
+   "country_code": "CA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Kids Help Phone",
+    "website_url": "https://kidshelpphone.ca/",
+    "country_code": "CA"
+   },
+   "description": "Free, confidential and anonymous counselling for kids, teens and young adults across Canada, 24/7. Call 1-800-668-6868 for a professional counsellor in English or French (interpreters for 100+ languages), or text CONNECT to 686868 for a volunteer crisis responder.",
+   "eligibility": "Kids, teens and young adults anywhere in Canada.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "CA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "children",
+    "teens",
+    "young_adults"
+   ],
+   "access_methods": [
+    "phone",
+    "text",
+    "chat"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of Canada",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "en",
+    "fr"
+   ],
+   "contact_phone": "1-800-668-6868",
+   "website_url": "https://kidshelpphone.ca/",
+   "source_url": "https://kidshelpphone.ca/call/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://kidshelpphone.ca/call/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "access_requirements": "Indigenous callers can press 3; text FIRST NATIONS, INUIT or METIS to 686868 to ask for an Indigenous crisis responder when available."
+  },
+  {
+   "key": "br-cvv-188",
+   "status": "verified",
+   "title": "CVV – Centro de Valorização da Vida (188)",
+   "category": "crisis_helpline",
+   "country_code": "BR",
+   "mode": "remote",
+   "language": "pt",
+   "organization": {
+    "name": "Centro de Valorização da Vida (CVV)",
+    "website_url": "https://cvv.org.br/",
+    "country_code": "BR"
+   },
+   "description": "Apoio emocional e prevenção do suicídio por voluntários, gratuito e sigiloso, 24 horas. Ligação gratuita para o 188 de qualquer lugar do Brasil (acordo com o Ministério da Saúde), além de chat e e-mail no site e atendimento presencial em postos.",
+   "eligibility": "Qualquer pessoa no Brasil.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "BR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "email",
+    "in_person"
+   ],
+   "coverage_level": "country",
+   "service_area": "Todo o Brasil",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "pt"
+   ],
+   "contact_phone": "188",
+   "website_url": "https://cvv.org.br/",
+   "source_url": "https://cvv.org.br/wp-content/uploads/2025/05/RelatorioCVV_1Tri_2025.pdf",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://cvv.org.br/wp-content/uploads/2025/05/RelatorioCVV_1Tri_2025.pdf",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "in-tele-manas-14416",
+   "status": "verified",
+   "title": "Tele MANAS national mental health helpline (14416)",
+   "category": "mental_health_service",
+   "country_code": "IN",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Ministry of Health and Family Welfare, Government of India",
+    "website_url": "https://telemanas.mohfw.gov.in/",
+    "country_code": "IN"
+   },
+   "description": "Free 24x7 tele-mental health counselling from the Government of India. Call the toll-free number 14416 (or 1-800-89-14416) and choose your language; calls are routed to Tele MANAS cells in each state and union territory, with referral to services when needed.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "IN"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "All States and Union Territories of India",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "14416",
+   "website_url": "https://telemanas.mohfw.gov.in/",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2100593",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2100593",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "Available in 20 languages based on the languages chosen by each state (as of February 2025). Alternative number 1-800-89-14416."
+  },
+  {
+   "key": "es-linea-024",
+   "status": "verified",
+   "title": "Línea 024 de atención a la conducta suicida",
+   "category": "crisis_helpline",
+   "country_code": "ES",
+   "mode": "remote",
+   "language": "es",
+   "organization": {
+    "name": "Ministerio de Sanidad (Gobierno de España)",
+    "website_url": "https://www.sanidad.gob.es/linea024/",
+    "country_code": "ES"
+   },
+   "description": "Línea telefónica gratuita, confidencial y de alcance nacional, disponible las 24 horas los 365 días del año, para personas con ideación o conducta suicida y para sus familiares y allegados. También hay chat (Cruz Roja) y atención en lengua de signos por videointerpretación.",
+   "eligibility": "Personas con pensamientos o conducta suicida, y sus familiares y allegados.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ES"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "video"
+   ],
+   "coverage_level": "country",
+   "service_area": "Toda España",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "es"
+   ],
+   "contact_phone": "024",
+   "website_url": "https://www.sanidad.gob.es/linea024/",
+   "source_url": "https://www.sanidad.gob.es/linea024/home.htm",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.sanidad.gob.es/linea024/home.htm",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "fr-3114",
+   "status": "verified",
+   "title": "3114 – numéro national de prévention du suicide",
+   "category": "crisis_helpline",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "Ministère chargé de la santé",
+    "website_url": "https://3114.fr/",
+    "country_code": "FR"
+   },
+   "description": "Numéro national gratuit et confidentiel, accessible 24h/24 et 7j/7 depuis toute la France (métropole et outre-mer). Des professionnels du soin répondent aux personnes en détresse ou ayant des idées suicidaires, à leurs proches, aux personnes endeuillées par un suicide et aux professionnels.",
+   "eligibility": "Personnes en détresse, leurs proches, personnes endeuillées, professionnels.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "France métropolitaine et outre-mer",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "fr"
+   ],
+   "contact_phone": "3114",
+   "website_url": "https://3114.fr/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "fr-sos-amitie",
+   "status": "verified",
+   "title": "SOS Amitié – écoute 24h/24",
+   "category": "crisis_helpline",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "SOS Amitié",
+    "website_url": "https://www.sos-amitie.com/",
+    "country_code": "FR"
+   },
+   "description": "Service d'écoute bienveillant, gratuit, anonyme et confidentiel pour toute personne traversant une période difficile : par téléphone 24h/24 et 7j/7, par chat tous les jours de 13h à 3h, et par messagerie. Une ligne répond en anglais.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "email"
+   ],
+   "coverage_level": "country",
+   "service_area": "France",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "fr",
+    "en"
+   ],
+   "contact_phone": "09 72 39 40 50",
+   "website_url": "https://www.sos-amitie.com/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "Ligne en anglais : 01 46 21 46 46."
+  },
+  {
+   "key": "fr-fil-sante-jeunes",
+   "status": "verified",
+   "title": "Fil Santé Jeunes",
+   "category": "youth_service",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "Fil Santé Jeunes (École des Parents et des Éducateurs)",
+    "website_url": "https://www.filsantejeunes.com/",
+    "country_code": "FR"
+   },
+   "description": "Écoute anonyme et gratuite pour les 12-25 ans sur la santé, le bien-être, la sexualité, les relations et le mal-être : par téléphone tous les jours de 9h à 23h et par chat individuel de 9h à 22h.",
+   "eligibility": "Jeunes de 12 à 25 ans.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "teens",
+    "young_adults"
+   ],
+   "access_methods": [
+    "phone",
+    "chat"
+   ],
+   "coverage_level": "country",
+   "service_area": "France",
+   "hours_text": "Tous les jours 9h–23h (chat 9h–22h)",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "fr"
+   ],
+   "contact_phone": "0 800 235 236",
+   "website_url": "https://www.filsantejeunes.com/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "min_age": 12,
+   "max_age": 25
+  },
+  {
+   "key": "fr-suicide-ecoute",
+   "status": "verified",
+   "title": "Suicide Écoute",
+   "category": "crisis_helpline",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "Suicide Écoute",
+    "website_url": "https://www.suicide-ecoute.fr/",
+    "country_code": "FR"
+   },
+   "description": "Écoute anonyme 24h/24 et 7j/7 pour les personnes confrontées au suicide : personnes ayant des idées suicidaires, proches inquiets ou personnes endeuillées.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "France",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "unknown",
+   "languages_served": [
+    "fr"
+   ],
+   "contact_phone": "01 45 39 40 00",
+   "website_url": "https://www.suicide-ecoute.fr/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours"
+    ]
+   }
+  },
+  {
+   "key": "fr-sos-suicide-phenix",
+   "status": "verified",
+   "title": "SOS Suicide Phénix",
+   "category": "crisis_helpline",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "SOS Suicide Phénix",
+    "website_url": "https://www.sos-suicide-phenix.org/",
+    "country_code": "FR"
+   },
+   "description": "Accueil et écoute anonyme de toute personne confrontée à la question du suicide, par téléphone de 13h à 23h et par messagerie sur le site de l'association.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "email"
+   ],
+   "coverage_level": "country",
+   "service_area": "France",
+   "hours_text": "13h–23h",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "unknown",
+   "languages_served": [
+    "fr"
+   ],
+   "contact_phone": "01 40 44 46 45",
+   "website_url": "https://www.sos-suicide-phenix.org/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours"
+    ]
+   }
+  },
+  {
+   "key": "fr-phare-enfants-parents",
+   "status": "verified",
+   "title": "Phare Enfants-Parents",
+   "category": "family_childcare",
+   "country_code": "FR",
+   "mode": "remote",
+   "language": "fr",
+   "organization": {
+    "name": "Phare Enfants-Parents",
+    "website_url": "https://www.phare.org/",
+    "country_code": "FR"
+   },
+   "description": "Écoute pour les parents inquiets et les jeunes en souffrance, en prévention du mal-être et du suicide des jeunes : par téléphone du lundi au vendredi de 10h à 17h et par messagerie.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "FR"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "families",
+    "teens"
+   ],
+   "access_methods": [
+    "phone",
+    "email"
+   ],
+   "coverage_level": "country",
+   "service_area": "France",
+   "hours_text": "Lundi–vendredi 10h–17h",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "unknown",
+   "languages_served": [
+    "fr"
+   ],
+   "contact_phone": "01 43 46 00 62",
+   "website_url": "https://www.phare.org/",
+   "source_url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.sante.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours"
+    ]
+   }
+  },
+  {
+   "key": "de-telefonseelsorge",
+   "status": "verified",
+   "title": "TelefonSeelsorge",
+   "category": "crisis_helpline",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "TelefonSeelsorge (evangelische und katholische Kirche)",
+    "website_url": "https://www.telefonseelsorge.de/",
+    "country_code": "DE"
+   },
+   "description": "Kostenlose, anonyme Gespräche rund um die Uhr für alle Menschen in Krisen, bei Einsamkeit, Konflikten, Krankheit oder Verlust – per Telefon, E-Mail und Chat sowie persönlich in Beratungsstellen vor Ort.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "email",
+    "in_person"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "de"
+   ],
+   "contact_phone": "0800 111 0 111",
+   "website_url": "https://www.telefonseelsorge.de/",
+   "source_url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "Weitere Nummern: 0800 111 0 222 und 116 123.",
+   "additional_sources": [
+    "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/seelische-gesundheit/krisenhilfe"
+   ]
+  },
+  {
+   "key": "de-hilfetelefon-gewalt-gegen-frauen",
+   "status": "verified",
+   "title": "Hilfetelefon „Gewalt gegen Frauen“",
+   "category": "family_violence_support",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "Bundesamt für Familie und zivilgesellschaftliche Aufgaben (BMFSFJ)",
+    "website_url": "https://www.hilfetelefon.de/",
+    "country_code": "DE"
+   },
+   "description": "Bundesweites Hilfetelefon für Frauen, die Gewalt erleben, sowie für Angehörige, Freundinnen und Fachkräfte: anonym, kostenfrei, rund um die Uhr an 365 Tagen, per Telefon und Online-Beratung, in 17 Sprachen und mit Gebärdensprachdolmetschung.",
+   "eligibility": "Frauen, die von Gewalt betroffen sind, sowie ihr Umfeld und Fachkräfte – aller Nationalitäten, mit und ohne Behinderung.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "women"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "email",
+    "video"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "08000 116 016",
+   "website_url": "https://www.hilfetelefon.de/",
+   "source_url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "additional_sources": [
+    "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618"
+   ]
+  },
+  {
+   "key": "de-nummer-gegen-kummer-116111",
+   "status": "verified",
+   "title": "Nummer gegen Kummer – Kinder- und Jugendtelefon (116 111)",
+   "category": "youth_service",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "Nummer gegen Kummer e.V.",
+    "website_url": "https://www.nummergegenkummer.de/",
+    "country_code": "DE"
+   },
+   "description": "Anonyme und kostenlose Beratung für Kinder und Jugendliche zu allem, was sie bedrückt: telefonisch montags bis samstags von 14 bis 20 Uhr (samstags beraten Jugendliche Jugendliche), dazu Beratung per E-Mail und Chat.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "children",
+    "teens"
+   ],
+   "access_methods": [
+    "phone",
+    "chat",
+    "email"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": "Mo–Sa 14–20 Uhr",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "de"
+   ],
+   "contact_phone": "116 111",
+   "website_url": "https://www.nummergegenkummer.de/",
+   "source_url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "de-elterntelefon",
+   "status": "verified",
+   "title": "Elterntelefon (Nummer gegen Kummer)",
+   "category": "family_childcare",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "Nummer gegen Kummer e.V.",
+    "website_url": "https://www.nummergegenkummer.de/",
+    "country_code": "DE"
+   },
+   "description": "Anonyme, kostenlose telefonische Beratung für Eltern und Erziehende bei Sorgen um das Kind, Überforderung oder Problemen im Familienalltag.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "families",
+    "caregivers"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": "Mo–Fr 9–17 Uhr, Di und Do zusätzlich bis 19 Uhr",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "de"
+   ],
+   "contact_phone": "0800 111 0 550",
+   "website_url": "https://www.nummergegenkummer.de/",
+   "source_url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "de-silbernetz",
+   "status": "unverified",
+   "title": "Silbernetz – Telefon gegen Einsamkeit im Alter",
+   "category": "older_adult_service",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "Silbernetz e.V.",
+    "website_url": "https://www.silbernetz.org/",
+    "country_code": "DE"
+   },
+   "description": "Kostenloses, anonymes Gesprächstelefon für Menschen ab 60, besonders für Einsame, täglich von 8 bis 22 Uhr; dazu ein Freundschaftsdienst mit wöchentlichen Anrufen durch Ehrenamtliche.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "older_adults"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": "Täglich 8–22 Uhr",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "de"
+   ],
+   "contact_phone": "0800 4 70 80 90",
+   "website_url": "https://www.silbernetz.org/",
+   "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "hours",
+     "cost"
+    ]
+   },
+   "verification_note": "Listed on an undated German federal government archive page; current operation and hours not confirmed on a current official page."
+  },
+  {
+   "key": "de-krisenchat",
+   "status": "unverified",
+   "title": "krisenchat – Krisenberatung per Chat für unter 25-Jährige",
+   "category": "crisis_helpline",
+   "country_code": "DE",
+   "mode": "remote",
+   "language": "de",
+   "organization": {
+    "name": "krisenchat gGmbH",
+    "website_url": "https://krisenchat.de/",
+    "country_code": "DE"
+   },
+   "description": "Kostenlose, vertrauliche Krisenberatung per Chat für junge Menschen unter 25 in ganz Deutschland, rund um die Uhr, ohne Anmeldung und Wartezeit, durch geschulte Ehrenamtliche.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "DE"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "teens",
+    "young_adults"
+   ],
+   "access_methods": [
+    "chat"
+   ],
+   "coverage_level": "country",
+   "service_area": "Ganz Deutschland",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [
+    "de"
+   ],
+   "contact_phone": null,
+   "website_url": "https://krisenchat.de/",
+   "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "hours",
+     "cost"
+    ]
+   },
+   "verification_note": "Listed on an undated German federal government archive page; not yet confirmed on its own current website."
+  },
+  {
+   "key": "za-sadag-suicide-crisis",
+   "status": "verified",
+   "title": "Suicide Crisis Helpline (SADAG)",
+   "category": "crisis_helpline",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free 24-hour suicide crisis line run by SADAG for anyone in South Africa who is in distress, thinking about suicide or worried about someone. SADAG is South Africa's leading mental health advocacy organisation.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 567 567",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "additional_sources": [
+    "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf"
+   ]
+  },
+  {
+   "key": "za-dsd-substance-abuse-helpline",
+   "status": "verified",
+   "title": "Department of Social Development Substance Abuse Helpline",
+   "category": "substance_use_support",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "Department of Social Development (with SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free 24-hour helpline for people struggling with alcohol or drug use and their families, with counselling and referral to treatment. Also reachable by SMS.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "text"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 12 13 14",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "SMS 32312.",
+   "additional_sources": [
+    "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf"
+   ]
+  },
+  {
+   "key": "za-cipla-mental-health-helpline",
+   "status": "verified",
+   "title": "Cipla Mental Health Helpline (SADAG)",
+   "category": "mental_health_service",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free 24-hour mental health helpline listed by SADAG for anyone dealing with depression, anxiety or other mental health concerns. Also reachable by SMS, and by WhatsApp during office hours.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone",
+    "text",
+    "chat"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 456 789",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "SMS 31393; WhatsApp 076 882 2775 (8am–5pm)."
+  },
+  {
+   "key": "za-healthcare-workers-care-network",
+   "status": "verified",
+   "title": "Healthcare Workers Care Network Helpline (SADAG)",
+   "category": "mental_health_service",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free 24-hour helpline offering mental health support for healthcare workers in South Africa, listed among SADAG's emergency helplines. Also reachable by SMS.",
+   "eligibility": "Healthcare workers.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "professionals"
+   ],
+   "access_methods": [
+    "phone",
+    "text"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": null,
+   "open_24_7": true,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 21 21 21",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   },
+   "details": "SMS 43001."
+  },
+  {
+   "key": "za-dr-reddys-mental-health-helpline",
+   "status": "verified",
+   "title": "Dr Reddy's Mental Health Helpline (SADAG)",
+   "category": "mental_health_service",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free mental health helpline listed by SADAG, open every day from 8am to 8pm, for anyone in South Africa who needs to talk about their mental health.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": "8am–8pm",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 21 22 23",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "za-adhd-helpline",
+   "status": "verified",
+   "title": "ADHD Helpline (SADAG)",
+   "category": "disability_support",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free helpline listed by SADAG, open 8am to 8pm, for people with ADHD and for parents and families looking for information and support.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "families",
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": "8am–8pm",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 55 44 33",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  },
+  {
+   "key": "za-police-trauma-helpline",
+   "status": "verified",
+   "title": "Pharma Dynamics Police & Trauma Helpline (SADAG)",
+   "category": "mental_health_service",
+   "country_code": "ZA",
+   "mode": "remote",
+   "language": "en",
+   "organization": {
+    "name": "South African Depression and Anxiety Group (SADAG)",
+    "website_url": "https://www.sadag.org/",
+    "country_code": "ZA"
+   },
+   "description": "Toll-free helpline listed by SADAG, open 8am to 8pm, offering support for police officers and for people affected by trauma.",
+   "eligibility": "Anyone in the country can use it; no referral or registration needed.",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "ZA"
+   ],
+   "recurrence": "ongoing",
+   "availability": "ongoing",
+   "audiences": [
+    "professionals",
+    "all_ages"
+   ],
+   "access_methods": [
+    "phone"
+   ],
+   "coverage_level": "country",
+   "service_area": "All of South Africa",
+   "hours_text": "8am–8pm",
+   "open_24_7": null,
+   "appointment": "not_needed",
+   "cost_type": "free",
+   "languages_served": [],
+   "contact_phone": "0800 20 50 26",
+   "website_url": "https://www.sadag.org/",
+   "source_url": "https://sadag.org/",
+   "checked_at": "2026-12-13",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://sadag.org/",
+    "checked_fields": [
+     "exists",
+     "operator",
+     "location_or_coverage",
+     "eligibility",
+     "access",
+     "status",
+     "hours",
+     "cost"
+    ]
+   }
+  }
+ ]
+}

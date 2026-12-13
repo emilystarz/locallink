@@ -216,7 +216,7 @@ export const SOURCES = {
       const lat = num(r._lat), lng = num(r._lng); if (lat == null || lng == null) return { skip: 'no location' };
       const name = tidy(r.NOMBRE ?? r.nombre ?? r.Nombre);
       if (!name) return { skip: 'no name' };
-      const addr = tidy(r.DIRECCION ?? r.direccion ?? r.DOMICILIO ?? r.domicilio);
+      const addr = tidy(r.DIRECCION ?? r.direccion ?? r.DOMICILIO ?? r.domicilio ?? r.direccion_normalizada ?? r.DIRECCION_NORMALIZADA ?? [r.CALLE ?? r.calle, r.ALTURA ?? r.altura].filter(Boolean).join(' '));
       const barrio = tidy(r.BARRIO ?? r.barrio);
       const tipo = tidy(r.TIPO ?? r.tipo ?? r.FUNCION ?? r.funcion);
       return {
@@ -327,6 +327,7 @@ export const SOURCES = {
       const lat = num(r['緯度']), lng = num(r['經度']); if (lat == null || lng == null || lat < 20) return { skip: 'no location' };
       const name = tidy(r['公廁名稱']); if (!name) return { skip: 'no name' };
       const kind = tidy(r['公廁類別']);
+      if (/餐飲/.test(kind)) return { skip: `customer toilet: ${kind}` };
       const a11y = num(r['無障礙廁座數']) ?? 0, family = num(r['親子廁座數']) ?? 0, seats = num(r['座數']);
       return {
         key: `taipei-wc-${Math.round(lat * 1e5)}-${Math.round(lng * 1e5)}`,

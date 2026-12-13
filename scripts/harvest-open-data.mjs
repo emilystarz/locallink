@@ -25,6 +25,7 @@ for (const name of names) {
   const fresh = age != null && age <= 12;
   console.log(`  ${rows.length} records · dataset updated ${modified ?? 'unknown'}${age != null ? ` (${age.toFixed(1)} months ago)` : ''}`);
   const skipped = {}; const listings = []; const bad = [];
+  if (rows[0]) console.log(`  fields: ${Object.keys(rows[0]).join(', ')}`);
   for (const r of rows) {
     let m;
     try { m = src.map(r); } catch (e) { m = { skip: `mapping error: ${e.message}` }; }

@@ -120,7 +120,9 @@ export function validateListing(l, { strict = false } = {}) {
   if (l.min_age != null && l.max_age != null && l.min_age > l.max_age) p.push('min_age > max_age');
   if (l.grade_min != null && (l.grade_min < 1 || l.grade_min > 13)) p.push('grade_min out of 1–13');
   if (l.grade_max != null && (l.grade_max < 1 || l.grade_max > 13)) p.push('grade_max out of 1–13');
-  if (l.description && l.description.length < 80) p.push('description too short to be useful (< 80 chars)');
+  // Chinese, Japanese and Korean say the same in far fewer characters
+  const minDesc = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(l.description ?? '') ? 30 : 80;
+  if (l.description && l.description.length < minDesc) p.push(`description too short to be useful (< ${minDesc} chars)`);
   if (l.description && l.description.length > 3000) p.push('description too long');
   if (l.status === 'verified' && !l.checked_at) p.push('verified listings need checked_at');
   if (l.status === 'unverified' && !l.verification_note) p.push('unverified listings should explain what is unconfirmed (verification_note)');
@@ -262,10 +264,16 @@ export function metres(aLat, aLng, bLat, bLng) {
 const isPlace = (l) => KIND[l.category] === 'place' && typeof l.lat === 'number' && typeof l.lng === 'number';
 /** Physical places are compared by position: same kind of place within 25 m is the same place.
  *  Text similarity is not used for them (two toilets on the same street have near-identical names). */
+// unnamed street furniture: position alone identifies it
+const ANONYMOUS_PLACES = ['public_toilet', 'drinking_water', 'charging_station', 'community_fridge', 'recycling_facility'];
 export function placeDuplicateReason(a, b) {
   if (a.category !== b.category || typeof b.lat !== 'number') return '';
   const d = metres(a.lat, a.lng, b.lat, b.lng);
-  return d <= 25 ? `same kind of place ${Math.round(d)} m away` : '';
+  if (ANONYMOUS_PLACES.includes(a.category)) return d <= 20 ? `same kind of place ${Math.round(d)} m away` : '';
+  // named places (libraries, community centres…): several can share a building, so the names must match too
+  const sim = similarity(a.title, b.title);
+  if ((d <= 60 && sim >= 0.5) || (d <= 5 && sim >= 0.2) || (d <= 100 && normKey(a.title) === normKey(b.title))) return `same place ${Math.round(d)} m away with a similar name`;
+  return '';
 }
 
 export function duplicateReason(a, b) {
