@@ -73,7 +73,7 @@ const avail = await distinct('resources', 'availability'); console.log(`- availa
 const okAvail = ['open', 'rolling', 'ongoing', 'closed', 'unknown', 'temporarily_closed', 'permanently_closed'];
 const badAvail = Object.keys(avail).filter(v => !okAvail.includes(v));
 if (badAvail.length) problems.push(`availability values 004's check would reject: ${badAvail.join(', ')}`);
-console.log(`- status values: ${JSON.stringify(await distinct('resources', 'status'))}`);
+console.log(`- verification_status values: ${JSON.stringify(await distinct('resources', 'verification_status'))}`);
 console.log(`- hidden: ${JSON.stringify(await distinct('resources', 'hidden'))}`);
 for (const [t, col] of [['corrections', 'field'], ['corrections', 'status'], ['verification_evidence', 'status_set']]) {
   try { console.log(`- ${t}.${col}: ${JSON.stringify(await distinct(t, col))}`); } catch (e) { console.log(`- ${t}.${col}: ${e.message}`); }
