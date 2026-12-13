@@ -7,17 +7,19 @@ export const CATEGORIES = [
   'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship', 'career_development', 'workshop',
   'conference', 'education_program', 'tutoring', 'exchange', 'community_project', 'grant_award', 'community_resource',
   'support_service', 'event',
+  // migration 005
+  'citizen_science', 'public_consultation', 'artist_residency', 'call_for_submissions', 'incubator_accelerator',
   // community services (migration 004)
   'food_assistance', 'basic_needs', 'crisis_helpline', 'mental_health_service', 'peer_support_group', 'health_clinic',
   'substance_use_support', 'housing_assistance', 'family_violence_support', 'legal_aid', 'financial_assistance', 'public_benefits',
   'employment_service', 'small_business_support', 'adult_learning', 'digital_inclusion', 'immigrant_refugee_support',
   'disability_support', 'youth_service', 'older_adult_service', 'family_childcare', 'caregiver_support', 'transport_assistance',
   'disaster_relief', 'civic_consumer_help', 'arts_culture_program', 'sports_recreation_program', 'social_group',
-  'environment_conservation', 'animal_welfare',
+  'environment_conservation', 'animal_welfare', 'paperwork_help', 'tax_help',
   // useful public places
   'community_center', 'library', 'public_toilet', 'drinking_water', 'community_fridge', 'community_garden',
   'park_recreation_facility', 'cooling_warming_center', 'free_wifi_computers', 'charging_station', 'makerspace',
-  'study_work_space', 'information_center', 'recycling_facility',
+  'study_work_space', 'information_center', 'recycling_facility', 'library_of_things', 'repair_cafe', 'public_shower',
   // organizations
   'community_organization',
 ];

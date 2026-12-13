@@ -4,7 +4,8 @@ import {
   Sprout, Gift, Plane, Utensils, Shirt, PhoneCall, Brain, HeartHandshake, Stethoscope, Pill, BedDouble, ShieldAlert,
   Scale, Banknote, FileText, BriefcaseBusiness, Store, BookOpenText, Wifi, Languages, Accessibility, Smile, Baby, HandHelping,
   Bus, Siren, Gavel, Palette, Dumbbell, Coffee, Leaf, PawPrint, Building2, Library, Toilet, Droplet, Refrigerator, Flower2,
-  Trees, Thermometer, PlugZap, Hammer, Laptop, Info, Recycle, Building,
+  Trees, Thermometer, PlugZap, Hammer, Laptop, Info, Recycle, Building, Microscope, Vote, Brush, Send, Rocket,
+  FileCheck, Calculator, Package, ShowerHead,
   type LucideIcon,
 } from 'lucide-react';
 import type { Category } from './types';
@@ -79,6 +80,16 @@ export const CATEGORY_META: Record<Category, { color: string; Icon: LucideIcon }
   information_center: { color: '#64748b', Icon: Info },
   recycling_facility: { color: '#15803d', Icon: Recycle },
   community_organization: { color: '#0f766e', Icon: Building },
+  citizen_science: { color: '#0e7490', Icon: Microscope },
+  public_consultation: { color: '#334155', Icon: Vote },
+  artist_residency: { color: '#9333ea', Icon: Brush },
+  call_for_submissions: { color: '#7c3aed', Icon: Send },
+  incubator_accelerator: { color: '#9a3412', Icon: Rocket },
+  paperwork_help: { color: '#475569', Icon: FileCheck },
+  tax_help: { color: '#a16207', Icon: Calculator },
+  library_of_things: { color: '#0f766e', Icon: Package },
+  repair_cafe: { color: '#b45309', Icon: Wrench },
+  public_shower: { color: '#0891b2', Icon: ShowerHead },
 };
 
 export function CategoryIcon({ category, size = 16 }: { category: Category; size?: number }) {

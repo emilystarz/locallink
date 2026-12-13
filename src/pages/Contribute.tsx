@@ -33,6 +33,8 @@ const emptyOrg = {
   address_public: '', city: '', region: '', postal_code: '', country_code: '', language: 'en',
 };
 
+const NEW_IN_005 = new Set(['citizen_science', 'public_consultation', 'artist_residency', 'call_for_submissions', 'incubator_accelerator', 'paperwork_help', 'tax_help', 'library_of_things', 'repair_cafe', 'public_shower']);
+
 export default function Contribute() {
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
@@ -186,7 +188,8 @@ export default function Contribute() {
   }
 
   const original = new Set(CATEGORIES.slice(0, CATEGORIES.indexOf('food_assistance')));
-  const offered = CATEGORIES.filter((c) => v4 || original.has(c));
+  const v5 = resources.some((x) => 'source_key' in x);
+  const offered = CATEGORIES.filter((c) => (v5 || !NEW_IN_005.has(c)) && (v4 || original.has(c)));
   const groups: { title: string; items: { k: Kind; label: string; icon: React.ReactNode }[] }[] = LISTING_TYPES.map((lt) => ({
     title: t(`kind.${lt}`),
     items: offered.filter((c) => kindOf(c) === lt).map((c) => ({ k: c as Kind, label: t(`category.${c}`), icon: <CategoryIcon category={c} size={16} /> })),

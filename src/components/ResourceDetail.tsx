@@ -11,6 +11,7 @@ import { CategoryTag, SourceBadge, StatusBadge } from './Badges';
 import Reviews from './Reviews';
 import { CorrectionDialog, ReportDialog } from './Dialogs';
 import { Notice } from './ui';
+import { DocumentsSection, FacilitySection, FundingSection, ProvenanceSection } from './DetailExtras';
 
 function FactSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -263,6 +264,10 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
       </FactSection>
       </>)}
 
+      {isOpp && <FundingSection r={r} />}
+      <DocumentsSection r={r} />
+      {(kind === 'place' || kind === 'service') && <FacilitySection r={r} />}
+
       <FactSection title={t('opp.secLinks')}>
         {safeUrl(r.application_url) && (
           <Fact label={t('opp.apply')}><a href={safeUrl(r.application_url)!} target="_blank" rel={relLinks}>{hostOf(r.application_url)} <ExternalLink size={12} aria-hidden /></a></Fact>
@@ -293,6 +298,8 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
           {peopleSent && <div className="muted small">{t('detail.sentBy', { name: (r.submitted_by && displayNames[r.submitted_by]) || t('detail.aMember') })}</div>}
         </Fact>
       </FactSection>
+
+      <ProvenanceSection r={r} />
 
       <p className="detail__counts muted small">
         {t('detail.reviewCount', { count: r.review_count })} · {t('detail.recommendations', { count: r.recommendation_count })}

@@ -86,6 +86,16 @@ export default function Explore() {
     [filtered],
   );
 
+  // Licence notices for the sources whose records are on the map, plus a link to every source's terms.
+  const dataAttribution = useMemo(() => {
+    const odbl = new Set<string>();
+    for (const r of filtered) if (r.lat != null && r.source_license && /odbl|open database/i.test(r.source_license)) odbl.add(r.source_key ?? '');
+    const esc = (x: string) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const parts = [`<a href="#/sources">${esc(t('x.sourcesLink'))}</a>`];
+    if (odbl.size) parts.push(esc(t('x.mapOdbl')));
+    return parts.join(' · ');
+  }, [filtered, t]);
+
   const inView = useMemo(() => {
     if (!bounds) return [];
     return filtered
@@ -269,7 +279,7 @@ export default function Explore() {
         </div>
       </aside>
       <div className="explore__map">
-        <MapView ref={mapRef} markers={markers} selectedId={selectedId} onSelect={(id) => select(id)} onBoundsChange={setBounds} ariaLabel={t('explore.title')} />
+        <MapView ref={mapRef} markers={markers} selectedId={selectedId} onSelect={(id) => select(id)} onBoundsChange={setBounds} ariaLabel={t('explore.title')} dataAttribution={dataAttribution} />
       </div>
     </div>
   );

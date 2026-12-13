@@ -27,6 +27,11 @@ jobs:
       - run: npm ci
       - name: Test database rules and translations
         run: npm run test:db && npm run test:i18n
+      - name: Publish the ODbL extract of Paris-derived records
+        run: node scripts/export-odbl.mjs
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
       - name: Build
         run: npm run build
         env:

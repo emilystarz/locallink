@@ -13,6 +13,7 @@ import NeedPage from './pages/NeedPage';
 import Contribute from './pages/Contribute';
 import Admin from './pages/Admin';
 import About from './pages/About';
+import Sources from './pages/Sources';
 
 function Banner() {
   const { t } = useTranslation();
@@ -58,6 +59,7 @@ export default function App() {
             <Route path="/contribute" element={<Contribute />} />
             <Route path="/admin" element={<Admin />} />
             <Route path="/about" element={<About />} />
+            <Route path="/sources" element={<Sources />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

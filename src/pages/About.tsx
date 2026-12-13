@@ -19,6 +19,8 @@ export default function About() {
         ))}
       </dl>
 
+      <p><a href="#/sources">{t('sources.title')}</a></p>
+
       <h2>{t('about.labelsTitle')}</h2>
       <dl className="label-list">
         {(['verified', 'people_sent', 'unverified', 'needs_review'] as const).map((s) => (

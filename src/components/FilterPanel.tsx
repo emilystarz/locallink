@@ -76,6 +76,10 @@ export default function FilterPanel({ list, f, set, reset, variant, className = 
         <label className="checkbox"><input type="checkbox" checked={f.open247} onChange={(e) => set('open247', e.target.checked)} /> {t('svc.open247')} <span className="chip__count">{counts.open247}</span></label>
       )}
     </Group>
+    <Group title={t('x.mapLayers')} hidden={!counts.optional && !f.layers}>
+      <label className="checkbox"><input type="checkbox" checked={f.layers} onChange={(e) => set('layers', e.target.checked)} /> {t('x.showOptional')} <span className="chip__count">{counts.optional}</span></label>
+      <p className="hint small">{t('x.optionalHelp')}</p>
+    </Group>
     <Group title={t('svc.filterRecurrence')} hidden={!counts.recurrence.size && !f.recurrence.length}>
       <Chips options={RECURRENCES} selected={f.recurrence} counts={counts.recurrence} label={(o) => t(`recurrence.${o}`)} onChange={(v) => set('recurrence', v)} />
     </Group>

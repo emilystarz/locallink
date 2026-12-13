@@ -34,6 +34,7 @@ export interface FilterState {
   appointment: string[];
   accessible: boolean;
   open247: boolean;
+  layers: boolean; // show the optional map layer (drinking fountains, other public toilets); hidden by default
   sort: 'relevance' | 'recent' | 'deadline';
 }
 
@@ -75,6 +76,7 @@ export function readFilters(p: URLSearchParams): FilterState {
     appointment: list('appointment'),
     accessible: p.get('accessible') === '1',
     open247: p.get('open247') === '1',
+    layers: p.get('layers') === '1',
     sort: (p.get('sort') as FilterState['sort']) || 'relevance',
   };
 }
@@ -110,6 +112,7 @@ export function applyFilters(list: Resource[], f: FilterState, ctx: MatchContext
   const city = normalizeText(f.city.trim());
   const out: { r: Resource; score: number }[] = [];
   for (const r of list) {
+    if (!f.layers && r.map_layer === 'optional') continue;
     if (f.kinds.length && !f.kinds.includes(r.listing_type ?? kindOf(r.category))) continue;
     if (f.types.length && !f.types.includes(r.category)) continue;
     if (f.audiences.length && !f.audiences.some((a) => (r.audiences ?? []).includes(a as never) || (a !== 'all_ages' && (r.audiences ?? []).includes('all_ages')))) continue;
@@ -200,6 +203,7 @@ export function optionCounts(list: Resource[]) {
   const appointment = new Map<string, number>();
   let accessible = 0;
   let open247 = 0;
+  let optional = 0;
   const types = new Map<string, number>();
   const subjects = new Map<string, number>();
   const countries = new Map<string, number>();
@@ -216,6 +220,7 @@ export function optionCounts(list: Resource[]) {
     if (r.appointment && r.appointment !== 'unknown') inc(appointment, r.appointment);
     if (r.accessibility === 'accessible') accessible++;
     if (r.open_24_7) open247++;
+    if (r.map_layer === 'optional') optional++;
     inc(types, r.category);
     r.subjects.forEach((s) => inc(subjects, s));
     inc(countries, r.country_code);
@@ -227,7 +232,7 @@ export function optionCounts(list: Resource[]) {
       if (r.time_commitment !== 'unknown') inc(time, r.time_commitment);
     }
   }
-  return { kinds, types, subjects, countries, edu, formats, money, status, time, audiences, access, recurrence, appointment, accessible, open247 };
+  return { kinds, types, subjects, countries, edu, formats, money, status, time, audiences, access, recurrence, appointment, accessible, open247, optional };
 }
 
 export type { Organization };

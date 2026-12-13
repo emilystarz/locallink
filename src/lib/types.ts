@@ -11,17 +11,19 @@ export const CATEGORIES = [
   'mentorship', 'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship',
   'career_development', 'workshop', 'conference', 'education_program', 'tutoring', 'exchange',
   'community_project', 'grant_award', 'community_resource', 'support_service', 'event',
+  // migration 005
+  'citizen_science', 'public_consultation', 'artist_residency', 'call_for_submissions', 'incubator_accelerator',
   // community services (migration 004)
   'food_assistance', 'basic_needs', 'crisis_helpline', 'mental_health_service', 'peer_support_group', 'health_clinic',
   'substance_use_support', 'housing_assistance', 'family_violence_support', 'legal_aid', 'financial_assistance', 'public_benefits',
   'employment_service', 'small_business_support', 'adult_learning', 'digital_inclusion', 'immigrant_refugee_support',
   'disability_support', 'youth_service', 'older_adult_service', 'family_childcare', 'caregiver_support', 'transport_assistance',
   'disaster_relief', 'civic_consumer_help', 'arts_culture_program', 'sports_recreation_program', 'social_group',
-  'environment_conservation', 'animal_welfare',
+  'environment_conservation', 'animal_welfare', 'paperwork_help', 'tax_help',
   // useful public places
   'community_center', 'library', 'public_toilet', 'drinking_water', 'community_fridge', 'community_garden',
   'park_recreation_facility', 'cooling_warming_center', 'free_wifi_computers', 'charging_station', 'makerspace',
-  'study_work_space', 'information_center', 'recycling_facility',
+  'study_work_space', 'information_center', 'recycling_facility', 'library_of_things', 'repair_cafe', 'public_shower',
   // organizations
   'community_organization',
 ] as const;
@@ -164,6 +166,42 @@ export interface Resource {
   event_date?: string | null;
   event_end?: string | null;
   location_confidential?: boolean;
+  // migration 005 — documents, funding, facilities, provenance
+  documents_status?: DocumentsStatus | null;
+  required_documents?: RequiredDocument[] | null;
+  document_rules?: string | null;
+  application_steps?: string[] | null;
+  waiting_list?: string | null;
+  appeal_info?: string | null;
+  renewal_info?: string | null;
+  applicant_type?: 'individual' | 'organization' | 'both' | 'unknown' | null;
+  award_text?: string | null;
+  award_min?: number | null;
+  award_max?: number | null;
+  award_currency?: string | null;
+  funding_covers?: string[] | null;
+  need_based?: boolean | null;
+  merit_based?: boolean | null;
+  selection_criteria?: string | null;
+  next_cycle?: string | null;
+  parent_id?: string | null;
+  location_note?: string | null;
+  facility_features?: string[] | null;
+  public_access?: string | null;
+  seasonal_note?: string | null;
+  map_layer?: 'main' | 'optional' | null;
+  source_key?: string | null;
+  source_record_id?: string | null;
+  source_license?: string | null;
+  source_attribution?: string | null;
+  next_review_at?: string | null;
+}
+export type DocumentsStatus = 'specified' | 'not_specified' | 'none_required' | 'not_applicable' | 'unknown';
+export interface RequiredDocument {
+  name: string;
+  stage?: 'application' | 'after_selection' | 'optional' | 'at_visit';
+  note?: string | null;
+  source_url?: string | null;
 }
 
 export interface Organization {

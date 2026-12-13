@@ -353,3 +353,10 @@ select[multiple] { min-height: 120px; }
 .kind-group { margin: 0.4rem 0 0.6rem; }
 .kind-group h3 { margin: 0.3rem 0; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
 .checks-inline { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
+
+/* Data sources & licences */
+.source-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.source-card { border: 1px solid var(--border, #e2e8f0); border-radius: 10px; padding: 0.9rem 1rem; }
+.source-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.provenance { border-top: 1px dashed var(--border, #e2e8f0); padding-top: 0.5rem; }
+.plain-list { margin: 0; padding-inline-start: 1.1rem; }

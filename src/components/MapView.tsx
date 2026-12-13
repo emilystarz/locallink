@@ -43,6 +43,8 @@ interface Props {
   cluster?: boolean;
   className?: string;
   ariaLabel?: string;
+  /** Extra attribution HTML (data sources and licence notices for what is shown). Must be trusted, static markup. */
+  dataAttribution?: string;
 }
 
 function iconFor(m: MapMarker, selected: boolean) {
@@ -56,7 +58,7 @@ function iconFor(m: MapMarker, selected: boolean) {
 }
 
 const MapView = forwardRef<MapHandle, Props>(function MapView(
-  { markers, selectedId, onSelect, onBoundsChange, onMapClick, initialCenter = [20, 10], initialZoom = 2, cluster = true, className, ariaLabel },
+  { markers, selectedId, onSelect, onBoundsChange, onMapClick, initialCenter = [20, 10], initialZoom = 2, cluster = true, className, ariaLabel, dataAttribution },
   ref,
 ) {
   const el = useRef<HTMLDivElement>(null);
@@ -156,6 +158,16 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [markers]);
+
+  // Data-source attribution (licence notices for the records on the map)
+  const prevAttr = useRef<string | null>(null);
+  useEffect(() => {
+    const ctl = map.current?.attributionControl;
+    if (!ctl) return;
+    if (prevAttr.current) ctl.removeAttribution(prevAttr.current);
+    if (dataAttribution) ctl.addAttribution(dataAttribution);
+    prevAttr.current = dataAttribution ?? null;
+  }, [dataAttribution]);
 
   // Highlight the selected marker
   const prevSelected = useRef<string | null>(null);

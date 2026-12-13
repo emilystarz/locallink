@@ -206,7 +206,7 @@ export const SOURCES = {
       const extras = [r.YouthHub == 1 && 'a Youth Hub for teens', r.AdultLiteracyProgram == 1 && 'an adult literacy program', r.DIH == 1 && 'a Digital Innovation Hub', r.KidsStop == 1 && 'a KidsStop early literacy centre', r.PublicWashroom == 1 && 'public washrooms'].filter(Boolean);
       return {
         key: `tpl-${tidy(r.BranchCode).toLowerCase()}`, title: `Toronto Public Library – ${tidy(r.BranchName)}`, category: 'library',
-        description: `Toronto Public Library branch in ${tidy(r.NBHDName) || 'Toronto'}${extras.length ? `. This branch has ${extras.join(', ')}` : ''}.`,
+        description: `Toronto Public Library branch at ${tidy(r.Address)}${tidy(r.NBHDName) ? ` (${tidy(r.NBHDName)})` : ''}${extras.length ? `. This branch has ${extras.join(', ')}` : ''}. Opening hours and phone number are from the City of Toronto's branch data.`,
         facility_features: r.PublicWashroom == 1 ? ['public_toilet'] : [],
         city: 'Toronto', region: 'Ontario', postal_code: tidy(r.PostalCode), address_public: tidy(r.Address), lat, lng, location_precision: 'exact',
         hours_text: tidy(r.Hours) || null, contact_phone: tidy(r.Telephone) || null, website_url: tidy(r.Website) || null, cost_type: 'unknown', audiences: ['all_ages'],
