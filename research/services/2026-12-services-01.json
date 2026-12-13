@@ -1386,6 +1386,120 @@
      }
     ]
    }
+  },
+  {
+   "key": "za-sassa-older-persons-grant",
+   "status": "verified",
+   "title": "SASSA Older Persons Grant (old age pension) — South Africa",
+   "category": "public_benefits",
+   "subcategory": "Income support",
+   "subjects": [],
+   "language": "en",
+   "organization": {
+    "name": "South African Social Security Agency (SASSA)",
+    "website_url": "https://www.sassa.gov.za/",
+    "country_code": "ZA",
+    "city": "Pretoria"
+   },
+   "description": "A monthly grant for people aged 60 and over with limited income and assets who live in South Africa: up to R2 400 a month (R2 420 over 75). Apply free at a SASSA office; decisions can take up to three months and payment is backdated to the application date.",
+   "country_code": "ZA",
+   "city": "Pretoria",
+   "location_precision": "country",
+   "lat": -25.7479,
+   "lng": 28.2293,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "service_area": "South Africa",
+   "access_methods": [
+    "in_person",
+    "phone",
+    "online"
+   ],
+   "audiences": [
+    "older_adults",
+    "low_income"
+   ],
+   "education_levels": [],
+   "eligibility": "Aged 60+; South African citizen, permanent resident or refugee living in South Africa; not receiving another social grant for yourself or cared for in a state institution; income up to R86 280 a year (single) or R172 560 (married) and assets up to R1 227 600 (single) or R2 455 200 (married).",
+   "cost_type": "free",
+   "award_text": "Up to R2 400 a month (R2 420 if over 75), depending on the means test.",
+   "contact_phone": "0800 60 10 11",
+   "languages_served": [
+    "en"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "hours_text": null,
+   "application_url": "https://www.gov.za/services/social-benefits-retirement-and-old-age/old-age-pension",
+   "website_url": "https://www.gov.za/services/social-benefits-retirement-and-old-age/old-age-pension",
+   "source_url": "https://www.gov.za/services/social-benefits-retirement-and-old-age/old-age-pension",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from gov.za; LocalLink summary",
+   "checklist_type": "service",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "13-digit bar-coded ID (or affidavit and sworn statement if none)",
+     "stage": "visit"
+    },
+    {
+     "name": "Proof of marital status, residence, income, assets and any private pension",
+     "stage": "visit"
+    },
+    {
+     "name": "Bank statements for the last 3 months",
+     "stage": "visit"
+    },
+    {
+     "name": "UIF membership or discharge certificate if you were employed",
+     "stage": "visit"
+    }
+   ],
+   "application_steps": [
+    "Go to the nearest SASSA office with your ID and documents.",
+    "Wait up to three months for a decision; payment is backdated.",
+    "If refused, appeal to the Minister of Social Development within 90 days."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.gov.za/services/social-benefits-retirement-and-old-age/old-age-pension",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "confirmed",
+     "eligibility": "confirmed",
+     "cost": "confirmed",
+     "hours": "not_applicable",
+     "documents": "confirmed",
+     "appointment": "not_published",
+     "languages": "not_published"
+    },
+    "sources": [
+     {
+      "url": "https://www.gov.za/services/social-benefits-retirement-and-old-age/old-age-pension",
+      "publisher": "Government of South Africa (gov.za)",
+      "accessed": "2026-12-13",
+      "updated": "not shown (© 2026)",
+      "claims": [
+       "eligibility and means-test limits",
+       "amounts",
+       "where to apply",
+       "documents",
+       "free",
+       "processing time",
+       "appeals",
+       "contact"
+      ],
+      "level": "confirmed",
+      "contradictions": "Page shows \"R R 2 400\" (typo) and no effective date for the amounts."
+     }
+    ],
+    "note": "Office hours vary by SASSA office. Languages at offices are not published on the page read."
+   }
   }
  ]
 }

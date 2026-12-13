@@ -858,11 +858,11 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading); topic names specific countries (Widening)."
+   "verification_note": "Unverified: coordinator must be in a Widening country (needs hand check); topic names specific countries (Widening)."
   },
   {
    "key": "eu-horizon-cl4-2027-02-digital-emerging-52-two-stage",
-   "status": "unverified",
+   "status": "verified",
    "title": "New approaches for Human/AI collaboration for the workforce of the future (RIA) (Made in Europe and AI, Data and Robotics partnerships) — Horizon Europe Research and Innovation Action (HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -1078,8 +1078,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 10 pages, first stage (second stage: 48 pages)) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -1090,14 +1107,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-digital-emerging-52-two-stage",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -1132,12 +1149,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-02-mat-prod-32-two-stage",
-   "status": "unverified",
+   "status": "verified",
    "title": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships) — Horizon Europe Innovation Action (HORIZON-CL4-2027-02-MAT-PROD-32-two-stage)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -1353,8 +1369,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 10 pages, first stage (second stage: 48 pages)) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -1365,14 +1398,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-mat-prod-32-two-stage",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -1407,8 +1440,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-05-digital-emerging-03",
@@ -1683,7 +1715,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: topic restricts participation in a way not yet parsed."
   },
   {
    "key": "eu-horizon-eic-2027-accelerator-01",
@@ -2231,7 +2263,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action COFUND has its own rules; topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: type of action COFUND has its own rules; topic restricts participation in a way not yet parsed; coordinator must be in a Widening country (needs hand check)."
   },
   {
    "key": "eu-horizon-bridging-2027-04-11",
@@ -3399,7 +3431,7 @@
   },
   {
    "key": "eu-horizon-hlth-2027-01-envhlth-02",
-   "status": "unverified",
+   "status": "verified",
    "title": "Integrating climate-related exposures into the human exposome and characterising its changes in response to climate change — Horizon Europe Research and Innovation Action (HORIZON-HLTH-2027-01-ENVHLTH-02)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -3616,8 +3648,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-HLTH-2027-01-ENVHLTH-02",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -3628,14 +3677,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-02",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -3670,12 +3719,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   }
   },
   {
    "key": "eu-horizon-nature-2027-02-04",
-   "status": "unverified",
+   "status": "verified",
    "title": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species — Horizon Europe Innovation Action (HORIZON-NATURE-2027-02-04)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -3891,8 +3939,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-NATURE-2027-02-04",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -3903,14 +3968,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-04",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -3945,8 +4010,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-nature-2027-01-01",
@@ -4511,11 +4575,11 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action EURATOM-IA has its own rules; eligible countries not referred to Annex B; topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: type of action EURATOM-IA has its own rules; eligible countries not referred to Annex B; topic restricts participation in a way not yet parsed."
   },
   {
    "key": "eu-horizon-hlth-2027-02-ind-02-two-stage",
-   "status": "unverified",
+   "status": "verified",
    "title": "Portable and versatile Point-of-care diagnostics — Horizon Europe Innovation Action (HORIZON-HLTH-2027-02-IND-02-two-stage)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -4732,8 +4796,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-HLTH-2027-02-IND-02-two-stage",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 10 pages, first stage) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -4744,14 +4825,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-ind-02-two-stage",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -4786,8 +4867,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-hlth-2027-01-disease-08",
@@ -7670,7 +7750,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-hlth-2027-02-tool-01-two-stage",
@@ -9712,7 +9792,7 @@
   },
   {
    "key": "eu-horizon-cl4-2027-04-data-09",
-   "status": "unverified",
+   "status": "verified",
    "title": "Energy efficiency and sustainability of AI data processing in Data Centres (IA) — Horizon Europe Innovation Action (HORIZON-CL4-2027-04-DATA-09)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -9928,8 +10008,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-04-DATA-09",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -9940,14 +10037,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-09",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -9982,8 +10079,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-04-human-02",
@@ -10301,172 +10397,41 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -10474,7 +10439,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -10549,7 +10514,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-cl4-2027-04-data-08",
@@ -10576,172 +10541,41 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -10749,7 +10583,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -10824,7 +10658,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-cl4-2027-04-digital-emerging-11",
@@ -10851,172 +10685,41 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -11024,7 +10727,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -11099,7 +10802,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-cl4-2027-04-data-03",
@@ -11126,172 +10829,41 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -11299,7 +10871,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -11374,7 +10946,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-cl4-2027-04-human-07",
@@ -12605,6 +12177,7 @@
     "EC",
     "EE",
     "EG",
+    "EH",
     "ER",
     "ES",
     "ET",
@@ -12694,6 +12267,7 @@
     "RS",
     "RW",
     "SB",
+    "SC",
     "SD",
     "SE",
     "SI",
@@ -12813,7 +12387,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action COFUND has its own rules; topic names specific countries (African Union)."
+   "verification_note": "Unverified: type of action COFUND has its own rules."
   },
   {
    "key": "eu-horizon-cl5-2027-01-d1-07",
@@ -14004,172 +13578,41 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -14177,7 +13620,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries: Canada, Israel, Republic of Korea, New Zealand, Switzerland, and the United Kingdom. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]] Described in Annex B of the Work Programme General Annexes",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -14252,7 +13695,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-eic-2027-step",
@@ -14526,11 +13969,11 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action EIC-EQU has its own rules; eligible countries not referred to Annex B; admissibility not referred to Annex A; topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: type of action EIC-EQU has its own rules; eligible countries not referred to Annex B; admissibility not referred to Annex A; topic sets its own page limit; very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-cl5-2027-01-d1-13",
-   "status": "unverified",
+   "status": "verified",
    "title": "Next generation scenarios for informing climate and sustainability transitions — Horizon Europe Research and Innovation Action (HORIZON-CL5-2027-01-D1-13)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -14746,8 +14189,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-01-D1-13",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 45 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -14758,14 +14218,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-13",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -14800,8 +14260,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   }
   },
   {
    "key": "eu-horizon-nature-2027-02-05",
@@ -15679,7 +15138,7 @@
   },
   {
    "key": "eu-horizon-nature-2027-04-01",
-   "status": "unverified",
+   "status": "verified",
    "title": "A stronger Global Ocean Observing System to enhance Europe’s strategic autonomy, climate resilience and biodiversity conservation — Horizon Europe Innovation Action (HORIZON-NATURE-2027-04-01)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -15895,8 +15354,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-NATURE-2027-04-01",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 100 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -15907,14 +15383,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-04-01",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -15949,8 +15425,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-nature-2027-01-03",
@@ -17115,7 +16590,7 @@
   },
   {
    "key": "eu-horizon-widera-2027-05-era-05",
-   "status": "verified",
+   "status": "unverified",
    "title": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system — Horizon Europe Research and Innovation Action (HORIZON-WIDERA-2027-05-ERA-05)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -17330,25 +16805,8 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-WIDERA-2027-05-ERA-05",
-   "documents_status": "specified",
-   "required_documents": [
-    {
-     "name": "Part A (online administrative forms: participants, budget, call questions)",
-     "stage": "application"
-    },
-    {
-     "name": "Part B technical description (max 45 pages) including a dissemination and exploitation plan",
-     "stage": "application"
-    },
-    {
-     "name": "Annexes and supporting documents required in the submission system",
-     "stage": "application"
-    },
-    {
-     "name": "Participant Identification Code (PIC) for each organisation",
-     "stage": "application"
-    }
-   ],
+   "documents_status": "unknown",
+   "required_documents": [],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -17359,14 +16817,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-05",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "confirmed",
-     "applicant_type": "confirmed",
-     "eligibility": "confirmed",
-     "funding": "confirmed",
-     "application_route": "confirmed",
-     "status_or_cycle": "confirmed",
-     "deadline": "confirmed",
-     "documents": "confirmed"
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
     },
     "sources": [
      {
@@ -17401,7 +16859,8 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   }
+   },
+   "verification_note": "Unverified: topic restricts participation in a way not yet parsed."
   },
   {
    "key": "eu-horizon-widera-2027-05-era-01",
@@ -18839,7 +18298,7 @@
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-22",
-   "status": "unverified",
+   "status": "verified",
    "title": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA) (Innovative Advanced Materials for the EU and Processes4Planet partnerships) — Horizon Europe Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-22)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -19055,8 +18514,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-22",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 43 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -19067,14 +18543,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-22",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -19109,12 +18585,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-17",
-   "status": "unverified",
+   "status": "verified",
    "title": "Expert network on Critical raw materials (CSA) — Horizon Europe Coordination and Support Action (HORIZON-CL4-2027-01-MAT-PROD-17)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -19330,8 +18805,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-17",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 28 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -19342,14 +18834,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-17",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -19384,12 +18876,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-16",
-   "status": "unverified",
+   "status": "verified",
    "title": "Technologies for innovative processing of raw materials (IA) — Horizon Europe Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-16)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -19605,8 +19096,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-16",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 43 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -19617,14 +19125,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-16",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -19659,12 +19167,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-06",
-   "status": "unverified",
+   "status": "verified",
    "title": "Circular innovative advanced materials: facilitating the transition from design to markets (RIA) (Innovative Advanced Materials for the EU and Made in Europe partnerships) — Horizon Europe Research and Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-06)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -19880,8 +19387,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-06",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 48 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -19892,14 +19416,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-06",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -19934,12 +19458,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-08",
-   "status": "unverified",
+   "status": "verified",
    "title": "Textile circularity through advanced processing and manufacturing technologies and system approaches (IA) (Textiles for the Future partnership) — Horizon Europe Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-08)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -20155,8 +19678,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-08",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 48 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -20167,14 +19707,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-08",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -20209,12 +19749,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-03",
-   "status": "unverified",
+   "status": "verified",
    "title": "Factory processes and automation for de- and re-manufacturing (RIA) (Made in Europe partnership) — Horizon Europe Research and Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-03)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -20430,8 +19969,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-03",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 48 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -20442,14 +19998,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-03",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -20484,8 +20040,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-42",
@@ -20780,7 +20335,7 @@
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-49",
-   "status": "unverified",
+   "status": "verified",
    "title": "‘Proof of market’ to improve valorisation and commercialisation of Horizon generated R&I results (IA) — Horizon Europe Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-49)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -20996,8 +20551,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-49",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 10 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -21008,14 +20580,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-49",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -21050,12 +20622,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit; topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-02",
-   "status": "unverified",
+   "status": "verified",
    "title": "Advanced manufacturing for key products (IA) (Made in Europe partnership) — Horizon Europe Innovation Action (HORIZON-CL4-2027-01-MAT-PROD-02)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -21271,8 +20842,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL4-2027-01-MAT-PROD-02",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 43 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -21283,14 +20871,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-02",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -21325,8 +20913,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit; topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl4-2027-01-mat-prod-47",
@@ -22224,172 +21811,42 @@
    "coverage_level": "multi_country",
    "eligibility_scope": "specific_countries",
    "eligible_countries": [
-    "AF",
-    "AL",
-    "AM",
-    "AO",
-    "AR",
     "AT",
-    "AZ",
-    "BA",
-    "BD",
     "BE",
-    "BF",
     "BG",
-    "BI",
-    "BJ",
-    "BO",
-    "BT",
-    "BW",
-    "BZ",
     "CA",
-    "CD",
-    "CF",
-    "CG",
     "CH",
-    "CI",
-    "CM",
-    "CO",
-    "CR",
-    "CU",
-    "CV",
     "CY",
     "CZ",
     "DE",
-    "DJ",
     "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EC",
     "EE",
-    "EG",
-    "ER",
     "ES",
-    "ET",
     "FI",
-    "FJ",
-    "FM",
-    "FO",
     "FR",
-    "GA",
     "GB",
-    "GD",
-    "GE",
-    "GH",
-    "GM",
-    "GN",
-    "GQ",
     "GR",
-    "GT",
-    "GW",
-    "GY",
-    "HN",
     "HR",
-    "HT",
     "HU",
-    "ID",
     "IE",
     "IL",
-    "IQ",
-    "IR",
     "IS",
     "IT",
-    "JM",
-    "JO",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KP",
+    "JP",
     "KR",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LK",
-    "LR",
-    "LS",
     "LT",
     "LU",
     "LV",
-    "LY",
-    "MA",
-    "MD",
-    "ME",
-    "MG",
-    "MH",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MR",
     "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NE",
-    "NG",
-    "NI",
     "NL",
     "NO",
-    "NP",
-    "NU",
     "NZ",
-    "PE",
-    "PG",
-    "PH",
-    "PK",
     "PL",
-    "PS",
     "PT",
-    "PW",
-    "PY",
     "RO",
-    "RS",
-    "RW",
-    "SB",
-    "SD",
     "SE",
     "SI",
-    "SK",
-    "SL",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SV",
-    "SY",
-    "SZ",
-    "TD",
-    "TG",
-    "TH",
-    "TJ",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TV",
-    "TZ",
-    "UA",
-    "UG",
-    "UZ",
-    "VC",
-    "VE",
-    "VN",
-    "VU",
-    "WS",
-    "XK",
-    "YE",
-    "ZA",
-    "ZM",
-    "ZW"
+    "SK"
    ],
    "international_applicants": "yes",
    "audiences": [
@@ -22397,7 +21854,7 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. Funding is available to entities established in EU Member States, Associated Countries and listed low- and middle-income countries (General Annex B); others may join without funding. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries : Canada, Israel, Republic of Korea, New-Zealand, United Kingdom, Switzerland and Japan. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]]",
+   "eligibility": "Organisations (legal entities) — usually a consortium of at least three independent legal entities from three different EU Member States or Associated Countries, at least one in a Member State. This topic is limited to entities in the EU, Iceland, Norway and the associated countries it names. Entities in Russia and Belarus are excluded. Topic-specific conditions: In order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, it is important to avoid a situation of technological dependency on a non-EU source, in a global context that requires the EU to take action to build on its strengths, and to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk dependencies which put at risk the attainment of its ambitions. For this reason, participation is limited to legal entities established in Member States, Iceland and Norway and the following additional associated countries : Canada, Israel, Republic of Korea, New-Zealand, United Kingdom, Switzerland and Japan. In addition, entities established in third countries which may become associated to Horizon Europe during 2026 and 2027 may be eligible to participate in this topic if the third country is identified for this topic as an eligible country in the List of Participating Countries in Horizon Europe at the time of submission of the application[[See the List of Participating Countries in Horizon Europe available at https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf .]]. In any case, the association agreement to the Programme must apply by the time of the signature of the grant agreement. For the duly justified and exceptional reasons listed in the paragraph above, in order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, may not participate in the action unless it can be demonstrated, by means of guarantees positively assessed by their eligible country of establishment, that their participation to the action would not negatively impact the Union’s strategic assets, interests, autonomy, or security . Entities established in an eligible country, but which are directly or indirectly controlled by China or by a legal entity established in China cannot submit guarantees. [[ The guarantees shall in particular substantiate that, for the purpose of the action, measures are in place to ensure that: a) control over the applicant legal entity is not exercised in a manner that retrains or restricts its ability to carry out the action and to deliver results, that imposes restrictions concerning its infrastructure, facilities, assets, resources, intellectual property or know-how needed for the purpose of the action, or that undermines its capabilities and standards necessary to carry out the action; b) access by a non-eligible country or by a non-eligible country entity to sensitive information relating to the action is prevented; and the employees or other persons involved in the action have a national security clearance issued by an eligible country, where appropriate; c) ownership of the intellectual property arising from, and the results of, the action remain within the recipient during and after completion of the action, are not subject to control or restrictions by non-eligible countries or non-eligible country entity, and are not exported outside the eligible countries, nor is access to them from outside the eligible countries granted, without the approval of the eligible country in which the legal entity is established.]]",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -22472,7 +21929,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   "verification_note": "Unverified: very long topic-specific eligibility conditions (needs hand reading)."
   },
   {
    "key": "eu-horizon-bridging-2027-01-12",
@@ -22746,7 +22203,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: topic restricts participation in a way not yet parsed."
   },
   {
    "key": "eu-horizon-bridging-2027-01-10",
@@ -23020,7 +22477,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: topic restricts participation in a way not yet parsed."
   },
   {
    "key": "eu-horizon-bridging-2027-01-09",
@@ -24136,7 +23593,7 @@
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-09",
-   "status": "unverified",
+   "status": "verified",
    "title": "Innovative technologies and solutions to improve wave and tidal energy systems — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-09)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -24352,8 +23809,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-09",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 60 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -24364,14 +23838,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -24406,8 +23880,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic sets its own page limit."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-08",
@@ -24682,11 +24155,11 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action COFUND has its own rules; topic sets its own page limit."
+   "verification_note": "Unverified: type of action COFUND has its own rules."
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-10",
-   "status": "unverified",
+   "status": "verified",
    "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-10)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -24749,6 +24222,7 @@
     "EC",
     "EE",
     "EG",
+    "EH",
     "ER",
     "ES",
     "ET",
@@ -24838,6 +24312,7 @@
     "RS",
     "RW",
     "SB",
+    "SC",
     "SD",
     "SE",
     "SI",
@@ -24902,8 +24377,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-10",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -24914,14 +24406,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -24956,12 +24448,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-07",
-   "status": "unverified",
+   "status": "verified",
    "title": "Concentrated solar thermal systems for decarbonising industrial processes — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-07)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -25177,8 +24668,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-07",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 45 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -25189,14 +24697,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -25231,12 +24739,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-24",
-   "status": "unverified",
+   "status": "verified",
    "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-24)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -25452,8 +24959,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-24",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -25464,14 +24988,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -25506,12 +25030,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-15",
-   "status": "unverified",
+   "status": "verified",
    "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership) — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-15)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -25727,8 +25250,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-15",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -25739,14 +25279,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-15",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -25781,12 +25321,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-30",
-   "status": "unverified",
+   "status": "verified",
    "title": "Advancements in Direct Air Capture — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D3-30)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -26002,8 +25541,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D3-30",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 45 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -26014,14 +25570,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -26056,12 +25612,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d2-05",
-   "status": "unverified",
+   "status": "verified",
    "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership) — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D2-05)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -26277,8 +25832,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D2-05",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -26289,14 +25861,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -26331,12 +25903,11 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-cl5-2027-02-d2-06",
-   "status": "unverified",
+   "status": "verified",
    "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership) — Horizon Europe Innovation Action (HORIZON-CL5-2027-02-D2-06)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -26552,8 +26123,25 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-CL5-2027-02-D2-06",
-   "documents_status": "unknown",
-   "required_documents": [],
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Part A (online administrative forms: participants, budget, call questions)",
+     "stage": "application"
+    },
+    {
+     "name": "Part B technical description (max 40 pages) including a dissemination and exploitation plan",
+     "stage": "application"
+    },
+    {
+     "name": "Annexes and supporting documents required in the submission system",
+     "stage": "application"
+    },
+    {
+     "name": "Participant Identification Code (PIC) for each organisation",
+     "stage": "application"
+    }
+   ],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -26564,14 +26152,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "unknown",
-     "applicant_type": "unknown",
-     "eligibility": "unknown",
-     "funding": "unknown",
-     "application_route": "unknown",
-     "status_or_cycle": "unknown",
-     "deadline": "unknown",
-     "documents": "unknown"
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
     },
     "sources": [
      {
@@ -26606,8 +26194,7 @@
      }
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
-   },
-   "verification_note": "Unverified: long topic-specific eligibility conditions (needs hand reading); topic names specific countries (China)."
+   }
   },
   {
    "key": "eu-horizon-ju-chips-2026-quantum-2-ria",
@@ -27155,7 +26742,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action JU-RIA has its own rules; topic sets its own page limit."
+   "verification_note": "Unverified: type of action JU-RIA has its own rules."
   },
   {
    "key": "eu-horizon-cl5-2027-02-d3-33",
@@ -27720,7 +27307,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: type of action JU-RIA has its own rules; topic sets its own page limit; long topic-specific eligibility conditions (needs hand reading)."
+   "verification_note": "Unverified: type of action JU-RIA has its own rules."
   },
   {
    "key": "eu-horizon-msca-2027-cofund-02-01",
