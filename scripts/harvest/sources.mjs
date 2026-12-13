@@ -258,4 +258,85 @@ export const SOURCES = {
       };
     },
   },
+  'singapore-community-clubs': {
+    country: 'SG', label: "Community Clubs (People's Association, data.gov.sg)",
+    page: 'https://data.gov.sg/datasets/d_9de02d3fb33d96da1855f4fbef549a0f/view',
+    async load() {
+      const id = 'd_9de02d3fb33d96da1855f4fbef549a0f';
+      const { data: poll } = await getJson(`https://api-open.data.gov.sg/v1/public/api/datasets/${id}/poll-download`);
+      const { data: meta } = await getJson(`https://api-open.data.gov.sg/v2/public/api/datasets/${id}/metadata`).catch(() => ({ data: null }));
+      const { data } = await getJson(poll.data.url);
+      return { rows: data.features.map((f) => ({ ...f.properties, _lng: f.geometry?.coordinates?.[0], _lat: f.geometry?.coordinates?.[1] })), modified: meta?.data?.lastUpdatedAt ?? '2026-08-18' };
+    },
+    map(r) {
+      const lat = num(r._lat), lng = num(r._lng); if (lat == null || lng == null) return { skip: 'no location' };
+      if (tidy(r.DESCRIPTION) && !/^CC$/i.test(tidy(r.DESCRIPTION))) return { skip: `type: ${tidy(r.DESCRIPTION)}` };
+      const name = tidy(r.NAME ?? r.Name ?? r.ADDRESSBUILDINGNAME);
+      if (!name) return { skip: 'no name' };
+      const addr = [tidy(r.ADDRESSBLOCKHOUSENUMBER), title(r.ADDRESSSTREETNAME), tidy(r.ADDRESSPOSTALCODE) && `Singapore ${tidy(r.ADDRESSPOSTALCODE)}`].filter(Boolean).join(' ');
+      const nm = /community club|cc$/i.test(name) ? title(name).replace(/ Cc$/, ' Community Club') : `${title(name)} Community Club`;
+      return {
+        key: `sg-cc-${(r.OBJECTID ?? `${Math.round(lat * 1e5)}-${Math.round(lng * 1e5)}`)}`.toLowerCase(),
+        title: nm, category: 'community_center',
+        description: `Community Club run by Singapore's People's Association: a neighbourhood centre with courses, interest groups, sports and community activities for residents of all ages.${addr ? ` Address: ${addr}.` : ''}`,
+        city: 'Singapore', postal_code: tidy(r.ADDRESSPOSTALCODE) || null, address_public: addr || null, lat, lng, location_precision: 'exact',
+        website_url: /^https?:/.test(r.HYPERLINK ?? '') ? tidy(r.HYPERLINK) : 'https://www.onepa.gov.sg/cc', cost_type: 'varies', audiences: ['all_ages'], appointment: 'walk_in',
+        external_id: `sg-pa-cc:${r.OBJECTID ?? `${lat},${lng}`}`,
+        organization: { name: "People's Association", website_url: 'https://www.pa.gov.sg/', country_code: 'SG', city: 'Singapore' },
+      };
+    },
+  },
+  'singapore-sport-facilities': {
+    country: 'SG', label: 'SportSG sport facilities (Sport Singapore, data.gov.sg)',
+    page: 'https://data.gov.sg/datasets/d_9b87bab59d036a60fad2a91530e10773/view',
+    async load() {
+      const id = 'd_9b87bab59d036a60fad2a91530e10773';
+      const { data: poll } = await getJson(`https://api-open.data.gov.sg/v1/public/api/datasets/${id}/poll-download`);
+      const { data: meta } = await getJson(`https://api-open.data.gov.sg/v2/public/api/datasets/${id}/metadata`).catch(() => ({ data: null }));
+      const { data } = await getJson(poll.data.url);
+      return { rows: data.features.map((f) => ({ ...f.properties, _lng: f.geometry?.coordinates?.[0], _lat: f.geometry?.coordinates?.[1] })), modified: meta?.data?.lastUpdatedAt ?? '2025-11-13' };
+    },
+    map(r) {
+      const lat = num(r._lat), lng = num(r._lng); if (lat == null || lng == null) return { skip: 'no location' };
+      const venue = tidy(r.VENUE ?? r.Name);
+      if (!venue) return { skip: 'no name' };
+      const addr = [tidy(r.ADDRESSBLOCKHOUSENUMBER), title(r.ADDRESSSTREETNAME), tidy(r.POSTAL_CODE) && `Singapore ${tidy(r.POSTAL_CODE)}`].filter(Boolean).join(' ');
+      return {
+        key: `sg-sport-${venue.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 60)}`,
+        title: venue, category: 'park_recreation_facility', subcategory: /swimming/i.test(venue) ? 'Public swimming complex' : /stadium/i.test(venue) ? 'Stadium' : 'Sport facility',
+        description: `Public sport facility managed by Sport Singapore (ActiveSG)${addr ? ` at ${addr}` : ''}. Facilities can be booked or used through ActiveSG; entry fees and hours vary by facility.`,
+        city: 'Singapore', postal_code: tidy(r.POSTAL_CODE) || null, address_public: addr || null, lat, lng, location_precision: 'exact',
+        website_url: /^https?:/.test(r.DETAILS ?? '') ? tidy(r.DETAILS) : null, cost_type: 'varies', audiences: ['all_ages'], appointment: 'mixed',
+        external_id: `sg-sportsg:${venue}`,
+        organization: { name: 'Sport Singapore (ActiveSG)', website_url: 'https://www.activesgcircle.gov.sg/', country_code: 'SG', city: 'Singapore' },
+      };
+    },
+  },
+  'taipei-toilets': {
+    country: 'TW', label: '臺北市公廁點位資訊 (Taipei City Department of Environmental Protection)', big: true,
+    page: 'https://data.gov.tw/dataset/138798',
+    async load() {
+      const { data: meta } = await getJson('https://data.gov.tw/api/v2/rest/dataset/138798');
+      const dist = meta.result.distribution.find((d) => /csv|json/i.test(d.resourceFormat)) ?? meta.result.distribution[0];
+      const { text } = await getText(dist.resourceDownloadUrl);
+      let rows;
+      try { const j = JSON.parse(text); rows = Array.isArray(j) ? j : j.data ?? j.result?.results ?? j.records ?? []; } catch { rows = parseCsv(text); }
+      return { rows, modified: meta.result.modifiedDate };
+    },
+    map(r) {
+      const lat = num(r['緯度']), lng = num(r['經度']); if (lat == null || lng == null || lat < 20) return { skip: 'no location' };
+      const name = tidy(r['公廁名稱']); if (!name) return { skip: 'no name' };
+      const kind = tidy(r['公廁類別']);
+      const a11y = num(r['無障礙廁座數']) ?? 0, family = num(r['親子廁座數']) ?? 0, seats = num(r['座數']);
+      return {
+        key: `taipei-wc-${Math.round(lat * 1e5)}-${Math.round(lng * 1e5)}`,
+        title: `公廁 – ${name}`.slice(0, 150), language: 'zh', category: 'public_toilet', subcategory: kind || null,
+        description: `臺北市環境保護局列管之公共廁所（${kind || '公廁'}），位於${tidy(r['行政區'])}${tidy(r['公廁地址'])}。管理單位：${tidy(r['管理單位']) || '未提供'}。${seats ? `共 ${seats} 座` : ''}${a11y ? `，無障礙廁座 ${a11y} 座` : ''}${family ? `，親子廁座 ${family} 座` : ''}。`,
+        city: '臺北市', region: tidy(r['行政區']) || null, address_public: tidy(r['公廁地址']) || null, lat, lng, location_precision: 'exact', cost_type: 'free',
+        accessibility: a11y > 0 ? 'accessible' : 'unknown', accessibility_text: [a11y && `無障礙廁座 ${a11y}`, family && `親子廁座 ${family}`].filter(Boolean).join('；') || null,
+        external_id: `taipei-toilets:${lat},${lng}:${name}`,
+        organization: { name: '臺北市政府環境保護局', website_url: 'https://www.dep.gov.taipei/', country_code: 'TW', city: '臺北市' },
+      };
+    },
+  },
 };
