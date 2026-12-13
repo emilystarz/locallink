@@ -278,6 +278,41 @@ async function main() {
   const job = await db.query(`update public.resources set last_checked_at = now(), check_failures = 0 where source_type = 'ai_found' returning id`);
   ok(true, `monthly job can update AI Found listings (${job.rows.length} rows)`);
 
+  console.log('\nResearch batch import (rows exactly as import-batch.mjs writes them)');
+  {
+    const { readdirSync, readFileSync } = await import('node:fs');
+    const lib = await import('./research-lib.mjs');
+    const today = new Date().toISOString().slice(0, 10);
+    const dir = new URL('../research/batches/', import.meta.url);
+    for (const f of readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      const batch = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
+      const existing = (await db.query(`select r.id, r.research_key, r.title, r.description, r.country_code, r.city, r.source_url, r.website_url, r.application_url, r.source_type, o.name as _org_name
+        from public.resources r left join public.organizations o on o.id = r.organization_id`)).rows;
+      const plan = lib.buildPlan(batch.listings, existing);
+      let okRows = 0; const errs = [];
+      await db.exec('begin');
+      for (const p of plan.filter((x) => x.action === 'create' || x.action === 'update')) {
+        const o = p.listing.organization;
+        const orgId = lib.orgIdFromName(o.name);
+        await db.query(`insert into public.organizations (id, name, website_url, source_url, country_code, source_type, verification_status)
+          values ($1,$2,$3,$4,$5,'ai_found','unverified') on conflict (id) do nothing`, [orgId, o.name, o.website_url ?? null, o.website_url ?? p.listing.source_url, o.country_code ?? p.listing.country_code]);
+        const row = lib.toRow(p.listing, orgId, today);
+        if (p.action === 'update') row.id = p.targetId;
+        const cols = Object.keys(row);
+        try {
+          await db.query(`savepoint s`);
+          await db.query(`insert into public.resources (${cols.join(',')}) values (${cols.map((_, i) => '$' + (i + 1)).join(',')})
+            on conflict (id) do update set ${cols.filter((c) => c !== 'id').map((c) => `${c} = excluded.${c}`).join(',')}`, cols.map((c) => row[c]));
+          await db.query(`release savepoint s`);
+          okRows++;
+        } catch (e) { await db.query(`rollback to savepoint s`); errs.push(`${p.listing.key}: ${e.message}`); }
+      }
+      await db.exec('rollback');
+      ok(errs.length === 0, `${f}: ${okRows} rows accepted by the database${errs.length ? ' — ' + errs.join('; ') : ''}`);
+      ok(!plan.some((p) => p.action === 'update' && existing.find((r) => r.id === p.targetId)?.source_type === 'people_sent'), `${f}: no community listing would be modified`);
+    }
+  }
+
   console.log(`\n${passed} passed, ${failed} failed`);
   process.exit(failed ? 1 : 0);
 }

@@ -1,0 +1,120 @@
+{
+  "about": "Resumable research log. Update it at the end of every research session. Counts are of candidates researched, not of everything that exists.",
+  "last_session": "2026-12-13",
+  "sessions": [
+    {
+      "date": "2026-12-13",
+      "batch": "research/batches/2026-12-hs-01.json",
+      "focus": "High-school opportunities, international, first pass",
+      "queries": [
+        "Rise for the World 2027 application ages 15-17 deadline",
+        "Earth Prize 2027 registration deadline ages 13-19 teams free",
+        "Technovation Girls 2027 season ages 8-18 registration deadline",
+        "Diamond Challenge 2027 high school entrepreneurship eligibility ages 14-18 deadline",
+        "Summer Science Program 2027 application deadline eligibility international students financial aid",
+        "PROMYS Europe 2027 application deadline Oxford free eligibility age",
+        "National Geographic Slingshot Challenge 2027 deadline ages 13-18",
+        "National Youth Science Forum 2027 applications year 11 students Australia cost",
+        "Jugend forscht 2027 Anmeldeschluss Teilnahme Alter",
+        "Anzisha Prize 2027 applications ages 15-22 African entrepreneurs deadline",
+        "NSLI-Y 2027-2028 application deadline eligibility ages 15-18 free",
+        "OBMEP 2027 inscrições escolas públicas olimpíada matemática datas",
+        "Kennedy-Lugar YES program 2027-2028 eligible countries ages 15-17 application",
+        "INSPIRE MANAK 2026-27 nominations last date class 6 to 12",
+        "In2scienceUK 2027 summer placement applications year 12 eligibility",
+        "Smithsonian Transcription Center digital volunteers age requirement under 13"
+      ],
+      "official_pages_opened": [
+        "risefortheworld.org",
+        "johnlockeinstitute.com/essay-competition",
+        "breakthroughjuniorchallenge.org (+/rules)",
+        "theearthprize.org",
+        "technovationchallenge.org",
+        "conradchallenge.org",
+        "iymc.info/en",
+        "diamondchallenge.org"
+      ],
+      "pages_failed": [
+        "risefortheworld.org/apply",
+        "theearthprize.org/the-competition"
+      ],
+      "languages": [
+        "en",
+        "de",
+        "pt"
+      ],
+      "counts": {
+        "candidates": 22,
+        "verified": 7,
+        "unverified": 13,
+        "needs_review": 1,
+        "rejected": 1
+      }
+    }
+  ],
+  "by_country": {
+    "CH": 1,
+    "US": 11,
+    "DE": 2,
+    "GB": 3,
+    "AU": 1,
+    "ZA": 1,
+    "BR": 1,
+    "IN": 1
+  },
+  "by_category": {
+    "competition": 8,
+    "olympiad": 2,
+    "fellowship": 2,
+    "summer_program": 3,
+    "exchange": 2,
+    "internship": 2,
+    "volunteering": 1,
+    "research": 1
+  },
+  "by_mode": {
+    "remote": 8,
+    "hybrid": 3,
+    "in_person": 10
+  },
+  "rejected": [
+    {
+      "key": "conrad-challenge",
+      "reason": "The official page that loaded showed only 2015 dates; no current-cycle eligibility, fees or deadlines could be confirmed from an official source."
+    }
+  ],
+  "leads_not_yet_researched": [
+    "Simons Summer Research Program (Stony Brook, US) — 2027 deadline 5 Feb 2027 seen in search results",
+    "Telluride Association Summer Seminars (US)",
+    "Canada/USA Mathcamp",
+    "Ross Mathematics Program",
+    "PROMYS (Boston) 2027",
+    "Shad Canada",
+    "Sutton Trust Summer Schools (UK)",
+    "UNIQ Oxford (UK)",
+    "Deutsche SchülerAkademie (DE)",
+    "Olimpiada Mexicana de Matemáticas (MX)",
+    "Campus Científicos de Verano (ES)",
+    "Olimpiada Matemática Argentina (AR)",
+    "Eskom Expo for Young Scientists (ZA)",
+    "Mawhiba programs (SA)",
+    "Singapore Science & Engineering Fair (SG)",
+    "European Youth Parliament",
+    "Canada Prime Minister's Youth Council",
+    "UK Youth Parliament",
+    "Zooniverse (citizen science)",
+    "Science Without Borders Challenge (ocean art)",
+    "Stockholm Junior Water Prize (national rounds)",
+    "Bristol Year 10/12 work experience (UK, local)",
+    "CBYX (US–Germany exchange)",
+    "Virtual NSLI-Y",
+    "Yale Young Global Scholars",
+    "Coca-Cola Scholars (US seniors)"
+  ],
+  "gaps": [
+    "Very little yet from East and Southeast Asia, Latin America outside Brazil, the Middle East and francophone Africa.",
+    "Few paid internships open to under-18s; few youth councils, mentorship or apprenticeship listings so far.",
+    "Many programs had closed for the current cycle; they should be re-checked when the next cycle opens.",
+    "Non-English searches done so far: German and Portuguese only."
+  ]
+}

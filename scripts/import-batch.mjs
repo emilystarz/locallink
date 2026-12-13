@@ -1,0 +1,113 @@
+// Imports a research batch into Supabase. Run by .github/workflows/import-listings.yml.
+//
+//   node scripts/import-batch.mjs <batch.json>                 -> DRY RUN (default): reads the database, writes nothing
+//   node scripts/import-batch.mjs <batch.json> --apply --limit 5 -> writes at most 5 listings
+//   --only key1,key2                                             -> restrict to these research keys
+//
+// Safety rules (enforced here, not just documented):
+//  - Community (People Sent) listings and organizations are never modified or deleted.
+//  - Nothing is ever deleted. Rejected candidates are only reported.
+//  - A candidate that matches a community listing is skipped and reported as a duplicate.
+//  - A candidate that matches an existing AI Found listing updates that listing (same id), so
+//    reviews, recommendations and history attached to it are kept.
+//  - After writing, every row is read back and compared; only rows that read back correctly are
+//    counted as imported.
+import { createClient } from '@supabase/supabase-js';
+import { readFileSync, appendFileSync } from 'node:fs';
+import { buildPlan, toRow, orgIdFromName, normKey, normUrl } from './research-lib.mjs';
+
+const args = process.argv.slice(2);
+const file = args.find((a) => a.endsWith('.json'));
+const APPLY = args.includes('--apply');
+const limitIdx = args.indexOf('--limit');
+const LIMIT = limitIdx >= 0 ? Number(args[limitIdx + 1]) : Infinity;
+const onlyIdx = args.indexOf('--only');
+const ONLY = onlyIdx >= 0 ? new Set(args[onlyIdx + 1].split(',').map((s) => s.trim()).filter(Boolean)) : null;
+const URL_ = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
+const KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
+const out = [];
+const log = (s = '') => { console.log(s); out.push(s); };
+const fail = (m) => { console.log(`::error::${m}`); process.exit(1); };
+
+if (!file) fail('Give the batch file, e.g. research/batches/2026-12-hs-01.json');
+if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(URL_)) fail('SUPABASE_URL is missing or not a valid project URL.');
+if (!KEY || /\s/.test(KEY)) fail('SUPABASE_SERVICE_ROLE_KEY is missing or contains spaces/line breaks.');
+if (APPLY && !Number.isFinite(LIMIT)) fail('--apply needs --limit N, so large batches are never published by accident.');
+
+const db = createClient(URL_, KEY, { auth: { persistSession: false } });
+const batch = JSON.parse(readFileSync(file, 'utf8'));
+let listings = batch.listings;
+if (ONLY) listings = listings.filter((l) => ONLY.has(l.key));
+const today = new Date().toISOString().slice(0, 10);
+
+async function fetchAll(table, cols) {
+  const rows = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await db.from(table).select(cols).range(from, from + 999);
+    if (error) fail(`Reading ${table}: ${error.message}`);
+    rows.push(...data);
+    if (data.length < 1000) return rows;
+  }
+}
+const orgs = await fetchAll('organizations', 'id,name,source_type,website_url,country_code');
+const orgById = new Map(orgs.map((o) => [o.id, o]));
+const existing = (await fetchAll('resources', 'id,research_key,title,description,country_code,city,source_url,website_url,application_url,source_type,organization_id'))
+  .map((r) => ({ ...r, _org_name: orgById.get(r.organization_id)?.name ?? '' }));
+const peopleSentBefore = existing.filter((r) => r.source_type === 'people_sent').length;
+
+const plan = buildPlan(listings, existing);
+const counts = plan.reduce((c, p) => ((c[p.action] = (c[p.action] ?? 0) + 1), c), {});
+log(`## LocalLink import — ${APPLY ? `APPLY (limit ${LIMIT})` : 'DRY RUN (nothing written)'}`);
+log(`Batch: \`${file}\` — ${listings.length} candidates. Database before: ${existing.length} listings (${peopleSentBefore} from the community).`);
+log('');
+log('| Plan | Count |'); log('|---|---|');
+for (const [k, v] of Object.entries(counts)) log(`| ${k} | ${v} |`);
+log('');
+log('| Action | Key | Status | Title | Reason |'); log('|---|---|---|---|---|');
+for (const p of plan) log(`| ${p.action} | ${p.listing.key ?? ''} | ${p.listing.status ?? ''} | ${(p.listing.title ?? '').replace(/\|/g, '/')} | ${(p.reason ?? '').replace(/\|/g, '/')} |`);
+
+const writable = plan.filter((p) => p.action === 'create' || p.action === 'update');
+const sample = writable.slice(0, 3).map((p) => toRow(p.listing, '(org id)', today));
+log(''); log('<details><summary>Sample rows that would be written</summary>'); log(''); log('```json'); log(JSON.stringify(sample, null, 2)); log('```'); log('</details>');
+
+let imported = 0; const errors = []; const verifiedIds = [];
+if (APPLY) {
+  for (const p of writable.slice(0, LIMIT)) {
+    const l = p.listing;
+    try {
+      // organization: reuse a matching one (by name + country, or same website), else create an AI Found one
+      const o = l.organization;
+      let org = orgs.find((x) => normKey(x.name) === normKey(o.name) && (!x.country_code || x.country_code === (o.country_code ?? l.country_code)))
+        ?? (o.website_url && orgs.find((x) => x.website_url && normUrl(x.website_url) === normUrl(o.website_url)));
+      if (!org) {
+        const row = { id: orgIdFromName(o.name), name: o.name, description: o.description ?? null, website_url: o.website_url ?? null,
+          source_url: o.website_url ?? l.source_url, country_code: o.country_code ?? l.country_code, city: o.city ?? null,
+          location_precision: 'city', language: o.language ?? 'en', source_type: 'ai_found', verification_status: 'unverified',
+          last_checked_at: `${l.checked_at}T12:00:00Z` };
+        const { data, error } = await db.from('organizations').upsert(row, { onConflict: 'id' }).select('id,name,source_type,website_url,country_code').single();
+        if (error) throw new Error(`organization: ${error.message}`);
+        org = data; orgs.push(org);
+      }
+      const row = toRow(l, org.id, today);
+      if (p.action === 'update') row.id = p.targetId;
+      // never touch a community row, even if something above went wrong
+      const target = existing.find((r) => r.id === row.id);
+      if (target && target.source_type !== 'ai_found') throw new Error('refusing to modify a community listing');
+      const { error } = await db.from('resources').upsert(row, { onConflict: 'id' });
+      if (error) throw new Error(error.message);
+      const { data: back, error: e2 } = await db.from('resources').select('id,title,research_key,source_type,verification_status,source_url').eq('id', row.id).single();
+      if (e2 || !back || back.title !== row.title || back.research_key !== row.research_key || back.source_type !== 'ai_found') throw new Error('read-back check failed');
+      imported++; verifiedIds.push(row.id);
+    } catch (e) { errors.push(`${l.key}: ${e.message}`); }
+  }
+  const after = await fetchAll('resources', 'id,source_type');
+  const peopleSentAfter = after.filter((r) => r.source_type === 'people_sent').length;
+  log(''); log(`### Result`);
+  log(`Saved and read back: **${imported}**. Errors: ${errors.length}. Listings in database now: ${after.length}. Community listings before/after: ${peopleSentBefore}/${peopleSentAfter}.`);
+  for (const e of errors) log(`- ${e}`);
+  if (peopleSentAfter < peopleSentBefore) log('::error::Community listing count went down — investigate immediately.');
+  await db.from('update_runs').insert({ finished_at: new Date().toISOString(), status: errors.length ? (imported ? 'partial' : 'failed') : 'success',
+    summary: { kind: 'import', batch: file, candidates: listings.length, plan: counts, imported, errors, ids: verifiedIds } });
+}
+if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, out.join('\n') + '\n');
+process.exit(errors.length ? 1 : 0);

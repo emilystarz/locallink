@@ -1,0 +1,54 @@
+name: Import research batch
+
+# Manual only. Starts as a dry run; "apply" requires a limit so large batches are never published by accident.
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: 'Batch file, e.g. research/batches/2026-12-hs-01.json'
+        required: true
+      mode:
+        description: 'dry-run writes nothing; apply saves to Supabase'
+        type: choice
+        options: [dry-run, apply]
+        default: dry-run
+      limit:
+        description: 'Maximum listings to write when applying'
+        default: '5'
+      only:
+        description: 'Optional: comma-separated research keys to import (blank = all)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: import-listings
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate batch
+        run: node scripts/validate-batch.mjs "${{ inputs.batch }}"
+      - name: Import
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          BATCH: ${{ inputs.batch }}
+          MODE: ${{ inputs.mode }}
+          LIMIT: ${{ inputs.limit }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          ARGS=("$BATCH")
+          if [ "$MODE" = "apply" ]; then ARGS+=(--apply --limit "$LIMIT"); fi
+          if [ -n "$ONLY" ]; then ARGS+=(--only "$ONLY"); fi
+          node scripts/import-batch.mjs "${ARGS[@]}"

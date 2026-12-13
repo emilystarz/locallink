@@ -1,0 +1,183 @@
+// Shared rules for LocalLink research batches: validation, normalization, duplicate detection
+// and the import plan. Used by validate-batch.mjs (offline) and import-batch.mjs (GitHub Action).
+import { createHash } from 'node:crypto';
+
+export const CATEGORIES = [
+  'internship', 'research', 'summer_program', 'competition', 'olympiad', 'scholarship', 'volunteering', 'mentorship',
+  'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship', 'career_development', 'workshop',
+  'conference', 'education_program', 'tutoring', 'exchange', 'community_project', 'grant_award', 'community_resource',
+  'support_service', 'event',
+];
+export const SUBJECTS = [
+  'psychology', 'neuroscience', 'mental_health', 'biology', 'medicine', 'public_health', 'chemistry', 'physics', 'mathematics',
+  'engineering', 'computer_science', 'artificial_intelligence', 'technology', 'business', 'finance', 'economics', 'law',
+  'political_science', 'international_relations', 'social_science', 'sociology', 'education', 'environmental_science',
+  'sustainability', 'architecture', 'arts', 'design', 'writing_journalism', 'humanities', 'history', 'languages',
+  'entrepreneurship', 'astronomy_space', 'general',
+];
+const ENUMS = {
+  status: ['verified', 'unverified', 'needs_review', 'rejected'],
+  mode: ['in_person', 'remote', 'hybrid'],
+  location_precision: ['exact', 'approximate', 'city', 'country'],
+  eligibility_scope: ['worldwide', 'specific_countries', 'national', 'local', 'unknown'],
+  international_applicants: ['yes', 'no', 'unknown'],
+  travel_required: ['yes', 'no', 'unknown'],
+  compensation: ['paid', 'stipend', 'unpaid', 'not_applicable', 'unknown'],
+  compensation_period: ['hour', 'week', 'month', 'year', 'total'],
+  cost_type: ['free', 'paid', 'varies', 'unknown'],
+  application_fee: ['none', 'required', 'unknown'],
+  funding_available: ['yes', 'no', 'unknown'],
+  time_commitment: ['full_time', 'part_time', 'flexible', 'unknown'],
+  availability: ['open', 'rolling', 'ongoing', 'closed', 'unknown'],
+};
+const EDUCATION = ['primary', 'middle', 'secondary', 'recent_graduate', 'undergraduate', 'graduate', 'adult'];
+const DATE_FIELDS = ['application_opens', 'deadline', 'program_start', 'program_end', 'checked_at'];
+
+export function uuidFrom(key) {
+  const h = createHash('sha1').update('locallink-seed:' + key).digest('hex');
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-5${h.slice(13, 16)}-${((parseInt(h[16], 16) & 0x3) | 0x8).toString(16)}${h.slice(17, 20)}-${h.slice(20, 32)}`;
+}
+/** Listing ids are derived from research keys exactly like the starter seed, so reusing a starter key updates it. */
+export const listingId = (key) => uuidFrom('res:' + key);
+export const orgIdFromName = (name) => uuidFrom('org:name:' + normKey(name));
+
+export const normKey = (s) => (s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, '');
+// same rule as public.normalize_url in the database
+export const normUrl = (u) => {
+  const v = (u || '').toLowerCase().trim().replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/+$/, '');
+  return v || null;
+};
+/** A URL that points at a specific page (not just a homepage) is strong duplicate evidence. */
+export const isSpecificUrl = (u) => {
+  const n = normUrl(u);
+  return Boolean(n && n.includes('/') && n.split('/').slice(1).join('/').length > 1);
+};
+const words = (s) => new Set((s || '').toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter((w) => w.length > 3));
+export function similarity(a, b) {
+  const A = words(a), B = words(b);
+  if (!A.size || !B.size) return 0;
+  let inter = 0;
+  for (const w of A) if (B.has(w)) inter++;
+  return inter / (A.size + B.size - inter);
+}
+const isUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s/$.?#][^\s]*$/i.test(u) && u.length <= 500;
+
+/** Returns a list of problems; empty means the listing can be imported. */
+export function validateListing(l) {
+  const p = [];
+  const req = (k) => { if (l[k] == null || l[k] === '') p.push(`missing ${k}`); };
+  ['key', 'status', 'title', 'description', 'category', 'country_code', 'mode', 'source_url', 'checked_at'].forEach(req);
+  if (l.key && !/^[a-z0-9][a-z0-9-]{2,80}$/.test(l.key)) p.push('key must be lowercase letters, digits and dashes');
+  for (const [k, vals] of Object.entries(ENUMS)) if (l[k] != null && !vals.includes(l[k])) p.push(`${k} must be one of ${vals.join('/')}`);
+  if (l.category && !CATEGORIES.includes(l.category)) p.push(`unknown category ${l.category}`);
+  for (const s of l.subjects ?? []) if (!SUBJECTS.includes(s)) p.push(`unknown subject ${s}`);
+  for (const e of l.education_levels ?? []) if (!EDUCATION.includes(e)) p.push(`unknown education level ${e}`);
+  if (l.country_code && !/^[A-Z]{2}$/.test(l.country_code)) p.push('country_code must be 2 capital letters');
+  for (const c of l.eligible_countries ?? []) if (!/^[A-Z]{2}$/.test(c)) p.push(`bad eligible country ${c}`);
+  if (l.eligibility_scope === 'specific_countries' && !(l.eligible_countries ?? []).length) p.push('specific_countries needs eligible_countries');
+  for (const k of ['source_url', 'website_url', 'application_url']) if (l[k] && !isUrl(l[k])) p.push(`${k} is not a valid http(s) URL`);
+  for (const u of l.additional_sources ?? []) if (!isUrl(u)) p.push(`bad additional source ${u}`);
+  for (const k of DATE_FIELDS) if (l[k] && !/^\d{4}-\d{2}-\d{2}$/.test(l[k])) p.push(`${k} must be YYYY-MM-DD`);
+  if (l.mode !== 'remote' && (typeof l.lat !== 'number' || typeof l.lng !== 'number')) p.push('in-person/hybrid listings need lat and lng');
+  if (l.mode === 'remote' && (l.lat != null || l.lng != null)) p.push('remote listings must not have map coordinates');
+  if (l.min_age != null && l.max_age != null && l.min_age > l.max_age) p.push('min_age > max_age');
+  if (l.grade_min != null && (l.grade_min < 1 || l.grade_min > 13)) p.push('grade_min out of 1–13');
+  if (l.grade_max != null && (l.grade_max < 1 || l.grade_max > 13)) p.push('grade_max out of 1–13');
+  if (l.description && l.description.length < 80) p.push('description too short to be useful (< 80 chars)');
+  if (l.description && l.description.length > 3000) p.push('description too long');
+  if (l.status === 'verified' && !l.checked_at) p.push('verified listings need checked_at');
+  if (l.status === 'unverified' && !l.verification_note) p.push('unverified listings should explain what is unconfirmed (verification_note)');
+  if (l.status === 'rejected' && !l.rejection_reason) p.push('rejected listings need rejection_reason');
+  if (l.compensation_amount != null && !l.compensation_currency) p.push('compensation_amount needs compensation_currency');
+  if (!l.organization?.name) p.push('missing organization.name');
+  return p;
+}
+
+/** Converts a batch listing into a database row for public.resources. */
+export function toRow(l, orgId, today) {
+  const expired = Boolean(l.deadline && l.deadline < today && !['rolling', 'ongoing'].includes(l.availability));
+  return {
+    id: listingId(l.key),
+    research_key: l.key,
+    title: l.title, description: l.description, category: l.category, subcategory: l.subcategory ?? null, subjects: l.subjects ?? [],
+    organization_id: orgId,
+    country_code: l.country_code, region: l.region ?? null, city: l.city ?? null, postal_code: l.postal_code ?? null,
+    address_public: l.address_public ?? null, lat: l.mode === 'remote' ? null : l.lat, lng: l.mode === 'remote' ? null : l.lng,
+    location_precision: l.location_precision ?? (l.mode === 'remote' ? 'country' : 'city'), mode: l.mode,
+    eligibility: l.eligibility ?? null, min_age: l.min_age ?? null, max_age: l.max_age ?? null,
+    grade_min: l.grade_min ?? null, grade_max: l.grade_max ?? null, education_levels: l.education_levels ?? [], education_text: l.education_text ?? null,
+    eligibility_scope: l.eligibility_scope ?? 'unknown', eligible_countries: l.eligible_countries ?? [],
+    residency_requirements: l.residency_requirements ?? null, academic_requirements: l.academic_requirements ?? null,
+    experience_requirements: l.experience_requirements ?? null, international_applicants: l.international_applicants ?? 'unknown',
+    travel_required: l.travel_required ?? 'unknown',
+    compensation: l.compensation ?? 'unknown', compensation_amount: l.compensation_amount ?? null,
+    compensation_currency: l.compensation_currency ?? null, compensation_period: l.compensation_period ?? null,
+    cost_type: l.cost_type ?? 'unknown', cost_amount: l.cost_amount ?? null, cost_currency: l.cost_currency ?? null,
+    application_fee: l.application_fee ?? 'unknown', application_fee_amount: l.application_fee_amount ?? null,
+    application_fee_currency: l.application_fee_currency ?? null, funding_available: l.funding_available ?? 'unknown',
+    application_opens: l.application_opens ?? null, deadline: l.deadline ?? null, program_start: l.program_start ?? null,
+    program_end: l.program_end ?? null, duration_text: l.duration_text ?? null, time_commitment: l.time_commitment ?? 'unknown',
+    hours_per_week: l.hours_per_week ?? null, availability: expired ? 'closed' : l.availability ?? 'unknown', is_expired: expired,
+    website_url: l.website_url ?? null, application_url: l.application_url ?? null, source_url: l.source_url,
+    additional_sources: l.additional_sources ?? [], contact_email: l.contact_email ?? null, contact_phone: l.contact_phone ?? null,
+    details: l.details ?? null, language: l.language ?? 'en',
+    source_type: 'ai_found', verification_status: l.status, verification_note: l.verification_note ?? null,
+    last_checked_at: l.checked_at ? `${l.checked_at}T12:00:00Z` : null, check_failures: 0,
+  };
+}
+
+/**
+ * Decides, for each listing, whether to create it, update an existing AI Found listing, or skip it.
+ * Community (People Sent) listings are never modified.
+ */
+export function buildPlan(listings, existing) {
+  const byId = new Map(existing.map((r) => [r.id, r]));
+  const byKey = new Map(existing.filter((r) => r.research_key).map((r) => [r.research_key, r]));
+  const plan = [];
+  const seenInBatch = [];
+  for (const l of listings) {
+    if (l.status === 'rejected') { plan.push({ action: 'reject', listing: l, reason: l.rejection_reason }); continue; }
+    const problems = validateListing(l);
+    if (problems.length) { plan.push({ action: 'invalid', listing: l, reason: problems.join('; ') }); continue; }
+    const inBatch = seenInBatch.find((o) => duplicateReason(l, o));
+    if (inBatch) { plan.push({ action: 'duplicate', listing: l, reason: `duplicate of ${inBatch.key} in this batch (${duplicateReason(l, inBatch)})` }); continue; }
+    seenInBatch.push(l);
+
+    const own = byKey.get(l.key) ?? byId.get(listingId(l.key));
+    if (own) {
+      if (own.source_type !== 'ai_found') { plan.push({ action: 'skip', listing: l, reason: 'id belongs to a community listing' }); continue; }
+      plan.push({ action: 'update', listing: l, targetId: own.id, reason: own.research_key === l.key ? 'same research key' : 'starter listing with this key' });
+      continue;
+    }
+    let match = null, why = '';
+    for (const r of existing) {
+      const reason = duplicateReason(l, rowAsListing(r));
+      if (reason) { match = r; why = reason; break; }
+    }
+    if (match) {
+      if (match.source_type === 'people_sent') plan.push({ action: 'duplicate', listing: l, targetId: match.id, reason: `already listed by the community (${why})` });
+      else if (match.research_key && match.research_key !== l.key) plan.push({ action: 'duplicate', listing: l, targetId: match.id, reason: `matches AI listing ${match.research_key} (${why}); reuse that key to update it` });
+      else plan.push({ action: 'update', listing: l, targetId: match.id, reason: `matches existing AI listing (${why})` });
+      continue;
+    }
+    plan.push({ action: 'create', listing: l });
+  }
+  return plan;
+}
+
+function rowAsListing(r) {
+  return { key: r.research_key ?? r.id, title: r.title, description: r.description, country_code: r.country_code, city: r.city,
+    source_url: r.source_url, website_url: r.website_url, application_url: r.application_url, organization: { name: r._org_name ?? '' } };
+}
+
+/** Why two listings look like the same opportunity, or '' if they don't. */
+export function duplicateReason(a, b) {
+  for (const ka of ['application_url', 'source_url']) for (const kb of ['application_url', 'source_url']) {
+    if (isSpecificUrl(a[ka]) && normUrl(a[ka]) === normUrl(b[kb])) return `same ${ka.replace('_url', '')} link`;
+  }
+  if (normKey(a.title) === normKey(b.title) && a.country_code === b.country_code && normKey(a.city) === normKey(b.city)) return 'same title and place';
+  const sameOrg = a.organization?.name && b.organization?.name && normKey(a.organization.name) === normKey(b.organization.name);
+  if (sameOrg && similarity(a.title, b.title) >= 0.6) return 'same organization, near-identical title';
+  if (sameOrg && similarity(a.description, b.description) >= 0.55) return 'same organization, very similar description';
+  return '';
+}
