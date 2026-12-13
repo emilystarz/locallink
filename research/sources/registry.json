@@ -1,89 +1,89 @@
 {
- "about": "Source and licence registry (Part 6). Every imported record must trace to an entry here. approval: approved | approved_with_conditions | discovery_only | not_usable | pending_review. Licence facts were checked on the publishers' pages on the review date; this is not legal advice.",
+ "about": "Source and licence registry. Every imported record must trace to an entry here. approval: approved | approved_with_conditions | pending_review | blocked_licence_review | discovery_only | not_usable. 'approved_with_conditions' means the licence allows reuse with the listed conditions; it is NOT an import approval — imports need the owner's explicit approval per batch. Licence facts were checked on the publishers' pages on the review date; this is not legal advice.",
  "sources": [
   {
    "key": "paris-sanisettes",
    "name": "Sanisettes de Paris",
    "url": "https://opendata.paris.fr/explore/dataset/sanisettesparis/",
    "owner": "Ville de Paris (Direction de la Voirie et des Déplacements)",
-   "license": "ODbL 1.0",
+   "license": "ODbL 1.0 (Open Data Commons) — licence field on the opendata.paris.fr catalogue entry",
    "terms_url": "https://opendatacommons.org/licenses/odbl/1-0/",
    "allowed_use": "Storage, redistribution, modification, commercial use",
-   "attribution": "Credit Ville de Paris + ODbL notice",
-   "restrictions": "SHARE-ALIKE: if LocalLink publicly uses a database derived from it, that derived data must be offered under ODbL",
+   "attribution": "Per record and on maps: \"Contains information from Sanisettes de Paris (Ville de Paris), which is made available here under the Open Database License (ODbL)\" + link to the licence and to the ODbL extract.",
+   "restrictions": "Share-alike: LocalLink's Paris-derived records form a Derivative Database (they are modified: rewritten text, categories, evidence). Publicly showing them (map, pages, search) means offering that Derivative Database under ODbL (4.4, 4.6). Keep Paris-derived records independent of other sources (no cross-source dedupe or field merging) so share-alike stays limited to them.",
    "reviewed": "2026-12-13",
-   "approval": "approved_with_conditions",
-   "notes": "Needs an ODbL notice and a downloadable ODbL extract of the Paris-derived records."
+   "approval": "pending_review",
+   "notes": "Implementation ready and tested (extract, notices). Pending the owner's review of the interpretation in research/sources/ODBL-PARIS.md, which relies in part on non-binding OpenStreetMap Foundation guidance. Not in the first pilot unless approved."
   },
   {
    "key": "paris-fontaines",
    "name": "Fontaines à boire (Eau de Paris)",
    "url": "https://opendata.paris.fr/explore/dataset/fontaines-a-boire/",
    "owner": "Eau de Paris / Ville de Paris",
-   "license": "ODbL 1.0",
+   "license": "ODbL 1.0 (Open Data Commons)",
    "terms_url": "https://opendatacommons.org/licenses/odbl/1-0/",
    "allowed_use": "Same as above",
-   "attribution": "Credit Eau de Paris + ODbL notice",
-   "restrictions": "Share-alike as above",
+   "attribution": "\"Contains information from Fontaines à boire (Eau de Paris / Ville de Paris), which is made available here under the Open Database License (ODbL)\" + links.",
+   "restrictions": "As for Sanisettes de Paris (share-alike, extract). Optional map layer only; never counts.",
    "reviewed": "2026-12-13",
-   "approval": "approved_with_conditions",
-   "notes": ""
+   "approval": "pending_review",
+   "notes": "Same review as Sanisettes de Paris."
   },
   {
    "key": "melbourne-toilets",
    "name": "Public toilets",
    "url": "https://data.melbourne.vic.gov.au/explore/dataset/public-toilets/",
    "owner": "City of Melbourne",
-   "license": "CC BY (City of Melbourne portal; data.gov.au mirror lists CC BY 3.0 AU)",
+   "license": "CC BY 4.0 (City of Melbourne portal licence link: creativecommons.org/licenses/by/4.0). Mirrors on data.gov.au list CC BY 3.0 AU; the publisher's own portal is used.",
    "terms_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
    "allowed_use": "Storage, redistribution, modification, commercial use",
-   "attribution": "Credit City of Melbourne",
+   "attribution": "\"Contains information from Public toilets, City of Melbourne, CC BY 4.0\" + link; indicate changes.",
    "restrictions": "None beyond attribution",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": "Dataset last updated 2024-08: records stay unverified."
+   "notes": "Held: dataset last updated 2024-08; current operation not established."
   },
   {
    "key": "melbourne-fountains",
    "name": "Drinking fountains",
    "url": "https://data.melbourne.vic.gov.au/explore/dataset/drinking-fountains/",
    "owner": "City of Melbourne",
-   "license": "CC BY",
+   "license": "CC BY 4.0 (City of Melbourne portal)",
    "terms_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
    "allowed_use": "As above",
-   "attribution": "Credit City of Melbourne",
+   "attribution": "\"Contains information from Drinking fountains, City of Melbourne, CC BY 4.0\" + link; indicate changes.",
    "restrictions": "None beyond attribution",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": ""
+   "notes": "Optional layer only; never counts."
   },
   {
    "key": "nyc-pcc",
    "name": "Citywide Public Computer Centers",
    "url": "https://data.cityofnewyork.us/d/sejx-2gn3",
    "owner": "City of New York (OTI)",
-   "license": "NYC Open Data — no restrictions on use (Local Law 11)",
-   "terms_url": "https://opendata.cityofnewyork.us/overview/",
+   "license": "NYC Open Data terms of use; Local Law 11 of 2012 requires public datasets to be available without registration, licence requirement or restrictions on use (attribution may be required). No licence field on the dataset itself.",
+   "terms_url": "https://www.nyc.gov/html/data/terms.html",
    "allowed_use": "Unrestricted",
-   "attribution": "City may require identifying the source; we will",
-   "restrictions": "Disclaimer of accuracy",
+   "attribution": "\"Data: Citywide Public Computer Centers, City of New York (NYC Open Data)\".",
+   "restrictions": "Portal terms of use apply (NYC.gov terms and any agency terms). Access rules come from each operator: NYPL card; BPL card or $1 guest pass; QPL card + PIN; NYC Parks membership; NYC Aging free membership 60+. DYCD/NYCHA centres held (Cornerstone is described by the city as for NYCHA residents).",
    "reviewed": "2026-12-13",
-   "approval": "approved",
-   "notes": ""
+   "approval": "approved_with_conditions",
+   "notes": "Dataset version 2026-03-26."
   },
   {
    "key": "toronto-libraries",
    "name": "Library Branch General Information",
    "url": "https://open.toronto.ca/dataset/library-branch-general-information/",
    "owner": "City of Toronto / Toronto Public Library",
-   "license": "Open Government Licence – Toronto",
+   "license": "Open Government Licence – Toronto v1.0 (licence id on the City portal: open-government-licence-toronto). Toronto Public Library's own open-data policy names \"Open Government Licence - Toronto Public Library\" v1.0 for TPL datasets; both grant the same permissions.",
    "terms_url": "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/",
    "allowed_use": "Worldwide, royalty-free, commercial and non-commercial",
-   "attribution": "\"Contains information licensed under the Open Government Licence – Toronto.\"",
-   "restrictions": "No endorsement implied",
+   "attribution": "Both statements, with links: \"Contains information licensed under the Open Government Licence – Toronto.\" and \"Contains information licensed under the Open Government Licence - Toronto Public Library.\"",
+   "restrictions": "Copy, modify, publish, adapt, distribute, commercial use allowed. Excludes personal information, third-party rights the provider cannot license, names/crests/logos/official symbols, trademarks. No implied endorsement.",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": ""
+   "notes": "Publisher: Toronto Public Library via the City of Toronto Open Data Portal. Licence-label discrepancy (City vs TPL licence name) handled by giving both statements. Candidate for the first pilot."
   },
   {
    "key": "caba-bibliotecas",
@@ -107,11 +107,11 @@
    "license": "Singapore Open Data Licence 1.0",
    "terms_url": "https://data.gov.sg/open-data-licence",
    "allowed_use": "Use, adapt, redistribute",
-   "attribution": "Conspicuous notice naming the dataset, access date, source and a link to the licence",
-   "restrictions": "API rate limits",
+   "attribution": "\"Contains information from Community Clubs accessed on {date} from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0\" + link (format given on the licence page).",
+   "restrictions": "No rights for downstream sub-licensees; no implied endorsement. Licence allows use, adaptation and redistribution with attribution.",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": ""
+   "notes": "Held: public access rules not established on People's Association pages."
   },
   {
    "key": "sg-sport-facilities",
@@ -121,39 +121,39 @@
    "license": "Singapore Open Data Licence 1.0",
    "terms_url": "https://data.gov.sg/open-data-licence",
    "allowed_use": "As above",
-   "attribution": "As above",
+   "attribution": "As for Community Clubs, naming SportSG Sport Facilities.",
    "restrictions": "Dataset last updated 2025-11: records stay unverified",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": ""
+   "notes": "Held: dataset last updated 2025-11."
   },
   {
    "key": "taipei-toilets",
    "name": "臺北市公廁點位資訊",
    "url": "https://data.gov.tw/dataset/138798",
    "owner": "臺北市政府環境保護局",
-   "license": "Open Government Data License (Taiwan) 1.0 — compatible with CC BY 4.0",
+   "license": "Open Government Data License, version 1.0 (Taiwan) — states compatibility with CC BY 4.0",
    "terms_url": "https://data.gov.tw/license",
    "allowed_use": "Reproduce, adapt, redistribute, commercial use",
-   "attribution": "Attribution statement naming the agency, year and dataset + licence link",
-   "restrictions": "No endorsement implied",
+   "attribution": "Required notice format: \"[Agency] [year] [dataset name and version]\", \"此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出…\", link https://data.gov.tw/license.",
+   "restrictions": "Reproduce, distribute, adapt, compile for any purpose; attribution in the prescribed format.",
    "reviewed": "2026-12-13",
    "approval": "approved_with_conditions",
-   "notes": ""
+   "notes": "Optional/main split by site type and accessible stalls; commercial premises excluded."
   },
   {
    "key": "au-toilet-map",
    "name": "National Public Toilet Map",
    "url": "https://data.gov.au/data/dataset/national-public-toilet-map",
    "owner": "Australian Government Department of Health, Disability and Ageing",
-   "license": "CC BY 3.0 AU (plus data.gov.au download terms incl. liability exclusion)",
+   "license": "CONFLICTING: the data.gov.au licence field shows Creative Commons Attribution 3.0 Australia, but the dataset description contains its own click-through terms (no sublicensing; others must obtain their own copy; must update derivative products; user disclaimer; terminable; variable).",
    "terms_url": "http://creativecommons.org/licenses/by/3.0/au/",
    "allowed_use": "Storage, redistribution, modification",
-   "attribution": "Credit the Department",
-   "restrictions": "Liability exclusion; licence permits use — inclusion is a quality/composition decision, not a legal one",
+   "attribution": "Undetermined until the conflict is resolved.",
+   "restrictions": "See research/sources/AU-TOILET-MAP.md. The toiletmap.gov.au website text is © Commonwealth (personal/non-commercial reproduction only) and its maps are Google's; neither is used.",
    "reviewed": "2026-12-13",
-   "approval": "pending_review",
-   "notes": "Held: 25,117 toilets would dominate the directory. Recommend restricting to high-value facilities (accessible / Changing Places / transit / parks & beaches) — see audit."
+   "approval": "blocked_licence_review",
+   "notes": "BLOCKED — LICENCE REVIEW REQUIRED. Do not import. Ask the Department (copyright@health.gov.au) which terms govern the downloadable CSV."
   },
   {
    "key": "feeding-america-directory",

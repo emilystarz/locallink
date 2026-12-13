@@ -30,7 +30,7 @@ jobs:
         run: |
           status=0
           for f in research/harvest/*.json; do
-            case "$f" in *.queue.json) continue;; esac
+            case "$f" in *.held.json|*.queue.json) continue;; esac
             ARGS=("$f")
             echo "== $f"
             node scripts/import-batch.mjs "${ARGS[@]}" > /tmp/import.log || status=1

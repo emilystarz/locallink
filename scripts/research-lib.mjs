@@ -153,7 +153,7 @@ export function validateListing(l, { strict = false, format = strict ? 2 : 1 } =
     if (!cl) p.push('format-3 records need evidence.checklist');
     else {
       for (const [k, v] of Object.entries(cl)) if (!CHECK_VALUES.includes(v)) p.push(`checklist ${k}: bad value ${v}`);
-      const r = checklistResult(type, cl);
+      const r = checklistResult(type, cl, { operatorDataset: l.evidence?.operator_dataset === true });
       if (l.status === 'verified' && !r.ok) p.push(`verified but checklist "${type}" incomplete: ${r.missing.join(', ')}`);
     }
     if (!l.source_key) p.push('format-3 records need source_key (research/sources/registry.json)');
@@ -219,6 +219,11 @@ export function toRow(l, orgId, today) {
  * Decides, for each listing, whether to create it, update an existing AI Found listing, or skip it.
  * Community (People Sent) listings are never modified.
  */
+/** Sources whose licence is share-alike (ODbL). Records from them are never de-duplicated against, merged with or
+ *  linked to records from other sources automatically (research/sources/ODBL-PARIS.md). */
+export const ODBL_SOURCES = new Set(['paris-sanisettes', 'paris-fontaines']);
+const isOdbl = (k) => ODBL_SOURCES.has(k ?? '');
+
 export function buildPlan(listings, existing, { strict = false, format = strict ? 2 : 1 } = {}) {
   const byId = new Map(existing.map((r) => [r.id, r]));
   const byKey = new Map(existing.filter((r) => r.research_key).map((r) => [r.research_key, r]));
@@ -260,6 +265,10 @@ export function buildPlan(listings, existing, { strict = false, format = strict 
       const reason = duplicateReason(l, x);
       if (reason) { match = r; why = reason; break; }
     }
+    if (match && isOdbl(match.source_key) !== isOdbl(l.source_key)) {
+      plan.push({ action: 'review', listing: l, targetId: match.id, reason: `possible duplicate across an ODbL boundary (${why}); needs a manual decision — not merged or dropped automatically` });
+      continue;
+    }
     if (match) {
       if (match.source_type === 'people_sent') plan.push({ action: 'duplicate', listing: l, targetId: match.id, reason: `already listed by the community (${why})` });
       else if (match.research_key && match.research_key !== l.key) plan.push({ action: 'duplicate', listing: l, targetId: match.id, reason: `matches AI listing ${match.research_key} (${why}); reuse that key to update it` });
@@ -273,7 +282,7 @@ export function buildPlan(listings, existing, { strict = false, format = strict 
 
 function rowAsListing(r) {
   return { key: r.research_key ?? r.id, title: r.title, description: r.description, country_code: r.country_code, city: r.city,
-    category: r.category, lat: r.lat, lng: r.lng,
+    category: r.category, lat: r.lat, lng: r.lng, source_key: r.source_key ?? null,
     source_url: r.source_url, website_url: r.website_url, application_url: r.application_url, organization: { name: r._org_name ?? '' } };
 }
 
@@ -318,16 +327,33 @@ export function duplicateReason(a, b) {
 }
 
 // ---------------------------------------------------------------------------------------------
-// Type-specific verification checklists (research/VERIFICATION.md explains each check).
-// core:   must be "confirmed" from an official source for the record to count toward the goal.
-// detail: must be "confirmed", "not_published" (the provider's own source was checked and does not
-//         say) or "not_applicable". "unconfirmed" anywhere means the record does not count yet.
-export const CHECK_VALUES = ['confirmed', 'not_published', 'not_applicable', 'unconfirmed'];
+// Type-specific verification checklists (research/VERIFICATION.md explains each check and value).
+//
+// Values:
+//   confirmed        record-specific evidence: the provider's/operator's own page or document for THIS
+//                    record states it (URL + date recorded), or for remote services the provider's page.
+//   source_reported  stated for this record in a field of an official dataset (dataset + date recorded);
+//                    not independently confirmed. Never enough for operating status.
+//   not_published    the provider's own source was checked and does not state it ("Not specified by provider").
+//   not_applicable   the check does not apply.
+//   unknown          not checked, nothing found, or only secondary sources (legacy value: "unconfirmed").
+//
+// Facility checklists have three parts:
+//   existence  exists, exact_location, operator, public_access — "source-verified existence": each must be
+//              confirmed, or source_reported by the operator's/responsible authority's OWN dataset.
+//   core       must be confirmed (record-specific). For facilities this is the current operating status:
+//              a dataset row saying "in service" does not prove the facility is functioning today.
+//   detail     hours, accessibility, cost, services… never block counting, but each is displayed with its
+//              evidence level; a missing field is "unknown", never assumed (unknown cost is not "free").
+// Other checklists (services, funding, programmes) keep: every core check confirmed; every detail check
+// confirmed, not_published or not_applicable.
+export const CHECK_VALUES = ['confirmed', 'source_reported', 'not_published', 'not_applicable', 'unknown', 'unconfirmed'];
+const FACILITY_EXISTENCE = ['exists', 'exact_location', 'operator', 'public_access'];
 export const CHECKLISTS = {
-  restroom:        { core: ['exists', 'exact_location', 'public_access', 'status'], detail: ['operator', 'hours', 'cost', 'accessibility', 'seasonal'] },
-  drinking_water:  { core: ['exists', 'exact_location', 'public_access', 'status'], detail: ['operator', 'hours', 'seasonal'] },
-  public_place:    { core: ['exists', 'operator', 'exact_location', 'public_access', 'status'], detail: ['hours', 'cost', 'services', 'accessibility'] },
-  computer_access: { core: ['exists', 'operator', 'exact_location', 'public_access', 'services', 'status'], detail: ['hours', 'cost', 'accessibility', 'access_requirements'] },
+  restroom:        { facility: true, existence: FACILITY_EXISTENCE, core: ['status'], detail: ['hours', 'accessibility', 'cost', 'access_restrictions', 'seasonal', 'contact'] },
+  drinking_water:  { facility: true, existence: FACILITY_EXISTENCE, core: ['status'], detail: ['hours', 'seasonal'] },
+  public_place:    { facility: true, existence: FACILITY_EXISTENCE, core: ['status'], detail: ['hours', 'accessibility', 'cost', 'services', 'access_restrictions', 'contact'] },
+  computer_access: { facility: true, existence: FACILITY_EXISTENCE, core: ['status'], detail: ['hours', 'accessibility', 'cost', 'access_restrictions', 'contact'], existence_extra: ['services'] },
   helpline:        { core: ['operator', 'access_channel', 'coverage', 'status'], detail: ['hours', 'cost', 'audience', 'languages'] },
   service:         { core: ['operator', 'service_offered', 'coverage', 'access_route', 'status'], detail: ['eligibility', 'cost', 'hours', 'documents', 'appointment', 'languages'] },
   scholarship:     { core: ['provider', 'eligibility', 'funding', 'application_route', 'official_link', 'status_or_cycle'], detail: ['deadline', 'documents', 'education_level', 'nationality_residency', 'selection_criteria'] },
@@ -350,13 +376,28 @@ export function checklistTypeFor(l) {
   if (KIND[c] === 'service') return (l.mode === 'remote' && (l.access_methods ?? []).some((a) => ['phone', 'text', 'chat'].includes(a)) && !(l.access_methods ?? []).includes('in_person')) ? 'helpline' : 'service';
   return 'program';
 }
-/** Does the checklist allow this record to count toward the verified goal? Returns { ok, missing }. */
-export function checklistResult(type, checklist = {}) {
+/**
+ * Does the evidence allow this record to count toward the verified goal?
+ * Returns { ok, missing, existence, levels } — `existence` is true when existence/location/operator/public
+ * access are source-verified (facilities only); `levels` maps every check to its recorded value.
+ * `opts.operatorDataset` must be true for source_reported values to satisfy the existence group: the dataset
+ * is published by the operator or the authority responsible for the facilities (not a third-party aggregator).
+ */
+export function checklistResult(type, checklist = {}, opts = {}) {
   const def = CHECKLISTS[type];
-  if (!def) return { ok: false, missing: [`unknown checklist ${type}`] };
+  if (!def) return { ok: false, missing: [`unknown checklist ${type}`], existence: false, levels: {} };
+  const v = (k) => (checklist[k] === 'unconfirmed' ? 'unknown' : checklist[k] ?? 'unknown');
+  const levels = Object.fromEntries([...(def.existence ?? []), ...(def.existence_extra ?? []), ...def.core, ...def.detail].map((k) => [k, v(k)]));
+  if (def.facility) {
+    const okEx = (k) => v(k) === 'confirmed' || (v(k) === 'source_reported' && opts.operatorDataset === true);
+    const exMissing = [...def.existence, ...(def.existence_extra ?? [])].filter((k) => !okEx(k)).map((k) => `${k} (existence)`);
+    const coreMissing = def.core.filter((k) => v(k) !== 'confirmed').map((k) => `${k} (${v(k) === 'source_reported' ? 'only dataset-reported' : 'core'})`);
+    const missing = [...exMissing, ...coreMissing];
+    return { ok: missing.length === 0, missing, existence: exMissing.length === 0, levels };
+  }
   const missing = [
-    ...def.core.filter((k) => checklist[k] !== 'confirmed').map((k) => `${k} (core)`),
-    ...def.detail.filter((k) => !['confirmed', 'not_published', 'not_applicable'].includes(checklist[k])).map((k) => k),
+    ...def.core.filter((k) => v(k) !== 'confirmed').map((k) => `${k} (core)`),
+    ...def.detail.filter((k) => !['confirmed', 'not_published', 'not_applicable'].includes(v(k))).map((k) => k),
   ];
-  return { ok: missing.length === 0, missing };
+  return { ok: missing.length === 0, missing, existence: null, levels };
 }

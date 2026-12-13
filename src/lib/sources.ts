@@ -11,7 +11,7 @@ export interface DataSource {
   attribution: string;
   restrictions: string;
   reviewed: string;
-  approval: 'approved' | 'approved_with_conditions' | 'discovery_only' | 'not_usable' | 'pending_review';
+  approval: 'approved' | 'approved_with_conditions' | 'discovery_only' | 'not_usable' | 'pending_review' | 'blocked_licence_review';
   notes: string;
 }
 

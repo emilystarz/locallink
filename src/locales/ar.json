@@ -1032,12 +1032,13 @@
     "conditions": "الشروط",
     "status": "الحالة",
     "approval_approved": "معتمد",
-    "approval_approved_with_conditions": "معتمد بشروط",
+    "approval_approved_with_conditions": "الترخيص يسمح بإعادة الاستخدام بشروط",
     "approval_pending_review": "قيد المراجعة — لم يُستورد",
     "approval_discovery_only": "للاكتشاف فقط — لم يُنسخ",
     "approval_not_usable": "غير قابل للاستخدام",
     "reviewed": "تاريخ مراجعة الترخيص",
     "listings": "الإدراجات من هذا المصدر",
-    "notLegal": "ملخصات التراخيص للشفافية وليست استشارة قانونية. النص المرتبط لكل ترخيص هو المعتمد."
+    "notLegal": "ملخصات التراخيص للشفافية وليست استشارة قانونية. النص المرتبط لكل ترخيص هو المعتمد.",
+    "approval_blocked_licence_review": "محظور — يلزم مراجعة الترخيص"
   }
 }

@@ -999,12 +999,13 @@
     "conditions": "Condições",
     "status": "Situação",
     "approval_approved": "Aprovada",
-    "approval_approved_with_conditions": "Aprovada com condições",
+    "approval_approved_with_conditions": "A licença permite reutilizar, com condições",
     "approval_pending_review": "Em análise — não importada",
     "approval_discovery_only": "Só para descoberta — não copiada",
     "approval_not_usable": "Não utilizável",
     "reviewed": "Licença verificada",
     "listings": "Fichas desta fonte",
-    "notLegal": "Os resumos são informativos e não são aconselhamento jurídico. Vale o texto da licença indicado."
+    "notLegal": "Os resumos são informativos e não são aconselhamento jurídico. Vale o texto da licença indicado.",
+    "approval_blocked_licence_review": "Bloqueada — revisão de licença necessária"
   }
 }

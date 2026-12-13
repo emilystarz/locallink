@@ -992,12 +992,13 @@
     "conditions": "Conditions",
     "status": "Status",
     "approval_approved": "Approved",
-    "approval_approved_with_conditions": "Approved with conditions",
+    "approval_approved_with_conditions": "Licence allows reuse, with conditions",
     "approval_pending_review": "Under review — not imported",
     "approval_discovery_only": "Discovery only — not copied",
     "approval_not_usable": "Not usable",
     "reviewed": "Licence checked",
     "listings": "Listings from this source",
-    "notLegal": "Licence summaries are for transparency and are not legal advice. The licence text linked for each source is what applies."
+    "notLegal": "Licence summaries are for transparency and are not legal advice. The licence text linked for each source is what applies.",
+    "approval_blocked_licence_review": "Blocked — licence review required"
   }
 }

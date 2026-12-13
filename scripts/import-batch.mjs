@@ -40,10 +40,11 @@ let listings = batch.listings;
 if (ONLY) listings = listings.filter((l) => ONLY.has(l.key));
 const today = new Date().toISOString().slice(0, 10);
 
-async function fetchAll(table, cols) {
+async function fetchAll(table, cols, soft = false) {
   const rows = [];
   for (let from = 0; ; from += 1000) {
     const { data, error } = await db.from(table).select(cols).range(from, from + 999);
+    if (error && soft) throw new Error(error.message);
     if (error) fail(`Reading ${table}: ${error.message}`);
     rows.push(...data);
     if (data.length < 1000) return rows;
@@ -51,7 +52,9 @@ async function fetchAll(table, cols) {
 }
 const orgs = await fetchAll('organizations', 'id,name,source_type,website_url,country_code');
 const orgById = new Map(orgs.map((o) => [o.id, o]));
-const existing = (await fetchAll('resources', 'id,research_key,title,description,country_code,city,source_url,website_url,application_url,source_type,organization_id,category,lat,lng'))
+const BASE_COLS = 'id,research_key,title,description,country_code,city,source_url,website_url,application_url,source_type,organization_id,category,lat,lng';
+// source_key exists from migration 005; before that every existing row has no source (and none is ODbL-derived)
+const existing = (await fetchAll('resources', `${BASE_COLS},source_key`, true).catch(() => fetchAll('resources', BASE_COLS)))
   .map((r) => ({ ...r, _org_name: orgById.get(r.organization_id)?.name ?? '' }));
 const peopleSentBefore = existing.filter((r) => r.source_type === 'people_sent').length;
 
@@ -122,7 +125,7 @@ if (APPLY) {
           checked_at: l.checked_at,
           ...(l.evidence.checklist ? {
             checklist_type: checklistTypeFor(l), checklist: l.evidence.checklist, process: l.evidence.process ?? null,
-            counts_toward_goal: l.status === 'verified' && (l.map_layer ?? 'main') === 'main' && checklistResult(checklistTypeFor(l), l.evidence.checklist).ok,
+            counts_toward_goal: l.status === 'verified' && (l.map_layer ?? 'main') === 'main' && checklistResult(checklistTypeFor(l), l.evidence.checklist, { operatorDataset: l.evidence.operator_dataset === true }).ok,
           } : {}) };
         const { data: prior } = await db.from('verification_evidence').select('id').eq('resource_id', row.id).eq('evidence_url', ev.evidence_url).eq('checked_at', ev.checked_at).limit(1);
         if (!prior?.length) {

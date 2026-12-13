@@ -1,44 +1,60 @@
-# Paris open data (ODbL 1.0): what LocalLink must do
+# Paris open data (ODbL 1.0): what applies to LocalLink
 
-Covers: Ville de Paris *Sanisettes de Paris* and *Fontaines à boire* (opendata.paris.fr), both published under the
-Open Database License 1.0 (ODbL). The harvester reads the licence from each dataset's catalogue entry and
-refuses to build a batch if it is not ODbL. This note is not legal advice.
+Datasets: *Sanisettes de Paris* and *Fontaines à boire* (opendata.paris.fr). The licence field on both
+catalogue entries is the Open Data Commons **Open Database License 1.0** (the harvester reads it on every run and
+blocks the source on any mismatch). Reviewed 2026-12-13. **Status: pending the owner's review — not legal
+advice.** This replaces the earlier note, which overstated one point (see "Correction").
 
-## Which ODbL roles apply
+## The four ODbL categories
 
-| What LocalLink does | ODbL term | Consequence |
+| ODbL term | Definition (paraphrased from s. 1) | LocalLink |
 |---|---|---|
-| Copies records, renames fields, rewrites them as listings with titles, descriptions, categories and checklists | Adaptation → **Derivative Database** (s. 1) | Share-alike applies once it is "publicly used" |
-| Shows those listings on the public site and map | **Produced Work** made from the Derivative Database, publicly used (s. 4.3, 4.4, 4.6) | Notice needed on the work; the Derivative Database must be offered (s. 4.6) |
-| Stores Paris records in the same table as other sources | Paris rows stay a separable part of a larger collection | Only the Paris-derived part has to be offered under ODbL; other sources and user content are **not** relicensed, as long as Paris rows are never merged into rows from other sources |
+| **Derivative Database** | A database based on the Database, including any adaptation, modification or other alteration of it or of a substantial part. | **The Paris-derived records.** LocalLink rewrites titles and descriptions, re-categorises, adds evidence, hours checks and classifications. That is modification, so the set of Paris-derived records is a Derivative Database — not a Collective Database. |
+| **Collective Database** | The Database **in unmodified form** as part of a collection of independent databases. Not a Derivative Database. | Would only apply if LocalLink stored the Paris file unmodified next to other databases. It does not. |
+| **Independent databases in a collection** | Other databases assembled with it, but not derived from it. | **Everything else in LocalLink** (Toronto, NYC, hand-researched services, community submissions, reviews) — *as long as it stays independent of the Paris-derived data*. |
+| **Produced Work** | A work (image, text…) resulting from using a substantial part of the Contents via a search or query; using a database to create a Produced Work does not create a Derivative Database (s. 4.5(b)). | Map pins, listing pages, search results, list views that show Paris-derived records. |
 
-## Obligations and how each is met
+## Correction to the earlier note
 
-1. **Notice on Produced Works (s. 4.3).** Every Paris listing shows, on its detail page and in the map attribution:
-   "Contains information from *Sanisettes de Paris* / *Fontaines à boire*, Ville de Paris, which is made
-   available here under the Open Database License (ODbL)", with links to the dataset and to the licence. The
-   central "Data sources & licences" page repeats it but is not relied on alone. → `source_attribution` field +
-   detail-page provenance block + map attribution.
-2. **Derivative Database under ODbL (s. 4.4).** The Paris-derived records are published as a separate file,
-   `paris-odbl-extract.json`, licensed ODbL 1.0, containing every field LocalLink stores for those records (no
-   user data, no data from other sources). It is regenerated after each import or correction.
-3. **Offer the Derivative Database (s. 4.6).** The extract is free, machine-readable and linked from every Paris
-   listing and from the sources page. The public harvester script (`scripts/harvest-open-data.mjs` +
-   `scripts/harvest/`) documents the method as well, which ODbL also accepts, but the full extract is offered so
-   nobody needs to re-run it.
-4. **Keep notices intact (s. 4.2).** The extract carries a header naming the source datasets, the Ville de Paris
-   and ODbL 1.0.
-5. **No technical restrictions (s. 4.7).** The extract is a plain file, no sign-in, no DRM.
-6. **Do not merge.** A Paris toilet is never combined with a record from another source (for example the parent
-   linking step only links Paris toilets to Paris records). Corrections by users to a Paris record are part of the
-   Derivative Database and appear in the next extract.
+The earlier note said Paris records "must never be merged with records from other sources". That is **not a
+literal ODbL rule**. What the licence actually turns on is whether something is a Derivative Database (adapted
+from the Paris data → share-alike when publicly used) or stays an independent database. Merging is allowed, but
+the merged result is then part of the Derivative Database and must be offered under ODbL. Keeping Paris-derived
+data separate is therefore a **design choice** that stops share-alike from spreading to unrelated LocalLink data
+(other sources' licences may not allow relicensing under ODbL, and community content is not ours to relicense).
 
-## Does the planned extract satisfy the licence?
+The OpenStreetMap Foundation's endorsed guidelines (for ODbL OSM data — useful but **not binding** on the Ville de
+Paris) take the same view: data sets need not be physically separated to be independent; linking records by
+reference (keys, joins) is allowed; but a list **merged with the ODbL data and de-duplicated against it** is not
+covered and may be subject to share-alike.
 
-Yes, if all of these are true before the first Paris import: the extract file is built and published; it covers
-every Paris-derived field LocalLink stores; each Paris listing shows the notice and links to the extract; and the
-extract is regenerated after each import or correction. Until then, **Paris data is not imported**.
+## Obligations, by what LocalLink does
 
-## Not covered by the licence
+| What | Obligation | Implementation |
+|---|---|---|
+| **Paris-derived database** (all Paris-derived records, with every stored field and any corrections) | Publicly used → offer it under ODbL 1.0 (s. 4.4) and make it available free, machine-readable, over the internet (s. 4.6), without technical restrictions (s. 4.7); keep the source notices (s. 4.2). | `scripts/export-odbl.mjs` writes `data/paris-odbl-extract.json` on every deploy: only rows whose `source_key` is `paris-sanisettes` or `paris-fontaines`, every stored field except account/moderation counters, ODbL header, source links, method link. |
+| **Individual Paris records** | Part of the Derivative Database; when shown, they are Produced Works. Notice on each (s. 4.3). | `source_attribution` + "Source and licence" section with the ODbL notice and a download link to the extract. |
+| **Map display** | Produced Work → notice (s. 4.3). | Map attribution adds "Contains Ville de Paris data under ODbL" + link to the sources page whenever a Paris record is on the map. |
+| **Search results / list views** | Produced Works → notice. | Each result links to its listing page (notice there) and the sources page; the extract is linked from the sources page. |
+| **Downloadable extract** | Must be the whole Derivative Database (or a file of changes / the method), under ODbL. | Full records, not just changes. Regenerated on each deploy; the import and correction workflows trigger a redeploy so it stays current. |
+| **Rest of the LocalLink database** | No ODbL obligation if it stays independent. | Not included in the extract; not relicensed. |
+| **Any database combining sources** | If Paris data is merged into a record from another source (or another source is filtered/de-duplicated against Paris data), the combined result becomes part of the Derivative Database. | Prevented in code: Paris records are excluded from cross-source duplicate matching and parent linking (`ODBL_SOURCES` in `research-lib.mjs`); a candidate from another source near a Paris record is flagged "needs manual decision", not silently dropped. Community corrections to a Paris record are part of the Derivative Database and are published in the extract. |
 
-The datasets contain no images. Photos on paris.fr pages are not part of the datasets and are not reused.
+## Uncertainties (why the source stays pending review)
+
+1. The Collective/independence analysis relies partly on OSMF guidance written for OSM data; the Ville de Paris
+   has published no guidance of its own that I found.
+2. Whether LocalLink's single `resources` table (Paris rows next to other rows, sharing categories and
+   organisations) counts as "independent" in a court's view is untested. The OSMF view says physical separation is
+   not required.
+3. Historically (2010) the Ville de Paris adopted an adapted "ODbL – Paris"; current catalogue entries link the
+   standard ODC ODbL 1.0, which is what this note applies.
+4. Contributors who correct a Paris record are adding to an ODbL database. The correction form should say so
+   before Paris records go live (proposed, not yet built).
+
+## Tested
+
+`scripts/test-odbl-extract.mjs` (run in the migration-test workflow against a disposable Supabase) inserts Paris
+and non-Paris rows, runs the exporter, and checks that the extract contains exactly the Paris-derived rows with
+their fields and licence header, excludes other sources and account fields, and changes after a Paris record is
+corrected.

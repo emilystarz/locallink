@@ -59,7 +59,6 @@ export const SOURCES = {
     page: 'https://opendata.paris.fr/explore/dataset/sanisettesparis/',
     async load() { return ods('opendata.paris.fr', 'sanisettesparis'); },
     map(r) {
-      if (!/en service/i.test(r.statut ?? '')) return { skip: `status: ${r.statut}` };
       const p = r.geo_point_2d; if (!p) return { skip: 'no location' };
       const arr = (r.arrondissement ?? '').slice(-2).replace(/^0/, '');
       const kind = /sanisette/i.test(r.type) ? 'Sanisette (toilette publique automatique)' : 'Toilettes publiques';
@@ -85,7 +84,6 @@ export const SOURCES = {
     page: 'https://opendata.paris.fr/explore/dataset/fontaines-a-boire/',
     async load() { return ods('opendata.paris.fr', 'fontaines-a-boire'); },
     map(r) {
-      if (tidy(r.dispo).toUpperCase() !== 'OUI') return { skip: `not available: ${r.motif_ind ?? r.dispo}` };
       const p = r.geo_point_2d; if (!p) return { skip: 'no location' };
       const no = r.no_voirie_pair || r.no_voirie_impair || '';
       const street = title(r.voie);
@@ -243,7 +241,7 @@ export const SOURCES = {
     },
   },
   'australia-toilets': {
-    profile: ['FacilityType','Accessible','ChangingPlaces','KeyRequired','State'],
+    profile: ['FacilityType','Accessible','ChangingPlaces','KeyRequired','PaymentRequired','State','OpeningHours'],
     country: 'AU', label: 'National Public Toilet Map (Australian Government Department of Health, Disability and Ageing)',
     page: 'https://data.gov.au/data/dataset/national-public-toilet-map', big: true,
     async load() {
@@ -254,18 +252,18 @@ export const SOURCES = {
     },
     map(r) {
       const lat = num(r.Latitude), lng = num(r.Longitude); if (lat == null || lng == null) return { skip: 'no location' };
-      if (yes(r.PaymentRequired)) return { skip: 'payment required' };
       const hours = tidy(r.OpeningHours).replace(/^OPEN:\s*/i, '');
       const feats = [yes(r.Accessible) && 'accessible toilet', yes(r.BabyChange) && 'baby change', yes(r.ChangingPlaces) && 'Changing Places adult change facility', yes(r.DrinkingWater) && 'drinking water', yes(r.Shower) && 'shower'].filter(Boolean);
       return {
         key: `au-toilet-${r.FacilityID}`, title: `Public toilet – ${tidy(r.Name)}, ${tidy(r.Town)}`.slice(0, 150), category: 'public_toilet', subcategory: tidy(r.FacilityType) || null,
         description: `Public toilet (${tidy(r.FacilityType).toLowerCase() || 'public facility'}) listed on the Australian Government's National Public Toilet Map${feats.length ? `, with ${feats.join(', ')}` : ''}.${yes(r.KeyRequired) ? ' A key is required (MLAK).' : ''}${tidy(r.AccessNote) ? ' ' + tidy(r.AccessNote) : ''}`.slice(0, 900),
         city: tidy(r.Town), region: tidy(r.State), address_public: tidy(r.Address1) || null, lat, lng, location_precision: 'exact',
-        hours_text: hours || null, open_24_7: /24 hours/i.test(hours) || null, cost_type: 'free',
+        hours_text: hours || null, open_24_7: /24 hours/i.test(hours) || null,
+        cost_type: yes(r.PaymentRequired) ? 'paid' : /^(false|0|no)$/i.test(tidy(r.PaymentRequired)) ? 'free' : 'unknown',
         appointment: yes(r.KeyRequired) ? 'registration' : 'not_needed', access_requirements: yes(r.KeyRequired) ? 'Key required (Master Locksmiths Access Key, MLAK)' : null,
         accessibility: yes(r.Accessible) ? 'accessible' : 'unknown', accessibility_text: [yes(r.ChangingPlaces) && 'Changing Places facility', yes(r.AdultChange) && 'adult change', tidy(r.ToiletNote)].filter(Boolean).join('; ') || null,
         website_url: tidy(r.URL) || null, external_id: `au-toiletmap:${r.FacilityID}`,
-        organization: { name: 'National Public Toilet Map (Australian Government)', website_url: 'https://toiletmap.gov.au/', country_code: 'AU' },
+        organization: null, // the dataset names no operator; the Toilet Map is the publisher, not the operator
       };
     },
   },
@@ -348,7 +346,7 @@ export const SOURCES = {
         city: '臺北市', region: tidy(r['行政區']) || null, address_public: tidy(r['公廁地址']) || null, lat, lng, location_precision: 'exact', cost_type: 'unknown',
         accessibility: a11y > 0 ? 'accessible' : 'unknown', accessibility_text: [a11y && `無障礙廁座 ${a11y}`, family && `親子廁座 ${family}`].filter(Boolean).join('；') || null,
         external_id: `taipei-toilets:${lat},${lng}:${name}`,
-        organization: { name: '臺北市政府環境保護局', website_url: 'https://www.dep.gov.taipei/', country_code: 'TW', city: '臺北市' },
+        organization: tidy(r['管理單位']) ? { name: tidy(r['管理單位']), country_code: 'TW', city: '臺北市' } : null,
       };
     },
   },
