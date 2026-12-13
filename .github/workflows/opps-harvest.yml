@@ -24,13 +24,20 @@ jobs:
       - name: Harvest
         run: |
           for s in $(echo "${{ inputs.sources }}" | tr ',' ' '); do echo "== $s"; node scripts/opps/harvest-$s.mjs | tee -a "$GITHUB_STEP_SUMMARY"; done
+      - name: EU call documents (non-Horizon topics)
+        if: contains(inputs.sources, 'sedia')
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          git fetch -q origin research-staging && git show origin/research-staging:staging/eu-calldocs.tar.gz > /tmp/old.tgz 2>/dev/null && mkdir -p /tmp/calldocs && tar -xzf /tmp/old.tgz -C /tmp/calldocs || mkdir -p /tmp/calldocs
+          python3 scripts/opps/fetch-eu-calldocs.py research/opportunities/staging/sedia-conditions.json /tmp/calldocs | tee -a "$GITHUB_STEP_SUMMARY"
+          tar -czf research/opportunities/staging/eu-calldocs.tar.gz -C /tmp/calldocs .
       - name: Validate staged batches
         run: for f in research/opportunities/staging/*.json; do case "$f" in *-conditions.json) continue;; esac; node scripts/validate-batch.mjs "$f" | tail -3; done
       - name: Commit staging files to the research-staging branch
         run: |
-          mkdir -p /tmp/stage && cp research/opportunities/staging/*.json /tmp/stage/
+          mkdir -p /tmp/stage && cp research/opportunities/staging/*.json research/opportunities/staging/*.tar.gz /tmp/stage/ 2>/dev/null || true
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
           git fetch origin research-staging && git checkout research-staging || git checkout --orphan research-staging
           git rm -rq --cached . 2>/dev/null || true
-          mkdir -p staging && cp /tmp/stage/*.json staging/
+          mkdir -p staging && cp /tmp/stage/* staging/
           git add staging && git commit -qm "Staging: ${{ inputs.sources }} $(date -u +%F)" && git push origin research-staging
