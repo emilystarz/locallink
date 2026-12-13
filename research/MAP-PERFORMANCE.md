@@ -66,3 +66,19 @@ The previous report's numbers came from the uncompressed local API. That oversta
 - **The data is not production data.** The synthetic set is about 32,000 generated places; the real set is 1,670 harvested official records loaded only into the throwaway database.
 - **The network is the local runner with Chrome throttling**, not a real phone network.
 - **The gzip proxy matches the live API's encoding**, not its CDN caching.
+
+## Addendum (session 2): the 56 count requests are gone
+
+**What changed.** The deploy now writes `tile-counts.json`, which holds the place counts per coarse tile, made with the public key. The map reads it once and makes no count requests for far-out views. It ignores the file if it is more than 7 days old. Finer zoom levels still query the database, so they stay exact.
+
+**Limitation.** A place added after the last deploy does not show at zoom ≤ 7 until the next deploy. Deploys run on every push and after every import. It appears normally once you zoom in.
+
+Test run 49166464388, gzip proxy:
+
+| Scenario | Before | After |
+|---|---|---|
+| Desktop, world view: database requests | 56 | **0** |
+| Slow 3G, first load | 14.6 s, 56 requests | **10.8 s, 0 requests** |
+| Mobile Fast 3G CPU×4, first load | 4.1 s | 3.9 s |
+
+**Remaining cost.** Most of the Slow 3G first load is now downloading the app itself. The build warns that one JavaScript chunk is over 900 kB. The next step is code splitting: load the map and admin code only when they are needed.
