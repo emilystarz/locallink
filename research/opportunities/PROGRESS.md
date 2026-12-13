@@ -84,6 +84,7 @@ Their recurrence is recorded as "temporary" (a one-off topic in the 2026-27 work
 | healthdirect helpline | AU | health advice line | Verified |
 | Ingreso Mínimo Vital | ES | public benefits | Unverified — no itemised document list on the page read |
 | France services | FR | paperwork help | Unverified — the page read dates from 2023 and warns it may be out of date |
+| Legal Aid Foundation (法律扶助基金會) | TW | legal aid | Unverified — Judicial Yuan FAQ dates from 2019; current limits are on laf.org.tw (not yet read) |
 
 ## Bulk staging (branch `research-staging`)
 
@@ -95,7 +96,7 @@ Their recurrence is recorded as "temporary" (a one-off topic in the 2026-27 work
 ## Coverage so far
 
 - **Countries (opportunities):** HU, DE, CH, TR, IN, KR, ES, MX, FR, CA, GB, JP, AU, ZA, BR, US, MA, EU (bulk).
-- **Countries (services):** US, CA, AU, GB, IN, ES, FR.
-- **Languages read:** en, es, fr, pt, tr, id, hi (UIDAI site).
+- **Countries (services):** US, CA, AU, GB, IN, ES, FR, TW.
+- **Languages read:** en, es, fr, pt, tr, id, hi (UIDAI site), zh (Judicial Yuan).
 - **Gaps:** Africa beyond South Africa and Morocco; Arabic- and Chinese-language sources; food and housing services;
   individual grants outside the US; EU calls not yet checked call by call.

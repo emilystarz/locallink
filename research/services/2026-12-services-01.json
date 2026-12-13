@@ -1281,6 +1281,111 @@
     ],
     "note": "Written information is offered in Arabic, Bengali, Simplified/Traditional Chinese and Vietnamese; spoken help in other languages is through the TIS interpreter service."
    }
+  },
+  {
+   "key": "tw-legal-aid-foundation",
+   "status": "unverified",
+   "title": "Legal Aid Foundation (財團法人法律扶助基金會) — legal aid in Taiwan",
+   "category": "legal_aid",
+   "subcategory": "Legal aid",
+   "subjects": [
+    "law"
+   ],
+   "language": "zh",
+   "organization": {
+    "name": "Legal Aid Foundation (財團法人法律扶助基金會)",
+    "website_url": "https://www.laf.org.tw/",
+    "country_code": "TW",
+    "city": "Taipei"
+   },
+   "description": "Taiwan’s statutory legal aid body: representation, mediation, document drafting and legal advice for people with limited means and a case with merit. 22 branches; national hotline 412-8518; apply in person by appointment.",
+   "country_code": "TW",
+   "city": "Taipei",
+   "location_precision": "country",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "service_area": "Taiwan (22 branches incl. offshore islands)",
+   "access_methods": [
+    "in_person",
+    "phone"
+   ],
+   "audiences": [
+    "adults",
+    "low_income"
+   ],
+   "education_levels": [],
+   "eligibility": "Case must have merit and household income and assets must be below the Foundation’s limits. Nationality does not matter; foreigners and mainland Chinese residents lawfully living in Taiwan can apply.",
+   "cost_type": "varies",
+   "contact_phone": "412-8518",
+   "languages_served": [
+    "zh"
+   ],
+   "availability": "ongoing",
+   "recurrence": "ongoing",
+   "application_url": "https://www.laf.org.tw/",
+   "website_url": "https://www.laf.org.tw/",
+   "source_url": "https://www.judicial.gov.tw/tw/lp-1303-1-xCat-20.html",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from Judicial Yuan pages; LocalLink summary",
+   "checklist_type": "service",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "National ID",
+     "stage": "visit"
+    },
+    {
+     "name": "Household register (within 3 months)",
+     "stage": "visit"
+    },
+    {
+     "name": "Low-income status proof, or household property list and latest income tax data",
+     "stage": "visit"
+    },
+    {
+     "name": "Documents about the case",
+     "stage": "visit"
+    }
+   ],
+   "verification_note": "Unverified: the Judicial Yuan FAQ read was last updated in 2019 and refers to the Foundation’s own site for current financial limits and costs; laf.org.tw not yet read.",
+   "evidence": {
+    "source_kind": "government_directory",
+    "url": "https://www.judicial.gov.tw/tw/lp-1303-1-xCat-20.html",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "operator": "confirmed",
+     "service_offered": "confirmed",
+     "coverage": "confirmed",
+     "access_route": "confirmed",
+     "status": "unknown",
+     "eligibility": "unknown",
+     "cost": "unknown",
+     "hours": "unknown",
+     "documents": "confirmed",
+     "appointment": "confirmed",
+     "languages": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.judicial.gov.tw/tw/lp-1303-1-xCat-20.html",
+      "publisher": "Judicial Yuan (司法院)",
+      "accessed": "2026-12-13",
+      "updated": "2019-12-23",
+      "claims": [
+       "who can apply",
+       "appointment required",
+       "22 branches",
+       "documents",
+       "hotline"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   }
   }
  ]
 }
