@@ -6,3 +6,4 @@ dist
 *.log
 .DS_Store
 public/data/paris-odbl-extract.json
+public/tile-counts.json

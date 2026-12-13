@@ -112,6 +112,17 @@ export class PlaceLoader {
     return null;
   }
 
+  /** Precomputed counts for coarse tiles (written at deploy by scripts/build-tile-counts.mjs). Saves one count request
+   *  per tile on far-out views. Ignored when missing or older than 7 days; finer levels always query the database. */
+  private countsFile: Promise<{ levels: number[]; counts: Record<string, number> } | null> | null = null;
+  private loadCountsFile() {
+    if (!this.countsFile) this.countsFile = fetch(`${import.meta.env.BASE_URL ?? '/'}tile-counts.json`, { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => (j && Date.now() - Date.parse(j.generated) < 7 * 86400e3 ? j : null))
+      .catch(() => null);
+    return this.countsFile;
+  }
+
   /** Make sure the places for these bounds are loaded (or counted). */
   request(b: Bounds, layers: Layer[]) {
     this.view = { b, layers };
@@ -194,6 +205,12 @@ export class PlaceLoader {
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; } // no optional layer before migration 005
       const cap = TILE_CAPS[job.z] ?? 5000;
       const countFirst = job.z < LEVELS[LEVELS.length - 1]; // coarse tiles: ask for the count before any rows
+      const file = countFirst ? await this.loadCountsFile() : null;
+      if (file && file.levels.includes(job.z)) {
+        const known = file.counts[job.key] ?? 0;
+        if (known === 0) { state.status = 'loaded'; this.stats.tilesLoaded++; return; }
+        if (known > cap) { state.status = 'dense'; state.count = known; this.stats.tilesDense++; return; }
+      }
       let res = await this.run(job, 0, countFirst);
       if (this.hasLayerColumn === false && job.layer === 'optional') { state.status = 'loaded'; return; }
       const count = res.count ?? (res.data ?? []).length;

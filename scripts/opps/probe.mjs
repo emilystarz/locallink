@@ -33,10 +33,9 @@ if (which === 'erasmus') {
   }
 }
 if (which === 'toronto-dataset') {
-  const pkg = await (await fetch('https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=library-branch-general-information')).json();
-  const res = pkg.result.resources.find((r) => /2023\.json$/.test(r.name) || (r.format === 'JSON' && /general-information/.test(r.name)));
-  console.log('resource', res.name, res.url, res.last_modified);
-  const rows = await (await fetch(res.url)).json();
-  const list = Array.isArray(rows) ? rows : rows.records ?? Object.values(rows)[0];
-  for (const r of list) if (/^(ACD|AH|AN|EB)$/.test(r.BranchCode ?? r.branch_code ?? '')) console.log(JSON.stringify(r));
+  // the resource the harvester actually uses (EPSG:4326 GeoJSON)
+  const u = 'https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/f5aa9b07-da35-45e6-b31f-d6790eb9bd9b/resource/5f4950b4-c727-4e54-8d0d-972e198268d6/download/tpl-branch-general-information-4326.geojson';
+  const r = await fetch(u); console.log('last-modified', r.headers.get('last-modified'));
+  const j = await r.json();
+  for (const f of j.features) { const p = f.properties; if (/^(ACD|AH|AN|EB|AB|AG|AD|BC|BR|DA|GHP|JS)$/.test(p.BranchCode)) console.log(p.BranchCode, '|', p.BranchName, '|', p.Hours, '|', p.PublicWashroom); }
 }

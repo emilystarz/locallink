@@ -64,10 +64,14 @@ jobs:
           (npx vite preview --port 4173 --strictPort > /tmp/preview.log 2>&1 &)
           for i in $(seq 1 30); do curl -sf http://localhost:4173/ > /dev/null && break; sleep 1; done
           echo "API_URL=http://127.0.0.1:54399" >> "$GITHUB_ENV"
+      - name: Tile counts for the real records
+        run: VITE_SUPABASE_URL=$API_URL VITE_SUPABASE_ANON_KEY=$ANON_KEY node scripts/build-tile-counts.mjs dist
       - name: Map load test with real records only
         run: PERF_SET=real BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Seed ~32,000 synthetic places for the map test
         run: psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/perf/seed-places.sql
+      - name: Tile counts after seeding
+        run: VITE_SUPABASE_URL=$API_URL VITE_SUPABASE_ANON_KEY=$ANON_KEY node scripts/build-tile-counts.mjs dist
       - name: Map load test (desktop, mobile Fast 3G with slow CPU, Slow 3G)
         run: BASE_URL=http://localhost:4173/ node tests/perf/map-perf.mjs
       - name: Print reports
