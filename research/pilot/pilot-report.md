@@ -1,3 +1,5 @@
+> **Superseded (2026-12-13):** this report was generated before the evidence rule was corrected. It marks `status` confirmed from page checks and holds two Toronto branches for renovation notices that were history entries. See `TORONTO-PACKAGE.md` and `NYC-EVIDENCE.md`.
+
 # Controlled pilot proposal — 2026-12-13
 
 **Nothing here is imported.** This is the proposal for the owner's review.
