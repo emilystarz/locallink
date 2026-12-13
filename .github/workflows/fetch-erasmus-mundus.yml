@@ -1,0 +1,17 @@
+name: Stage Erasmus Mundus masters (read-only)
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: opps-staging
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/opps/fetch-erasmus-mundus.py /tmp/erasmus-mundus.tar.gz | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit to research-staging
+        run: |
+          git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin research-staging && git checkout -q research-staging && mkdir -p staging && cp /tmp/erasmus-mundus.tar.gz staging/
+          git add staging && git commit -qm "Erasmus Mundus pages $(date -u +%F)" && git push -q origin research-staging
