@@ -12,7 +12,8 @@ function daysBetween(a: string, b: string): number {
 
 /** Works out where applications stand from the dates and availability we actually have. Never guesses. */
 export function applicationStatus(r: Resource, today = todayIso()): ApplicationStatus {
-  if (r.is_expired || r.availability === 'closed') return 'closed';
+  if (r.is_expired || r.availability === 'closed' || r.availability === 'permanently_closed' || r.availability === 'temporarily_closed') return 'closed';
+  if (eventPassed(r, today)) return 'closed';
   if (r.application_opens && r.application_opens > today) return 'upcoming';
   if (r.deadline) {
     if (r.deadline < today) return r.availability === 'rolling' ? 'rolling' : 'closed';
@@ -21,6 +22,12 @@ export function applicationStatus(r: Resource, today = todayIso()): ApplicationS
   if (r.availability === 'rolling') return 'rolling';
   if (r.availability === 'open' || r.availability === 'ongoing') return 'open';
   return 'unknown';
+}
+
+/** One-time events disappear from active results once their (last) date has passed. */
+export function eventPassed(r: Pick<Resource, 'event_date' | 'event_end'>, today = todayIso()): boolean {
+  const last = r.event_end ?? r.event_date;
+  return Boolean(last && last < today);
 }
 
 /** "Expired" is shown when the application period has clearly ended. */

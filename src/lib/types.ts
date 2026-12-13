@@ -2,7 +2,7 @@ export type SourceType = 'ai_found' | 'people_sent';
 export type VerificationStatus = 'verified' | 'people_sent' | 'unverified' | 'needs_review';
 export type Mode = 'in_person' | 'remote' | 'hybrid';
 export type CostType = 'free' | 'paid' | 'varies' | 'unknown';
-export type Availability = 'open' | 'rolling' | 'ongoing' | 'closed' | 'unknown';
+export type Availability = 'open' | 'rolling' | 'ongoing' | 'closed' | 'unknown' | 'temporarily_closed' | 'permanently_closed';
 export type EducationLevel = 'primary' | 'middle' | 'secondary' | 'recent_graduate' | 'undergraduate' | 'graduate' | 'adult';
 export type LocationPrecision = 'exact' | 'approximate' | 'city' | 'country';
 
@@ -11,8 +11,52 @@ export const CATEGORIES = [
   'mentorship', 'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship',
   'career_development', 'workshop', 'conference', 'education_program', 'tutoring', 'exchange',
   'community_project', 'grant_award', 'community_resource', 'support_service', 'event',
+  // community services (migration 004)
+  'food_assistance', 'basic_needs', 'crisis_helpline', 'mental_health_service', 'peer_support_group', 'health_clinic',
+  'substance_use_support', 'housing_assistance', 'family_violence_support', 'legal_aid', 'financial_assistance', 'public_benefits',
+  'employment_service', 'small_business_support', 'adult_learning', 'digital_inclusion', 'immigrant_refugee_support',
+  'disability_support', 'youth_service', 'older_adult_service', 'family_childcare', 'caregiver_support', 'transport_assistance',
+  'disaster_relief', 'civic_consumer_help', 'arts_culture_program', 'sports_recreation_program', 'social_group',
+  'environment_conservation', 'animal_welfare',
+  // useful public places
+  'community_center', 'library', 'public_toilet', 'drinking_water', 'community_fridge', 'community_garden',
+  'park_recreation_facility', 'cooling_warming_center', 'free_wifi_computers', 'charging_station', 'makerspace',
+  'study_work_space', 'information_center', 'recycling_facility',
+  // organizations
+  'community_organization',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
+
+/** What kind of listing a category is — mirrors public.categories.kind. */
+export type ListingType = 'opportunity' | 'service' | 'place' | 'organization' | 'event';
+export const LISTING_TYPES: ListingType[] = ['opportunity', 'service', 'place', 'organization', 'event'];
+const FIRST_SERVICE = CATEGORIES.indexOf('food_assistance');
+const FIRST_PLACE = CATEGORIES.indexOf('community_center');
+export function kindOf(c: string): ListingType {
+  if (c === 'event') return 'event';
+  if (c === 'community_organization') return 'organization';
+  if (c === 'support_service' || c === 'community_resource' || c === 'tutoring') return 'service';
+  const i = CATEGORIES.indexOf(c as Category);
+  if (i >= FIRST_PLACE) return 'place';
+  if (i >= FIRST_SERVICE) return 'service';
+  return 'opportunity';
+}
+export const categoriesOfKind = (k: ListingType) => CATEGORIES.filter((c) => kindOf(c) === k);
+
+export type Recurrence = 'ongoing' | 'recurring' | 'seasonal' | 'annual' | 'temporary' | 'one_time' | 'unknown';
+export const RECURRENCES: Recurrence[] = ['ongoing', 'recurring', 'seasonal', 'annual', 'temporary', 'one_time', 'unknown'];
+export const AUDIENCES = ['all_ages', 'children', 'teens', 'young_adults', 'adults', 'older_adults', 'families', 'caregivers',
+  'students', 'professionals', 'job_seekers', 'people_with_disabilities', 'women', 'lgbtq', 'refugees_migrants', 'veterans',
+  'low_income', 'indigenous', 'entrepreneurs'] as const;
+export type Audience = (typeof AUDIENCES)[number];
+export const ACCESS_METHODS = ['in_person', 'phone', 'text', 'chat', 'online', 'email', 'video'] as const;
+export type AccessMethod = (typeof ACCESS_METHODS)[number];
+export type CoverageLevel = 'address' | 'neighborhood' | 'city' | 'region' | 'country' | 'multi_country' | 'worldwide' | 'unknown';
+export const COVERAGE_LEVELS: CoverageLevel[] = ['address', 'neighborhood', 'city', 'region', 'country', 'multi_country', 'worldwide', 'unknown'];
+export type Appointment = 'walk_in' | 'appointment' | 'referral' | 'registration' | 'mixed' | 'not_needed' | 'unknown';
+export const APPOINTMENTS: Appointment[] = ['walk_in', 'appointment', 'referral', 'registration', 'mixed', 'not_needed', 'unknown'];
+export type Accessibility = 'accessible' | 'partly_accessible' | 'not_accessible' | 'unknown';
+export const ACCESSIBILITY: Accessibility[] = ['accessible', 'partly_accessible', 'not_accessible', 'unknown'];
 
 export const EDUCATION_LEVELS: EducationLevel[] = ['primary', 'middle', 'secondary', 'recent_graduate', 'undergraduate', 'graduate', 'adult'];
 
@@ -103,6 +147,23 @@ export interface Resource {
   additional_sources: string[];
   verification_note: string | null;
   research_key: string | null;
+  // migration 004 (optional so the site keeps working before the migration is applied)
+  listing_type?: ListingType;
+  recurrence?: Recurrence;
+  audiences?: Audience[];
+  access_methods?: AccessMethod[];
+  coverage_level?: CoverageLevel;
+  service_area?: string | null;
+  hours_text?: string | null;
+  open_24_7?: boolean | null;
+  appointment?: Appointment;
+  access_requirements?: string | null;
+  accessibility?: Accessibility;
+  accessibility_text?: string | null;
+  languages_served?: string[];
+  event_date?: string | null;
+  event_end?: string | null;
+  location_confidential?: boolean;
 }
 
 export interface Organization {
@@ -182,10 +243,13 @@ export interface NeedResponse {
 export interface Evidence {
   id: string;
   resource_id: string;
-  status_set: VerificationStatus;
+  status_set: VerificationStatus | 'expired';
   evidence_url: string | null;
   note: string | null;
   created_at: string;
+  source_kind?: 'official_site' | 'government_directory' | 'official_dataset' | 'official_document' | 'secondary' | null;
+  checked_fields?: string[];
+  checked_at?: string | null;
 }
 
 export interface UpdateRun {

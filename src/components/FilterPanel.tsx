@@ -1,7 +1,7 @@
 import { useMemo, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { X } from 'lucide-react';
-import { CATEGORIES, EDUCATION_LEVELS, SUBJECTS, type Resource } from '../lib/types';
+import { ACCESS_METHODS, APPOINTMENTS, AUDIENCES, CATEGORIES, EDUCATION_LEVELS, LISTING_TYPES, RECURRENCES, SUBJECTS, kindOf, type Resource } from '../lib/types';
 import { CategoryIcon } from '../lib/categories';
 import { countryName, sortedCountries } from '../lib/format';
 import { optionCounts, type FilterState } from '../lib/filters';
@@ -9,7 +9,8 @@ import { APPLICATION_STATUSES, GRADE_OPTIONS, MONEY_TAGS } from '../lib/opportun
 
 export type FilterVariant = 'all' | 'remote' | 'map';
 
-function Group({ title, children, open = false }: { title: string; children: ReactNode; open?: boolean }) {
+function Group({ title, children, open = false, hidden = false }: { title: string; children: ReactNode; open?: boolean; hidden?: boolean }) {
+  if (hidden) return null;
   return (
     <details className="fgroup" open={open}>
       <summary>{title}</summary>
@@ -55,11 +56,30 @@ export default function FilterPanel({ list, f, set, reset, variant, className = 
   const num = (v: string) => (v === '' ? null : Math.max(0, Math.min(120, Number(v))));
   return (
   <div className={className}>
-    <Group title={t('finder.type')} open={variant !== 'map'}>
-      <Chips options={CATEGORIES} selected={f.types} counts={counts.types} label={(o) => t(`category.${o}`)}
+    <Group title={t('kind.filterTitle')} open>
+      <Chips options={LISTING_TYPES} selected={f.kinds} counts={counts.kinds} label={(o) => t(`kind.${o}`)} onChange={(v) => set('kinds', v)} />
+    </Group>
+    <Group title={t('finder.type')} open={variant !== 'map' || f.kinds.length > 0}>
+      <Chips options={f.kinds.length ? CATEGORIES.filter((c) => f.kinds.includes(kindOf(c))) : CATEGORIES} selected={f.types} counts={counts.types} label={(o) => t(`category.${o}`)}
         icon={(o) => <CategoryIcon category={o as never} size={13} />} onChange={(v) => set('types', v)} />
     </Group>
-    <Group title={t('finder.subject')} open={variant !== 'map'}>
+    <Group title={t('svc.filterAudience')} hidden={!counts.audiences.size && !f.audiences.length}>
+      <Chips options={AUDIENCES} selected={f.audiences} counts={counts.audiences} label={(o) => t(`audience.${o}`)} onChange={(v) => set('audiences', v)} />
+    </Group>
+    <Group title={t('svc.filterAccess')} hidden={!counts.access.size && !counts.appointment.size && !counts.accessible && !counts.open247 && !f.access.length && !f.appointment.length}>
+      <Chips options={ACCESS_METHODS} selected={f.access} counts={counts.access} label={(o) => t(`access.${o}`)} onChange={(v) => set('access', v)} />
+      <Chips options={APPOINTMENTS} selected={f.appointment} counts={counts.appointment} label={(o) => t(`appointment.${o}`)} onChange={(v) => set('appointment', v)} />
+      {(counts.accessible > 0 || f.accessible) && (
+        <label className="checkbox"><input type="checkbox" checked={f.accessible} onChange={(e) => set('accessible', e.target.checked)} /> {t('svc.accessibleOnly')} <span className="chip__count">{counts.accessible}</span></label>
+      )}
+      {(counts.open247 > 0 || f.open247) && (
+        <label className="checkbox"><input type="checkbox" checked={f.open247} onChange={(e) => set('open247', e.target.checked)} /> {t('svc.open247')} <span className="chip__count">{counts.open247}</span></label>
+      )}
+    </Group>
+    <Group title={t('svc.filterRecurrence')} hidden={!counts.recurrence.size && !f.recurrence.length}>
+      <Chips options={RECURRENCES} selected={f.recurrence} counts={counts.recurrence} label={(o) => t(`recurrence.${o}`)} onChange={(v) => set('recurrence', v)} />
+    </Group>
+    <Group title={t('finder.subject')} open={variant !== 'map'} hidden={!counts.subjects.size && !f.subjects.length}>
       <Chips options={SUBJECTS} selected={f.subjects} counts={counts.subjects} label={(o) => t(`subject.${o}`)} onChange={(v) => set('subjects', v)} />
     </Group>
     <Group title={t('finder.ageAndEducation')} open={variant !== 'map'}>
@@ -120,10 +140,10 @@ export default function FilterPanel({ list, f, set, reset, variant, className = 
     <Group title={t('finder.money')}>
       <Chips options={MONEY_TAGS} selected={f.money} counts={counts.money} label={(o) => t(`money.${o}`)} onChange={(v) => set('money', v)} />
     </Group>
-    <Group title={t('finder.status')}>
+    <Group title={t('finder.status')} hidden={!counts.status.size && !f.status.length}>
       <Chips options={APPLICATION_STATUSES} selected={f.status} counts={counts.status} label={(o) => t(`appStatus.${o}`)} onChange={(v) => set('status', v)} />
     </Group>
-    <Group title={t('finder.time')}>
+    <Group title={t('finder.time')} hidden={!counts.time.size && !f.time.length && f.maxHours == null}>
       <Chips options={['part_time', 'full_time', 'flexible', 'unknown']} selected={f.time} counts={counts.time} label={(o) => t(`time.${o}`)} onChange={(v) => set('time', v)} />
       <label>{t('finder.maxHours')}
         <input type="number" min={1} max={100} inputMode="numeric" value={f.maxHours ?? ''} onChange={(e) => set('maxHours', e.target.value ? Number(e.target.value) : null)} />

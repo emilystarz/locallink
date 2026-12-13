@@ -62,11 +62,11 @@ export function ReportDialog({ target, targetId, onClose, onReported }: { target
   );
 }
 
-const CORRECTION_FIELDS = ['title', 'description', 'location', 'eligibility', 'cost', 'deadline', 'website', 'contact', 'availability', 'other'] as const;
+const CORRECTION_FIELDS = ['closed', 'hours', 'relocated', 'broken_link', 'eligibility', 'accessibility', 'dates', 'deadline', 'cost', 'location', 'contact', 'website', 'availability', 'title', 'description', 'other'] as const;
 
 export function CorrectionDialog({ resourceId, onClose }: { resourceId: string; onClose: () => void }) {
   const { t } = useTranslation();
-  const [field, setField] = useState<(typeof CORRECTION_FIELDS)[number]>('deadline');
+  const [field, setField] = useState<(typeof CORRECTION_FIELDS)[number]>('closed');
   const [value, setValue] = useState('');
   const [source, setSource] = useState('');
   const [busy, setBusy] = useState(false);

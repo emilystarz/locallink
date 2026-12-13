@@ -6,7 +6,7 @@ import { supabase, isConfigured } from '../lib/supabase';
 import { useStore } from '../lib/store';
 import { friendlyError, type FriendlyError } from '../lib/errors';
 import { currencyCodes, sortedCountries } from '../lib/format';
-import { CATEGORIES, EDUCATION_LEVELS, SUBJECTS, type Category, type EducationLevel, type Organization, type Resource } from '../lib/types';
+import { ACCESS_METHODS, ACCESSIBILITY, APPOINTMENTS, AUDIENCES, CATEGORIES, EDUCATION_LEVELS, LISTING_TYPES, SUBJECTS, kindOf, type Category, type EducationLevel, type Organization, type Resource } from '../lib/types';
 import { CATEGORY_META, CategoryIcon } from '../lib/categories';
 import { LANGUAGES } from '../i18n';
 import LocationPicker from '../components/LocationPicker';
@@ -24,6 +24,9 @@ const emptyResource = {
   international_applicants: 'unknown', travel_required: 'unknown', compensation: 'unknown', compensation_amount: '', compensation_currency: '',
   compensation_period: '', funding_available: 'unknown', application_fee: 'unknown', application_opens: '', program_start: '', program_end: '',
   duration_text: '', time_commitment: 'unknown', hours_per_week: '', application_url: '', residency_requirements: '', academic_requirements: '',
+  recurrence: 'unknown', audiences: [] as string[], access_methods: [] as string[], coverage_level: 'unknown', service_area: '', hours_text: '',
+  open_24_7: false, appointment: 'unknown', access_requirements: '', accessibility: 'unknown', accessibility_text: '', languages_served: '',
+  event_date: '', event_end: '', location_confidential: false,
 };
 const emptyOrg = {
   name: '', description: '', services: '', get_involved: '', website_url: '', contact_email: '', contact_phone: '',
@@ -52,6 +55,13 @@ export default function Contribute() {
   const currencies = useMemo(() => currencyCodes(), []);
   const isOrg = kind === 'organization';
   const isNeed = kind === 'need';
+  // The all-ages fields exist once database migration 004 is applied; until then only the original types are offered.
+  const v4 = resources.length > 0 && resources.some((x) => 'listing_type' in x);
+  const listingKind = isOrg || isNeed ? null : kindOf(kind);
+  const isOpp = listingKind === 'opportunity';
+  const isEvent = listingKind === 'event';
+  const wideArea = ['region', 'country', 'multi_country', 'worldwide'].includes(r.coverage_level);
+  const pinRequired = !isOrg && r.mode !== 'remote' && !r.location_confidential && !wideArea;
 
   // Load an existing listing for editing (owners only; the database enforces this too).
   useEffect(() => {
@@ -90,6 +100,10 @@ export default function Contribute() {
       program_start: res.program_start ?? '', program_end: res.program_end ?? '', duration_text: res.duration_text ?? '', time_commitment: res.time_commitment,
       hours_per_week: res.hours_per_week?.toString() ?? '', application_url: res.application_url ?? '', residency_requirements: res.residency_requirements ?? '',
       academic_requirements: res.academic_requirements ?? '',
+      recurrence: res.recurrence ?? 'unknown', audiences: res.audiences ?? [], access_methods: res.access_methods ?? [], coverage_level: res.coverage_level ?? 'unknown',
+      service_area: res.service_area ?? '', hours_text: res.hours_text ?? '', open_24_7: Boolean(res.open_24_7), appointment: res.appointment ?? 'unknown',
+      access_requirements: res.access_requirements ?? '', accessibility: res.accessibility ?? 'unknown', accessibility_text: res.accessibility_text ?? '',
+      languages_served: (res.languages_served ?? []).join(', '), event_date: res.event_date ?? '', event_end: res.event_end ?? '', location_confidential: Boolean(res.location_confidential),
     });
     setLoc({ lat: res.lat, lng: res.lng });
     setAddressOk(Boolean(res.address_public));
@@ -150,6 +164,13 @@ export default function Contribute() {
           application_opens: n(r.application_opens), program_start: n(r.program_start), program_end: n(r.program_end), duration_text: n(r.duration_text),
           time_commitment: r.time_commitment, hours_per_week: r.hours_per_week ? Number(r.hours_per_week) : null, application_url: n(r.application_url),
           residency_requirements: n(r.residency_requirements), academic_requirements: n(r.academic_requirements),
+          ...(v4 ? {
+            recurrence: isEvent ? 'one_time' : r.recurrence, audiences: r.audiences, access_methods: r.access_methods, coverage_level: r.coverage_level,
+            service_area: n(r.service_area), hours_text: n(r.hours_text), open_24_7: r.open_24_7 || null, appointment: r.appointment,
+            access_requirements: n(r.access_requirements), accessibility: r.accessibility, accessibility_text: n(r.accessibility_text),
+            languages_served: r.languages_served.split(',').map((x) => x.trim().toLowerCase()).filter(Boolean),
+            event_date: isEvent ? n(r.event_date) : null, event_end: isEvent ? n(r.event_end) : null, location_confidential: r.location_confidential,
+          } : {}),
         };
         const q = editId ? supabase.from('resources').update(payload).eq('id', editId) : supabase.from('resources').insert(payload);
         const { data, error } = await q.select('*').single();
@@ -164,11 +185,18 @@ export default function Contribute() {
     }
   }
 
-  const kinds: { k: Kind; label: string; icon: React.ReactNode }[] = [
-    ...CATEGORIES.map((c) => ({ k: c as Kind, label: t(`category.${c}`), icon: <CategoryIcon category={c} size={16} /> })),
+  const original = new Set(CATEGORIES.slice(0, CATEGORIES.indexOf('food_assistance')));
+  const offered = CATEGORIES.filter((c) => v4 || original.has(c));
+  const groups: { title: string; items: { k: Kind; label: string; icon: React.ReactNode }[] }[] = LISTING_TYPES.map((lt) => ({
+    title: t(`kind.${lt}`),
+    items: offered.filter((c) => kindOf(c) === lt).map((c) => ({ k: c as Kind, label: t(`category.${c}`), icon: <CategoryIcon category={c} size={16} /> })),
+  })).filter((g) => g.items.length);
+  groups.push({ title: t('contribute.otherGroup'), items: [
     { k: 'organization', label: t('contribute.typeOrg'), icon: <Building2 size={16} color="#0f766e" /> },
     { k: 'need', label: t('contribute.typeNeed'), icon: <Lightbulb size={16} color="#b45309" /> },
-  ];
+  ] });
+  const toggleIn = (key: 'audiences' | 'access_methods', v: string, on: boolean) =>
+    setR((st) => ({ ...st, [key]: on ? [...st[key], v] : st[key].filter((y) => y !== v) }));
 
   if (editBlocked) return <div className="page page--narrow"><Notice kind="warn">{t('contribute.editNotAllowed')}</Notice></div>;
 
@@ -183,13 +211,19 @@ export default function Contribute() {
           {!editId && (
             <fieldset className="kind-picker">
               <legend>{t('contribute.type')}</legend>
-              <div className="chips">
-                {kinds.map(({ k, label, icon }) => (
-                  <button key={k} type="button" className={`chip${kind === k ? ' chip--on' : ''}`} aria-pressed={kind === k} onClick={() => setKind(k)} style={{ '--c': k in CATEGORY_META ? CATEGORY_META[k as Category].color : k === 'need' ? '#b45309' : '#0f766e' } as React.CSSProperties}>
-                    {icon} {label}
-                  </button>
-                ))}
-              </div>
+              <p className="hint">{t('contribute.typeHint')}</p>
+              {groups.map((g) => (
+                <div key={g.title} className="kind-group">
+                  <h3 className="small muted">{g.title}</h3>
+                  <div className="chips">
+                    {g.items.map(({ k, label, icon }) => (
+                      <button key={k} type="button" className={`chip${kind === k ? ' chip--on' : ''}`} aria-pressed={kind === k} onClick={() => setKind(k)} style={{ '--c': k in CATEGORY_META ? CATEGORY_META[k as Category].color : k === 'need' ? '#b45309' : '#0f766e' } as React.CSSProperties}>
+                        {icon} {label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </fieldset>
           )}
 
@@ -230,8 +264,9 @@ export default function Contribute() {
                 </>
               )}
 
-              <Field label={t('contribute.website')} htmlFor="f-web" required hint={t('contribute.websiteHelp')}>
-                <input id="f-web" type="url" inputMode="url" required placeholder="https://" maxLength={500}
+              {isEvent && <Notice kind="info">{t('contribute.eventNote')}</Notice>}
+              <Field label={t('contribute.website')} htmlFor="f-web" required={isOrg || isOpp} hint={isOrg || isOpp ? t('contribute.websiteHelp') : t('contribute.websiteOptional')}>
+                <input id="f-web" type="url" inputMode="url" required={isOrg || isOpp} placeholder="https://" maxLength={500}
                   value={isOrg ? o.website_url : r.website_url} onChange={isOrg ? uo('website_url') : ur('website_url')} />
               </Field>
 
@@ -244,7 +279,7 @@ export default function Contribute() {
                   </Field>
                   <Field label={t('contribute.availability')} htmlFor="r-avail">
                     <select id="r-avail" value={r.availability} onChange={ur('availability')}>
-                      {['open', 'rolling', 'ongoing', 'closed', 'unknown'].map((x) => <option key={x} value={x}>{t(`availability.${x}`)}</option>)}
+                      {['open', 'rolling', 'ongoing', 'closed', 'unknown', ...(v4 && !isOpp ? ['temporarily_closed', 'permanently_closed'] : [])].map((x) => <option key={x} value={x}>{t(`availability.${x}`)}</option>)}
                     </select>
                   </Field>
                 </div>
@@ -257,8 +292,8 @@ export default function Contribute() {
                     {countries.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
                   </select>
                 </Field>
-                <Field label={t('contribute.city')} htmlFor="f-city" required={!isOrg && r.mode !== 'remote'}>
-                  <input id="f-city" maxLength={120} required={!isOrg && r.mode !== 'remote'} value={isOrg ? o.city : r.city} onChange={isOrg ? uo('city') : ur('city')} />
+                <Field label={t('contribute.city')} htmlFor="f-city" required={pinRequired}>
+                  <input id="f-city" maxLength={120} required={pinRequired} value={isOrg ? o.city : r.city} onChange={isOrg ? uo('city') : ur('city')} />
                 </Field>
                 <Field label={t('contribute.region')} htmlFor="f-region">
                   <input id="f-region" maxLength={120} value={isOrg ? o.region : r.region} onChange={isOrg ? uo('region') : ur('region')} />
@@ -267,6 +302,25 @@ export default function Contribute() {
                   <input id="f-postal" maxLength={20} value={isOrg ? o.postal_code : r.postal_code} onChange={isOrg ? uo('postal_code') : ur('postal_code')} />
                 </Field>
               </div>
+              {v4 && !isOrg && !isOpp && !isEvent && (
+                <div className="grid-2">
+                  <Field label={t('svc.coverageLevel')} htmlFor="r-cov">
+                    <select id="r-cov" value={r.coverage_level} onChange={ur('coverage_level')}>
+                      {['unknown', 'address', 'neighborhood', 'city', 'region', 'country', 'multi_country', 'worldwide'].map((x) => <option key={x} value={x}>{t(`coverage.${x}`)}</option>)}
+                    </select>
+                  </Field>
+                  <Field label={t('svc.serviceArea')} htmlFor="r-area" hint={t('contribute.serviceAreaHint')}>
+                    <input id="r-area" maxLength={200} value={r.service_area} onChange={ur('service_area')} />
+                  </Field>
+                </div>
+              )}
+              {v4 && !isOrg && listingKind === 'service' && (
+                <label className="checkbox">
+                  <input type="checkbox" checked={r.location_confidential} onChange={(e) => setR((st) => ({ ...st, location_confidential: e.target.checked }))} />
+                  {t('contribute.confidential')}
+                </label>
+              )}
+              {!r.location_confidential && <>
               <Field label={t('contribute.address')} htmlFor="f-address" hint={t('contribute.addressHelp')}>
                 <input id="f-address" maxLength={300} value={isOrg ? o.address_public : r.address_public} onChange={isOrg ? uo('address_public') : ur('address_public')} />
               </Field>
@@ -277,9 +331,71 @@ export default function Contribute() {
                 </label>
               )}
 
-              <Field label={t('contribute.mapLocation')} hint={!isOrg && r.mode === 'remote' ? t('contribute.remoteNoPin') : t('contribute.mapHelp')} required={!isOrg && r.mode !== 'remote'}>
+              <Field label={t('contribute.mapLocation')} hint={!isOrg && r.mode === 'remote' ? t('contribute.remoteNoPin') : wideArea ? t('contribute.wideAreaNoPin') : t('contribute.mapHelp')} required={pinRequired}>
                 <LocationPicker value={loc} onChange={setLoc} onPlace={fillFromPlace} color={isOrg ? '#0f766e' : CATEGORY_META[kind as Category]?.color} />
               </Field>
+              </>}
+
+              {v4 && !isOrg && !isOpp && (
+                <fieldset className="checks">
+                  <legend>{t('svc.secAccess')}</legend>
+                  {isEvent ? (
+                    <div className="grid-2">
+                      <Field label={t('svc.eventDate')} htmlFor="r-evd" required><input id="r-evd" type="date" required value={r.event_date} onChange={ur('event_date')} /></Field>
+                      <Field label={t('contribute.eventEnd')} htmlFor="r-eve"><input id="r-eve" type="date" min={r.event_date || undefined} value={r.event_end} onChange={ur('event_end')} /></Field>
+                    </div>
+                  ) : (
+                    <Field label={t('svc.recurrence')} htmlFor="r-rec">
+                      <select id="r-rec" value={r.recurrence} onChange={ur('recurrence')}>
+                        {['unknown', 'ongoing', 'recurring', 'seasonal', 'annual', 'temporary'].map((x) => <option key={x} value={x}>{t(`recurrence.${x}`)}</option>)}
+                      </select>
+                    </Field>
+                  )}
+                  <Field label={t('svc.hours')} htmlFor="r-hours-text" hint={t('contribute.hoursHint')}>
+                    <input id="r-hours-text" maxLength={500} value={r.hours_text} onChange={ur('hours_text')} />
+                  </Field>
+                  <label className="checkbox"><input type="checkbox" checked={r.open_24_7} onChange={(e) => setR((st) => ({ ...st, open_24_7: e.target.checked }))} /> {t('svc.open247')}</label>
+                  <div className="grid-2">
+                    <Field label={t('svc.appointment')} htmlFor="r-appt">
+                      <select id="r-appt" value={r.appointment} onChange={ur('appointment')}>
+                        {APPOINTMENTS.map((x) => <option key={x} value={x}>{t(`appointment.${x}`)}</option>)}
+                      </select>
+                    </Field>
+                    <Field label={t('svc.accessibility')} htmlFor="r-a11y">
+                      <select id="r-a11y" value={r.accessibility} onChange={ur('accessibility')}>
+                        {ACCESSIBILITY.map((x) => <option key={x} value={x}>{t(`accessibility.${x}`)}</option>)}
+                      </select>
+                    </Field>
+                  </div>
+                  <Field label={t('contribute.accessibilityText')} htmlFor="r-a11y-text">
+                    <input id="r-a11y-text" maxLength={500} value={r.accessibility_text} onChange={ur('accessibility_text')} />
+                  </Field>
+                  <Field label={t('svc.requirements')} htmlFor="r-req">
+                    <input id="r-req" maxLength={500} placeholder={t('contribute.requirementsPlaceholder')} value={r.access_requirements} onChange={ur('access_requirements')} />
+                  </Field>
+                  <div>
+                    <p className="small"><strong>{t('svc.howToAccess')}</strong></p>
+                    <div className="checks-inline">
+                      {ACCESS_METHODS.map((x) => (
+                        <label key={x} className="checkbox"><input type="checkbox" checked={r.access_methods.includes(x)} onChange={(e) => toggleIn('access_methods', x, e.target.checked)} /> {t(`access.${x}`)}</label>
+                      ))}
+                    </div>
+                  </div>
+                  <Field label={t('svc.languages')} htmlFor="r-langs" hint={t('contribute.languagesHint')}>
+                    <input id="r-langs" maxLength={80} placeholder="en, es" value={r.languages_served} onChange={ur('languages_served')} />
+                  </Field>
+                </fieldset>
+              )}
+              {v4 && !isOrg && (
+                <fieldset className="checks">
+                  <legend>{t('svc.audience')}</legend>
+                  <div className="checks-inline">
+                    {AUDIENCES.map((x) => (
+                      <label key={x} className="checkbox"><input type="checkbox" checked={r.audiences.includes(x)} onChange={(e) => toggleIn('audiences', x, e.target.checked)} /> {t(`audience.${x}`)}</label>
+                    ))}
+                  </div>
+                </fieldset>
+              )}
 
               {!isOrg && (
                 <>
@@ -294,7 +410,7 @@ export default function Contribute() {
                       <input id="r-max" type="number" min={0} max={120} inputMode="numeric" value={r.max_age} onChange={ur('max_age')} />
                     </Field>
                   </div>
-                  <fieldset className="checks">
+                  {isOpp && <fieldset className="checks">
                     <legend>{t('contribute.education')}</legend>
                     {EDUCATION_LEVELS.map((x) => (
                       <label key={x} className="checkbox">
@@ -302,7 +418,7 @@ export default function Contribute() {
                         {t(`education.${x}`)}
                       </label>
                     ))}
-                  </fieldset>
+                  </fieldset>}
                   <div className="grid-3">
                     <Field label={t('contribute.cost')} htmlFor="r-cost">
                       <select id="r-cost" value={r.cost_type} onChange={ur('cost_type')}>
@@ -319,9 +435,9 @@ export default function Contribute() {
                       </select>
                     </Field>
                   </div>
-                  <Field label={t('contribute.deadline')} htmlFor="r-deadline">
+                  {isOpp && <Field label={t('contribute.deadline')} htmlFor="r-deadline">
                     <input id="r-deadline" type="date" value={r.deadline} onChange={ur('deadline')} />
-                  </Field>
+                  </Field>}
                 </>
               )}
 
@@ -341,7 +457,7 @@ export default function Contribute() {
                 </label>
               )}
 
-              {!isOrg && (
+              {!isOrg && isOpp && (
                 <details className="fgroup fgroup--form">
                   <summary>{t('contribute.moreDetails')}</summary>
                   <div className="fgroup__body form">

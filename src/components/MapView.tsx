@@ -13,6 +13,7 @@ export interface MapMarker {
   title: string;
   hollow?: boolean; // People Sent style
   hybrid?: boolean; // hybrid format: pin gets a ring
+  kind?: string; // listing type: opportunity (round), service (rounded square), place (diamond), organization (square), event
 }
 
 export interface Bounds {
@@ -48,7 +49,7 @@ function iconFor(m: MapMarker, selected: boolean) {
   const size = selected ? 26 : 18;
   return L.divIcon({
     className: 'll-pin-wrap',
-    html: `<span class="ll-pin${m.hollow ? ' ll-pin--hollow' : ''}${m.hybrid ? ' ll-pin--hybrid' : ''}${selected ? ' ll-pin--selected' : ''}" style="--c:${m.color};width:${size}px;height:${size}px"></span>`,
+    html: `<span class="ll-pin ll-pin--k-${m.kind ?? 'opportunity'}${m.hollow ? ' ll-pin--hollow' : ''}${m.hybrid ? ' ll-pin--hybrid' : ''}${selected ? ' ll-pin--selected' : ''}" style="--c:${m.color};width:${size}px;height:${size}px"></span>`,
     iconSize: [size, size],
     iconAnchor: [size / 2, size / 2],
   });
@@ -136,7 +137,7 @@ const MapView = forwardRef<MapHandle, Props>(function MapView(
     const toAdd: L.Marker[] = [];
     for (const m of markers) {
       const prev = existing.get(m.id);
-      if (prev && prev.data.lat === m.lat && prev.data.lng === m.lng && prev.data.color === m.color && prev.data.hollow === m.hollow && prev.data.hybrid === m.hybrid) continue;
+      if (prev && prev.data.lat === m.lat && prev.data.lng === m.lng && prev.data.color === m.color && prev.data.hollow === m.hollow && prev.data.hybrid === m.hybrid && prev.data.kind === m.kind) continue;
       if (prev) {
         toRemove.push(prev.marker);
       }

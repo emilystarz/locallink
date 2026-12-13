@@ -7,7 +7,33 @@ export const CATEGORIES = [
   'fellowship', 'apprenticeship', 'youth_council', 'leadership', 'entrepreneurship', 'career_development', 'workshop',
   'conference', 'education_program', 'tutoring', 'exchange', 'community_project', 'grant_award', 'community_resource',
   'support_service', 'event',
+  // community services (migration 004)
+  'food_assistance', 'basic_needs', 'crisis_helpline', 'mental_health_service', 'peer_support_group', 'health_clinic',
+  'substance_use_support', 'housing_assistance', 'family_violence_support', 'legal_aid', 'financial_assistance', 'public_benefits',
+  'employment_service', 'small_business_support', 'adult_learning', 'digital_inclusion', 'immigrant_refugee_support',
+  'disability_support', 'youth_service', 'older_adult_service', 'family_childcare', 'caregiver_support', 'transport_assistance',
+  'disaster_relief', 'civic_consumer_help', 'arts_culture_program', 'sports_recreation_program', 'social_group',
+  'environment_conservation', 'animal_welfare',
+  // useful public places
+  'community_center', 'library', 'public_toilet', 'drinking_water', 'community_fridge', 'community_garden',
+  'park_recreation_facility', 'cooling_warming_center', 'free_wifi_computers', 'charging_station', 'makerspace',
+  'study_work_space', 'information_center', 'recycling_facility',
+  // organizations
+  'community_organization',
 ];
+/** Listing type of each category — mirrors public.categories.kind. */
+export const KIND = Object.fromEntries(CATEGORIES.map((c) => [c, 'opportunity']));
+for (const c of CATEGORIES.slice(CATEGORIES.indexOf('food_assistance'), CATEGORIES.indexOf('community_center'))) KIND[c] = 'service';
+for (const c of CATEGORIES.slice(CATEGORIES.indexOf('community_center'), CATEGORIES.indexOf('community_organization'))) KIND[c] = 'place';
+Object.assign(KIND, { support_service: 'service', community_resource: 'service', tutoring: 'service', event: 'event', community_organization: 'organization' });
+export const AUDIENCES = ['all_ages', 'children', 'teens', 'young_adults', 'adults', 'older_adults', 'families', 'caregivers',
+  'students', 'professionals', 'job_seekers', 'people_with_disabilities', 'women', 'lgbtq', 'refugees_migrants', 'veterans',
+  'low_income', 'indigenous', 'entrepreneurs'];
+export const ACCESS_METHODS = ['in_person', 'phone', 'text', 'chat', 'online', 'email', 'video'];
+const WIDE = ['region', 'country', 'multi_country', 'worldwide'];
+const EVIDENCE_KINDS = ['official_site', 'government_directory', 'official_dataset', 'official_document', 'secondary'];
+/** What a "verified" record must have been checked for (format-2 batches). */
+export const REQUIRED_CHECKS = ['exists', 'operator', 'location_or_coverage', 'eligibility', 'access', 'status'];
 export const SUBJECTS = [
   'psychology', 'neuroscience', 'mental_health', 'biology', 'medicine', 'public_health', 'chemistry', 'physics', 'mathematics',
   'engineering', 'computer_science', 'artificial_intelligence', 'technology', 'business', 'finance', 'economics', 'law',
@@ -28,7 +54,11 @@ const ENUMS = {
   application_fee: ['none', 'required', 'unknown'],
   funding_available: ['yes', 'no', 'unknown'],
   time_commitment: ['full_time', 'part_time', 'flexible', 'unknown'],
-  availability: ['open', 'rolling', 'ongoing', 'closed', 'unknown'],
+  availability: ['open', 'rolling', 'ongoing', 'closed', 'unknown', 'temporarily_closed', 'permanently_closed'],
+  recurrence: ['ongoing', 'recurring', 'seasonal', 'annual', 'temporary', 'one_time', 'unknown'],
+  coverage_level: ['address', 'neighborhood', 'city', 'region', 'country', 'multi_country', 'worldwide', 'unknown'],
+  appointment: ['walk_in', 'appointment', 'referral', 'registration', 'mixed', 'not_needed', 'unknown'],
+  accessibility: ['accessible', 'partly_accessible', 'not_accessible', 'unknown'],
 };
 const EDUCATION = ['primary', 'middle', 'secondary', 'recent_graduate', 'undergraduate', 'graduate', 'adult'];
 const DATE_FIELDS = ['application_opens', 'deadline', 'program_start', 'program_end', 'checked_at'];
@@ -63,7 +93,7 @@ export function similarity(a, b) {
 const isUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s/$.?#][^\s]*$/i.test(u) && u.length <= 500;
 
 /** Returns a list of problems; empty means the listing can be imported. */
-export function validateListing(l) {
+export function validateListing(l, { strict = false } = {}) {
   const p = [];
   const req = (k) => { if (l[k] == null || l[k] === '') p.push(`missing ${k}`); };
   ['key', 'status', 'title', 'description', 'category', 'country_code', 'mode', 'source_url', 'checked_at'].forEach(req);
@@ -78,7 +108,14 @@ export function validateListing(l) {
   for (const k of ['source_url', 'website_url', 'application_url']) if (l[k] && !isUrl(l[k])) p.push(`${k} is not a valid http(s) URL`);
   for (const u of l.additional_sources ?? []) if (!isUrl(u)) p.push(`bad additional source ${u}`);
   for (const k of DATE_FIELDS) if (l[k] && !/^\d{4}-\d{2}-\d{2}$/.test(l[k])) p.push(`${k} must be YYYY-MM-DD`);
-  if (l.mode !== 'remote' && (typeof l.lat !== 'number' || typeof l.lng !== 'number')) p.push('in-person/hybrid listings need lat and lng');
+  const noPinOk = l.location_confidential || WIDE.includes(l.coverage_level);
+  if (l.mode !== 'remote' && !noPinOk && (typeof l.lat !== 'number' || typeof l.lng !== 'number')) p.push('in-person/hybrid listings need lat and lng (or a region/country coverage_level, or location_confidential)');
+  if (l.location_confidential && (l.lat != null || l.address_public)) p.push('confidential locations must not have coordinates or an address');
+  for (const a of l.audiences ?? []) if (!AUDIENCES.includes(a)) p.push(`unknown audience ${a}`);
+  for (const a of l.access_methods ?? []) if (!ACCESS_METHODS.includes(a)) p.push(`unknown access method ${a}`);
+  for (const x of l.languages_served ?? []) if (!/^[a-z]{2,3}$/.test(x)) p.push(`languages_served must be ISO codes (${x})`);
+  if (KIND[l.category] === 'event' || l.recurrence === 'one_time')
+    p.push('one-time events belong in People Sent, not in the researched directory');
   if (l.mode === 'remote' && (l.lat != null || l.lng != null)) p.push('remote listings must not have map coordinates');
   if (l.min_age != null && l.max_age != null && l.min_age > l.max_age) p.push('min_age > max_age');
   if (l.grade_min != null && (l.grade_min < 1 || l.grade_min > 13)) p.push('grade_min out of 1–13');
@@ -90,6 +127,22 @@ export function validateListing(l) {
   if (l.status === 'rejected' && !l.rejection_reason) p.push('rejected listings need rejection_reason');
   if (l.compensation_amount != null && !l.compensation_currency) p.push('compensation_amount needs compensation_currency');
   if (!l.organization?.name) p.push('missing organization.name');
+  if (strict) {
+    // format-2 batches: every listing records how it was checked; "verified" needs an official source checked for the essentials
+    if (!l.recurrence || l.recurrence === 'unknown') { if (l.status === 'verified') p.push('verified listings need a known recurrence (ongoing/recurring/seasonal/annual)'); }
+    if (!(l.audiences ?? []).length) p.push('missing audiences');
+    const ev = l.evidence;
+    if (l.status === 'verified') {
+      if (!ev) p.push('verified listings need evidence');
+      else {
+        if (!EVIDENCE_KINDS.includes(ev.source_kind) || ev.source_kind === 'secondary') p.push('verified listings need an official source (evidence.source_kind)');
+        if (!isUrl(ev.url)) p.push('evidence.url must be the official page that was opened');
+        const miss = REQUIRED_CHECKS.filter((c) => !(ev.checked_fields ?? []).includes(c));
+        if (miss.length) p.push(`evidence.checked_fields missing ${miss.join(', ')}`);
+      }
+    }
+    if (ev?.source_kind && !EVIDENCE_KINDS.includes(ev.source_kind)) p.push(`bad evidence.source_kind ${ev.source_kind}`);
+  }
   return p;
 }
 
@@ -124,6 +177,13 @@ export function toRow(l, orgId, today) {
     details: l.details ?? null, language: l.language ?? 'en',
     source_type: 'ai_found', verification_status: l.status === 'expired' ? (l.verified_before_expiry ? 'verified' : 'unverified') : l.status, verification_note: l.verification_note ?? null,
     last_checked_at: l.checked_at ? `${l.checked_at}T12:00:00Z` : null, check_failures: 0,
+    ...(l.recurrence || l.audiences || l.access_methods || l.coverage_level ? {
+      recurrence: l.recurrence ?? 'unknown', audiences: l.audiences ?? [], access_methods: l.access_methods ?? [],
+      coverage_level: l.coverage_level ?? 'unknown', service_area: l.service_area ?? null, hours_text: l.hours_text ?? null,
+      open_24_7: l.open_24_7 ?? null, appointment: l.appointment ?? 'unknown', access_requirements: l.access_requirements ?? null,
+      accessibility: l.accessibility ?? 'unknown', accessibility_text: l.accessibility_text ?? null,
+      languages_served: l.languages_served ?? [], location_confidential: Boolean(l.location_confidential),
+    } : {}),
   };
 }
 
@@ -131,14 +191,14 @@ export function toRow(l, orgId, today) {
  * Decides, for each listing, whether to create it, update an existing AI Found listing, or skip it.
  * Community (People Sent) listings are never modified.
  */
-export function buildPlan(listings, existing) {
+export function buildPlan(listings, existing, { strict = false } = {}) {
   const byId = new Map(existing.map((r) => [r.id, r]));
   const byKey = new Map(existing.filter((r) => r.research_key).map((r) => [r.research_key, r]));
   const plan = [];
   const seenInBatch = [];
   for (const l of listings) {
     if (l.status === 'rejected') { plan.push({ action: 'reject', listing: l, reason: l.rejection_reason }); continue; }
-    const problems = validateListing(l);
+    const problems = validateListing(l, { strict });
     if (problems.length) { plan.push({ action: 'invalid', listing: l, reason: problems.join('; ') }); continue; }
     const inBatch = seenInBatch.find((o) => duplicateReason(l, o));
     if (inBatch) { plan.push({ action: 'duplicate', listing: l, reason: `duplicate of ${inBatch.key} in this batch (${duplicateReason(l, inBatch)})` }); continue; }

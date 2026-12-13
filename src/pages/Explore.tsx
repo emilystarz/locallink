@@ -12,6 +12,7 @@ import { CATEGORY_META } from '../lib/categories';
 import { distanceKm, searchPlaces, type Place } from '../lib/geo';
 import { isClosed } from '../lib/format';
 import { isMappable } from '../lib/opportunity';
+import { kindOf, LISTING_TYPES } from '../lib/types';
 import { Globe2 } from 'lucide-react';
 
 function inBounds(lat: number, lng: number, b: Bounds): boolean {
@@ -36,6 +37,7 @@ export default function Explore() {
   const [showClosed, setShowClosed] = useState(false);
   const [bounds, setBounds] = useState<Bounds | null>(null);
   const [sheetOpen, setSheetOpen] = useState(false);
+  const [view, setView] = useState<'area' | 'all'>('area');
 
   const [query, setQuery] = useState('');
   const [places, setPlaces] = useState<Place[] | null>(null);
@@ -70,14 +72,17 @@ export default function Explore() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [base, fKey, orgName, t],
   );
-  const mappableBase = useMemo(() => base.filter(isMappable), [base]);
+  // Physical listings: pinned ones plus services that cover a whole region/country or keep their address confidential.
+  const physicalBase = useMemo(() => base.filter((r) => r.mode !== 'remote'), [base]);
+  const allMatches = useMemo(() => filtered.filter((r) => r.mode !== 'remote'), [filtered]);
+  const unpinned = useMemo(() => allMatches.filter((r) => !isMappable(r)), [allMatches]);
   const activeFilters = activeFilterCount(f);
 
   const markers = useMemo(
     () =>
       filtered
         .filter(isMappable)
-        .map((r) => ({ id: r.id, lat: r.lat!, lng: r.lng!, color: CATEGORY_META[r.category]?.color ?? '#475569', title: r.title, hollow: r.source_type === 'people_sent', hybrid: r.mode === 'hybrid' })),
+        .map((r) => ({ id: r.id, lat: r.lat!, lng: r.lng!, color: CATEGORY_META[r.category]?.color ?? '#475569', title: r.title, hollow: r.source_type === 'people_sent', hybrid: r.mode === 'hybrid', kind: r.listing_type ?? kindOf(r.category) })),
     [filtered],
   );
 
@@ -190,7 +195,7 @@ export default function Explore() {
                 <summary>
                   <SlidersHorizontal size={15} aria-hidden /> {t('map.filters')}{activeFilters ? ` (${activeFilters})` : ''}
                 </summary>
-                <FilterPanel list={mappableBase} f={f} set={setFilter} reset={resetFilters} variant="map" className="map-filters__panel" />
+                <FilterPanel list={physicalBase} f={f} set={setFilter} reset={resetFilters} variant="map" className="map-filters__panel" />
               </details>
 
               <fieldset className="filter-block">
@@ -214,16 +219,44 @@ export default function Explore() {
                   <span className="ll-pin ll-pin--inline ll-pin--hollow" style={{ '--c': '#0f766e' } as React.CSSProperties} /> {t('explore.legend')}
                   <br /><span className="ll-pin ll-pin--inline ll-pin--hybrid" style={{ '--c': '#0f766e' } as React.CSSProperties} /> {t('map.hybridLegend')}
                 </p>
+                <p className="hint legend-shapes">
+                  {LISTING_TYPES.map((k) => (
+                    <span key={k}><span className={`ll-pin ll-pin--inline ll-pin--k-${k}`} style={{ '--c': '#475569' } as React.CSSProperties} /> {t(`kind.${k}`)}</span>
+                  ))}
+                </p>
               </fieldset>
 
-              <h2 className="results-title">{t('explore.inView', { count: inView.length })}</h2>
-              {inView.length === 0 && <p className="muted">{t('explore.nothingHere')}</p>}
-              <div className="card-list">
-                {inView.slice(0, 80).map(({ r, d }) => (
-                  <ResourceCard key={r.id} resource={r} distanceKm={bounds && bounds.zoom >= 6 ? d : null} onClick={() => select(r.id, true)} />
-                ))}
+              <div className="view-toggle" role="group" aria-label={t('map.viewLabel')}>
+                <button type="button" aria-pressed={view === 'area'} onClick={() => setView('area')}>{t('map.viewArea')}</button>
+                <button type="button" aria-pressed={view === 'all'} onClick={() => setView('all')}>{t('map.viewAll', { count: allMatches.length })}</button>
               </div>
-              {inView.length > 80 && <p className="hint">{t('explore.zoomHint')}</p>}
+              {view === 'area' ? (
+                <>
+                  <h2 className="results-title">{t('explore.inView', { count: inView.length })}</h2>
+                  {inView.length === 0 && <p className="muted">{t('explore.nothingHere')}</p>}
+                  <div className="card-list">
+                    {inView.slice(0, 80).map(({ r, d }) => (
+                      <ResourceCard key={r.id} resource={r} distanceKm={bounds && bounds.zoom >= 6 ? d : null} onClick={() => select(r.id, true)} />
+                    ))}
+                  </div>
+                  {inView.length > 80 && <p className="hint">{t('explore.zoomHint')}</p>}
+                  {unpinned.length > 0 && (
+                    <button type="button" className="link-btn" onClick={() => setView('all')}>{t('map.unpinnedLink', { count: unpinned.length })}</button>
+                  )}
+                </>
+              ) : (
+                <>
+                  <h2 className="results-title">{t('map.allTitle', { count: allMatches.length })}</h2>
+                  {allMatches.length === 0 && <p className="muted">{t('explore.nothingHere')}</p>}
+                  <div className="card-list">
+                    {allMatches.slice(0, 200).map((r) => (
+                      <ResourceCard key={r.id} resource={r} onClick={() => select(r.id, isMappable(r))} />
+                    ))}
+                  </div>
+                  {allMatches.length > 200 && <p className="hint">{t('map.refineHint')}</p>}
+                  {unpinned.length > 0 && <p className="hint">{t('map.unpinnedNote')}</p>}
+                </>
+              )}
 
               {remoteCount > 0 && (
                 <a className="remote-link" href="#/remote">

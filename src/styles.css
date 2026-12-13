@@ -193,6 +193,16 @@ legend { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.4rem; padding: 0;
 .ll-pin { --c: #0f766e; display: block; border-radius: 50%; background: var(--c); border: 2.5px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); box-sizing: border-box; transition: transform 0.1s; }
 .ll-pin--hollow { background: #fff; border: 5px solid var(--c); }
 .ll-pin--hybrid { outline: 2px dashed var(--c); outline-offset: 2px; }
+.ll-pin--k-service { border-radius: 28%; }
+.ll-pin--k-place { border-radius: 3px; transform: rotate(45deg) scale(0.9); }
+.ll-pin--k-organization { border-radius: 2px; }
+.ll-pin--k-event { border-radius: 50% 50% 50% 0; }
+.legend-shapes { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0.25rem 0 0; }
+.legend-shapes span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.view-toggle { display: inline-flex; border: 1px solid var(--border, #cbd5e1); border-radius: 999px; overflow: hidden; margin: 0.5rem 0; }
+.view-toggle button { background: none; border: 0; padding: 0.35rem 0.8rem; font: inherit; cursor: pointer; color: inherit; }
+.view-toggle button[aria-pressed='true'] { background: var(--accent, #0f766e); color: #fff; }
+.facts-note { font-size: 0.85rem; }
 .ll-pin--selected { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 30%, transparent), 0 2px 6px rgba(0, 0, 0, 0.4); }
 .ll-pin--inline { display: inline-block; width: 14px; height: 14px; vertical-align: -2px; }
 .ll-pin--inline.ll-pin--hollow { border-width: 4px; }
@@ -337,3 +347,9 @@ select[multiple] { min-height: 120px; }
 .nav__link--map { font-weight: 600; }
 .view-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0.25rem 0 0.5rem; }
 .map-link { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; }
+
+.leaflet-marker-icon:hover .ll-pin--k-place { transform: rotate(45deg) scale(1.05); }
+.ll-pin--inline.ll-pin--k-place { transform: rotate(45deg) scale(0.8); }
+.kind-group { margin: 0.4rem 0 0.6rem; }
+.kind-group h3 { margin: 0.3rem 0; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+.checks-inline { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }

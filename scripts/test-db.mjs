@@ -93,7 +93,15 @@ async function main() {
   await db.exec(m3);
   await db.exec(m3);
   ok(true, 'migration 003 loads and can be re-run');
+  const m4 = readFileSync(new URL('../supabase/migrations/004_all_ages_directory.sql', import.meta.url), 'utf8');
+  await db.exec(m4);
+  await db.exec(m4);
+  ok(true, 'migration 004 loads and can be re-run');
   await db.exec(`grant all on all tables in schema public to service_role;`);
+  {
+    const kinds = await db.query(`select r.listing_type, c.kind from public.resources r join public.categories c on c.slug = r.category where r.listing_type <> c.kind`);
+    ok(kinds.rows.length === 0, 'existing listings get their listing type from their category');
+  }
 
   for (const [id, name] of [[A, 'alice'], [B, 'bob'], [C, 'carol'], [D, 'dan'], [ADMIN, 'admin']]) {
     await db.query(`insert into auth.users (id, raw_user_meta_data) values ($1, $2)`, [id, JSON.stringify({ user_name: name })]);
@@ -239,7 +247,36 @@ async function main() {
   const subj = await db.query(`select count(*)::int n from public.subjects`);
   ok(subj.rows[0].n >= 30, 'subject taxonomy readable by visitors');
   const cats = await db.query(`select count(*)::int n from public.categories`);
-  ok(cats.rows[0].n === 24, '24 opportunity types available');
+  ok(cats.rows[0].n >= 60, 'opportunity, service, place and organization categories available');
+
+  console.log('\nAll-ages directory (migration 004)');
+  await asRole('authenticated', B);
+  const toilet = await db.query(`insert into public.resources (title, description, category, country_code, city, lat, lng, mode, hours_text, accessibility, open_24_7, audiences, cost_type)
+    values ('Public toilet at Praça do Comércio', 'Public toilet on the east side of the square, free of charge, with a baby-changing table.', 'public_toilet', 'PT', 'Lisbon', 38.7076, -9.1365, 'in_person',
+      'Daily 8:00-20:00', 'accessible', false, array['all_ages'], 'free') returning listing_type, verification_status, source_type`);
+  ok(toilet.rows[0].listing_type === 'place' && toilet.rows[0].source_type === 'people_sent', 'a small public place can be submitted without a website and stays People Sent');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url) values ('Coding bootcamp listing', 'An opportunity listing must still include a link to its source or website.', 'education_program', 'PT', 'remote', null)`, [], /URL_REQUIRED/, 'opportunities still need a website');
+  await expectError(`insert into public.resources (title, description, category, country_code, city, lat, lng, mode) values ('Street cleanup day', 'One-time neighbourhood cleanup; this needs a date so it can expire.', 'event', 'PT', 'Porto', 41.15, -8.61, 'in_person')`, [], /EVENT_DATE_REQUIRED/, 'one-time events need a date');
+  await expectError(`insert into public.resources (title, description, category, country_code, city, lat, lng, mode, event_date) values ('Old cleanup day', 'This event already happened and cannot be added as a new listing.', 'event', 'PT', 'Porto', 41.15, -8.61, 'in_person', '2020-01-01')`, [], /EVENT_IN_PAST/, 'events in the past are refused');
+  const ev1 = await db.query(`insert into public.resources (title, description, category, country_code, city, lat, lng, mode, event_date) values ('Riverside cleanup morning', 'One-time volunteer cleanup along the river; bring gloves, everything else provided.', 'event', 'PT', 'Porto', 41.14, -8.61, 'in_person', current_date + 3) returning id, recurrence, listing_type`);
+  ok(ev1.rows[0].recurrence === 'one_time' && ev1.rows[0].listing_type === 'event', 'events are stored as one-time listings');
+  const shelter = await db.query(`insert into public.resources (title, description, category, country_code, city, lat, lng, address_public, mode, location_confidential, contact_phone, access_methods)
+    values ('Women''s refuge intake line', 'Confidential refuge for women and children; the address is shared only after an intake call.', 'family_violence_support', 'PT', 'Lisbon', 38.72, -9.14, 'Rua Secreta 1', 'in_person', true, '+351 800 202 148', array['phone']) returning lat, lng, address_public`);
+  ok(shelter.rows[0].lat === null && shelter.rows[0].address_public === null, 'confidential locations are never stored with a pin or address');
+  const helpline = await db.query(`insert into public.resources (title, description, category, country_code, mode, website_url, coverage_level, service_area, access_methods, languages_served, open_24_7)
+    values ('National youth helpline (test)', 'Free, confidential phone and chat support for young people anywhere in the country.', 'crisis_helpline', 'PT', 'remote', 'https://example.org/helpline', 'country', 'All of Portugal', array['phone','chat','phone'], array['PT','EN'], true) returning access_methods, languages_served`);
+  ok(helpline.rows[0].access_methods.length === 2 && helpline.rows[0].languages_served.includes('pt'), 'access methods de-duplicated, languages normalized');
+  await expectError(`insert into public.resources (title, description, category, country_code, mode, website_url, audiences) values ('Bad audience listing', 'Unknown audience labels must be rejected by the database.', 'social_group', 'PT', 'remote', 'https://example.org/x', array['aliens'])`, [], /audiences|check constraint/, 'unknown audiences are rejected');
+  const food = await db.query(`insert into public.resources (title, description, category, country_code, region, mode, website_url, coverage_level, service_area)
+    values ('Regional food bank network (test)', 'Food bank network serving the whole region through partner pantries; no single pin.', 'food_assistance', 'PT', 'Algarve', 'in_person', 'https://example.org/food', 'region', 'Algarve') returning id`);
+  ok(food.rows.length === 1, 'region-wide services can be listed without a made-up pin');
+  await asRole('service_role');
+  await db.query(`update public.resources set event_date = current_date - 2, event_end = current_date - 1 where id = $1`, [ev1.rows[0].id]);
+  const exp = await db.query(`select public.expire_past_events() n`);
+  ok(exp.rows[0].n === 1, 'past one-time events are marked expired by the scheduled job');
+  await asRole('authenticated', C);
+  const corr = await db.query(`insert into public.corrections (resource_id, field, suggested_value) values ($1, 'hours', 'Now open until 22:00') returning status`, [helpline.rows.length ? (await db.query(`select id from public.resources where category='public_toilet' limit 1`)).rows[0].id : null]);
+  ok(corr.rows[0].status === 'open', 'visitors can report changed hours (reviewed before use)');
 
   console.log('\nProfiles');
   await asRole('authenticated', B);
@@ -288,7 +325,7 @@ async function main() {
       const batch = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
       const existing = (await db.query(`select r.id, r.research_key, r.title, r.description, r.country_code, r.city, r.source_url, r.website_url, r.application_url, r.source_type, o.name as _org_name
         from public.resources r left join public.organizations o on o.id = r.organization_id`)).rows;
-      const plan = lib.buildPlan(batch.listings, existing);
+      const plan = lib.buildPlan(batch.listings, existing, { strict: (batch.format ?? 1) >= 2 });
       let okRows = 0; const errs = [];
       await db.exec('begin');
       for (const p of plan.filter((x) => x.action === 'create' || x.action === 'update')) {

@@ -14,7 +14,7 @@
 //    counted as imported.
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, appendFileSync } from 'node:fs';
-import { buildPlan, toRow, orgIdFromName, normKey, normUrl } from './research-lib.mjs';
+import { buildPlan, toRow, orgIdFromName, normKey, normUrl, KIND } from './research-lib.mjs';
 
 const args = process.argv.slice(2);
 const file = args.find((a) => a.endsWith('.json'));
@@ -55,13 +55,20 @@ const existing = (await fetchAll('resources', 'id,research_key,title,description
   .map((r) => ({ ...r, _org_name: orgById.get(r.organization_id)?.name ?? '' }));
 const peopleSentBefore = existing.filter((r) => r.source_type === 'people_sent').length;
 
-const plan = buildPlan(listings, existing);
+const strict = (batch.format ?? 1) >= 2;
+const plan = buildPlan(listings, existing, { strict });
 const counts = plan.reduce((c, p) => ((c[p.action] = (c[p.action] ?? 0) + 1), c), {});
 log(`## LocalLink import — ${APPLY ? `APPLY (limit ${LIMIT})` : 'DRY RUN (nothing written)'}`);
 log(`Batch: \`${file}\` — ${listings.length} candidates. Database before: ${existing.length} listings (${peopleSentBefore} from the community).`);
 log('');
 const byStatus = listings.reduce((c, l) => ((c[l.status] = (c[l.status] ?? 0) + 1), c), {});
 log(`Candidates by status: ${Object.entries(byStatus).map(([k, v]) => `${k} ${v}`).join(' · ')}`);
+log('');
+const tallyBy = (f) => Object.entries(listings.filter((l) => l.status !== 'rejected').reduce((c, l) => { const k = f(l) ?? '—'; c[k] = (c[k] ?? 0) + 1; return c; }, {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(' · ');
+log(`By listing type: ${tallyBy((l) => KIND[l.category])}`);
+log(`By format: ${tallyBy((l) => l.mode)}`);
+log(`By country: ${tallyBy((l) => l.country_code)}`);
+log(`By category: ${tallyBy((l) => l.category)}`);
 log('');
 log('| Plan | Count |'); log('|---|---|');
 for (const [k, v] of Object.entries(counts)) log(`| ${k} | ${v} |`);
@@ -100,6 +107,17 @@ if (APPLY) {
       if (error) throw new Error(error.message);
       const { data: back, error: e2 } = await db.from('resources').select('id,title,research_key,source_type,verification_status,source_url').eq('id', row.id).single();
       if (e2 || !back || back.title !== row.title || back.research_key !== row.research_key || back.source_type !== 'ai_found') throw new Error('read-back check failed');
+      // audit trail: record how and when this listing was checked (once per source + date)
+      if (l.evidence) {
+        const ev = { resource_id: row.id, status_set: l.status === 'expired' ? 'expired' : row.verification_status, evidence_url: l.evidence.url,
+          note: l.evidence.note ?? l.verification_note ?? null, source_kind: l.evidence.source_kind ?? null,
+          checked_fields: l.evidence.checked_fields ?? [], checked_at: l.checked_at };
+        const { data: prior } = await db.from('verification_evidence').select('id').eq('resource_id', row.id).eq('evidence_url', ev.evidence_url).eq('checked_at', ev.checked_at).limit(1);
+        if (!prior?.length) {
+          const { error: e3 } = await db.from('verification_evidence').insert(ev);
+          if (e3) throw new Error(`evidence: ${e3.message}`);
+        }
+      }
       imported++; verifiedIds.push(row.id);
     } catch (e) { errors.push(`${l.key}: ${e.message}`); }
   }

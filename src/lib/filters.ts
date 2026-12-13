@@ -1,4 +1,4 @@
-import type { Organization, Resource } from './types';
+import { kindOf, type Organization, type Resource } from './types';
 import { normalizeText } from './format';
 import {
   applicationStatus, fitsAgeRange, fitsGrade, hasPublishedAge, moneyTags, openToCountry,
@@ -8,6 +8,7 @@ import {
 /** Every filter lives in the URL so searches can be shared and bookmarked. */
 export interface FilterState {
   q: string;
+  kinds: string[];
   types: string[];
   subjects: string[];
   ageFrom: number | null;
@@ -27,10 +28,16 @@ export interface FilterState {
   maxHours: number | null;
   source: string;
   verification: string;
+  audiences: string[];
+  access: string[];
+  recurrence: string[];
+  appointment: string[];
+  accessible: boolean;
+  open247: boolean;
   sort: 'relevance' | 'recent' | 'deadline';
 }
 
-const LIST_KEYS = ['types', 'subjects', 'edu', 'formats', 'money', 'status', 'time'] as const;
+const LIST_KEYS = ['kinds', 'types', 'subjects', 'edu', 'formats', 'money', 'status', 'time', 'audiences', 'access', 'recurrence', 'appointment'] as const;
 
 export function readFilters(p: URLSearchParams): FilterState {
   const list = (k: string) => (p.get(k) ? p.get(k)!.split(',').filter(Boolean) : []);
@@ -42,6 +49,7 @@ export function readFilters(p: URLSearchParams): FilterState {
   };
   return {
     q: p.get('q') ?? '',
+    kinds: list('kinds'),
     types: list('types'),
     subjects: list('subjects'),
     ageFrom: num('ageFrom'),
@@ -61,6 +69,12 @@ export function readFilters(p: URLSearchParams): FilterState {
     maxHours: num('maxHours'),
     source: p.get('source') ?? '',
     verification: p.get('verification') ?? '',
+    audiences: list('audiences'),
+    access: list('access'),
+    recurrence: list('recurrence'),
+    appointment: list('appointment'),
+    accessible: p.get('accessible') === '1',
+    open247: p.get('open247') === '1',
     sort: (p.get('sort') as FilterState['sort']) || 'relevance',
   };
 }
@@ -81,7 +95,7 @@ export function activeFilterCount(f: FilterState): number {
   for (const k of LIST_KEYS) n += f[k].length ? 1 : 0;
   for (const v of [f.ageFrom, f.ageTo, f.grade, f.maxHours]) n += v != null ? 1 : 0;
   for (const v of [f.ageInfo, f.country, f.region, f.city, f.openTo, f.source, f.verification]) n += v ? 1 : 0;
-  return n + (f.worldwide ? 1 : 0);
+  return n + (f.worldwide ? 1 : 0) + (f.accessible ? 1 : 0) + (f.open247 ? 1 : 0);
 }
 
 export interface MatchContext {
@@ -96,7 +110,14 @@ export function applyFilters(list: Resource[], f: FilterState, ctx: MatchContext
   const city = normalizeText(f.city.trim());
   const out: { r: Resource; score: number }[] = [];
   for (const r of list) {
+    if (f.kinds.length && !f.kinds.includes(r.listing_type ?? kindOf(r.category))) continue;
     if (f.types.length && !f.types.includes(r.category)) continue;
+    if (f.audiences.length && !f.audiences.some((a) => (r.audiences ?? []).includes(a as never) || (a !== 'all_ages' && (r.audiences ?? []).includes('all_ages')))) continue;
+    if (f.access.length && !f.access.some((a) => (r.access_methods ?? []).includes(a as never))) continue;
+    if (f.recurrence.length && !f.recurrence.includes(r.recurrence ?? 'unknown')) continue;
+    if (f.appointment.length && !f.appointment.includes(r.appointment ?? 'unknown')) continue;
+    if (f.accessible && r.accessibility !== 'accessible') continue;
+    if (f.open247 && !r.open_24_7) continue;
     if (f.subjects.length && !f.subjects.some((s) => r.subjects.includes(s))) continue;
     if (f.ageInfo === 'published' && !hasPublishedAge(r)) continue;
     if (f.ageInfo === 'none' && hasPublishedAge(r)) continue;
@@ -125,6 +146,7 @@ export function applyFilters(list: Resource[], f: FilterState, ctx: MatchContext
       const title = normalizeText(r.title);
       const hay = normalizeText([
         r.description, r.eligibility, r.details, r.city, r.region, r.subcategory, ctx.orgName.get(r.organization_id ?? '') ?? '',
+        r.service_area, r.address_public, r.hours_text, r.access_requirements,
         ctx.categoryLabel(r.category), r.subjects.join(' '),
       ].join(' '));
       let all = true;
@@ -171,6 +193,13 @@ export function optionCounts(list: Resource[]) {
   const inc = (m: Map<string, number>, k: string | null | undefined) => {
     if (k) m.set(k, (m.get(k) ?? 0) + 1);
   };
+  const kinds = new Map<string, number>();
+  const audiences = new Map<string, number>();
+  const access = new Map<string, number>();
+  const recurrence = new Map<string, number>();
+  const appointment = new Map<string, number>();
+  let accessible = 0;
+  let open247 = 0;
   const types = new Map<string, number>();
   const subjects = new Map<string, number>();
   const countries = new Map<string, number>();
@@ -180,16 +209,25 @@ export function optionCounts(list: Resource[]) {
   const status = new Map<string, number>();
   const time = new Map<string, number>();
   for (const r of list) {
+    inc(kinds, r.listing_type ?? kindOf(r.category));
+    (r.audiences ?? []).forEach((a) => inc(audiences, a));
+    (r.access_methods ?? []).forEach((a) => inc(access, a));
+    if (r.recurrence && r.recurrence !== 'unknown') inc(recurrence, r.recurrence);
+    if (r.appointment && r.appointment !== 'unknown') inc(appointment, r.appointment);
+    if (r.accessibility === 'accessible') accessible++;
+    if (r.open_24_7) open247++;
     inc(types, r.category);
     r.subjects.forEach((s) => inc(subjects, s));
     inc(countries, r.country_code);
     r.education_levels.forEach((e) => inc(edu, e));
     inc(formats, r.mode);
     moneyTags(r).forEach((m) => inc(money, m));
-    inc(status, applicationStatus(r) as ApplicationStatus);
-    inc(time, r.time_commitment);
+    if ((r.listing_type ?? kindOf(r.category)) === 'opportunity') {
+      inc(status, applicationStatus(r) as ApplicationStatus);
+      if (r.time_commitment !== 'unknown') inc(time, r.time_commitment);
+    }
   }
-  return { types, subjects, countries, edu, formats, money, status, time };
+  return { kinds, types, subjects, countries, edu, formats, money, status, time, audiences, access, recurrence, appointment, accessible, open247 };
 }
 
 export type { Organization };

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Check, ExternalLink, Flag, Link2, Pencil, PenLine, ThumbsUp, TriangleAlert } from 'lucide-react';
-import type { Evidence, Resource } from '../lib/types';
+import { kindOf, type Evidence, type Resource } from '../lib/types';
 import { useStore } from '../lib/store';
 import { supabase } from '../lib/supabase';
 import { friendlyError } from '../lib/errors';
@@ -109,6 +109,21 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
     r.cost_amount != null && r.cost_currency ? `${t(`cost.${r.cost_type}`)} · ${formatMoney(Number(r.cost_amount), r.cost_currency, lang)}` : t(`cost.${r.cost_type}`);
   const np = <span className="muted">{t('detail.notProvided')}</span>;
   const appStatus = applicationStatus(r);
+  const kind = r.listing_type ?? kindOf(r.category);
+  const isOpp = kind === 'opportunity';
+  const urgent = ['support_service', 'crisis_helpline', 'family_violence_support', 'mental_health_service', 'substance_use_support'].includes(r.category);
+  const audiences = (r.audiences ?? []).map((a) => t(`audience.${a}`)).join(', ');
+  const recurrence = r.recurrence && r.recurrence !== 'unknown' ? t(`recurrence.${r.recurrence}`) : null;
+  const locationFact = r.location_confidential ? (
+    <span>{t('svc.confidentialLocation')}</span>
+  ) : r.mode === 'remote' ? null : (
+    <>
+      {placeLine(r, lang) || np}
+      {r.address_public && <div lang={r.language} dir="auto">{r.address_public}</div>}
+      {r.postal_code && <div>{r.postal_code}</div>}
+      {r.lat != null && <div className="muted small">{t(`precision.${r.location_precision}`)}</div>}
+    </>
+  );
 
   return (
     <article className="detail">
@@ -129,7 +144,7 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
       </div>
       <p className="hint">{t(`status.${r.verification_status}_help`)}</p>
 
-      {r.category === 'support_service' && (
+      {urgent && (
         <Notice kind="warn">
           <TriangleAlert size={16} aria-hidden /> {t('detail.emergency')}
         </Notice>
@@ -144,9 +159,50 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
       <FactSection title={t('opp.secOverview')}>
         {org && <Fact label={t('detail.organization')}><a href={`#/org/${org.id}`}>{org.name}</a></Fact>}
         <Fact label={t('opp.type')}>{t(`category.${r.category}`)}{r.subcategory && <span lang={r.language} dir="auto"> · {r.subcategory}</span>}</Fact>
-        <Fact label={t('opp.subjects')}>{r.subjects.length ? r.subjects.map((x) => t(`subject.${x}`, { defaultValue: x })).join(', ') : np}</Fact>
+        {isOpp && <Fact label={t('opp.subjects')}>{r.subjects.length ? r.subjects.map((x) => t(`subject.${x}`, { defaultValue: x })).join(', ') : np}</Fact>}
+        {(recurrence || !isOpp) && <Fact label={t('svc.recurrence')}>{recurrence ?? np}</Fact>}
+        {(audiences || !isOpp) && <Fact label={t('svc.audience')}>{audiences || np}</Fact>}
       </FactSection>
 
+      {!isOpp && (
+        <>
+          {kind === 'event' && (
+            <FactSection title={t('svc.secEvent')}>
+              <Fact label={t('svc.eventDate')}>
+                {r.event_date ? [formatDate(r.event_date, lang), r.event_end && r.event_end !== r.event_date && formatDate(r.event_end, lang)].filter(Boolean).join(' – ') : np}
+              </Fact>
+            </FactSection>
+          )}
+          <FactSection title={t('svc.secWho')}>
+            <Fact label={t('detail.ages')}>{ages ?? <span className="muted">{t('opp.noAgeRestriction')}</span>}</Fact>
+            <Fact label={t('detail.eligibility')}><span lang={r.language} dir="auto">{r.eligibility || t('detail.notProvided')}</span></Fact>
+            {r.access_requirements && <Fact label={t('svc.requirements')}><span lang={r.language} dir="auto">{r.access_requirements}</span></Fact>}
+            <Fact label={t('detail.cost')}>{cost}</Fact>
+          </FactSection>
+          <FactSection title={t('svc.secAccess')}>
+            <Fact label={t('svc.howToAccess')}>
+              {(r.access_methods ?? []).length ? (r.access_methods ?? []).map((a) => t(`access.${a}`)).join(', ') : t(`mode.${r.mode}`)}
+            </Fact>
+            {r.mode !== 'remote' && <Fact label={t('detail.location')}>{locationFact}</Fact>}
+            <Fact label={t('svc.serviceArea')}>
+              {r.service_area ? <span lang={r.language} dir="auto">{r.service_area}</span> : r.coverage_level && r.coverage_level !== 'unknown' ? t(`coverage.${r.coverage_level}`) : r.mode === 'remote' ? <span className="muted">{t('opp.remoteNotGlobal')}</span> : np}
+              {r.eligible_countries.length > 0 && <div>{r.eligible_countries.map((c) => countryName(c, lang)).join(', ')}</div>}
+            </Fact>
+            <Fact label={t('svc.hours')}>
+              {r.open_24_7 ? t('svc.open247') : r.hours_text ? <span lang={r.language} dir="auto">{r.hours_text}</span> : np}
+            </Fact>
+            <Fact label={t('svc.appointment')}>{r.appointment && r.appointment !== 'unknown' ? t(`appointment.${r.appointment}`) : np}</Fact>
+            <Fact label={t('svc.accessibility')}>
+              {r.accessibility && r.accessibility !== 'unknown' ? t(`accessibility.${r.accessibility}`) : np}
+              {r.accessibility_text && <div lang={r.language} dir="auto">{r.accessibility_text}</div>}
+            </Fact>
+            {(r.languages_served ?? []).length > 0 && <Fact label={t('svc.languages')}>{(r.languages_served ?? []).map((l) => languageName(l, lang)).join(', ')}</Fact>}
+            <Fact label={t('detail.availability')}>{isClosed(r) && r.availability !== 'closed' && !String(r.availability).includes('closed') ? t('detail.closed') : t(`availability.${r.availability}`)}</Fact>
+          </FactSection>
+        </>
+      )}
+
+      {isOpp && (<>
       <FactSection title={t('opp.secEligibility')}>
         <Fact label={t('detail.ages')}>{ages ?? <span className="muted">{t('opp.noAgeRestriction')}</span>}</Fact>
         <Fact label={t('opp.grades')}>{r.grade_min != null || r.grade_max != null ? t('opp.gradesLong', { min: r.grade_min ?? '…', max: r.grade_max ?? '…' }) : np}</Fact>
@@ -170,14 +226,7 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
           {t(`mode.${r.mode}`)}
           {r.mode === 'remote' && <div className="muted small">{r.eligibility_scope === 'worldwide' ? t('scope.worldwide') : t('opp.remoteNotGlobal')}</div>}
         </Fact>
-        {r.mode !== 'remote' && (
-          <Fact label={t('detail.location')}>
-            {placeLine(r, lang) || np}
-            {r.address_public && <div lang={r.language} dir="auto">{r.address_public}</div>}
-            {r.postal_code && <div>{r.postal_code}</div>}
-            <div className="muted small">{t(`precision.${r.location_precision}`)}</div>
-          </Fact>
-        )}
+        {r.mode !== 'remote' && <Fact label={t('detail.location')}>{locationFact}</Fact>}
         {r.mode === 'remote' && r.country_code && <Fact label={t('opp.organizerBased')}>{placeLine(r, lang)}</Fact>}
         <Fact label={t('opp.travel')}>{r.travel_required === 'unknown' ? np : t(`common.${r.travel_required}`)}</Fact>
       </FactSection>
@@ -212,6 +261,7 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
         </Fact>
         <Fact label={t('detail.availability')}>{isClosed(r) && r.availability !== 'closed' ? t('detail.closed') : t(`availability.${r.availability}`)}</Fact>
       </FactSection>
+      </>)}
 
       <FactSection title={t('opp.secLinks')}>
         {safeUrl(r.application_url) && (
@@ -276,7 +326,10 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
           <ul>
             {evidence.map((e) => (
               <li key={e.id}>
-                <StatusBadge status={e.status_set} /> <span className="muted small">{formatDate(e.created_at, lang)}</span>
+                {e.status_set === 'expired' ? <span className="badge badge--expired">{t('opp.expired')}</span> : <StatusBadge status={e.status_set} />}{' '}
+                <span className="muted small">{formatDate(e.checked_at ?? e.created_at, lang)}</span>
+                {e.source_kind && <span className="muted small"> · {t(`evidence.${e.source_kind}`)}</span>}
+                {(e.checked_fields ?? []).length > 0 && <div className="small">{t('evidence.checked')}: {(e.checked_fields ?? []).map((c) => t(`evidence.f_${c}`, { defaultValue: c })).join(', ')}</div>}
                 {e.note && <div className="small">{e.note}</div>}
                 {safeUrl(e.evidence_url) && <a className="small" href={safeUrl(e.evidence_url)!} target="_blank" rel="noopener noreferrer">{hostOf(e.evidence_url)}</a>}
               </li>

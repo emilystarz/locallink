@@ -2,7 +2,7 @@
 //   node scripts/validate-batch.mjs research/batches/2026-12-hs-01.json [more files...]
 // Also checks for duplicates against the starter listings in src/data/seed.json.
 import { readFileSync } from 'node:fs';
-import { validateListing, duplicateReason, listingId } from './research-lib.mjs';
+import { validateListing, duplicateReason, listingId, KIND } from './research-lib.mjs';
 
 const files = process.argv.slice(2);
 if (!files.length) { console.error('Usage: node scripts/validate-batch.mjs <batch.json> [...]'); process.exit(2); }
@@ -19,7 +19,7 @@ for (const f of files) {
   for (const l of batch.listings) {
     total++;
     counts[l.status] = (counts[l.status] ?? 0) + 1;
-    const problems = l.status === 'rejected' ? (l.rejection_reason ? [] : ['rejected listings need rejection_reason']) : validateListing(l);
+    const problems = l.status === 'rejected' ? (l.rejection_reason ? [] : ['rejected listings need rejection_reason']) : validateListing(l, { strict: (batch.format ?? 1) >= 2 });
     if (keys.has(l.key)) problems.push('key used twice');
     keys.add(l.key);
     if (l.status !== 'rejected') {
@@ -30,7 +30,8 @@ for (const f of files) {
     }
     if (problems.length) { bad++; console.log(`✗ ${l.key ?? '(no key)'}: ${problems.join('; ')}`); }
   }
-  console.log(`${f}: ${batch.listings.length} listings`, counts);
+  const kinds = batch.listings.reduce((c, l) => ((c[KIND[l.category] ?? '?'] = (c[KIND[l.category] ?? '?'] ?? 0) + 1), c), {});
+  console.log(`${f}: ${batch.listings.length} listings`, counts, kinds);
 }
 console.log(bad ? `\n${bad} of ${total} listings need fixing.` : `\nAll ${total} listings are valid.`);
 process.exit(bad ? 1 : 0);

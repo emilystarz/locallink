@@ -49,6 +49,12 @@ export function friendlyError(err: unknown, t: TFunction): FriendlyError {
       return { message: t('errors.badSubject') };
     case 'NOT_FOUND':
       return { message: t('errors.notFound') };
+    case 'EVENT_DATE_REQUIRED':
+      return { message: t('errors.eventDate') };
+    case 'EVENT_IN_PAST':
+      return { message: t('errors.eventPast') };
+    case 'BAD_LANGUAGE':
+      return { message: t('errors.badLanguage') };
   }
   if (/reviews_one_per_user|reports_one_per_user|duplicate key/.test(raw)) {
     return { message: /reports/.test(raw) ? t('errors.alreadyReported') : t('errors.alreadyReviewed') };

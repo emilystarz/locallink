@@ -21,3 +21,11 @@ jobs:
         run: |
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Supabase variables not set yet; skipping."; exit 0; fi
           curl -fsS "$URL/rest/v1/categories?select=slug&limit=1" -H "apikey: $KEY" > /dev/null && echo "Database is awake."
+      - name: Hide one-time events whose date has passed
+        env:
+          URL: ${{ vars.VITE_SUPABASE_URL }}
+          SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$URL" ] || [ -z "$SERVICE_KEY" ]; then echo "Not configured; skipping."; exit 0; fi
+          # Needs migration 004; before that the function does not exist and this step only logs a note.
+          curl -sS -X POST "$URL/rest/v1/rpc/expire_past_events" -H "apikey: $SERVICE_KEY" -H "Authorization: Bearer $SERVICE_KEY" -H "Content-Type: application/json" -d '{}' || true

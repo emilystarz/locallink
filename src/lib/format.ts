@@ -73,8 +73,10 @@ export function deadlinePassed(r: Pick<Resource, 'deadline'>): boolean {
   return Boolean(r.deadline && r.deadline < todayIso());
 }
 
-export function isClosed(r: Pick<Resource, 'deadline' | 'availability' | 'is_expired'>): boolean {
-  return r.is_expired || r.availability === 'closed' || deadlinePassed(r);
+export function isClosed(r: Pick<Resource, 'deadline' | 'availability' | 'is_expired'> & { event_date?: string | null; event_end?: string | null }): boolean {
+  const lastEventDay = r.event_end ?? r.event_date;
+  return r.is_expired || r.availability === 'closed' || r.availability === 'permanently_closed' || r.availability === 'temporarily_closed'
+    || deadlinePassed(r) || Boolean(lastEventDay && lastEventDay < todayIso());
 }
 
 export function placeLine(r: { city: string | null; region: string | null; country_code: string | null }, lang: string): string {
