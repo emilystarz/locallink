@@ -893,6 +893,293 @@
    "audiences": [
     "adults"
    ]
+  },
+  {
+   "key": "jp-mext-research-students-2027",
+   "status": "verified",
+   "title": "Japanese Government (MEXT) Scholarship — Research Students (Embassy Recommendation)",
+   "category": "scholarship",
+   "subcategory": "Government scholarship for international graduate study",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan — through Japanese embassies and consulates",
+    "website_url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "country_code": "JP",
+    "city": "Tokyo"
+   },
+   "description": "Japanese government scholarship for international students to do graduate research or a master’s/doctoral degree at a Japanese university, with a monthly allowance, waived university fees and return airfare. Candidates apply to the Japanese embassy or consulate in their own country, which runs the first screening.",
+   "country_code": "JP",
+   "city": "Tokyo",
+   "location_precision": "country",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "travel_required": "yes",
+   "education_levels": [
+    "graduate"
+   ],
+   "audiences": [
+    "young_adults",
+    "adults",
+    "students"
+   ],
+   "eligibility": "Nationals of countries with diplomatic relations with Japan (not Japanese nationals). For the 2027 round: born on or after 2 April 1992; a bachelor’s-level qualification (16 years of schooling) for master’s/research entry, or a master’s for doctoral entry; willing to learn Japanese; health certificate. Excludes military personnel, recent former MEXT grantees and holders of other government scholarships, among others.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "compensation": "stipend",
+   "compensation_amount": 143000,
+   "compensation_currency": "JPY",
+   "compensation_period": "month",
+   "award_text": "JPY 143,000–145,000 a month depending on level (2027 guidelines; may change with the budget); entrance, matriculation and tuition fees waived; economy airfare to and from Japan. Housing is not provided.",
+   "applicant_type": "individual",
+   "availability": "closed",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "2027 round: applications opened at missions from mid-April 2026 (deadlines set by each mission); results January–March 2027. The 2028 round is expected on the same pattern, not yet announced.",
+   "application_url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "website_url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "source_url": "https://www.mh.emb-japan.go.jp/files/101016370.pdf",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (with photo)",
+     "stage": "application"
+    },
+    {
+     "name": "Placement preference form",
+     "stage": "application"
+    },
+    {
+     "name": "Field of study and research plan",
+     "stage": "application"
+    },
+    {
+     "name": "Transcripts for all university years",
+     "stage": "application"
+    },
+    {
+     "name": "Degree or expected-graduation certificate",
+     "stage": "application"
+    },
+    {
+     "name": "Recommendation letter from university",
+     "stage": "application"
+    },
+    {
+     "name": "Medical certificate (prescribed form)",
+     "stage": "application"
+    },
+    {
+     "name": "Language certificate, thesis abstract, employer letter, portfolio (if applicable)",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Apply to the Japanese embassy or consulate in your country of nationality by its deadline (do not send documents to MEXT).",
+    "First screening by the mission: documents, written tests in Japanese and English, interview.",
+    "If you pass, obtain provisional acceptance from up to two universities.",
+    "Second screening and placement by MEXT; final results through the mission."
+   ],
+   "selection_criteria": "Two-stage screening: embassy/consulate (documents, written tests, interview), then MEXT.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from the official guidelines; LocalLink summary",
+   "checklist_type": "scholarship",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://www.mh.emb-japan.go.jp/files/101016370.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_published",
+     "documents": "confirmed",
+     "education_level": "confirmed",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.mh.emb-japan.go.jp/files/101016370.pdf",
+      "publisher": "Embassy of Japan (MEXT 2027 Research Students guidelines)",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "eligibility incl. age cut-off",
+       "monthly amounts",
+       "fees waived, airfare",
+       "schedule",
+       "documents",
+       "embassy route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.uae.emb-japan.go.jp/itpr_en/r_mext2027.html",
+      "publisher": "Embassy of Japan in the UAE",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "example mission deadline 22 May 2026; application closed"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Deadline is set by each mission, so it is recorded as not published at programme level; the cycle is confirmed."
+   }
+  },
+  {
+   "key": "au-australia-awards-scholarships",
+   "status": "unverified",
+   "title": "Australia Awards Scholarships (DFAT)",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "Department of Foreign Affairs and Trade (DFAT), Australian Government",
+    "website_url": "https://www.dfat.gov.au/people-to-people/australia-awards",
+    "country_code": "AU",
+    "city": "Canberra"
+   },
+   "description": "Australian government scholarships for people from participating developing countries to take full-time undergraduate or postgraduate study at Australian universities, with an obligation to leave Australia for at least two years afterwards.",
+   "country_code": "AU",
+   "city": "Canberra",
+   "location_precision": "country",
+   "lat": -35.2809,
+   "lng": 149.13,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions",
+   "website_url": "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions",
+   "verification_note": "Unverified: DFAT confirms participating-country rule, OASIS application, the 2027 round (1 Feb – 30 Apr 2026) and the two-year return obligation; what the award covers and country rules are in the Policy Handbook and country profiles, not yet read. 2028 dates not announced on DFAT pages read.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "closed",
+   "audiences": [
+    "young_adults",
+    "adults",
+    "students"
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "official_link": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "unknown",
+     "documents": "unknown",
+     "education_level": "unknown",
+     "nationality_residency": "confirmed",
+     "selection_criteria": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions",
+      "publisher": "DFAT",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "participating countries only; not for permanent residents",
+       "OASIS",
+       "2027 dates",
+       "not rolling",
+       "leave Australia 2 years"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "education_levels": [
+    "undergraduate",
+    "graduate"
+   ],
+   "eligibility_scope": "unknown",
+   "eligibility": "Citizens of participating countries only (list on DFAT’s participating-countries page, not transcribed here); not for intending migrants or Australian permanent residents; country-specific rules apply."
+  },
+  {
+   "key": "gb-chevening-scholarships",
+   "status": "unverified",
+   "title": "Chevening Scholarships (UK government) — one-year master’s in the UK",
+   "category": "scholarship",
+   "language": "en",
+   "organization": {
+    "name": "Foreign, Commonwealth & Development Office (Chevening)",
+    "website_url": "https://www.chevening.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "UK government scholarships for future leaders from eligible countries to take a one-year master’s degree in the UK; applicants need about two years of work experience.",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "source_url": "https://study-uk.britishcouncil.org/en/scholarships-funding/chevening-scholarships",
+   "website_url": "https://study-uk.britishcouncil.org/en/scholarships-funding/chevening-scholarships",
+   "verification_note": "Unverified: the 2027/28 round closed on 6 Oct 2026 (British Council, universities). Eligibility (2,800 hours of work experience, return requirement) seen only on secondary sites; chevening.org not yet read. Next round expected August 2027 by pattern, not confirmed.",
+   "checked_at": "2026-12-13",
+   "source_key": "official-pages",
+   "source_license": "Facts from official pages; LocalLink summary",
+   "availability": "closed",
+   "audiences": [
+    "adults"
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://study-uk.britishcouncil.org/en/scholarships-funding/chevening-scholarships",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "official_link": "unknown",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown",
+     "education_level": "confirmed",
+     "nationality_residency": "unknown",
+     "selection_criteria": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://study-uk.britishcouncil.org/en/scholarships-funding/chevening-scholarships",
+      "publisher": "British Council",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "2027-28 round closed 6 Oct 11:00"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ]
+   },
+   "deadline": "2026-10-06",
+   "education_levels": [
+    "graduate"
+   ]
   }
  ]
 }
