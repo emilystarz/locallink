@@ -30,6 +30,10 @@ if (URL_ && !/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(URL_)) {
   console.log('::error::The Supabase project URL is not valid. It should look like https://abcdefgh.supabase.co (check the VITE_SUPABASE_URL repository variable).');
   process.exit(1);
 }
+if (/\s/.test(KEY)) {
+  console.log('::error::SUPABASE_SERVICE_ROLE_KEY contains spaces or line breaks. Re-create the secret and paste only the single sb_secret_... key.');
+  process.exit(1);
+}
 if (!URL_ || !KEY) {
   console.log('::notice::SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are not set. Skipping the monthly update (the website keeps working).');
   process.exit(0);
@@ -236,3 +240,7 @@ if (summary.errors.length && status === 'success') status = 'partial';
 summary.errors = summary.errors.slice(0, 50);
 console.log(JSON.stringify(summary, null, 2));
 if (run && !DRY) await db.from('update_runs').update({ status, finished_at: new Date().toISOString(), summary }).eq('id', run.id);
+if (summary.errors.length) {
+  console.log(`::warning::The monthly update finished with ${summary.errors.length} error(s); see the log above.`);
+  if (!run && !DRY) process.exit(1); // could not even record the run: make the failure visible in GitHub
+}
