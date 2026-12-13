@@ -290,6 +290,8 @@ export interface Evidence {
   source_kind?: 'official_site' | 'government_directory' | 'official_dataset' | 'official_document' | 'secondary' | null;
   checked_fields?: string[];
   checked_at?: string | null;
+  checklist?: Record<string, string> | null; // migration 005: evidence level per check (research/VERIFICATION.md)
+  counts_toward_goal?: boolean;
 }
 
 export interface UpdateRun {

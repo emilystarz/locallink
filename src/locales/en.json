@@ -899,7 +899,18 @@
     "f_cost": "cost",
     "f_dates": "dates",
     "f_accessibility": "accessibility",
-    "f_format": "format"
+    "f_format": "format",
+    "lvl_confirmed": "Confirmed on the provider’s page",
+    "lvl_source_reported": "From official data",
+    "lvl_not_published": "Not specified by provider",
+    "lvl_not_applicable": "Not applicable",
+    "lvl_unknown": "Unknown",
+    "f_exact_location": "Exact location",
+    "f_public_access": "Public access",
+    "f_access_restrictions": "Access rules",
+    "f_contact": "Contact",
+    "f_seasonal": "Seasonal",
+    "f_services": "Services"
   },
   "x": {
     "secDocuments": "Documents and process",

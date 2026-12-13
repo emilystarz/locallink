@@ -943,7 +943,18 @@
     "f_cost": "التكلفة",
     "f_dates": "التواريخ",
     "f_accessibility": "إمكانية الوصول",
-    "f_format": "الصيغة"
+    "f_format": "الصيغة",
+    "lvl_confirmed": "مؤكَّد في صفحة مقدّم الخدمة",
+    "lvl_source_reported": "من بيانات رسمية",
+    "lvl_not_published": "لم يحدّده مقدّم الخدمة",
+    "lvl_not_applicable": "لا ينطبق",
+    "lvl_unknown": "غير معروف",
+    "f_exact_location": "الموقع الدقيق",
+    "f_public_access": "الوصول العام",
+    "f_access_restrictions": "شروط الوصول",
+    "f_contact": "التواصل",
+    "f_seasonal": "موسمي",
+    "f_services": "الخدمات"
   },
   "x": {
     "secDocuments": "الوثائق والإجراءات",

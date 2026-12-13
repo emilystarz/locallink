@@ -336,7 +336,13 @@ export default function ResourceDetail({ resource: r, onBack, showFullPageLink }
                 {e.status_set === 'expired' ? <span className="badge badge--expired">{t('opp.expired')}</span> : <StatusBadge status={e.status_set} />}{' '}
                 <span className="muted small">{formatDate(e.checked_at ?? e.created_at, lang)}</span>
                 {e.source_kind && <span className="muted small"> · {t(`evidence.${e.source_kind}`)}</span>}
-                {(e.checked_fields ?? []).length > 0 && <div className="small">{t('evidence.checked')}: {(e.checked_fields ?? []).map((c) => t(`evidence.f_${c}`, { defaultValue: c })).join(', ')}</div>}
+                {e.checklist && Object.keys(e.checklist).length > 0 ? (
+                  <ul className="evidence-levels small">
+                    {Object.entries(e.checklist).map(([k, v]) => (
+                      <li key={k}><span>{t(`evidence.f_${k}`, { defaultValue: k.replace(/_/g, ' ') })}</span>: <span className={`lvl lvl--${v}`}>{t(`evidence.lvl_${v === 'unconfirmed' ? 'unknown' : v}`)}</span></li>
+                    ))}
+                  </ul>
+                ) : (e.checked_fields ?? []).length > 0 && <div className="small">{t('evidence.checked')}: {(e.checked_fields ?? []).map((c) => t(`evidence.f_${c}`, { defaultValue: c })).join(', ')}</div>}
                 {e.note && <div className="small">{e.note}</div>}
                 {safeUrl(e.evidence_url) && <a className="small" href={safeUrl(e.evidence_url)!} target="_blank" rel="noopener noreferrer">{hostOf(e.evidence_url)}</a>}
               </li>

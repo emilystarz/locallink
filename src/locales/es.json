@@ -906,7 +906,18 @@
     "f_cost": "costo",
     "f_dates": "fechas",
     "f_accessibility": "accesibilidad",
-    "f_format": "modalidad"
+    "f_format": "modalidad",
+    "lvl_confirmed": "Confirmado en la página del proveedor",
+    "lvl_source_reported": "Según datos oficiales",
+    "lvl_not_published": "No especificado por el proveedor",
+    "lvl_not_applicable": "No aplica",
+    "lvl_unknown": "Desconocido",
+    "f_exact_location": "Ubicación exacta",
+    "f_public_access": "Acceso público",
+    "f_access_restrictions": "Condiciones de acceso",
+    "f_contact": "Contacto",
+    "f_seasonal": "Temporada",
+    "f_services": "Servicios"
   },
   "x": {
     "secDocuments": "Documentos y proceso",

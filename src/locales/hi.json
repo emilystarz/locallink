@@ -899,7 +899,18 @@
     "f_cost": "लागत",
     "f_dates": "तारीख़ें",
     "f_accessibility": "सुलभता",
-    "f_format": "प्रारूप"
+    "f_format": "प्रारूप",
+    "lvl_confirmed": "प्रदाता के पेज पर पुष्टि",
+    "lvl_source_reported": "आधिकारिक डेटा से",
+    "lvl_not_published": "प्रदाता ने नहीं बताया",
+    "lvl_not_applicable": "लागू नहीं",
+    "lvl_unknown": "अज्ञात",
+    "f_exact_location": "सटीक स्थान",
+    "f_public_access": "सार्वजनिक पहुँच",
+    "f_access_restrictions": "पहुँच के नियम",
+    "f_contact": "संपर्क",
+    "f_seasonal": "मौसमी",
+    "f_services": "सेवाएँ"
   },
   "x": {
     "secDocuments": "दस्तावेज़ और प्रक्रिया",
