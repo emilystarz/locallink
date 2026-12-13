@@ -27,14 +27,14 @@ async function readLicence(name) {
       case 'paris-fountains': return odsMeta('opendata.paris.fr', 'fontaines-a-boire');
       case 'melbourne-toilets': return odsMeta('data.melbourne.vic.gov.au', 'public-toilets');
       case 'melbourne-fountains': return odsMeta('data.melbourne.vic.gov.au', 'drinking-fountains');
-      case 'nyc-computer-centers': { const { data } = await getJson('https://data.cityofnewyork.us/api/views/sejx-2gn3.json'); return { licence: data.license?.name ?? data.licenseId ?? 'NYC Open Data (no licence field; Local Law 11: no restrictions)', url: data.license?.termsLink ?? 'https://opendata.cityofnewyork.us/overview/', updated: data.rowsUpdatedAt ? new Date(data.rowsUpdatedAt * 1000).toISOString() : null }; }
+      case 'nyc-computer-centers': { const { data } = await getJson('https://data.cityofnewyork.us/api/views/sejx-2gn3.json'); return { licence: data.license?.name ?? data.licenseId ?? 'not in dataset metadata — portal-wide NYC Open Data terms of use apply', url: data.license?.termsLink ?? 'https://opendata.cityofnewyork.us/overview/', updated: data.rowsUpdatedAt ? new Date(data.rowsUpdatedAt * 1000).toISOString() : null }; }
       case 'toronto-libraries': return ckanMeta('https://ckan0.cf.opendata.inter.prod-toronto.ca', 'library-branch-general-information');
       case 'buenos-aires-libraries': return ckanMeta('https://data.buenosaires.gob.ar', 'bibliotecas');
       case 'australia-toilets': return ckanMeta('https://data.gov.au/data', '553b3049-2b8b-46a2-95e6-640d7986a8c1');
       case 'singapore-community-clubs': case 'singapore-sport-facilities': {
         const id = name === 'singapore-community-clubs' ? 'd_9de02d3fb33d96da1855f4fbef549a0f' : 'd_9b87bab59d036a60fad2a91530e10773';
         const { data } = await getJson(`https://api-open.data.gov.sg/v2/public/api/datasets/${id}/metadata`);
-        return { licence: data?.data?.license ?? data?.data?.licence ?? 'Singapore Open Data Licence (data.gov.sg terms)', url: 'https://data.gov.sg/open-data-licence', raw: JSON.stringify(data?.data ?? {}).slice(0, 300) };
+        return { licence: data?.data?.license ?? data?.data?.licence ?? 'not in dataset metadata — portal-wide Singapore Open Data Licence v1.0 applies', url: 'https://data.gov.sg/open-data-licence', raw: JSON.stringify(data?.data ?? {}).slice(0, 300) };
       }
       case 'taipei-toilets': { const { data } = await getJson('https://data.gov.tw/api/v2/rest/dataset/138798'); const code = data.result.license; return { licence: String(code) === '1' ? 'Open Government Data License, version 1.0 (Taiwan)' : `licence code ${code}`, url: 'https://data.gov.tw/license' }; }
     }

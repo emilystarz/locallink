@@ -10,6 +10,16 @@ export const DATASET_FACTS = {
 };
 
 const C = 'confirmed', NP = 'not_published', NA = 'not_applicable', U = 'unconfirmed';
+// "24/24h", "Horaires du parc" (same hours as the park) or a range of at least 3 hours; values such as
+// "00h00 - 01h00" or "21h59 - 22h00" are data-entry placeholders, not opening hours.
+export function parisHoursOk(h) {
+  if (/24\s*\/\s*24/.test(h) || /horaires du parc/i.test(h)) return true;
+  const m = h.match(/(\d{1,2})h(\d{2})\s*-\s*(\d{1,2})h(\d{2})/);
+  if (!m) return false;
+  let mins = (+m[3] * 60 + +m[4]) - (+m[1] * 60 + +m[2]);
+  if (mins < 0) mins += 1440;
+  return mins >= 180;
+}
 const yes = (v) => /^(1|y|yes|oui|true)$/i.test(String(v ?? '').trim());
 
 export const POLICY = {
@@ -21,12 +31,13 @@ export const POLICY = {
       const t = String(r.type ?? '');
       if (/lavatory|payant/i.test(t)) return { tier: 'queue', reason: 'paid toilet run by a contractor; price and hours to confirm' };
       if (/urinoir/i.test(t)) return { tier: 'layer', reason: 'urinal only (kept on the optional layer)' };
+      if (m.hours_text && !parisHoursOk(m.hours_text)) return { tier: 'queue', reason: `hours value looks like a placeholder ("${m.hours_text}")` };
       if (!m.hours_text) return { tier: 'layer', reason: 'no opening hours in the dataset' };
       if (m.accessibility !== 'accessible') return { tier: 'layer', reason: 'not wheelchair accessible (kept on the optional layer)' };
       return { tier: 'count', reason: 'in service, hours and step-free access published' };
     },
     checklist: (m, fresh) => ({ exists: C, operator: C, exact_location: C, public_access: C, status: fresh ? C : U,
-      hours: m.hours_text ? C : NP, cost: m.cost_type === 'free' ? C : U, accessibility: m.accessibility !== 'unknown' ? C : NP, seasonal: NP }),
+      hours: m.hours_text && parisHoursOk(m.hours_text) ? C : m.hours_text ? U : NP, cost: m.cost_type === 'free' ? C : U, accessibility: m.accessibility !== 'unknown' ? C : NP, seasonal: NP }),
     facts: ['paris-free'],
   },
   'paris-fountains': {
@@ -48,21 +59,22 @@ export const POLICY = {
     checklist: (m, fresh) => ({ exists: C, operator: C, exact_location: C, public_access: C, status: fresh ? C : U, hours: NP, seasonal: NP }),
   },
   'nyc-computer-centers': {
-    registry: 'nyc-pcc', licence: null, // NYC Open Data: no licence field; Local Law 11 — no restrictions on use
+    registry: 'nyc-pcc', licence: /nyc open data/i, // NYC Open Data: no licence field; Local Law 11 — no restrictions on use
     attribution: 'City of New York — Citywide Public Computer Centers (NYC Open Data)',
     select(m, r) {
       const req = `${r.access_requirements ?? ''} ${r.target_population ?? ''}`;
       if (r.status && !/open|active|operat/i.test(r.status)) return { tier: 'exclude', reason: `status: ${r.status}` };
       if (/members? only|participants? only|enrolled|residents of (the )?(development|building)|staff only|clients? only|not open to the public/i.test(req))
         return { tier: 'exclude', reason: 'restricted to members, residents or programme participants' };
+      if (yes(r.access_requirements)) return { tier: 'queue', reason: 'dataset says there are access requirements but not what they are' };
       if (!m.hours_text) return { tier: 'queue', reason: 'no public hours in the dataset' };
-      return { tier: 'count', reason: 'public computer access with published hours' };
+      return { tier: 'count', reason: /older adults/i.test(r.target_population ?? '') ? 'computer access for older adults, no access requirements, hours published' : 'public computer access, no access requirements, hours published' };
     },
     checklist: (m, fresh) => ({ exists: C, operator: C, exact_location: C, public_access: C, services: C, status: fresh ? C : U,
-      hours: m.hours_text ? C : NP, cost: NP, accessibility: m.accessibility !== 'unknown' ? C : NP, access_requirements: m.access_requirements ? C : NP }),
+      hours: m.hours_text ? C : NP, cost: NP, accessibility: m.accessibility !== 'unknown' ? C : NP, access_requirements: C }),
   },
   'toronto-libraries': {
-    registry: 'toronto-libraries', licence: /open government licence.*toronto|ogl/i,
+    registry: 'toronto-libraries', licence: /open.government.licen[cs]e.*toronto/i,
     attribution: 'Contains information licensed under the Open Government Licence – Toronto.',
     select: (m) => (m.hours_text ? { tier: 'count', reason: 'physical branch with published hours' } : { tier: 'queue', reason: 'no hours in the dataset' }),
     checklist: (m, fresh) => ({ exists: C, operator: C, exact_location: C, public_access: C, status: fresh ? C : U, hours: m.hours_text ? C : NP, cost: NP, services: C, accessibility: NP }),
@@ -108,8 +120,8 @@ export const POLICY = {
       const priority = /park|reserve|beach|foreshore|bus|train|railway|transit|ferry|airport|rest area|sport|recreation|camp|picnic|playground|community|library|tourist|visitor/i.test(t);
       if (commercial && !changing) return { tier: 'exclude', reason: `commercial premises: ${t}` };
       if (changing) return { tier: 'count', reason: 'Changing Places facility' };
-      if (priority && accessible) return { tier: 'count', reason: `accessible toilet at a ${t.toLowerCase()}` };
-      if (priority) return { tier: 'layer', reason: `${t.toLowerCase()} toilet, not accessible` };
+      if (priority && accessible) return { tier: 'count', reason: `accessible toilet at a site of type "${t}"` };
+      if (priority) return { tier: 'layer', reason: `not accessible, site type "${t}"` };
       if (accessible) return { tier: 'layer', reason: `accessible toilet, other site type (${t || 'not stated'})` };
       return { tier: 'exclude', reason: `other site type, not accessible (${t || 'not stated'})` };
     },
