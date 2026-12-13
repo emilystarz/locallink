@@ -3,7 +3,7 @@
 // Read-only. robots.txt respected (LocalLinkVerifier UA), 2 s between requests to the same host, no retries.
 // A failed or refused fetch is reported as "not checked" — never as open or closed.
 import { readFileSync, writeFileSync } from 'node:fs';
-const [file, outFile] = process.argv.slice(2);
+const [file, outFile, only] = process.argv.slice(2);
 const UA = 'LocalLinkVerifier/1.0 (+https://github.com/emilystarz/locallink; record checks for a non-commercial community directory)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const lastHit = new Map(), robots = new Map();
@@ -28,8 +28,8 @@ async function allowed(u) {
   const hits = robots.get(origin).filter((x) => x.re.test(pathname + search)).sort((a, b) => b.len - a.len || b.allow - a.allow);
   return !hits.length || hits[0].allow;
 }
-const KEYS = /(hours|open today|closed|closure|renovat|relocat|temporar|reopen|now open|accessib|wheelchair|elevator|washroom|computer|wi-?fi|library card|guest pass|membership|residen|age[sd]? \d|free|fee|\$\d|licen[cs]e|attribution|contains information|copyright|logo|trademark|endorse|third.party|personal information|last (updated|modified)|updated on|version)/gi;
-const targets = JSON.parse(readFileSync(file, 'utf8')).pages;
+const KEYS = /(please note|notice|alert|hours|open today|closed|closure|renovat|relocat|temporar|reopen|now open|accessib|wheelchair|elevator|washroom|computer|wi-?fi|library card|guest pass|membership|residen|age[sd]? \d|free|fee|\$\d|licen[cs]e|attribution|contains information|copyright|logo|trademark|endorse|third.party|personal information|last (updated|modified)|updated on|version)/gi;
+const targets = JSON.parse(readFileSync(file, 'utf8')).pages.filter((t) => !only || only.split(',').some((o) => t.group === o || t.key === o || t.url.includes(o)));
 const out = [];
 for (const t of targets) {
   const r = { ...t, accessed: new Date().toISOString() };
@@ -59,12 +59,21 @@ for (const t of targets) {
       const s = Math.max(0, m.index - 160), e = Math.min(text.length, m.index + 200), key = Math.floor(s / 250);
       if (seen.has(key)) continue; seen.add(key); snips.push(text.slice(s, e));
     }
+    // Structured blocks for operator page layouts we know (whole block, not a keyword window)
+    const block = (start, len) => { const i = text.indexOf(start); return i < 0 ? null : text.slice(i, i + len); };
+    r.blocks = {
+      hours: block('Hours & Information', 520) ?? block('Regular Hours', 260),
+      notice: block('Please note:', 400),
+      accessibility: block('Accessibility Equipment', 300) ?? block('Partially Accessible', 220) ?? block('Fully Accessible', 220),
+      history_starts_at: text.indexOf('History Year Details'),
+    };
     r.snippets = snips; r.outcome = res.ok ? 'read' : `not checked: HTTP ${res.status}`;
   } catch (e) { r.outcome = `not checked: ${e.message}`; }
   out.push(r);
   console.log(`\n### ${t.group} / ${t.key} — ${r.outcome} — HTTP ${r.http ?? '-'} — ${r.final_url ?? t.url}`);
   console.log(`title: ${r.title ?? ''} | last-modified: ${r.last_modified ?? 'n/a'} | page modified: ${r.page_modified ?? 'n/a'} | name found: ${r.name_found} | address found: ${r.address_found}`);
   if (r.json) console.log('json: ' + JSON.stringify(r.json));
+  for (const [k, v] of Object.entries(r.blocks ?? {})) if (v != null && v !== -1) console.log(`  [${k}] ${v}`);
   for (const s of r.snippets ?? []) console.log('  … ' + s);
 }
 if (outFile) writeFileSync(outFile, JSON.stringify(out, null, 1));

@@ -77,10 +77,16 @@ for (const l of batch.listings) {
     r.address_found = street.length > 4 && text.includes(street);
     const pc = norm(l.postal_code ?? (l.address_public ?? '').match(/\b([A-Z]\d[A-Z] ?\d[A-Z]\d|\d{5})\b/)?.[1] ?? '');
     r.postal_found = pc.length >= 5 && text.includes(pc);
-    const closure = html.replace(/<[^>]+>/g, ' ').match(CLOSURE);
+    // Ignore the branch "History" timeline (e.g. "2019 Branch closed for renovation … 2022 reopened"): past events,
+    // not current notices. Found in the 2026-12-13 review: two Toronto branches were wrongly held for this reason.
+    const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    const hist = plain.search(/History Year Details/);
+    const closure = (hist >= 0 ? plain.slice(0, hist) : plain).match(CLOSURE);
     r.closure_words = closure ? closure[0] : null;
     r.confirms = res.ok && r.operator_domain && r.name_found && (r.address_found || r.postal_found) && !closure;
-    r.outcome = r.confirms ? 'confirmed: operator page live, name and address match, no closure notice'
+    // NOTE (evidence rule, 2026-12-13): a live page with no closure words is NOT proof of operation. `confirms` here
+    // covers exists / exact_location / operator only; status needs current operating information (see VERIFICATION.md).
+    r.outcome = r.confirms ? 'existence confirmed: operator page live, name and address match, no closure notice (status needs separate evidence)'
       : !res.ok ? `page returned HTTP ${res.status}` : !domains.length ? 'the only page is the park page; it does not describe the toilet, so it cannot confirm it' : !r.operator_domain ? `page is not on the operator's domain (${host})`
       : closure ? `closure words on the page: "${closure[0]}"` : !r.name_found ? 'facility name not found on the page' : 'address / postal code not found on the page';
   } catch (e) { r.outcome = `fetch failed: ${e.message}`; }

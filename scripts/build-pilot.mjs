@@ -50,7 +50,7 @@ function finalize(l) {
   const c = checks.get(l.key);
   const ev = { ...l.evidence, checklist: { ...l.evidence.checklist } };
   if (c) ev.page_check = { url: c.final_url ?? c.url, http: c.http ?? null, checked_at: c.checked_at, outcome: c.outcome, name_found: c.name_found ?? null, address_found: c.address_found ?? null, postal_found: c.postal_found ?? null, closure_words: c.closure_words ?? null };
-  if (c?.confirms) for (const k of ['exists', 'exact_location', 'operator', 'status']) ev.checklist[k] = 'confirmed';
+  if (c?.confirms) for (const k of ['exists', 'exact_location', 'operator'] /* status is never set by an automated page check (evidence rule 2026-12-13) */) ev.checklist[k] = 'confirmed';
   const res = checklistResult(checklistTypeFor(l), ev.checklist, { operatorDataset: ev.operator_dataset === true });
   const status = res.ok ? 'verified' : 'unverified';
   const note = res.ok ? null : `Not verified: ${res.missing.join(', ')}.${c ? ` Page check: ${c.outcome}.` : ''}`;

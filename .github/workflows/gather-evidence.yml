@@ -3,6 +3,11 @@ name: Gather record evidence (read-only)
 # robots.txt respected, 2 s per host, no retries. Writes nothing to the database.
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: 'Comma-separated groups, keys or URL parts to read (blank = all)'
+        required: false
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -13,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node scripts/evidence-pages.mjs research/evidence/targets.json evidence.json
+      - run: node scripts/evidence-pages.mjs research/evidence/targets.json evidence.json "${{ inputs.only }}"
       - uses: actions/upload-artifact@v7
         with:
           name: evidence
