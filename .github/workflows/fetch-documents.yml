@@ -1,0 +1,38 @@
+name: Fetch official documents as text (read-only)
+# Downloads public official documents (PDF/HTML) listed in the input, converts them to text
+# and commits the text to the research-staging branch under docs/. Nothing is written to Supabase.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Space-separated name=url pairs'
+        required: true
+permissions:
+  contents: write
+concurrency: opps-staging
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: research-staging }
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Download and convert
+        env: { URLS: '${{ inputs.urls }}' }
+        run: |
+          mkdir -p docs
+          for pair in $URLS; do
+            name="${pair%%=*}"; url="${pair#*=}"
+            case "$name" in *[!A-Za-z0-9._-]*) echo "bad name $name"; continue;; esac
+            case "$url" in https://*) ;; *) echo "skip non-https $url"; continue;; esac
+            sleep 2
+            curl -sSL -A "LocalLink research (github.com/emilystarz/locallink)" -o "/tmp/$name.bin" "$url" || { echo "FAIL $name"; continue; }
+            if file "/tmp/$name.bin" | grep -q PDF; then pdftotext -layout "/tmp/$name.bin" "docs/$name.txt"; else python3 -c "import sys,html,re;t=open(sys.argv[1],errors='ignore').read();t=re.sub(r'(?s)<(script|style).*?</\1>','',t);print(html.unescape(re.sub(r'<[^>]+>',' ',t)))" "/tmp/$name.bin" > "docs/$name.txt"; fi
+            printf '# source: %s\n# fetched: %s\n' "$url" "$(date -u +%FT%TZ)" | cat - "docs/$name.txt" > /tmp/t && mv /tmp/t "docs/$name.txt"
+            echo "$name $(wc -c < docs/$name.txt) bytes" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Commit
+        run: |
+          git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
+          git add docs && git commit -qm "Docs text $(date -u +%F)" && git push origin research-staging || echo "nothing to commit"
