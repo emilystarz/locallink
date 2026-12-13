@@ -8,7 +8,7 @@ toward the 25,000 target; community services are tracked separately and never co
 | | Count |
 |---|---|
 | **Verified opportunities counted toward 25,000** | **0** (none imported) |
-| Verified opportunity research records ready for an import decision | **14** |
+| Verified opportunity research records ready for an import decision | **63** (9 for individuals, 5 open to individuals and organisations, 49 for organisations) |
 | Verified community-service research records (not counted toward 25,000) | **9** |
 
 ## Opportunities — all stages
@@ -17,8 +17,8 @@ toward the 25,000 target; community services are tracked separately and never co
 |---|---|---|---|
 | Discovered | 32 | 1,983 | 2,015 |
 | Researched (official source read) | 27 | 1,630 | 1,657 |
-| Verified (research record) | 14 | 0 | 14 |
-| Unverified | 10 | 1,628 | 1,638 |
+| Verified (research record) | 14 | 49 | 63 |
+| Unverified | 10 | 1,579 | 1,589 |
 | Needs review | 2 | 0 | 2 |
 | Expired / closed to new applicants | 0 | 269 | 269 |
 | Duplicate (not staged) | 0 | 85 | 85 |
@@ -54,6 +54,20 @@ was moved out of the opportunity counts into community services, as instructed.
 | Sea Duck Joint Venture research grants FY27 | US | research grant | anyone incl. individuals | NOFO F27AS00018 | 2026-12-opps-04 |
 
 All US federal fellowships above require US citizenship, nationality or permanent residence; records say so.
+
+### Verified EU Horizon Europe topics (organisations) — `2026-12-eu-horizon-01.json`
+
+49 of the 99 open Horizon Europe topics are Verified, by `scripts/opps/build-horizon-records.py`. Each topic's own official
+conditions (staged from the Funding & Tenders Portal) were checked against the Work Programme 2026-27 General Annexes
+(Annex A admissibility and page limits, Annex B eligibility and consortium rules). A topic is Verified only when its
+eligibility and page limits follow those annexes, its type is RIA, IA or CSA, and the official data gives budget, grant
+size and a future deadline. Topic-specific conditions are carried in full; topics that open funding to named countries
+(e.g. US entities in health topics) get those countries added. Three records were compared by hand with the source text.
+
+The other 50 stay Unverified with the reason in each record: own page limits (19), long topic-specific conditions (26),
+named countries to check (5), other action types with their own rules (EIC, MSCA, COFUND, JU, PCP, Euratom), or
+missing budget data. These records are for organisations, labelled *organisations*, never shown as individual funding.
+Their recurrence is recorded as "temporary" (a one-off topic in the 2026-27 work programme) — see the report for this choice.
 
 ## Community services (separate count, file `research/services/2026-12-services-01.json`)
 
