@@ -12,7 +12,7 @@ on:
         default: 'nih-notices'
 permissions:
   contents: write
-concurrency: opps-staging
+concurrency: staging-fetch-notices
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -25,4 +25,4 @@ jobs:
         run: |
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
           git checkout -q research-staging && mkdir -p staging && cp "/tmp/${{ inputs.name }}.tar.gz" staging/
-          git add staging && git commit -qm "Notices: ${{ inputs.name }} $(date -u +%F)" && git push -q origin research-staging
+          git add staging && git commit -qm "Notices: ${{ inputs.name }} $(date -u +%F)" && for i in 1 2 3 4 5; do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep 10; done
