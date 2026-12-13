@@ -117,3 +117,11 @@ To review only, without new research:
 - A listing whose deadline has passed is imported as closed or expired, never as open.
 - Every saved row is read back before it's counted as imported, and each import run is logged in `update_runs`.
 - The service key exists only as a GitHub Actions secret. It is never in the repository or the website.
+
+
+## Larger batches (since session 2)
+
+- Batches of several hundred listings are fine. The **Import listings** workflow defaults to `limit = 1000`; use a small limit only for a first trial of a new kind of record.
+- Always run `dry-run` first and read the plan: *create*, *update*, *duplicate*, *reject*, *invalid*. Rejected and invalid candidates are never written; duplicates of database rows are skipped; listings with community "people sent" data are never modified.
+- Batch `status` may be `verified`, `unverified`, `needs_review`, `expired` or `rejected`. `expired` is stored as an unverified (or, with `verified_before_expiry: true`, verified) listing marked expired and closed, so it stays visible under "show closed".
+- A shared *source* page alone no longer counts as a duplicate (news articles and directories list many programmes); it must come with a similar title. A shared specific *application* link still does.

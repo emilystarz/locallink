@@ -60,6 +60,9 @@ const counts = plan.reduce((c, p) => ((c[p.action] = (c[p.action] ?? 0) + 1), c)
 log(`## LocalLink import — ${APPLY ? `APPLY (limit ${LIMIT})` : 'DRY RUN (nothing written)'}`);
 log(`Batch: \`${file}\` — ${listings.length} candidates. Database before: ${existing.length} listings (${peopleSentBefore} from the community).`);
 log('');
+const byStatus = listings.reduce((c, l) => ((c[l.status] = (c[l.status] ?? 0) + 1), c), {});
+log(`Candidates by status: ${Object.entries(byStatus).map(([k, v]) => `${k} ${v}`).join(' · ')}`);
+log('');
 log('| Plan | Count |'); log('|---|---|');
 for (const [k, v] of Object.entries(counts)) log(`| ${k} | ${v} |`);
 log('');

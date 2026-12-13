@@ -1,6 +1,7 @@
 name: Import research batch
 
-# Manual only. Starts as a dry run; "apply" requires a limit so large batches are never published by accident.
+# Manual only. Defaults to a dry run. "apply" writes up to `limit` listings after automated checks
+# (validation, duplicate detection against the database and within the batch, expiry); rejected candidates are never imported.
 on:
   workflow_dispatch:
     inputs:
@@ -13,8 +14,8 @@ on:
         options: [dry-run, apply]
         default: dry-run
       limit:
-        description: 'Maximum listings to write when applying'
-        default: '5'
+        description: 'Maximum listings to write when applying (use a small number for a first test)'
+        default: '1000'
       only:
         description: 'Optional: comma-separated research keys to import (blank = all)'
         required: false

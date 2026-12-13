@@ -16,7 +16,7 @@ export const SUBJECTS = [
   'entrepreneurship', 'astronomy_space', 'general',
 ];
 const ENUMS = {
-  status: ['verified', 'unverified', 'needs_review', 'rejected'],
+  status: ['verified', 'unverified', 'needs_review', 'expired', 'rejected'],
   mode: ['in_person', 'remote', 'hybrid'],
   location_precision: ['exact', 'approximate', 'city', 'country'],
   eligibility_scope: ['worldwide', 'specific_countries', 'national', 'local', 'unknown'],
@@ -95,7 +95,8 @@ export function validateListing(l) {
 
 /** Converts a batch listing into a database row for public.resources. */
 export function toRow(l, orgId, today) {
-  const expired = Boolean(l.deadline && l.deadline < today && !['rolling', 'ongoing'].includes(l.availability));
+  // 'expired' in a batch means the cycle has ended; the database keeps verification and expiry separately.
+  const expired = l.status === 'expired' || Boolean(l.deadline && l.deadline < today && !['rolling', 'ongoing'].includes(l.availability));
   return {
     id: listingId(l.key),
     research_key: l.key,
@@ -121,7 +122,7 @@ export function toRow(l, orgId, today) {
     website_url: l.website_url ?? null, application_url: l.application_url ?? null, source_url: l.source_url,
     additional_sources: l.additional_sources ?? [], contact_email: l.contact_email ?? null, contact_phone: l.contact_phone ?? null,
     details: l.details ?? null, language: l.language ?? 'en',
-    source_type: 'ai_found', verification_status: l.status, verification_note: l.verification_note ?? null,
+    source_type: 'ai_found', verification_status: l.status === 'expired' ? (l.verified_before_expiry ? 'verified' : 'unverified') : l.status, verification_note: l.verification_note ?? null,
     last_checked_at: l.checked_at ? `${l.checked_at}T12:00:00Z` : null, check_failures: 0,
   };
 }
@@ -170,14 +171,18 @@ function rowAsListing(r) {
     source_url: r.source_url, website_url: r.website_url, application_url: r.application_url, organization: { name: r._org_name ?? '' } };
 }
 
-/** Why two listings look like the same opportunity, or '' if they don't. */
+/** Why two listings look like the same opportunity, or '' if they don't.
+ *  A shared *source* page is not enough on its own (one news article or directory can list many programmes),
+ *  so it only counts together with a similar title. A shared specific *application* link is strong evidence. */
 export function duplicateReason(a, b) {
-  for (const ka of ['application_url', 'source_url']) for (const kb of ['application_url', 'source_url']) {
-    if (isSpecificUrl(a[ka]) && normUrl(a[ka]) === normUrl(b[kb])) return `same ${ka.replace('_url', '')} link`;
+  const titleSim = similarity(a.title, b.title);
+  if (isSpecificUrl(a.application_url) && normUrl(a.application_url) === normUrl(b.application_url)) return 'same application link';
+  for (const [ka, kb] of [['source_url', 'source_url'], ['application_url', 'source_url'], ['source_url', 'application_url']]) {
+    if (isSpecificUrl(a[ka]) && normUrl(a[ka]) === normUrl(b[kb]) && titleSim >= 0.7) return `same ${ka.replace('_url', '')} link and similar title`;
   }
   if (normKey(a.title) === normKey(b.title) && a.country_code === b.country_code && normKey(a.city) === normKey(b.city)) return 'same title and place';
   const sameOrg = a.organization?.name && b.organization?.name && normKey(a.organization.name) === normKey(b.organization.name);
-  if (sameOrg && similarity(a.title, b.title) >= 0.6) return 'same organization, near-identical title';
-  if (sameOrg && similarity(a.description, b.description) >= 0.55) return 'same organization, very similar description';
+  if (sameOrg && titleSim >= 0.85) return 'same organization, near-identical title';
+  if (sameOrg && titleSim >= 0.4 && similarity(a.description, b.description) >= 0.55) return 'same organization, very similar title and description';
   return '';
 }
