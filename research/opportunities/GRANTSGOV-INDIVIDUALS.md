@@ -38,9 +38,17 @@ against its own solicitation.
 - NIH Kirschstein NRSA F31/F32/F33 (358830–358848): individual fellowships, but submitted by a sponsoring institution.
   Classed *both* only after the parent announcement is read (pending).
 
+## Project grants that individuals may apply for (read this session)
+
+| Grants.gov id | Notice | Outcome |
+|---|---|---|
+| 364307 | US Embassy Bahrain Public Diplomacy Small Grants ($5k–$80k; rounds 31 Jan, 31 May, 15 Aug 2027) | **Verified** (batch 04) |
+| 364343 | US Embassy Tunis Public Diplomacy grants ($10k–$200k; rounds 8 Jan, 12 Apr, 30 Jun 2027) | **Verified** (batch 04); notice favours organisations with 2 years' experience — stated in the record |
+| 364351 | FWS Sea Duck Joint Venture grants ($10k–$400k; due 13 Mar 2027) | **Verified** (batch 04) |
+
 ## Still to read (individuals named in the eligibility text)
 
-364307 US Mission Bahrain APS, 364343 US Mission Tunisia APS, 364351 Sea Duck Joint Venture, 364099 / 364142 NOAA BAAs,
+364099 / 364142 NOAA BAAs (multi-year broad announcements),
 361896 Arctic Doctoral Dissertation Research Improvement Grants (deadline 15 Dec 2026). Older embassy APS notices with no
 deadline (Australia 2017, Geneva 2020/2023, Italy, Spain 2022, Libya) look stale and are not counted unless a current
 notice is found.

@@ -8,17 +8,17 @@ toward the 25,000 target; community services are tracked separately and never co
 | | Count |
 |---|---|
 | **Verified opportunities counted toward 25,000** | **0** (none imported) |
-| Verified opportunity research records ready for an import decision | **11** |
+| Verified opportunity research records ready for an import decision | **14** |
 | Verified community-service research records (not counted toward 25,000) | **9** |
 
 ## Opportunities — all stages
 
 | Stage | Hand-researched | Bulk-staged (official sources) | Total |
 |---|---|---|---|
-| Discovered | 29 | 1,986 | 2,015 |
-| Researched (official source read) | 24 | 1,633 | 1,657 |
-| Verified (research record) | 11 | 0 | 11 |
-| Unverified | 10 | 1,631 | 1,641 |
+| Discovered | 32 | 1,983 | 2,015 |
+| Researched (official source read) | 27 | 1,630 | 1,657 |
+| Verified (research record) | 14 | 0 | 14 |
+| Unverified | 10 | 1,628 | 1,638 |
 | Needs review | 2 | 0 | 2 |
 | Expired / closed to new applicants | 0 | 269 | 269 |
 | Duplicate (not staged) | 0 | 85 | 85 |
@@ -26,7 +26,7 @@ toward the 25,000 target; community services are tracked separately and never co
 | Legally blocked | 0 | 0 | 0 |
 | Approved for import / imported / published | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 
-Hand-researched now includes the six bulk records checked by hand this session. Discovered = researched + 5 not yet
+Hand-researched now includes the nine bulk records checked by hand this session. Discovered = researched + 5 not yet
 researched (hand) + 268 past-deadline and 85 duplicate bulk records excluded before staging.
 
 Changes this session: six NSF/Grants.gov records and two Grants.gov notices moved from bulk Unverified to Verified after
@@ -49,6 +49,9 @@ was moved out of the opportunity counts into community services, as instructed.
 | NSF Graduate Research Fellowship Program | US | fellowship | individual | NSF 26-526 | 2026-12-opps-03 |
 | NOAA Bluefin Tuna Research Program | US | research grant | individuals and organisations | NOFO NOAA-NMFS-SE-2027-33642 | 2026-12-opps-04 |
 | US Mission Morocco: English Speakers Job Fair award | MA | project award | individuals and organisations | NOFO PAS-MOROCCO-FY27-01 | 2026-12-opps-04 |
+| US Embassy Bahrain Public Diplomacy Small Grants FY27 | BH | project grants | individuals and organisations | APS DOS-MANAMA-PD-2027-001 | 2026-12-opps-04 |
+| US Embassy Tunis Public Diplomacy grants FY27 | TN | project grants | individuals and organisations | APS PDS-TUNIS-FY2027-01 | 2026-12-opps-04 |
+| Sea Duck Joint Venture research grants FY27 | US | research grant | anyone incl. individuals | NOFO F27AS00018 | 2026-12-opps-04 |
 
 All US federal fellowships above require US citizenship, nationality or permanent residence; records say so.
 

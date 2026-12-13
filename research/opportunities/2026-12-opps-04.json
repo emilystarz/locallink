@@ -273,6 +273,371 @@
     "note": "Open to individuals, but it is a contract-like award to deliver an event, not a personal grant. Shown under organisation/project funding."
    },
    "next_cycle": "Third edition of a fair first held in 2024; a future award is not announced."
+  },
+  {
+   "status": "verified",
+   "language": "en",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "checked_at": "2026-12-13",
+   "source_key": "grants-gov",
+   "source_license": "US federal notice of funding opportunity (public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "education_levels": [],
+   "recurrence": "recurring",
+   "key": "bh-us-embassy-pd-small-grants-fy27",
+   "title": "US Embassy Bahrain Public Diplomacy Small Grants (FY2027)",
+   "category": "grant_award",
+   "subcategory": "Small project grants (public diplomacy)",
+   "subjects": [
+    "education",
+    "arts",
+    "general"
+   ],
+   "organization": {
+    "name": "U.S. Embassy Manama — Public Affairs Section",
+    "website_url": "https://bh.usembassy.gov/",
+    "country_code": "BH",
+    "city": "Manama"
+   },
+   "description": "Small grants of $5,000–$80,000 for projects that strengthen ties between the United States and Bahrain and include a US element (culture, experts or institutions). Individuals, nonprofits, educational and government institutions can apply in three rounds in 2027.",
+   "country_code": "BH",
+   "city": "Manama",
+   "location_precision": "city",
+   "lat": 26.2285,
+   "lng": 50.586,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Individuals; registered nonprofits, think tanks and NGOs with programming experience; non-profit or governmental educational institutions; governmental institutions; for-profits that can prove they work as a non-profit. Every project needs a US connection. Organisations need a SAM.gov UEI; individuals do not.",
+   "award_text": "$5,000–$80,000 per award; 3–6 awards from about $200,000; cost sharing encouraged, not required.",
+   "compensation_amount": 80000,
+   "compensation_currency": "USD",
+   "availability": "open",
+   "deadline": "2027-01-31",
+   "time_commitment": "unknown",
+   "application_url": "https://bh.usembassy.gov/",
+   "website_url": "https://simpler.grants.gov/opportunity/364307",
+   "source_url": "https://files.simpler.grants.gov/opportunities/f8d5c767-df25-414e-96a2-a739fa8a7b6d/attachments/fa3ec9d3-8ad6-4dae-9f17-15c21e92881d/FY27_-_Annual_Program_Statement_-_DOS-MANAMA-PD-2027-001_-_Final.pdf",
+   "required_documents": [
+    {
+     "name": "SF-424-I (individuals) or SF-424 (organisations)",
+     "stage": "application"
+    },
+    {
+     "name": "SF-424A budget information; SF-424B assurances (individuals)",
+     "stage": "application"
+    },
+    {
+     "name": "Proposal (max 5 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Budget justification narrative",
+     "stage": "application"
+    },
+    {
+     "name": "1-page CV of key personnel; partner support letters; permission letters if needed",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Download SF-424 forms from Grants.gov.",
+    "Email the full application to ManamaPAO@state.gov by a round deadline."
+   ],
+   "external_id": "grantsgov:364307",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://files.simpler.grants.gov/opportunities/f8d5c767-df25-414e-96a2-a739fa8a7b6d/attachments/fa3ec9d3-8ad6-4dae-9f17-15c21e92881d/FY27_-_Annual_Program_Statement_-_DOS-MANAMA-PD-2027-001_-_Final.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://files.simpler.grants.gov/opportunities/f8d5c767-df25-414e-96a2-a739fa8a7b6d/attachments/fa3ec9d3-8ad6-4dae-9f17-15c21e92881d/FY27_-_Annual_Program_Statement_-_DOS-MANAMA-PD-2027-001_-_Final.pdf",
+      "publisher": "U.S. Department of State via Grants.gov (DOS-MANAMA-PD-2027-001, v2)",
+      "accessed": "2026-12-13",
+      "updated": "2026-11-30",
+      "claims": [
+       "eligible applicants incl. individuals",
+       "award range and count",
+       "three deadlines",
+       "documents",
+       "email submission"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://simpler.grants.gov/opportunity/364307",
+      "publisher": "Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "posted; closing 2027-08-15"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Project grant open to individuals; the record is labelled individuals and organisations."
+   },
+   "next_cycle": "Three 2027 deadlines: 31 January, 31 May and 15 August (16:00). Issued each fiscal year as an annual program statement."
+  },
+  {
+   "status": "verified",
+   "language": "en",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "checked_at": "2026-12-13",
+   "source_key": "grants-gov",
+   "source_license": "US federal notice of funding opportunity (public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "education_levels": [],
+   "recurrence": "recurring",
+   "key": "tn-us-embassy-pd-grants-fy27",
+   "title": "US Embassy Tunis Public Diplomacy grants (FY2027 annual program statement)",
+   "category": "grant_award",
+   "subcategory": "Project grants (public diplomacy)",
+   "subjects": [
+    "education",
+    "technology",
+    "business",
+    "arts",
+    "languages"
+   ],
+   "organization": {
+    "name": "U.S. Embassy Tunis — Public Diplomacy Section",
+    "website_url": "https://tn.usembassy.gov/",
+    "country_code": "TN",
+    "city": "Tunis"
+   },
+   "description": "Grants of $10,000–$200,000 for projects of up to 12 months that strengthen US–Tunisia cooperation in areas such as STEM, business and trade, education, English, culture, the arts and sports. Nonprofits, educational and government institutions apply; individuals may also apply.",
+   "country_code": "TN",
+   "city": "Tunis",
+   "location_precision": "city",
+   "lat": 36.8065,
+   "lng": 10.1815,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Applications are encouraged from entities registered in the US or Tunisia with at least two years of programming experience (nonprofits, think tanks, NGOs, educational and governmental institutions); individuals may also apply. Projects needing Tunisian government approval must include that permission. Organisations need a SAM.gov UEI; individuals do not.",
+   "award_text": "$10,000–$200,000 per award from about $400,000; no cost sharing required.",
+   "compensation_amount": 200000,
+   "compensation_currency": "USD",
+   "availability": "open",
+   "deadline": "2027-01-08",
+   "time_commitment": "unknown",
+   "application_url": "https://tn.usembassy.gov/",
+   "website_url": "https://simpler.grants.gov/opportunity/364343",
+   "source_url": "https://files.simpler.grants.gov/opportunities/b2791a88-54fb-4434-97da-52df4bff4514/attachments/f8e2509a-cd78-427c-ab9e-8bdac094c56d/PDS_TUNIS_APS-2027-Final.docx",
+   "required_documents": [
+    {
+     "name": "SF-424-I (individuals) or SF-424 (organisations)",
+     "stage": "application"
+    },
+    {
+     "name": "SF-424A budget information; SF-424B assurances (individuals)",
+     "stage": "application"
+    },
+    {
+     "name": "Proposal (max 5 pages)",
+     "stage": "application"
+    },
+    {
+     "name": "Budget justification narrative",
+     "stage": "application"
+    },
+    {
+     "name": "1-page CV of key personnel; partner support letters; permission letters if needed",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Download the forms from Grants.gov or the embassy site.",
+    "Email the application to PASTunisSmallGrants@state.gov by a round deadline."
+   ],
+   "external_id": "grantsgov:364343",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://files.simpler.grants.gov/opportunities/b2791a88-54fb-4434-97da-52df4bff4514/attachments/f8e2509a-cd78-427c-ab9e-8bdac094c56d/PDS_TUNIS_APS-2027-Final.docx",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://files.simpler.grants.gov/opportunities/b2791a88-54fb-4434-97da-52df4bff4514/attachments/f8e2509a-cd78-427c-ab9e-8bdac094c56d/PDS_TUNIS_APS-2027-Final.docx",
+      "publisher": "U.S. Department of State via Grants.gov (PDS-TUNIS-FY2027-01)",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-09",
+      "claims": [
+       "eligibility incl. individuals",
+       "award range",
+       "three rounds",
+       "documents",
+       "email submission"
+      ],
+      "level": "confirmed",
+      "contradictions": "The document says applications are reviewed \"two times\" but lists three round dates."
+     },
+     {
+      "url": "https://simpler.grants.gov/opportunity/364343",
+      "publisher": "Grants.gov",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "posted"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Project grant; individuals may apply but the notice favours organisations with two years of programming experience."
+   },
+   "next_cycle": "2027 rounds: 8 January, 12 April and 30 June (midnight US EDT); decisions within 8 weeks of each deadline."
+  },
+  {
+   "status": "verified",
+   "language": "en",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "checked_at": "2026-12-13",
+   "source_key": "grants-gov",
+   "source_license": "US federal notice of funding opportunity (public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "education_levels": [],
+   "recurrence": "recurring",
+   "key": "us-fws-sea-duck-jv-grants-fy27",
+   "title": "Sea Duck Joint Venture research grants (FY2027, US Fish and Wildlife Service)",
+   "category": "grant_award",
+   "subcategory": "Research grant (US federal)",
+   "subjects": [
+    "biology",
+    "environmental_science"
+   ],
+   "organization": {
+    "name": "U.S. Fish and Wildlife Service — Sea Duck Joint Venture",
+    "website_url": "https://seaduckjv.org/",
+    "country_code": "US",
+    "city": "Anchorage"
+   },
+   "description": "Competitive grants of $10,000–$400,000 (most $20,000–$100,000) for research and monitoring on North American sea ducks that address the Joint Venture’s priority information needs; multi-year projects up to 5 years are possible. Anyone may apply, including individuals.",
+   "country_code": "US",
+   "city": "Anchorage",
+   "location_precision": "country",
+   "lat": 61.2181,
+   "lng": -149.9003,
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "No restrictions: any entity or individual may apply. Applicants other than individuals applying as natural persons must register in SAM.gov (UEI); Grants.gov registration takes about 30 days.",
+   "award_text": "$10,000–$400,000 (most past awards $20,000–$100,000); about 5 awards from $400,000; no cost sharing required.",
+   "compensation_amount": 400000,
+   "compensation_currency": "USD",
+   "availability": "open",
+   "deadline": "2027-03-13",
+   "time_commitment": "unknown",
+   "application_url": "https://simpler.grants.gov/opportunity/364351",
+   "website_url": "https://simpler.grants.gov/opportunity/364351",
+   "source_url": "https://files.simpler.grants.gov/opportunities/04e4565a-6a27-4c4a-8bba-cf8f049a79da/attachments/d3113a8a-fb06-40f2-b770-36d2116ee418/Foa_Content_of_F27AS00018.pdf",
+   "required_documents": [
+    {
+     "name": "SF-424 Application for Federal Assistance",
+     "stage": "application"
+    },
+    {
+     "name": "SF-424A budget (non-construction projects)",
+     "stage": "application"
+    },
+    {
+     "name": "Project Abstract Summary",
+     "stage": "application"
+    },
+    {
+     "name": "Project narrative (max 10 pages excluding budget)",
+     "stage": "application"
+    },
+    {
+     "name": "SF-LLL, only if lobbying disclosure applies",
+     "stage": "optional"
+    }
+   ],
+   "application_steps": [
+    "Register in SAM.gov and Grants.gov if applying as an organisation (allow about 30 days).",
+    "Submit through Grants.gov by 9:00 p.m. ET (or by email by 11:59 p.m. ET) on 13 March 2027."
+   ],
+   "external_id": "grantsgov:364351",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://files.simpler.grants.gov/opportunities/04e4565a-6a27-4c4a-8bba-cf8f049a79da/attachments/d3113a8a-fb06-40f2-b770-36d2116ee418/Foa_Content_of_F27AS00018.pdf",
+    "process": "hand:2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://files.simpler.grants.gov/opportunities/04e4565a-6a27-4c4a-8bba-cf8f049a79da/attachments/d3113a8a-fb06-40f2-b770-36d2116ee418/Foa_Content_of_F27AS00018.pdf",
+      "publisher": "U.S. Fish and Wildlife Service via Grants.gov (F27AS00018)",
+      "accessed": "2026-12-13",
+      "updated": "2026-12-07",
+      "claims": [
+       "no eligibility restrictions incl. individuals",
+       "award range",
+       "closing date",
+       "forms and narrative",
+       "annual competition"
+      ],
+      "level": "confirmed",
+      "contradictions": "The notice gives June 2027 and January 2027 for award notification in different sections."
+     }
+    ],
+    "note": "Research grant open to individuals and organisations."
+   },
+   "next_cycle": "Annual competition; FY2027 applications due 13 March 2027."
   }
  ]
 }
