@@ -5,7 +5,7 @@
     "skip": "Skip to content"
   },
   "nav": {
-    "explore": "Explore",
+    "explore": "Map",
     "discover": "Discover",
     "community": "Community",
     "missing": "What's missing?",
@@ -42,7 +42,7 @@
     "retry": "Try again"
   },
   "explore": {
-    "title": "Explore resources around the world",
+    "title": "Map of opportunities and resources",
     "searchPlaceholder": "Country, city, neighborhood or postal code",
     "search": "Search",
     "searching": "Searching…",
@@ -680,5 +680,12 @@
     "entrepreneurship": "Entrepreneurship",
     "astronomy_space": "Astronomy & space",
     "general": "Multidisciplinary"
+  },
+  "map": {
+    "filters": "Filter the map",
+    "remoteNote": "The map shows in-person and hybrid listings at their locations. Fully remote listings have no physical location, so they are listed on the Remote page instead.",
+    "hybridLegend": "A dashed ring means hybrid (partly online, partly in person).",
+    "viewMapInPerson": "See in-person and hybrid opportunities on the map",
+    "viewRemote": "Browse remote opportunities"
   }
 }

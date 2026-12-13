@@ -5,7 +5,7 @@
     "skip": "Pular para o conteúdo"
   },
   "nav": {
-    "explore": "Explorar",
+    "explore": "Mapa",
     "discover": "Descobrir",
     "community": "Comunidade",
     "missing": "O que falta?",
@@ -42,7 +42,7 @@
     "retry": "Tentar novamente"
   },
   "explore": {
-    "title": "Explore recursos no mundo todo",
+    "title": "Mapa de oportunidades e recursos",
     "searchPlaceholder": "País, cidade, bairro ou código postal",
     "search": "Buscar",
     "searching": "Buscando…",
@@ -687,5 +687,12 @@
     "entrepreneurship": "Empreendedorismo",
     "astronomy_space": "Astronomia e espaço",
     "general": "Multidisciplinar"
+  },
+  "map": {
+    "filters": "Filtrar o mapa",
+    "remoteNote": "O mapa mostra anúncios presenciais e híbridos no seu local. Os totalmente remotos não têm local físico e aparecem na página Remoto.",
+    "hybridLegend": "Um anel tracejado indica formato híbrido (parte online, parte presencial).",
+    "viewMapInPerson": "Ver oportunidades presenciais e híbridas no mapa",
+    "viewRemote": "Ver oportunidades remotas"
   }
 }

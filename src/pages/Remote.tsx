@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Globe2 } from 'lucide-react';
+import { Globe2, Map as MapIcon } from 'lucide-react';
 import OpportunityFinder from '../components/OpportunityFinder';
 import { usePublicResources } from '../lib/store';
 
@@ -15,9 +15,12 @@ export default function Remote() {
       remotePage
       title={t('remote.title')}
       intro={
-        <p className="lead">
-          <Globe2 size={16} aria-hidden /> {t('remote.intro')}
-        </p>
+        <>
+          <p className="lead">
+            <Globe2 size={16} aria-hidden /> {t('remote.intro')}
+          </p>
+          <p><a className="map-link" href="#/"><MapIcon size={15} aria-hidden /> {t('map.viewMapInPerson')}</a></p>
+        </>
       }
     />
   );

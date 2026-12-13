@@ -192,6 +192,7 @@ legend { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.4rem; padding: 0;
 .ll-pin-wrap { background: none; border: none; }
 .ll-pin { --c: #0f766e; display: block; border-radius: 50%; background: var(--c); border: 2.5px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); box-sizing: border-box; transition: transform 0.1s; }
 .ll-pin--hollow { background: #fff; border: 5px solid var(--c); }
+.ll-pin--hybrid { outline: 2px dashed var(--c); outline-offset: 2px; }
 .ll-pin--selected { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 30%, transparent), 0 2px 6px rgba(0, 0, 0, 0.4); }
 .ll-pin--inline { display: inline-block; width: 14px; height: 14px; vertical-align: -2px; }
 .ll-pin--inline.ll-pin--hollow { border-width: 4px; }
@@ -327,3 +328,12 @@ select[multiple] { min-height: 120px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* map filters */
+.map-filters > summary { cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0; list-style: none; }
+.map-filters > summary::-webkit-details-marker { display: none; }
+.map-filters__panel { margin-top: 0.4rem; }
+.map-filters__panel .fgroup { margin: 0; }
+.nav__link--map { font-weight: 600; }
+.view-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0.25rem 0 0.5rem; }
+.map-link { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; }

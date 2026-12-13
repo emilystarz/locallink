@@ -1,13 +1,14 @@
 import { useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ChevronDown, ChevronUp, LocateFixed, MapPin, Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, LocateFixed, MapPin, Search, SlidersHorizontal } from 'lucide-react';
+import FilterPanel from '../components/FilterPanel';
+import { activeFilterCount, applyFilters, readFilters, writeFilter, type FilterState } from '../lib/filters';
 import MapView, { type Bounds, type MapHandle } from '../components/MapView';
 import ResourceCard from '../components/ResourceCard';
 import ResourceDetail from '../components/ResourceDetail';
 import { useStore, usePublicResources } from '../lib/store';
-import { CATEGORIES, type Category } from '../lib/types';
-import { CATEGORY_META, CategoryIcon } from '../lib/categories';
+import { CATEGORY_META } from '../lib/categories';
 import { distanceKm, searchPlaces, type Place } from '../lib/geo';
 import { isClosed } from '../lib/format';
 import { isMappable } from '../lib/opportunity';
@@ -24,13 +25,12 @@ function inBounds(lat: number, lng: number, b: Bounds): boolean {
 
 export default function Explore() {
   const { t, i18n } = useTranslation();
-  const { resources: all } = useStore();
+  const { resources: all, organizations } = useStore();
   const resources = usePublicResources();
   const [params, setParams] = useSearchParams();
   const selectedId = params.get('r');
   const mapRef = useRef<MapHandle>(null);
 
-  const [cats, setCats] = useState<Set<Category>>(() => new Set(CATEGORIES));
   const [showAI, setShowAI] = useState(true);
   const [showPeople, setShowPeople] = useState(true);
   const [showClosed, setShowClosed] = useState(false);
@@ -44,22 +44,40 @@ export default function Explore() {
   const [locating, setLocating] = useState(false);
   const [locError, setLocError] = useState<string | null>(null);
 
-  const filtered = useMemo(
-    () =>
-      resources.filter(
-        (r) =>
-          cats.has(r.category) &&
-          ((r.source_type === 'ai_found' && showAI) || (r.source_type === 'people_sent' && showPeople)) &&
-          (showClosed || !isClosed(r)),
-      ),
-    [resources, cats, showAI, showPeople, showClosed],
+  const f = readFilters(params);
+  const setFilter = (key: keyof FilterState, value: unknown) => setParams(writeFilter(params, key, value), { replace: true });
+  const resetFilters = () => {
+    const next = new URLSearchParams();
+    if (selectedId) next.set('r', selectedId);
+    setParams(next, { replace: true });
+  };
+  const orgName = useMemo(() => new Map(organizations.map((o) => [o.id, o.name])), [organizations]);
+  const fKey = params.toString().replace(/(^|&)r=[^&]*/, '');
+
+  // Source toggles and "show closed" apply first; the shared filters (type, subject, age, grade, country…) apply on top.
+  const base = useMemo(
+    () => resources.filter((r) => ((r.source_type === 'ai_found' && showAI) || (r.source_type === 'people_sent' && showPeople)) && (showClosed || !isClosed(r))),
+    [resources, showAI, showPeople, showClosed],
   );
+  const filtered = useMemo(
+    () => applyFilters(base, f, { orgName, categoryLabel: (c) => t(`category.${c}`) }).map((x) => x.r),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [base, fKey, orgName, t],
+  );
+  // Remote listings matching the same filters, ignoring the format choice (they live on the Remote page).
+  const remoteCount = useMemo(
+    () => applyFilters(base, { ...f, formats: [] }, { orgName, categoryLabel: (c) => t(`category.${c}`) }).filter((x) => x.r.mode === 'remote').length,
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [base, fKey, orgName, t],
+  );
+  const mappableBase = useMemo(() => base.filter(isMappable), [base]);
+  const activeFilters = activeFilterCount(f);
 
   const markers = useMemo(
     () =>
       filtered
         .filter(isMappable)
-        .map((r) => ({ id: r.id, lat: r.lat!, lng: r.lng!, color: CATEGORY_META[r.category]?.color ?? '#475569', title: r.title, hollow: r.source_type === 'people_sent' })),
+        .map((r) => ({ id: r.id, lat: r.lat!, lng: r.lng!, color: CATEGORY_META[r.category]?.color ?? '#475569', title: r.title, hollow: r.source_type === 'people_sent', hybrid: r.mode === 'hybrid' })),
     [filtered],
   );
 
@@ -71,7 +89,6 @@ export default function Explore() {
       .sort((a, b) => a.d - b.d);
   }, [filtered, bounds]);
 
-  const remoteCount = useMemo(() => filtered.filter((r) => r.mode === 'remote').length, [filtered]);
   const selected = selectedId ? all.find((r) => r.id === selectedId) ?? null : null;
 
   function select(id: string | null, fly = false) {
@@ -84,15 +101,6 @@ export default function Explore() {
       const r = all.find((x) => x.id === id);
       if (fly && r?.lat != null && r.lng != null) mapRef.current?.flyTo(r.lat, r.lng, Math.max(bounds?.zoom ?? 4, 10));
     }
-  }
-
-  function toggleCat(c: Category) {
-    setCats((s) => {
-      const n = new Set(s);
-      if (n.has(c)) n.delete(c);
-      else n.add(c);
-      return n;
-    });
   }
 
   async function onSearch(e: React.FormEvent) {
@@ -178,22 +186,12 @@ export default function Explore() {
                 <span className="hint">{locError ?? t('explore.locationNote')}</span>
               </div>
 
-              <fieldset className="filter-block">
-                <legend>
-                  {t('explore.categories')}
-                  <span className="legend-actions">
-                    <button type="button" className="link-btn" onClick={() => setCats(new Set(CATEGORIES))}>{t('explore.allOn')}</button>
-                    <button type="button" className="link-btn" onClick={() => setCats(new Set())}>{t('explore.allOff')}</button>
-                  </span>
-                </legend>
-                <div className="chips">
-                  {CATEGORIES.map((c) => (
-                    <button key={c} type="button" className={`chip${cats.has(c) ? ' chip--on' : ''}`} aria-pressed={cats.has(c)} onClick={() => toggleCat(c)} style={{ '--c': CATEGORY_META[c].color } as React.CSSProperties}>
-                      <CategoryIcon category={c} size={14} /> {t(`category.${c}`)}
-                    </button>
-                  ))}
-                </div>
-              </fieldset>
+              <details className="filter-block map-filters" open>
+                <summary>
+                  <SlidersHorizontal size={15} aria-hidden /> {t('map.filters')}{activeFilters ? ` (${activeFilters})` : ''}
+                </summary>
+                <FilterPanel list={mappableBase} f={f} set={setFilter} reset={resetFilters} variant="map" className="map-filters__panel" />
+              </details>
 
               <fieldset className="filter-block">
                 <legend>{t('explore.sources')}</legend>
@@ -214,6 +212,7 @@ export default function Explore() {
                 <p className="hint legend-line">
                   <span className="ll-pin ll-pin--inline" style={{ '--c': '#0f766e' } as React.CSSProperties} />
                   <span className="ll-pin ll-pin--inline ll-pin--hollow" style={{ '--c': '#0f766e' } as React.CSSProperties} /> {t('explore.legend')}
+                  <br /><span className="ll-pin ll-pin--inline ll-pin--hybrid" style={{ '--c': '#0f766e' } as React.CSSProperties} /> {t('map.hybridLegend')}
                 </p>
               </fieldset>
 

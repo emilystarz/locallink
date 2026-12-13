@@ -5,7 +5,7 @@
     "skip": "Aller au contenu"
   },
   "nav": {
-    "explore": "Explorer",
+    "explore": "Carte",
     "discover": "Découvrir",
     "community": "Communauté",
     "missing": "Que manque-t-il ?",
@@ -42,7 +42,7 @@
     "retry": "Réessayer"
   },
   "explore": {
-    "title": "Explorez des ressources partout dans le monde",
+    "title": "Carte des opportunités et ressources",
     "searchPlaceholder": "Pays, ville, quartier ou code postal",
     "search": "Rechercher",
     "searching": "Recherche…",
@@ -687,5 +687,12 @@
     "entrepreneurship": "Entrepreneuriat",
     "astronomy_space": "Astronomie et espace",
     "general": "Pluridisciplinaire"
+  },
+  "map": {
+    "filters": "Filtrer la carte",
+    "remoteNote": "La carte montre les annonces en présentiel et hybrides à leur emplacement. Les annonces entièrement à distance n'ont pas de lieu physique et figurent sur la page À distance.",
+    "hybridLegend": "Un anneau en pointillés signale un format hybride (en partie en ligne, en partie en présentiel).",
+    "viewMapInPerson": "Voir les opportunités en présentiel et hybrides sur la carte",
+    "viewRemote": "Parcourir les opportunités à distance"
   }
 }
