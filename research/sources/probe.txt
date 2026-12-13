@@ -1,30 +1,14 @@
-# Paris (Ville de Paris / Eau de Paris)
-https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/fontaines-a-boire/records?limit=3
-https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/sanisettesparis/records?limit=3
-https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/ilots-de-fraicheur-equipements-activites/records?limit=3
-https://opendata.paris.fr/api/explore/v2.1/catalog/datasets?where=search(%22biblioth%C3%A8ques%22)&limit=10&select=dataset_id
-# Australia national + Melbourne
-https://data.gov.au/data/api/3/action/package_show?id=553b3049-2b8b-46a2-95e6-640d7986a8c1
-https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/public-toilets/records?limit=2
-https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/drinking-fountains/records?limit=2
-# New York City
-https://data.cityofnewyork.us/resource/sejx-2gn3.json?$limit=2
-https://data.cityofnewyork.us/resource/feuq-due4.json?$limit=2
-https://www.bklynlibrary.org/api/locations/v1/map
-# Toronto
-https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=library-branch-general-information
-https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_search?q=drop-in&rows=10
-https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_search?q=washroom&rows=10
-# Latin America
-https://data.buenosaires.gob.ar/api/3/action/package_search?q=bibliotecas&rows=10
-https://data.buenosaires.gob.ar/api/3/action/package_search?q=salud&rows=10
-https://datos.cdmx.gob.mx/api/3/action/package_search?q=bibliotecas&rows=10
-https://datosabiertos.bogota.gov.co/api/3/action/package_search?q=bibliotecas&rows=10
-# Asia
-https://data.gov.sg/api/action/package_search?q=library
-https://api-open.data.gov.sg/v2/public/api/datasets?page=1
-https://data.gov.hk/en-data/api/3/action/package_search?q=library
-# Europe more
-https://data.stad.gent/api/explore/v2.1/catalog/datasets?where=search(%22toilet%22)&limit=10&select=dataset_id
-https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets?where=search(%22fontaine%22)&limit=10&select=dataset_id
-https://data.toulouse-metropole.fr/api/explore/v2.1/catalog/datasets?where=search(%22fontaines%22)&limit=10&select=dataset_id
+https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/ilots-de-fraicheur-equipements-activites/records?select=type,count(*)&group_by=type&limit=50
+https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/f5aa9b07-da35-45e6-b31f-d6790eb9bd9b/resource/5f4950b4-c727-4e54-8d0d-972e198268d6/download/tpl-branch-general-information-4326.geojson
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=washroom-facilities
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=parks-drinking-fountains
+https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=drop-in-locations-toronto-drop-in-network-members-tdin
+https://data.buenosaires.gob.ar/api/3/action/package_show?id=bibliotecas
+https://data.buenosaires.gob.ar/api/3/action/package_show?id=puntos-wi-fi-publicos
+https://data.buenosaires.gob.ar/api/3/action/package_show?id=centros-salud-accion-comunitaria-cesac
+https://data.buenosaires.gob.ar/api/3/action/package_show?id=estaciones-saludables
+https://data.gov.hk/en-data/api/3/action/package_show?id=hk-lcsd-csdi-libraries
+https://data.gov.hk/en-data/api/3/action/package_show?id=hk-lcsd-lib-lib-computers
+https://data.gov.au/data/dataset/553b3049-2b8b-46a2-95e6-640d7986a8c1/resource/34076296-6692-4e30-b627-67b7c4eb1027/download/toiletmapexport_261201_074429.csv
+https://data.cityofnewyork.us/resource/sejx-2gn3.json?$select=calendar_year,count(*)&$group=calendar_year
+https://data.cityofnewyork.us/resource/sejx-2gn3.json?$limit=1&$offset=40
