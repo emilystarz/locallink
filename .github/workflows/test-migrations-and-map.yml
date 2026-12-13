@@ -25,12 +25,12 @@ jobs:
         run: |
           mkdir -p /tmp/sb && cd /tmp/sb
           supabase init < /dev/null || true
-          find /tmp/sb -maxdepth 3 | head -20
-          ls supabase/config.toml || { echo "init wrote no config here"; find / -name config.toml -path '*supabase*' -newer /tmp/sb 2>/dev/null | head; exit 1; }
+          ls supabase/config.* 
           supabase start -x realtime,storage-api,imgproxy,postgres-meta,studio,edge-runtime,logflare,vector,supavisor,mailpit \
             || supabase start -x realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector \
             || supabase start
           supabase status -o env > /tmp/sb/env.txt
+          sed -E 's/=.*/=…/' /tmp/sb/env.txt
           node -e "
             const t=require('fs').readFileSync('/tmp/sb/env.txt','utf8'); const g=(k)=>(t.match(new RegExp('^'+k+'=\"?([^\"\\n]+)','m'))||[])[1];
             const v={API_URL:g('API_URL'),DB_URL:g('DB_URL'),ANON_KEY:g('ANON_KEY')||g('PUBLISHABLE_KEY'),SERVICE_ROLE_KEY:g('SERVICE_ROLE_KEY')||g('SECRET_KEY')};
