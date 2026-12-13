@@ -56,7 +56,10 @@ function finalize(l) {
   const note = res.ok ? null : `Not verified: ${res.missing.join(', ')}.${c ? ` Page check: ${c.outcome}.` : ''}`;
   return { ...l, status, verification_note: note ?? l.verification_note, evidence: { ...ev, url: c?.confirms ? (c.final_url ?? c.url) : ev.url, source_kind: c?.confirms ? 'official_site' : ev.source_kind } };
 }
-const cand = load('../research/pilot/candidates.json').listings.map(finalize);
+const closed = (l) => Boolean(checks.get(l.key)?.closure_words);
+const all = load('../research/pilot/candidates.json').listings.map(finalize);
+const heldByCheck = all.filter(closed); // the operator's own page says closed: held, not imported
+const cand = all.filter((l) => !closed(l));
 const paris = load('../research/pilot/paris-addon-candidates.json').listings.map(finalize);
 writeFileSync(new URL('pilot-batch.json', dir), JSON.stringify({ batch: `pilot-${today}`, format: 3, created: today, note: 'PILOT PROPOSAL — not imported. Requires the owner\'s explicit approval.', listings: cand }, null, 1));
 writeFileSync(new URL('paris-addon.json', dir), JSON.stringify({ batch: `pilot-paris-${today}`, format: 3, created: today, note: 'OPTIONAL ADD-ON — Paris is pending licence review; not imported.', listings: paris }, null, 1));
@@ -85,6 +88,9 @@ out(`\nValidation: ${bad.length ? bad.map(([k, p]) => `${k}: ${p.join('; ')}`).j
 table(cand.filter((l) => l.source_key === 'toronto-libraries'), 'Toronto Public Library');
 table(cand.filter((l) => l.source_key === 'nyc-pcc'), 'NYC public computer centres');
 table(paris, 'Paris toilets — optional add-on (licence pending review)');
+out('\n### Held after the page check (operator page shows a closure notice)\n');
+for (const l of heldByCheck) out(`- ${l.title} — "${checks.get(l.key).closure_words}" on ${checks.get(l.key).final_url ?? checks.get(l.key).url} (${checks.get(l.key).checked_at.slice(0, 10)}). The dataset did not say this; held, not imported.`);
+if (!heldByCheck.length) out('- none');
 out('\n### Incomplete information in the sample\n');
 for (const l of [...cand, ...paris]) {
   const unknown = Object.entries(l.evidence.checklist).filter(([, val]) => ['unknown', 'unconfirmed'].includes(val)).map(([k]) => k);
