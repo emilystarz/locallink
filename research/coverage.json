@@ -249,7 +249,22 @@
     "togo-ioai-selection-2027",
     "asian-youth-leaders-travel-learning-camp-2027"
    ],
-   "imported": "see sessions[] import entries / update_runs"
+   "imported": {
+    "global-01": "204 created (1 rejected not imported); Actions run 49072802349",
+    "hs-01": "16 created + 5 updated in place (1 rejected not imported); Actions run 49072881137",
+    "database_after": {
+     "listings": 269,
+     "verified": 36,
+     "unverified": 229,
+     "needs_review": 4,
+     "expired": 23,
+     "in_person": 180,
+     "remote": 60,
+     "hybrid": 29,
+     "reviews": 0,
+     "community_listings": 0
+    }
+   }
   }
  ],
  "by_country": {
