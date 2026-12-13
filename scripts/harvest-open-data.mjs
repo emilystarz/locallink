@@ -50,7 +50,11 @@ for (const name of names) {
   const byStatus = listings.reduce((c, l) => ((c[l.status] = (c[l.status] ?? 0) + 1), c), {});
   console.log(`  usable ${listings.length} ${JSON.stringify(byStatus)} · skipped ${JSON.stringify(skipped)} · invalid ${bad.length}`);
   bad.slice(0, 5).forEach((b) => console.log('   ✗ ' + b));
-  if (listings[0]) console.log('  sample: ' + JSON.stringify(listings[0]).slice(0, 1200));
+  // a few evenly spread samples for review in the log
+  for (const i of [0, Math.floor(listings.length / 3), Math.floor((2 * listings.length) / 3)].filter((x, k, a) => listings[x] && a.indexOf(x) === k)) {
+    const x = listings[i];
+    console.log('  sample: ' + JSON.stringify({ key: x.key, status: x.status, title: x.title, description: x.description, address: x.address_public, hours: x.hours_text, a11y: x.accessibility, a11yText: x.accessibility_text, phone: x.contact_phone, lat: x.lat, lng: x.lng, url: x.source_url, audiences: x.audiences, appointment: x.appointment }));
+  }
   writeFileSync(new URL(`${name}.json`, outDir), JSON.stringify({ batch: `harvest-${name}-${today}`, format: 2, created: today, source: src.label, source_page: src.page, dataset_modified: modified, listings }, null, 1));
   summary.push({ name, records: rows.length, usable: listings.length, byStatus, skipped, invalid: bad.length, modified });
 }

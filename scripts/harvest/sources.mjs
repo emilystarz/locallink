@@ -126,7 +126,7 @@ export const SOURCES = {
       return {
         key: `melbourne-fountain-${r.assetid}`,
         title: `Drinking fountain${refill ? ' with bottle refill' : ''} – ${where || 'Melbourne'}`.slice(0, 150), category: 'drinking_water',
-        description: `Free public drinking fountain${refill ? ' with a bottle refill tap' : ''} maintained by the City of Melbourne. ${tidy(r.locationdescription)}`.slice(0, 600),
+        description: `Free public drinking fountain${refill ? ' with a bottle refill tap' : ''} maintained by the City of Melbourne. Location: ${tidy(r.locationdescription) || [tidy(r.propertyname), tidy(r.roadsegmentdescription)].filter(Boolean).join(', ') || 'see map'}.`.slice(0, 600),
         city: 'Melbourne', region: 'Victoria', lat, lng, location_precision: 'exact', cost_type: 'free', external_id: `melbourne-fountains:${r.assetid}`,
         organization: { name: 'City of Melbourne', website_url: 'https://www.melbourne.vic.gov.au/', country_code: 'AU', city: 'Melbourne' },
       };
@@ -224,7 +224,7 @@ export const SOURCES = {
         title: /biblioteca/i.test(name) ? title(name) : `Biblioteca ${title(name)}`, language: 'es', category: 'library', subcategory: tipo || null,
         description: `Biblioteca en ${barrio ? `el barrio de ${title(barrio)}, ` : ''}Ciudad de Buenos Aires${addr ? `, ${title(addr)}` : ''}. Listada por el Ministerio de Cultura de la Ciudad en su registro oficial de bibliotecas.`,
         city: 'Buenos Aires', region: barrio ? title(barrio) : null, address_public: addr ? title(addr) : null, lat, lng, location_precision: 'exact',
-        contact_phone: tidy(r.TELEFONO ?? r.telefono) || null, website_url: /^https?:/i.test(r.WEB ?? r.web ?? '') ? tidy(r.WEB ?? r.web) : null,
+        contact_phone: tidy(r.TELEFONO ?? r.telefono) || null, website_url: /^https?:\/\/[^\s]+\.[^\s]+$/i.test(tidy(r.WEB ?? r.web ?? '')) ? tidy(r.WEB ?? r.web) : null,
         external_id: `caba-bibliotecas:${lat},${lng}`,
         organization: { name: 'Gobierno de la Ciudad de Buenos Aires – Ministerio de Cultura', website_url: 'https://buenosaires.gob.ar/', country_code: 'AR', city: 'Buenos Aires' },
         // the city lists public, popular (community) and other libraries; hours and access aren't in the file

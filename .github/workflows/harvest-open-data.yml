@@ -41,7 +41,10 @@ jobs:
           for f in research/harvest/*.json; do
             ARGS=("$f")
             if [ "$MODE" = "apply" ]; then ARGS+=(--apply --limit "$LIMIT"); fi
-            node scripts/import-batch.mjs "${ARGS[@]}" > /dev/null || status=1
+            echo "== $f"
+            node scripts/import-batch.mjs "${ARGS[@]}" > /tmp/import.log || status=1
+            grep -E "^Batch:|^By listing type|^\| (create|update|duplicate|invalid|reject|skip) \| [0-9]|^Saved and read back|::error" /tmp/import.log || true
+            grep -E "^\| (duplicate|invalid|skip) \| [a-z]" /tmp/import.log | head -15 || true
           done
           exit $status
       - uses: actions/upload-artifact@v7
