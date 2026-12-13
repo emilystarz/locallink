@@ -1,0 +1,18 @@
+name: Opportunity source probe (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      which:
+        description: grantsgov | sedia | ukgrants | erasmus
+        required: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node scripts/opps/probe.mjs "${{ inputs.which }}"
