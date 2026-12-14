@@ -692,6 +692,437 @@
    "award_max": 180000,
    "award_currency": "EUR",
    "verification_note": "Listed as upcoming: the call is indicated to open on 15 December 2026 and the Programme Document and templates were not yet published on 2026-12-14, so the application contents are not confirmed."
+  },
+  {
+   "key": "pt-fct-portugal-berkeley-visiting-phd-2027",
+   "status": "verified",
+   "title": "Programa Portugal-Berkeley: estadias de investigação de doutorandos na UC Berkeley (candidaturas até 30/12/2027)",
+   "category": "exchange",
+   "subcategory": "Visiting student researcher stay (up to 6 months)",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "Fundação para a Ciência e a Tecnologia (FCT)",
+    "website_url": "https://www.fct.pt/",
+    "country_code": "PT"
+   },
+   "description": "A FCT, com a FLAD e a UC Berkeley, apoia doutorandos inscritos em instituições portuguesas que queiram fazer uma estadia de investigação de até seis meses como Visiting Student Researcher em Berkeley. As candidaturas estão abertas em contínuo e são avaliadas em janelas trimestrais; são selecionados até 8 candidatos por ano.",
+   "country_code": "PT",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "students",
+    "young_adults"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Doutorandos de qualquer área científica inscritos numa instituição de ensino superior portuguesa. Antes de submeter, o candidato tem de obter a concordância de um docente da UC Berkeley que aceite supervisioná-lo. A chegada a Berkeley só pode ocorrer pelo menos seis meses após a seleção.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "O CPS da UC Berkeley paga a taxa de serviços VSPA, a taxa do visto DS-2019 e as taxas administrativas do Institute of European Studies; viagem, alojamento e seguro de saúde ficam a cargo do candidato. Bolseiros de doutoramento FCT podem pedir subsídios complementares.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Candidaturas em contínuo até 30/12/2027, 17h (Portugal continental), ou até se esgotarem as vagas anuais; avaliação trimestral.",
+   "application_url": "https://www.fct.pt/concursos/programa-portugal-berkeley-1",
+   "website_url": "https://www.fct.pt/concursos/programa-portugal-berkeley-1",
+   "source_url": "https://www.fct.pt/concursos/programa-portugal-berkeley-1",
+   "checked_at": "2026-12-14",
+   "source_key": "fct-portugal",
+   "source_license": "Facts only from fct.pt (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "CV resumido em inglês (máx. 2 páginas)",
+     "stage": "application"
+    },
+    {
+     "name": "Carta de motivação em inglês, com a data prevista de chegada",
+     "stage": "application"
+    },
+    {
+     "name": "Comprovativo de aceitação da UC Berkeley (em inglês)",
+     "stage": "application"
+    },
+    {
+     "name": "Comprovativo de inscrição/frequência no doutoramento",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Obter a concordância de um docente da UC Berkeley como supervisor.",
+    "Preencher o formulário de candidatura em inglês na página da FCT com os documentos exigidos.",
+    "Aguardar a avaliação trimestral pelo comité FCT/FLAD."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.fct.pt/concursos/programa-portugal-berkeley-1",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.fct.pt/concursos/programa-portugal-berkeley-1",
+      "publisher": "Fundação para a Ciência e a Tecnologia (FCT)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Funding is in kind (fees and visa costs paid by the host); travel and living costs are not covered."
+   },
+   "deadline": "2027-12-30",
+   "application_opens": "2026-01-01",
+   "duration_text": "Até 6 meses"
+  },
+  {
+   "key": "pt-fct-computacao-avancada-7ed-2026-27",
+   "status": "verified",
+   "title": "Concurso de Projetos de Computação Avançada (7.ª edição, FCT/CPCA/2026/01) – acesso a recursos HPC, IA e cloud da RNCA",
+   "category": "research",
+   "subcategory": "In-kind allocation of computing resources",
+   "subjects": [
+    "computer_science",
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "Fundação para a Ciência e a Tecnologia (FCT)",
+    "website_url": "https://www.fct.pt/",
+    "country_code": "PT"
+   },
+   "description": "A FCT atribui horas de computação nas plataformas da Rede Nacional de Computação Avançada (HPC, computação para IA e cloud científica) a projetos de investigação e inovação. Há quatro tipologias, do acesso experimental (A0) ao acesso de grande escala (A3); as candidaturas entram em lotes sucessivos e os recursos são atribuídos até se esgotar a quota.",
+   "country_code": "PT",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate",
+    "adult"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Podem concorrer pessoas singulares que trabalhem em Portugal e instituições: instituições de I&D, laboratórios colaborativos, centros de interface, infraestruturas e redes de C&T, entidades sem fins lucrativos com atividade de I&D, polos de inovação digital e empresas com projetos de I&D pré-concorrenciais (estas limitadas a 50% da dotação). Cada investigador responsável só pode apresentar uma candidatura por tipologia em todo o concurso.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Recursos computacionais (não monetários): A0 até 50 000 horas CPU e 250 horas GPU; A1 até 100 000 horas CPU e 1000 horas GPU; A2 até 3 000 000 horas CPU e 2000 horas GPU; A3 até 30 000 000 horas CPU e 50 000 horas GPU.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Lote B fecha a 19/01/2027 (17h); seguem-se os lotes C (até 16/03/2027, inclui via integral), D (até 15/06/2027) e E (até 14/09/2027), salvo esgotamento de recursos.",
+   "application_url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-",
+   "website_url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-",
+   "source_url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-",
+   "checked_at": "2026-12-14",
+   "source_key": "fct-portugal",
+   "source_license": "Facts only from fct.pt (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de candidatura eletrónico na plataforma myFCT, preenchido em inglês (com os anexos previstos no aviso)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Escolher a tipologia (A0–A3) e a via (rápida ou integral) adequadas.",
+    "Preencher o formulário em inglês no myFCT dentro do prazo do lote.",
+    "Aguardar a validação técnica e, na via integral, a avaliação científica."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-",
+      "publisher": "FCT",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligible beneficiaries",
+       "lots and dates",
+       "A0/A1 limits",
+       "application form"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a2-a3-lote-b-via-rapida",
+      "publisher": "FCT",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "A2/A3 limits",
+       "lot B closing date"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "One record for the whole 7th edition (A0–A3 and all lots) to avoid splitting one call. Funding is in kind (computing hours)."
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-11-17"
+  },
+  {
+   "key": "nordic-nordforsk-womens-health-equality-2027",
+   "status": "verified",
+   "title": "NordForsk call: Towards health equality – transdisciplinary research on women’s health (deadline 2 March 2027)",
+   "category": "grant_award",
+   "subcategory": "Nordic–Baltic research consortium grant",
+   "subjects": [
+    "medicine",
+    "public_health"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "NordForsk",
+    "website_url": "https://www.nordforsk.org/",
+    "country_code": "NO",
+    "city": "Oslo"
+   },
+   "description": "A joint Nordic–Baltic call funding six to seven research consortia on women’s health and health equality: conditions that mostly affect women, sex and gender differences in common diseases, and women-specific conditions across life. Funders include NordForsk, national research councils of the region, the Novo Nordisk Foundation and Innovation Fund Denmark, with the Gates Foundation as a global-relevance partner.",
+   "country_code": "NO",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "no",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Consortia of research-performing organisations in at least three Nordic countries, or two Nordic countries plus Estonia and/or Lithuania. The project leader must hold a PhD and be employed by the host organisation for the whole project; a leader can lead only one application. Partners outside the region may take part at their own cost, and Estonian and Lithuanian participants follow national rules.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to NOK 15 million per project for Nordic partners (about NOK 99 million in total), plus separate budgets for Estonian (EUR 450,000) and Lithuanian (EUR 300,000) participants.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Applications close 2 March 2027 at 13:00 CET; webinar on 16 December 2026.",
+   "application_url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+   "website_url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+   "source_url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+   "checked_at": "2026-12-14",
+   "source_key": "nordforsk",
+   "source_license": "Facts only from nordforsk.org (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application with the full call text requirements (NordForsk application portal)",
+     "stage": "application"
+    },
+    {
+     "name": "Signed Letter of Commitment from the host organisation (project owner)",
+     "stage": "application"
+    },
+    {
+     "name": "Optional: up to 200 words on relevance for low- and middle-income countries",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nordforsk.org/calls/towards-health-equality-transdisciplinary-research-womens-health",
+      "publisher": "NordForsk",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Full call text sits behind the \"Read the full call text and apply\" link; documents listed are those stated on the call page and its Q&A."
+   },
+   "deadline": "2027-03-02",
+   "application_opens": "2026-11-16",
+   "award_max": 15000000,
+   "award_currency": "NOK",
+   "eligible_countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE",
+    "FO",
+    "GL",
+    "AX",
+    "EE",
+    "LT"
+   ],
+   "city": "Oslo"
+  },
+  {
+   "key": "nordic-nordforsk-ramp-preparatory-projects",
+   "status": "verified",
+   "title": "NordForsk: preparatory projects for the EU Raw Materials Partnership (RAMP) – open until 14 June 2028",
+   "category": "grant_award",
+   "subcategory": "Consortium-building grant (rolling)",
+   "subjects": [
+    "engineering",
+    "environmental_science",
+    "sustainability"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "NordForsk",
+    "website_url": "https://www.nordforsk.org/",
+    "country_code": "NO",
+    "city": "Oslo"
+   },
+   "description": "Small one-year grants that help Nordic consortia in the metals and minerals sector build partnerships and prepare competitive proposals for the EU Raw Materials Partnership (RAMP), Horizon Europe and related calls. Proposals can be sent at any time and are processed in order of arrival, with a decision expected within about eight weeks.",
+   "country_code": "NO",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "no",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "The project owner must be an established research-performing organisation in a Nordic country, and the project leader must hold a PhD and be employed by it for the project. The consortium needs organisations from at least three Nordic countries and at least one private-sector partner. Swedish, Norwegian and Finnish partners are funded by Vinnova, the Research Council of Norway and Business Finland under their own rules; organisations elsewhere join at their own cost.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to NOK 1,000,000 per project for up to one year (project owner up to NOK 400,000; each Swedish, Norwegian or Finnish partner up to NOK 300,000); total budget NOK 24.6 million.",
+   "availability": "rolling",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Rolling submission until funds are allocated or until 14 June 2028, 13:00 CEST.",
+   "application_url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+   "website_url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+   "source_url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+   "checked_at": "2026-12-14",
+   "source_key": "nordforsk",
+   "source_license": "Facts only from nordforsk.org (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application submitted by the project leader on behalf of the consortium",
+     "stage": "application"
+    },
+    {
+     "name": "Signed Letter of Commitment from the project owner",
+     "stage": "application"
+    },
+    {
+     "name": "Project leader CV (assessed)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.nordforsk.org/calls/call-preparatory-projects-eu-co-funded-raw-materials-partnership-ramp",
+      "publisher": "NordForsk",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The same call is also listed by Vinnova (application round 2026-01806, external); recorded once here."
+   },
+   "deadline": "2028-06-14",
+   "application_opens": "2026-06-17",
+   "award_max": 1000000,
+   "award_currency": "NOK",
+   "eligible_countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE",
+    "FO",
+    "GL",
+    "AX"
+   ],
+   "city": "Oslo"
   }
  ]
 }

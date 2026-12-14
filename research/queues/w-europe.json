@@ -184,6 +184,48 @@
    "verified": 0,
    "rejected": 0,
    "notes": "YSSP 2027 (deadline 10 Jan 2027) seen via Research Council of Finland; provider page not readable"
+  },
+  {
+   "key": "fct-portugal",
+   "name": "FCT Portugal (concursos)",
+   "url": "https://www.fct.pt/concursos",
+   "family": "research council",
+   "language": "pt",
+   "status": "searched",
+   "licence_note": "Facts only; terms page not read",
+   "robots_note": "runner allowed",
+   "candidates_seen": 7,
+   "verified": 2,
+   "rejected": 0,
+   "notes": "Open: Portugal-Berkeley, Advanced Computing 7th ed; 3 European partnership JTCs skipped (FutureFoodS, EP PerMed, OHAMR)"
+  },
+  {
+   "key": "nordforsk",
+   "name": "NordForsk",
+   "url": "https://www.nordforsk.org/calls",
+   "family": "research council",
+   "language": "en",
+   "status": "searched",
+   "licence_note": "Facts only",
+   "robots_note": "robots allows",
+   "candidates_seen": 8,
+   "verified": 2,
+   "rejected": 0,
+   "notes": "2 open calls; others closed (2026)"
+  },
+  {
+   "key": "rcf-finland",
+   "name": "Research Council of Finland",
+   "url": "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/",
+   "family": "research council",
+   "language": "en",
+   "status": "searched",
+   "licence_note": "",
+   "robots_note": "runner allowed",
+   "candidates_seen": 7,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "Open calls are 3rd-party (IIASA YSSP, EUI PhD, NordForsk, JTC, NIH joint) or close 15 Dec 2026 (SRC programmes, consortia); main RCF calls open spring 2027 not yet published"
   }
  ]
 }

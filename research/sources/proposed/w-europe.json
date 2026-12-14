@@ -15,6 +15,34 @@
    "attribution": "Source: Research Ireland (researchireland.ie)",
    "robots": "Allowed for the runner (fetch-linked-pages)",
    "notes": "Records use facts only (names, dates, amounts, document names) with LocalLink-written descriptions."
+  },
+  {
+   "key": "fct-portugal",
+   "name": "FCT concursos",
+   "url": "https://www.fct.pt/concursos",
+   "publisher": "Fundação para a Ciência e a Tecnologia",
+   "country_code": "PT",
+   "kind": "official_site",
+   "approval": "pending_review",
+   "licence": "Not stated on pages read; facts only, LocalLink wording",
+   "terms_url": null,
+   "attribution": "Fonte: FCT (fct.pt)",
+   "robots": "Allowed for the runner",
+   "notes": "Open and planned calls list (Concursos Abertos/Previstos). European partnership JTCs skipped."
+  },
+  {
+   "key": "nordforsk",
+   "name": "NordForsk calls",
+   "url": "https://www.nordforsk.org/calls",
+   "publisher": "NordForsk (Nordic Council of Ministers)",
+   "country_code": "NO",
+   "kind": "official_site",
+   "approval": "pending_review",
+   "licence": "Not stated on pages read; facts only, LocalLink wording",
+   "terms_url": null,
+   "attribution": "Source: NordForsk (nordforsk.org)",
+   "robots": "robots.txt allows /calls for *",
+   "notes": "Nordic and Nordic–Baltic calls, ~2 open at a time."
   }
  ]
 }
