@@ -1,0 +1,2708 @@
+{
+ "batch": "innovate-uk-ifs-01",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "Innovate UK competitions (Innovation Funding Service), facts only.",
+ "listings": [
+  {
+   "key": "ifs-2616-investor-partnerships-national-materials-innovation-programme-1",
+   "status": "verified",
+   "title": "Investor Partnerships - National Materials Innovation Programme 1",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Investor Partnerships)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered SMEs can apply for grant funding alongside private investment from selected investor partners. Project size: Your project’s total costs will depend on your research category and must be between £50,000 and £300,000 for feasibility studies, £100,000 and £1 million for industrial research, £250,000 and £2 million for experimental development.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Text update November 6th 2026: We have updated the guidance in the funding section giving further clarity around aligned investment eligibility. Your project The eligibility criteria will depend on your research category . For feasibility studies projects: your total project costs must be between £50,000 and £300,000 the project duration must be between 6 and 12 months For industrial research projects: your total project costs must be between £100,000 and £1 million the project duration must be between 6 and 24 months For experimental development projects: your total project costs must be between £250,000 and £2 million the project duration must be between 12 and 24 months Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Offer Letter has been approved by Innovate UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Project size: Your project’s total costs will depend on your research category and must be between £50,000 and £300,000 for feasibility studies, £100,000 and £1 million for industrial research, £250,000 and £2 million for experimental development.; Funding type: Investor Partnerships",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-19",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-19 (Tuesday 19 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2616/overview/d8e92206-e9dc-43d5-8d52-4fbfbd78339c",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2616/overview/d8e92206-e9dc-43d5-8d52-4fbfbd78339c",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2616/overview/d8e92206-e9dc-43d5-8d52-4fbfbd78339c",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2616",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Theme and Subtheme",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Investor partner",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Problem",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Design",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Milestones",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Delivery Plan",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risk detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Market Size",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Market growth",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Competitors",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Differentiation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Intellectual property detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Public funding",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2616/overview/d8e92206-e9dc-43d5-8d52-4fbfbd78339c",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2616/overview/d8e92206-e9dc-43d5-8d52-4fbfbd78339c",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2608-underground-hydrogen-storage-demonstrator-devex-support",
+   "status": "verified",
+   "title": "Underground hydrogen storage demonstrator DEVEX support",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses can apply for a share of up to £1.5 million for project development studies supporting underground hydrogen storage demonstrator facilities in the UK. Project size: Your project’s total eligible grant funding request must be between £200,000 and £750,000.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: have total eligible grant funding request of between £200,000 and £750,000 last between 6 and 12 months start by 1 April 2027 end by 31 March 2028 Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Offer Letter has been approved by Innovate UK. Any delays within Project Setup may mean we need to delay your project start date. You must only include eligible project costs in your application. See our overview of eligible project costs . …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered businesses can apply for a share of up to £1.5 million for project development studies supporting underground hydrogen storage demonstrator facilities in the UK.; Project size: Your project’s total eligible grant funding request must be between £200,000 and £750,000.; Funding type: Gra …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-13",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-13 (Wednesday 13 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2608/overview/edd17e49-cb74-4ae3-89ee-0ceed80c4618",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2608/overview/edd17e49-cb74-4ae3-89ee-0ceed80c4618",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2608/overview/edd17e49-cb74-4ae3-89ee-0ceed80c4618",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2608",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Technology (unscored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Development Expenditure (DEVEX) outcomes and pathway to demonstration.",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Current project maturity",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Cost and schedule",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Commercialisation potential",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Barriers to progress and risk reduction",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Team and resources",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project management",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: UK economic and supply chain benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2608/overview/edd17e49-cb74-4ae3-89ee-0ceed80c4618",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2608/overview/edd17e49-cb74-4ae3-89ee-0ceed80c4618",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2606-testing-and-validating-underground-hydrogen-storage-components",
+   "status": "verified",
+   "title": "Testing and validating underground hydrogen storage components",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered organisations can apply for a share of up to £5 million for a collaborative programme to accelerate the development and validation of critical technologies needed for the safe, reliable and cost effective use of underground hydrogen storage.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: be collaborative have total eligible grant funding request between £2.5 million and £5 million start on 1 May 2027 end by 30 November 2029 last between 24 and 30 months address all three technical themes in the competition scope The £3 million maximum applies at enterprise level. Applicants must take account of linked enterprises and any other relevant subsidy received for the same project or activity. The streamlined scheme requires subsidies for the same enterprise, project and substantially the same purpose to be considered cumulatively. Its limits cannot be circumvented by artificially dividing a single project into multiple constituent projects. Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered organisations can apply for a share of up to £5 million for a collaborative programme to accelerate the development and validation of critical technologies needed for the safe, reliable and cost effective use of underground hydrogen storage.; Project size: Your project’s total eligible …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-27",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-27 (Wednesday 27 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2606/overview/52a725a1-ecfe-4eec-a30a-ac6d4078c350",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2606/overview/52a725a1-ecfe-4eec-a30a-ac6d4078c350",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2606/overview/52a725a1-ecfe-4eec-a30a-ac6d4078c350",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2606",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Delivery",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2606/overview/52a725a1-ecfe-4eec-a30a-ac6d4078c350",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2606/overview/52a725a1-ecfe-4eec-a30a-ac6d4078c350",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2605-knowledge-transfer-partnership-ktp-2026-2027-round-4",
+   "status": "verified",
+   "title": "Knowledge Transfer Partnership (KTP): 2026 - 2027 Round 4",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Knowledge Transfer Partnership (KTP))",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered academic institutions, RTOs or Catapults can apply for a share of up to £12.5 million to fund innovation projects with businesses. Project size: Applicants should develop projects that can be delivered within 24 months. Longer projects up to a maximum of 36 months may be supported where applicants clearly justify the need for an extended duration.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Through the KTP programme, Innovate UK seeks to support innovative businesses with the ambition to scale and grow in the UK. Each Knowledge Transfer partnership (KTP) is a partnership between the following: a UK knowledge base, acting as lead organisation and submitting the application a UK registered business All projects should align with the six Industrial Strategy’s sectors prioritised by Innovate UK. Projects that do not align with one of the six priority sectors, are eligible, however, funding priority will be given to projects that align with the prioritised areas within the Industrial Strategy. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered academic institutions, RTOs or Catapults can apply for a share of up to £12.5 million to fund innovation projects with businesses.; Project size: Applicants should develop projects that can be delivered within 24 months. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-27",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-27 (Wednesday 27 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2605/overview/4b82d27a-2794-457c-8dc7-7ec4f6911c84",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2605/overview/4b82d27a-2794-457c-8dc7-7ec4f6911c84",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2605/overview/4b82d27a-2794-457c-8dc7-7ec4f6911c84",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2605",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Alignment with the Industrial Strategy",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Application of technology",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Potential Funders",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Research Council alignment",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: KTP type",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Number of associates",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business partner type",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Virtual business",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business partner size",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business partner SIC code",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business partner registration number",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Meeting location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: High growth potential",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business description",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Business strategy",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Problem Description",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Outline of proposed solution",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Knowledge gap",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Embedding",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Reason for partnership",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2605/overview/4b82d27a-2794-457c-8dc7-7ec4f6911c84",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2605/overview/4b82d27a-2794-457c-8dc7-7ec4f6911c84",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2586-eureka-collaborative-r-d-globalstars-japan-2027",
+   "status": "verified",
+   "title": "Eureka collaborative R&D: Globalstars Japan 2027",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered organisations can apply for a share of £2 million for collaborative industrial research projects with partners from Japan and select Eureka countries. Project size: UK applicants can apply for total grant of up to £600,000 for each project.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project UK applicants can apply for total grant of up to £600,000 for each project. Your project can last up to three years and is expected to start by 1st August 2027. The start date depends on the national funding procedures of the Eureka members involved in the selected projects. Projects must be collaborative. You must only include eligible project costs in your application. See our overview of eligible project costs . If your project’s grant funding request or duration falls outside of our eligibility criteria, you must provide justification by email to support@iuk.ukri.org at least 10 working days before the competition closes. We will decide whether to approve your request. If you have not requested approval or your application has not been approved by us, you will be made ineligible. Your application will then not be sent for assessment. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered organisations can apply for a share of £2 million for collaborative industrial research projects with partners from Japan and select Eureka countries.; Project size: UK applicants can apply for total grant of up to £600,000 for each project.; Funding type: Grant",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-20",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-20 (Wednesday 20 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2586/overview/d9e61ae4-6e56-4f38-9206-5d91ef98c916",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2586/overview/d9e61ae4-6e56-4f38-9206-5d91ef98c916",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2586/overview/d9e61ae4-6e56-4f38-9206-5d91ef98c916",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2586",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Themes",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Need or challenge",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Approach and innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2586/overview/d9e61ae4-6e56-4f38-9206-5d91ef98c916",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2586/overview/d9e61ae4-6e56-4f38-9206-5d91ef98c916",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2526-uk-singapore-crd-2026",
+   "status": "verified",
+   "title": "UK-Singapore CRD 2026",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses can apply for a share of up to £3 million for the purpose of developing innovative proposals with Singapore. You must collaborate with at least one Singapore business applying under the equivalent Enterprise Singapore programme.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: have a grant funding request of between £100,000 and £900,000 last between 24 and 36 months not start before 1 May 2027 end by 30 April 2030 The majority of the project work must be undertaken in the UK and Singapore. UK project partners must carry out the majority of their project work in the UK and intend to exploit the results from or in the UK, and spend most of the funding within the UK. The consortium must include at least one business registered in Singapore that is a separate legal entity and not linked to the UK partners. This is to ensure that projects encourage genuine international collaboration, not internal company research. Linked companies are considered a single entity under the parent company. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered businesses can apply for a share of up to £3 million for the purpose of developing innovative proposals with Singapore. You must collaborate with at least one Singapore business applying under the equivalent Enterprise Singapore programme.; Project size: UK partners grant funding reque …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2026-12-16",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2026-12-16 (Wednesday 16 December 2026 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2526/overview/4a4b67b9-9b73-4816-8e21-bdfab83f5909",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2526/overview/4a4b67b9-9b73-4816-8e21-bdfab83f5909",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2526/overview/4a4b67b9-9b73-4816-8e21-bdfab83f5909",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2526",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Themes",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: (UK applicants only) Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Need or challenge",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Approach and innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Team and resources",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Market awareness",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Outcomes and route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Wider impacts",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project management",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Added value",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Costs and value for money",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2526/overview/4a4b67b9-9b73-4816-8e21-bdfab83f5909",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2526/overview/4a4b67b9-9b73-4816-8e21-bdfab83f5909",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2620-icure-exploit-fy-27-28-fy29-30",
+   "status": "verified",
+   "title": "ICURe Exploit FY 27/28 - FY29/30",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered organisations and charities can apply for up to £7 million for a three year period (FY27 to FY29). This funding is provided by Innovate UK to support delivery of ICURe Exploit programme.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "This award has been designed to be provided on a no subsidy basis, as defined in the Subsidy Control Act 2022 . This means to be eligible, the award will not give an economic advantage to one or more organisations, and you must not be acting economically as an organisation within the meaning of the act. In limited circumstances, EU State aid rules may apply under the Windsor Framework and a ‘No Aid’ award may be given in accordance with the R&D&I Framework. Your project Your project must: have total grant funding request between £5.5 million and £7 million last for 35 months carry out its project work in the UK intend to exploit the results from or in the UK start by 1 May 2027 end by 31 March 2030 Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Funding Agreement has been approved by Innovate UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered organisations and charities can apply for up to £7 million for a three year period (FY27 to FY29). This funding is provided by Innovate UK to support delivery of ICURe Exploit programme.; Project size: Your project’s total eligible grant funding request must be between £5.5 million and …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-15",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-15 (Friday 15 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2620/overview/fd2c7a8b-81ba-4661-9514-7083974057a3",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2620/overview/fd2c7a8b-81ba-4661-9514-7083974057a3",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2620/overview/fd2c7a8b-81ba-4661-9514-7083974057a3",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2620",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Describe your approach to delivering training (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Training, coaching and participant support (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Monitoring (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project Management Risks (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Local innovation ecosystems (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Programme management and delivery (scored)",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2620/overview/fd2c7a8b-81ba-4661-9514-7083974057a3",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2620/overview/fd2c7a8b-81ba-4661-9514-7083974057a3",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2613-scaling-interoperable-v2x-bidirectional-charging",
+   "status": "verified",
+   "title": "Scaling Interoperable V2X: bidirectional charging",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered organisations can apply for a share of up to £15 million for collaborative projects. The programme aims to accelerate provision of EV flexibility for the UK electricity system by 2030 through interoperable bidirectional charging.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: have a total grant funding request of between £2 million and £7.5 million last between 18 and 31 months duration start by 1 June 2027 end by 31 December 2029 Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Offer Letter has been approved by Innovate UK. Any delays within Project Setup may mean we need to delay your project start date. You must only include eligible project costs in your application. See our overview of eligible project costs . We encourage all technical consortium partners to become active participants in Task 53 to continue the UK’s leading role in this space. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered organisations can apply for a share of up to £15 million for collaborative projects. The programme aims to accelerate provision of EV flexibility for the UK electricity system by 2030 through interoperable bidirectional charging.; Project size: Your project’s total eligible grant fundi …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-27",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-27 (Wednesday 27 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2613/overview/3969a0d0-2372-4bcf-b783-8d0c0bda8169",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2613/overview/3969a0d0-2372-4bcf-b783-8d0c0bda8169",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2613/overview/3969a0d0-2372-4bcf-b783-8d0c0bda8169",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2613",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Delivery",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2613/overview/3969a0d0-2372-4bcf-b783-8d0c0bda8169",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2613/overview/3969a0d0-2372-4bcf-b783-8d0c0bda8169",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2610-drive35-scale-up-fund-drawdown-6",
+   "status": "verified",
+   "title": "DRIVE35 Scale-up Fund Drawdown 6",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered organisations can apply for a share of up to £150 million to create scale up manufacturing facilities for zero emission vehicle technologies. Project size: Your project’s total eligible grant funding request must be between £2.5 million and £20 million. Your project’s total eligible costs must be over £5 million.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: be a single applicant or consortia led have a total grant funding request of between £2.5 million and £20 million have total eligible costs of at least £5 million last for at least 12 months, including an initial period where you can raise the co-investment before your project starts start from 1 September 2027 Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Funding Agreement has been approved by Innovate UK. Any delays within Project Setup may mean we need to delay your project start date. You must only include eligible project costs in your application. See our overview of eligible project costs . …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered organisations can apply for a share of up to £150 million to create scale up manufacturing facilities for zero emission vehicle technologies.; Project size: Your project’s total eligible grant funding request must be between £2.5 million and £20 million. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-27",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-27 (Wednesday 27 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2610/overview/5ad49b4c-d1cd-49ed-8fdd-bb31bef22460",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2610/overview/5ad49b4c-d1cd-49ed-8fdd-bb31bef22460",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2610/overview/5ad49b4c-d1cd-49ed-8fdd-bb31bef22460",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2610",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your business: Impact track record",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your business: Your current business",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Target market: Market Opportunity and Competitive Environment",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your product or process: Customer value proposition",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your Commercialisation Plan: Near term market entry strategy , Sales Projections and Growth Plan",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your product or process: Technology and Manufacturing Readiness for scale up.",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your scale up project: Manufacturing Growth Plan and objectives",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your scale up project: risks and mitigations",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your scale up project: Costs and justification",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Supply chain management",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your Business and Project: O rganisational readiness, team, and roles",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Your business: L eadership team",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Investment: Your Business Expansion Investment Plan",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Investment: Your financial business case",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Value for Money (VfM) workbook",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Investment: The additionality case for public funding",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Impact: Investment in the UK",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Impact: UK jobs",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Impact: E missions reductions",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2610/overview/5ad49b4c-d1cd-49ed-8fdd-bb31bef22460",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2610/overview/5ad49b4c-d1cd-49ed-8fdd-bb31bef22460",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2609-uk-netherlands-co-innovation-for-quantum-technology-2026",
+   "status": "verified",
+   "title": "UK-Netherlands Co-Innovation for Quantum Technology 2026",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses can apply for a share of up to £1.5 million for projects in quantum technology. You must collaborate with at least one Netherlands based business applying under the equivalent Netherlands Enterprise Agency programme (RVO).",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: have a grant funding request of between £250,000 and £400,000 last between 18 and 24 months not start before 1 June 2027 end by 30 May 2029 The majority of the project work must be undertaken in the UK and Netherlands. UK project partners must carry out the majority of their project work in the UK and intend to exploit the results from or in the UK and spend most of the funding within the UK. The consortium must include at least one business registered in Netherlands that is a separate legal entity and not linked to the UK partners. This is to ensure that projects encourage genuine international collaboration, not internal company research. Linked companies are considered a single entity under the parent company. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered businesses can apply for a share of up to £1.5 million for projects in quantum technology. You must collaborate with at least one Netherlands based business applying under the equivalent Netherlands Enterprise Agency programme (RVO).; Project size: UK partners grant funding request can …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-09",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-02-09 (Tuesday 9 February 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2609",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: (UK applicants only) Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Need or challenge",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Approach and innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Team and resources",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Market awareness",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Outcomes and route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Wider impacts",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project management",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Added value",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Costs and value for money",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2638-engineering-biology-value-chain-growth-fund-pilot",
+   "status": "unverified",
+   "title": "Engineering Biology Value Chain Growth Fund: Pilot",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses with an engineering biology focus can apply for a new support model designed for high potential businesses. This pilot is part of the Engineering Biology Priority Programme. Project size: No direct funding is being awarded in this pilot. If successful in this pilot you will receive business support from Innovate UK with a value of up to £60,840, which will count towards any MFA declaration.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your participation in the pilot To apply you must: be an active UK registered micro, small or medium sized enterprise (SME) who is based in the UK be developing an innovation that enables an engineering biology product or service as your core business activity evidence you have demonstrated technical feasibility in a technology that enables engineering biology in a Value Chain Growth Fund (VCGF) core area as described in the specific theme section of this brief be conducting the majority of your commercial business activities from within the UK have plans to commercialise, grow and scale your business in the UK intend to exploit any future funding opportunities from this programme from or in the UK take part in all support activities based on identified need and as agreed with Innovate UK be in a position to take up subsidy for capital funding as part of the next step of your business st …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Project size: No direct funding is being awarded in this pilot. If successful in this pilot you will receive business support from Innovate UK with a value of up to £60,840, which will count towards any MFA declaration.; Funding type: Grant",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-17",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-02-17 (Wednesday 17 February 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2638/overview/4be1822b-bddc-40e9-a508-00075dd91e6c",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2638/overview/4be1822b-bddc-40e9-a508-00075dd91e6c",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2638/overview/4be1822b-bddc-40e9-a508-00075dd91e6c",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2638",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2638/overview/4be1822b-bddc-40e9-a508-00075dd91e6c",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2638/overview/4be1822b-bddc-40e9-a508-00075dd91e6c",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page."
+   },
+   "verification_note": "Not verified: no direct funding (business support programme, not a grant)."
+  },
+  {
+   "key": "ifs-2624-increasing-energy-efficiency-of-ai-systems-strand-2",
+   "status": "verified",
+   "title": "Increasing Energy Efficiency of AI Systems Strand 2",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "This competition will be open to start ups, spin outs, universities and UK registered SMEs. A clear plan must be provided by RO's and RTO's applying for this competition on how they will commercialise or spin out products.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Text update 9 December 2026: We have updated the number of applications section regarding multiple applications by the same organisation type. Text update 24 November 2026: we have updated the eligibility criteria for a lead organisation and the number of applications. Your project Your project must: have a total eligible grant funding request between £1 million and £3 million for strand 2 last between 24 and 33 months start by 1 June 2027 end by 28 February 2030 This competition will be open to start ups, spin outs, universities and UK registered micro, small or medium sized enterprise  (SME). A clear plan must be provided by research organisations (RO) and research and technology organisations (RTO) applying for this competition on how they will commercialise or spin out products. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Project size: Your project’s total eligible grant funding request must be between £1 million to £3 million for prototyping projects in financial year 2027 and 2028 to financial year 2029 and 2030. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-20",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-20 (Wednesday 20 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2624",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Theme",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Innovation nature",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Intellectual property",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Commercial impact",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Intellectual property detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Problem",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Milestones",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Delivery",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Customers detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Differentiate",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risk detail",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2627-engineering-biology-infrastructure-scale-up-fund-phase-1-design",
+   "status": "verified",
+   "title": "Engineering Biology Infrastructure Scale-Up Fund: Phase 1 Design",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses, academics or RTOs can apply for a share of up to £6 million for Phase 1 of the Engineering Biology Infrastructure Programme Scale-up Fund. This funding is part of UKRI’s Engineering Biology Priority Programme.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project Your project must: have a grant funding request of between £100,000 and £500,000 last up to six months not start before 1 June 2027 end by 30 November 2027 Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Offer Letter has been approved by Innovate UK. Any delays within Project Setup may mean we need to delay your project start date. You must only include eligible project costs in your application. See our overview of eligible project costs . …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered businesses, academics or RTOs can apply for a share of up to £6 million for Phase 1 of the Engineering Biology Infrastructure Programme Scale-up Fund. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-03",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-02-03 (Wednesday 3 February 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2627/overview/45b67f8e-8e94-4009-9fe6-4febc5fa4878",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2627/overview/45b67f8e-8e94-4009-9fe6-4febc5fa4878",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2627/overview/45b67f8e-8e94-4009-9fe6-4febc5fa4878",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2627",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Problem",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Facility positioning",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Customers detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Objectives",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Milestones",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risk detail",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2627/overview/45b67f8e-8e94-4009-9fe6-4febc5fa4878",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2627/overview/45b67f8e-8e94-4009-9fe6-4febc5fa4878",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2625-full-adopt-grant-round-11",
+   "status": "verified",
+   "title": "Full ADOPT Grant: Round 11",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects, to improve adoption of new ideas or solutions in the agricultural sector.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Text update 9 December 2026: we have updated points that your project must include to make your application eligible. Your project If your application passes the technical assessment, any awards given to primary agricultural producers are subject to the green box exemption under the WTO Agreement on Agriculture. See further guidance on green box subsidies WTO Guidance for support in Agriculture . Applicants receiving this type of support must ensure that there is minimal to no distortion of trade and comply with the requirements of Annex 2 of the Agriculture Agreement . …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects, to improve adoption of new ideas or solutions in the agricultural sector.; Project size: Your project’s total eligible costs must be between £50,000 and £2 …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-03",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-02-03 (Wednesday 3 February 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2625",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Farmers, growers or foresters details",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: What is the idea or solution you have identified to trial on-farm?",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: How will you trial and test this idea or solution on-farm?",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Team and resources for the trial",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Outcomes and impacts",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Adoption and communication of results",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project management and risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Costs and value for money",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2604-healthy-soils-and-water-for-a-sustainable-environment",
+   "status": "verified",
+   "title": "Healthy Soils and Water for a Sustainable Environment",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "UK registered businesses can apply for a share of up to £28 million for soil, water and environmental management. This funding is from Farming Futures R&D Fund. Project size: Your project’s total project costs must be between £1 million and £5 million.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Your project If your application passes the technical assessment, any awards given to primary agricultural producers are subject to the green box exemption under the WTO Agreement on Agriculture. See further guidance on green box subsidies WTO Guidance for support in Agriculture . Applicants receiving this type of support must ensure that there is minimal to no distortion of trade and comply with the requirements of Annex 2 of the Agriculture Agreement . Your project must: have total costs between £1 million and £5 million last up to 36 months start by 1 August 2027 end by 31 July 2030 evidence how the solution will benefit farmers, growers or foresters in England Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results from or in the UK, and spend most of the funding within the UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "UK registered businesses can apply for a share of up to £28 million for soil, water and environmental management. This funding is from Farming Futures R&D Fund.; Project size: Your project’s total project costs must be between £1 million and £5 million.; Funding type: Grant",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-28",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-28 (Thursday 28 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2604/overview/0a26a044-e3c5-4fa0-8556-b382497374df",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2604/overview/0a26a044-e3c5-4fa0-8556-b382497374df",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2604/overview/0a26a044-e3c5-4fa0-8556-b382497374df",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2604",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Farmers, growers or foresters location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project Scope Areas",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Need or challenge",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Approach and innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Team and resources",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Market awareness",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Outcomes and route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Wider impacts",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Project management",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risks",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Added value",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Costs and value for money",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2604/overview/0a26a044-e3c5-4fa0-8556-b382497374df",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2604/overview/0a26a044-e3c5-4fa0-8556-b382497374df",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "ifs-2623-increasing-energy-efficiency-of-ai-systems-strand-1",
+   "status": "verified",
+   "title": "Increasing Energy Efficiency of AI Systems Strand 1",
+   "category": "grant_award",
+   "subcategory": "Innovate UK competition (Grant)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Innovate UK (UK Research and Innovation)",
+    "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "country_code": "GB",
+    "city": "Swindon"
+   },
+   "description": "This competition will be open to start ups, spin outs, universities and UK registered SMEs. A clear plan must be provided by RO’s and RTO’s applying for this competition on how they will commercialise or spin out products.",
+   "country_code": "GB",
+   "city": "Swindon",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5558,
+   "lng": -1.7797,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Text update 9th December 2026: We have updated the number of applications section regarding academic applications. Your project Your project must: have total eligible grant funding request between £100,000 and £500,000 for Phase 1 feasibility studies with potential progression to Phase 2 prototyping up to £3 million last between 6 and 9 months start by 1 June 2027 end by 29 February 2028 This competition will be open to start ups, spin outs, universities and UK registered micro, small or medium sized enterprise  (SME). A clear plan must be provided by research organisations (RO) and research and technology organisations (RTO) applying for this competition on how they will commercialise or spin out products. Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Project size: Your project’s total eligible grant funding request must be between £100,000 to £500,000 for Phase 1 feasibility studies in financial year 2027 and 2028, with progression to Phase 2 prototyping up to £3 million.; Funding type: Grant",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-20",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-20 (Wednesday 20 January 2027 11:00am).",
+   "application_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce",
+   "website_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce",
+   "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce",
+   "checked_at": "2026-12-14",
+   "source_key": "innovate-uk-ifs",
+   "source_license": "Facts from the Innovation Funding Service (GOV.UK service); no text reused; LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "ifs:2623",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application question: Theme",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Applicant location",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Animal testing",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Permits and licences",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: International collaboration",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Export licence",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Trusted Research and Innovation",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Innovation nature",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Intellectual property",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Commercial impact",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Intellectual property detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Problem",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Idea",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Benefits",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Milestones",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Delivery",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Skills",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Customers detail",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Differentiate",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Route to market",
+     "stage": "application"
+    },
+    {
+     "name": "Application question: Risk detail",
+     "stage": "application"
+    },
+    {
+     "name": "Project finances (costs and funding sought)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the competition brief, then start an application on the Innovation Funding Service (lead applicant invites any partners).",
+    "Complete project details, every application question and the finances section; submit before the deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce",
+    "process": "rules:innovate-uk-ifs 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce",
+      "publisher": "Innovate UK — Innovation Funding Service",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "open and close dates",
+       "who can apply",
+       "funding type and project size",
+       "application questions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Application questions taken from the competition page.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  }
+ ]
+}

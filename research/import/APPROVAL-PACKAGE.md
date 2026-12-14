@@ -37,6 +37,7 @@ is exempt). The 50-record pilot has 44 records from these sources.
 | ukri-funding-finder | site CC BY-NC-SA 4.0; facts only, no text reused | |
 | business-gov-au | CC BY 3.0 AU, except logos and third-party content | |
 | minciencias | provider copyright; facts only | |
+| innovate-uk-ifs | GOV.UK service, licence statement not captured; facts only | |
 
 To approve, set `approval` for each key in the registry (or tell me which ones you approve and I will record it).
 

@@ -336,6 +336,20 @@
    "reviewed": "2026-12-14",
    "approval": "pending_review",
    "notes": "Licence as read by the assistant; approval is the owner's decision."
+  },
+  {
+   "key": "innovate-uk-ifs",
+   "name": "Innovate UK competitions — Innovation Funding Service",
+   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+   "owner": "Innovate UK (UK Research and Innovation)",
+   "license": "GOV.UK service; licence statement not captured in the staged pages — LocalLink would use facts only, no text",
+   "terms_url": "—",
+   "allowed_use": "To be decided by the owner",
+   "attribution": "Link the competition page",
+   "restrictions": "Not importable until the owner sets approval",
+   "reviewed": "2026-12-14",
+   "approval": "pending_review",
+   "notes": "Licence as read by the assistant; approval is the owner's decision."
   }
  ]
 }
