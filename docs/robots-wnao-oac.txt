@@ -1,0 +1,10 @@
+# source: https://www.arts.on.ca/robots.txt
+# fetched: 2026-12-14T21:00:05Z
+﻿User-agent: *
+Disallow: /Kentico/
+Disallow: /cmsctx/
+Disallow: /admin/
+Disallow: /asset/
+
+Sitemap: https://www.arts.on.ca/sitemap.xml
+

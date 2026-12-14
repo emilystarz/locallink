@@ -1,0 +1,15 @@
+# source: https://cihr-irsc.gc.ca/robots.txt
+# fetched: 2026-12-14T20:57:26Z
+User-agent: *
+Disallow: /cgi-bin/
+Disallow: /web/social_media
+Disallow: /social_media
+Disallow: /web/secure
+Disallow: /secure
+Disallow: /lms/
+Disallow: /e/53456.html
+Disallow: /f/53456.html
+Disallow: /e/documents/inta_enhancing_canadas_research_security_en.pdf
+Disallow: /f/documents/inta_enhancing_canadas_research_security_fr.pdf
+Disallow: /*wbdisable=true
+

@@ -1,0 +1,11 @@
+# source: https://knightfoundation.org/robots.txt
+# fetched: 2026-12-14T21:00:43Z
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow: /wp-json/
+Disallow: /?rest_route=
+
+Sitemap: http://knightfoundation.org/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

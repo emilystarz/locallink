@@ -1,0 +1,4 @@
+# source: https://www.spencer.org/robots.txt
+# fetched: 2026-12-14T21:00:38Z
+# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file
+

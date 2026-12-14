@@ -1,0 +1,4 @@
+# source: https://exchanges.state.gov/robots.txt
+# fetched: 2026-12-14T21:00:17Z
+ 
+  AccessDenied  Access Denied  

@@ -1,0 +1,15 @@
+# source: https://www.mitacs.ca/robots.txt
+# fetched: 2026-12-14T20:57:30Z
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow: /*?
+Disallow: /wp-admin/
+
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.mitacs.ca/sitemap_index.xml
+
+# ---------------------------
+# END YOAST BLOCK
+

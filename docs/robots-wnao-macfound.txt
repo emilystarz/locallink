@@ -1,0 +1,8 @@
+# source: https://www.macfound.org/robots.txt
+# fetched: 2026-12-14T21:00:45Z
+User-agent: *
+Disallow: /search/
+Disallow: /maceirecipients/search/
+Disallow: /fellows/search/
+Disallow: /grants/
+Disallow: /about/past-staff/

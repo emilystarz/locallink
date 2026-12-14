@@ -1,0 +1,19 @@
+# source: https://www.nserc-crsng.gc.ca/robots.txt
+# fetched: 2026-12-14T20:57:24Z
+# robots.txt for http://www.nserc-crsng.gc.ca/
+User-agent: *
+Disallow: /_css/
+Disallow: /_img/
+Disallow: /_gui/
+Disallow: /_incs/
+Disallow: /_nav/
+Disallow: /_rss/
+Disallow: /_stats/
+Disallow: /error/
+Disallow: /Forms-Formulaires/
+Disallow: /sr-sr/longdesc/
+Disallow: /ContactUs-ContactezNous/Directory-Repertoire/
+Disallow: /ContactUs-ContactezNous/
+Disallow: /grc/
+Disallow: /_doc/alliance/Merit_Indicators-Alliance_Grants_e.pdf
+Disallow: /_doc/alliance/Merit_Indicators-Alliance_Grants_f.pdf

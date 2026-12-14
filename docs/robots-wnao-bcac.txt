@@ -1,0 +1,9 @@
+# source: https://www.bcartscouncil.ca/robots.txt
+# fetched: 2026-12-14T21:00:07Z
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.bcartscouncil.ca/sitemap.xml
+Sitemap: https://www.bcartscouncil.ca/sitemap.rss
+

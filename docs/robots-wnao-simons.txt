@@ -1,0 +1,8 @@
+# source: https://www.simonsfoundation.org/robots.txt
+# fetched: 2026-12-14T21:00:36Z
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.simonsfoundation.org/sitemap.xml
+

@@ -1,0 +1,14 @@
+# source: https://www.mfat.govt.nz/robots.txt
+# fetched: 2026-12-14T21:00:26Z
+Sitemap: https://www.mfat.govt.nz/sitemap.xml
+User-agent: *
+Disallow: /admin
+Disallow: /dev
+Disallow: /*/changes
+Disallow: /*/allchanges
+Disallow: /Security/
+Disallow: /admin/*
+Disallow: /en/site-search
+Disallow: /en/page-not-found
+Disallow: /en/server-error
+
