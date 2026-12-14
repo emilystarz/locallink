@@ -3,16 +3,18 @@ Usage: python3 scripts/opps/count.py  → prints a summary and writes research/C
 import glob, json, collections
 KIND_SERVICE = {'service'}
 seen, rows = {}, []
+HAND = ('2026-12-opps-0',)
 files = sorted(glob.glob('research/opportunities/*.json') + glob.glob('research/services/*.json'))
 for f in files:
     if f.endswith('-rejected.json') or 'queue' in f: continue
     try: b = json.load(open(f))
     except Exception: continue
     for l in b.get('listings', []):
+        if l.get('_audit_outcome'): continue  # duplicates/expired/rejected by audit are counted separately
         ident = l.get('external_id') or l['key']
         prev = seen.get(ident)
         # keep the strongest record for a duplicate (verified beats unverified); later files win ties
-        if prev and prev['status'] == 'verified' and l['status'] != 'verified': continue
+        if prev and prev['status'] == 'verified' and (l['status'] != 'verified' or any(h in prev['_file'] for h in HAND)): continue
         l['_file'] = f; seen[ident] = l
 rej = []
 for f in glob.glob('research/opportunities/*-rejected.json'):

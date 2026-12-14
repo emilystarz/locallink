@@ -6,7 +6,7 @@
  "listings": [
   {
    "key": "za-nsfas-bursary",
-   "status": "verified",
+   "status": "unverified",
    "title": "NSFAS bursary — South Africa (public universities and TVET colleges)",
    "category": "scholarship",
    "subcategory": "Need-based government bursary",
@@ -150,8 +150,20 @@
       "contradictions": null
      }
     ],
-    "note": "NSFAS’s own 2027 booklet, distributed by a public university; nsfas.org.za itself not read this session."
-   }
+    "note": "NSFAS’s own 2027 booklet, distributed by a public university; nsfas.org.za itself not read this session.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "expired",
+      "reasons": [
+       "deadline 2026-10-31 has passed"
+      ]
+     }
+    ]
+   },
+   "verification_note": "Audit 2026-12-13: deadline 2026-10-31 has passed.",
+   "_audit_outcome": "expired"
   },
   {
    "key": "br-prouni",

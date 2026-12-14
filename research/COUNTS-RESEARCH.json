@@ -1,27 +1,25 @@
 {
  "opportunities": {
-  "verified": 590,
-  "unverified": 150,
+  "verified": 581,
+  "unverified": 156,
   "needs_review": 2
  },
  "verified_by_applicant": {
-  "organization": 576,
-  "individual": 9,
+  "organization": 570,
+  "individual": 6,
   "both": 5
  },
  "verified_by_country": {
   "BE": 320,
-  "US": 263,
+  "US": 256,
   "HU": 1,
   "DE": 1,
-  "JP": 1,
-  "ZA": 1,
   "MA": 1,
   "BH": 1,
   "TN": 1
  },
  "verified_by_language": {
-  "en": 590
+  "en": 581
  },
  "services": {
   "verified": 10,

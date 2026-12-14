@@ -145,7 +145,15 @@
       "contradictions": null
      }
     ],
-    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational).",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    }
   },
   {
@@ -285,7 +293,15 @@
       "contradictions": null
      }
     ],
-    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational).",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    }
   },
   {
@@ -429,12 +445,20 @@
       "contradictions": null
      }
     ],
-    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational).",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    }
   },
   {
    "key": "us-nsf-grfp",
-   "status": "verified",
+   "status": "unverified",
    "title": "NSF Graduate Research Fellowship Program (GRFP)",
    "category": "fellowship",
    "subcategory": "Individual research fellowship (US federal)",
@@ -554,8 +578,20 @@
       "contradictions": null
      }
     ],
-    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational)."
-   }
+    "note": "Individual award: the candidate applies directly to NSF (the Grants.gov applicant-type code does not list individuals, so the bulk harvester classed it as organisational).",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "expired",
+      "reasons": [
+       "deadline 2026-10-23 has passed"
+      ]
+     }
+    ]
+   },
+   "verification_note": "Audit 2026-12-13: deadline 2026-10-23 has passed.",
+   "_audit_outcome": "expired"
   },
   {
    "key": "us-nsf-prfb",
@@ -690,7 +726,15 @@
      }
     ],
     "note": "Individual award; candidate submits directly. Current solicitation narrows the programme to AI-biology research.",
-    "url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation"
+    "url": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504/solicitation",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    }
   }
  ]

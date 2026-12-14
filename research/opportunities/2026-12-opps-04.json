@@ -144,7 +144,15 @@
       "contradictions": null
      }
     ],
-    "note": "Grant for a research project, not a personal award. Registration lead time makes this deadline hard to meet for first-time applicants."
+    "note": "Grant for a research project, not a personal award. Registration lead time makes this deadline hard to meet for first-time applicants.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "next_cycle": "Run in past fiscal years (NOAA lists projects by year); a future round is not announced."
   },
@@ -270,7 +278,15 @@
       "contradictions": null
      }
     ],
-    "note": "Open to individuals, but it is a contract-like award to deliver an event, not a personal grant. Shown under organisation/project funding."
+    "note": "Open to individuals, but it is a contract-like award to deliver an event, not a personal grant. Shown under organisation/project funding.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "next_cycle": "Third edition of a fair first held in 2024; a future award is not announced."
   },
@@ -395,7 +411,15 @@
       "contradictions": null
      }
     ],
-    "note": "Project grant open to individuals; the record is labelled individuals and organisations."
+    "note": "Project grant open to individuals; the record is labelled individuals and organisations.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "next_cycle": "Three 2027 deadlines: 31 January, 31 May and 15 August (16:00). Issued each fiscal year as an annual program statement."
   },
@@ -522,7 +546,15 @@
       "contradictions": null
      }
     ],
-    "note": "Project grant; individuals may apply but the notice favours organisations with two years of programming experience."
+    "note": "Project grant; individuals may apply but the notice favours organisations with two years of programming experience.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "next_cycle": "2027 rounds: 8 January, 12 April and 30 June (midnight US EDT); decisions within 8 weeks of each deadline."
   },
@@ -635,7 +667,15 @@
       "contradictions": "The notice gives June 2027 and January 2027 for award notification in different sections."
      }
     ],
-    "note": "Research grant open to individuals and organisations."
+    "note": "Research grant open to individuals and organisations.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "next_cycle": "Annual competition; FY2027 applications due 13 March 2027."
   }

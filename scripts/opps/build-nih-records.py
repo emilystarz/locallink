@@ -58,7 +58,13 @@ with tarfile.open(tgz) as tf:
         if not elig_org or not foreign: why.append('eligible organisations or foreign-organisation rule not found')
         elig_ind = re.sub(r'\s+', ' ', between(t, 'Eligible Individuals (Program Director/Principal Investigator)', '2. Cost Sharing', 1500) or between(t, 'Eligible Individuals', '2. Cost Sharing', 1500)).strip()
         if not elig_ind: why.append('eligible individuals section not found')
-        award = re.sub(r'\s+', ' ', between(t, 'Award Budget', 'Section III', 1500)).strip()
+        # Section II body (the table of contents repeats the headings, so take the last occurrence)
+        s2i = t.rfind('Section II. Award Information'); s3i = t.find('Section III. Eligibility Information', s2i + 10)
+        sec2 = t[s2i: s3i if s3i > 0 else s2i + 6000] if s2i >= 0 else ''
+        ab = sec2.find('Award Budget')
+        award = re.sub(r'\s+', ' ', re.sub(r'\|', ' ', sec2[ab + len('Award Budget'):] if ab >= 0 else '')).strip()
+        award = re.sub(r'NIH grants policies as described in the NIH Grants Policy Statement will apply.*$', '', award).strip()
+        award = re.sub(r'^Information\s*', '', award)[:700]
         if not award: why.append('award information not found')
         instr = between(t, 'Required Application Instructions', 'Table of Contents', 1500)
         gm = re.search(r'follow the instructions in the ([^.]{0,60}?)\s*Instructions in the How to Apply', instr)

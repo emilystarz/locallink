@@ -138,7 +138,15 @@
       "contradictions": "Opening date of the online system not stated in the call."
      }
     ],
-    "note": "Official 2027/28 call (PDF in the provider’s December 2026 uploads) read 2026-12-13."
+    "note": "Official 2027/28 call (PDF in the provider’s December 2026 uploads) read 2026-12-13.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "audiences": [
     "young_adults",
@@ -187,7 +195,7 @@
    "compensation_period": "month",
    "award_text": "€3,000 a month (postdocs) or €3,600 a month (experienced researchers), plus allowances for travel, family, health insurance and an optional German course; amounts of the allowances are in the programme information PDF.",
    "applicant_type": "individual",
-   "availability": "closed",
+   "availability": "unknown",
    "application_opens": "2027-03-15",
    "recurrence": "recurring",
    "time_commitment": "full_time",
@@ -226,7 +234,7 @@
     }
    ],
    "selection_criteria": "Academic record, quality of key publications, originality and feasibility of the project, future potential; about 20–25% of applications are approved.",
-   "next_cycle": "Calls open on 15 March, 15 July and 15 November; each closes early once it reaches 800 applications. The call that opened on 15 November 2026 has reached that limit; the next opens on 15 March 2027.",
+   "next_cycle": "Calls open on 15 March, 15 July and 15 November; each closes early once it reaches 800 applications. The call that opened on 15 November 2026 has reached that limit; the next opens on 15 March 2027. Next application window opens 15 March 2027 (per the Humboldt Foundation’s stated call dates).",
    "checked_at": "2026-12-13",
    "source_key": "official-pages",
    "source_license": "Facts from the provider’s official page; LocalLink summary",
@@ -263,7 +271,15 @@
       "contradictions": null
      }
     ],
-    "note": "Programme page read 2026-12-13. Allowance amounts not on the page (programme information PDF not read)."
+    "note": "Programme page read 2026-12-13. Allowance amounts not on the page (programme information PDF not read).",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
    },
    "audiences": [
     "adults"
@@ -896,7 +912,7 @@
   },
   {
    "key": "jp-mext-research-students-2027",
-   "status": "verified",
+   "status": "unverified",
    "title": "Japanese Government (MEXT) Scholarship — Research Students (Embassy Recommendation)",
    "category": "scholarship",
    "subcategory": "Government scholarship for international graduate study",
@@ -1038,8 +1054,20 @@
       "contradictions": null
      }
     ],
-    "note": "Deadline is set by each mission, so it is recorded as not published at programme level; the cycle is confirmed."
-   }
+    "note": "Deadline is set by each mission, so it is recorded as not published at programme level; the cycle is confirmed.",
+    "audit": [
+     {
+      "date": "2026-12-13",
+      "from": "verified",
+      "to": "expired",
+      "reasons": [
+       "current round closed and the next round is not announced"
+      ]
+     }
+    ]
+   },
+   "verification_note": "Audit 2026-12-13: current round closed and the next round is not announced.",
+   "_audit_outcome": "expired"
   },
   {
    "key": "au-australia-awards-scholarships",
