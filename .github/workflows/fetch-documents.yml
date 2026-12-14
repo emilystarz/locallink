@@ -29,6 +29,7 @@ jobs:
             sleep 2
             case "$url" in */robots.txt) ;; *) python3 -c "import sys,socket,urllib.robotparser as r,urllib.parse as p;socket.setdefaulttimeout(30);u=sys.argv[1];b='{0.scheme}://{0.netloc}'.format(p.urlparse(u));x=r.RobotFileParser(b+'/robots.txt');x.read();sys.exit(0 if x.can_fetch('LocalLink research (github.com/emilystarz/locallink)',u) else 3)" "$url" || { echo "ROBOTS-DISALLOW $name $url" | tee -a "$GITHUB_STEP_SUMMARY"; continue; };; esac
             curl -sSL -A "LocalLink research (github.com/emilystarz/locallink)" -o "/tmp/$name.bin" "$url" || { echo "FAIL $name"; continue; }
+            case "$name" in *.json|*.csv) gzip -c "/tmp/$name.bin" > "docs/$name.gz"; echo "$name raw $(wc -c < /tmp/$name.bin) bytes" | tee -a "$GITHUB_STEP_SUMMARY"; continue;; esac
             if file "/tmp/$name.bin" | grep -q PDF; then pdftotext -layout "/tmp/$name.bin" "docs/$name.txt";
             elif file "/tmp/$name.bin" | grep -qi "Word 2007\|Zip archive\|OOXML"; then python3 -c "import sys,zipfile,re,html;x=zipfile.ZipFile(sys.argv[1]).read('word/document.xml').decode();x=re.sub(r'</w:p>','\n',x);print(html.unescape(re.sub(r'<[^>]+>','',x)))" "/tmp/$name.bin" > "docs/$name.txt"; else python3 -c "import sys,html,re;t=open(sys.argv[1],errors='ignore').read();t=re.sub(r'(?s)<(script|style).*?</\1>','',t);print(html.unescape(re.sub(r'<[^>]+>',' ',t)))" "/tmp/$name.bin" > "docs/$name.txt"; fi
             printf '# source: %s\n# fetched: %s\n' "$url" "$(date -u +%FT%TZ)" | cat - "docs/$name.txt" > /tmp/t && mv /tmp/t "docs/$name.txt"
