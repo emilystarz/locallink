@@ -1123,6 +1123,992 @@
     "AX"
    ],
    "city": "Oslo"
+  },
+  {
+   "key": "pl-nawa-top200-weigl-2026",
+   "status": "verified",
+   "title": "TOP200 NAWA 2026 (Weigl): employing foreign researchers from top-200 universities in Poland – deadline 1 March 2027",
+   "category": "fellowship",
+   "subcategory": "Incoming researcher employment grant (Junior/Senior Fellow)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Polish National Agency for Academic Exchange (NAWA)",
+    "website_url": "https://nawa.gov.pl/en",
+    "country_code": "PL",
+    "city": "Warsaw"
+   },
+   "description": "NAWA funds Polish universities and research institutes to hire non-Polish researchers who have recently worked at a top-200 ranked university abroad, for two to four years, so they can set up their own research group in Poland. There is a Junior Fellow and a Senior Fellow track, and projects can add a research component from NCN or an applied component from NCBR.",
+   "country_code": "PL",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "both",
+   "eligibility": "The host institution applies, naming the researcher. The researcher must not hold Polish citizenship, must not have lived or worked in Poland in the past year, and must have worked at a university ranked 1–200 (ARWU, QS or THE) for at least 12 of the last 24 months (Junior: PhD within 7 years) or 36 of the last 48 months with team or project leadership experience (Senior). Russian citizens are excluded. The researcher must relocate and work full-time in Poland.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to PLN 1,243,200 (Junior Fellow, 24–36 months) or PLN 2,377,600 (Senior Fellow, 36–48 months) for salaries of the researcher, project group and inviting person; optional NCN or NCBR component up to PLN 400,000. Programme budget PLN 17 million.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Applications in English via programs.nawa.gov.pl until 1 March 2027, 15:00 Polish time; projects start between 1 October 2027 and 1 June 2028.",
+   "application_url": "https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications",
+   "website_url": "https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications",
+   "source_url": "https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications",
+   "checked_at": "2026-12-14",
+   "source_key": "nawa-poland",
+   "source_license": "Facts only from nawa.gov.pl call documents (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (English) in the NAWA IT system",
+     "stage": "application"
+    },
+    {
+     "name": "Power of attorney for the person submitting on behalf of the host institution (Polish template)",
+     "stage": "application"
+    },
+    {
+     "name": "Scan of the doctoral diploma (with certified translation if not in English or Polish)",
+     "stage": "application"
+    },
+    {
+     "name": "Invitation notification signed by the Inviting Person",
+     "stage": "application"
+    },
+    {
+     "name": "HR certificate confirming research work at a top-200 institution abroad (institution, position, dates)",
+     "stage": "application"
+    },
+    {
+     "name": "3–5 of the researcher’s most relevant publications",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Agree the project with a Polish host institution and an Inviting Person.",
+    "The host institution (via an authorised employee) completes the English application in programs.nawa.gov.pl.",
+    "Attach the required documents and submit by 1 March 2027, 15:00."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications",
+      "publisher": "NAWA",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "call number and date",
+       "appendices"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://nawa.gov.pl/images/TOP200/TOP200-2026/0.-TOP200_Weigl_2026_Call_for_applications_EN.pdf",
+      "publisher": "NAWA",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-11",
+      "claims": [
+       "eligibility",
+       "deadline",
+       "budget",
+       "attachments",
+       "submission route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is the host institution, but the opportunity is for an individual foreign researcher; applicant_type both."
+   },
+   "deadline": "2027-03-01",
+   "application_opens": "2026-12-11",
+   "program_start": "2027-10-01",
+   "award_max": 2377600,
+   "award_currency": "PLN",
+   "city": "Warsaw"
+  },
+  {
+   "key": "de-dfg-nachwuchsakademie-gefaesschirurgie-2027",
+   "status": "verified",
+   "title": "DFG-Nachwuchsakademie „Gefäßchirurgie – von der Bench bis zur klinischen Forschung“ (Bewerbung bis 20. Januar 2027)",
+   "category": "workshop",
+   "subcategory": "Nachwuchsakademie mit Anschubförderung",
+   "subjects": [
+    "medicine"
+   ],
+   "language": "de",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "München"
+   },
+   "description": "Eine DFG-Nachwuchsakademie für bis zu 20 Forschende in der Gefäßchirurgie in einer frühen Karrierephase. Das Programm umfasst einen Planungsworkshop in Hamburg, eine Akademiewoche in München (voraussichtlich 28. Juni bis 2. Juli 2027) mit Mentoring und Workshops zur Antragstellung sowie einen Revisions- und Alumni-Workshop; danach reichen die Teilnehmenden bis 30. September 2027 eigene Projektanträge bei der DFG ein.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "young_adults",
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Forschende, die in der Gefäßchirurgie tätig oder Mitglied der Deutschen Gesellschaft für Gefäßchirurgie sind, sich in einer frühen Karrierephase befinden, promoviert sind (in der Regel höchstens sechs Jahre) oder kurz vor der Promotion stehen, noch nicht habilitiert sind und in einer aktiven Arbeitsgruppe forschen. Interventionelle klinische Studien (Phase II/III) sind ausgeschlossen.",
+   "cost_type": "paid",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Teilnahme an der Akademie einschließlich Unterkunft, Verpflegung und Reisekosten wird übernommen (Eigenanteil 150 Euro); anschließend Möglichkeit zur Einreichung eines eigenen DFG-Projektantrags.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Bewerbung per E-Mail als ein PDF bis 20. Januar 2027; Auswahlentscheidung bis 1. März 2027.",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-67",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-67",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-67",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "program",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Motivationsschreiben (max. 1 Seite)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektskizze (max. 3 Seiten)",
+     "stage": "application"
+    },
+    {
+     "name": "Lebenslauf (max. 2 Seiten, DFG-Merkblatt 53.200)",
+     "stage": "application"
+    },
+    {
+     "name": "Kopie der Promotionsurkunde oder Nachweis des eingereichten Promotionsantrags mit Stellungnahme der Betreuung",
+     "stage": "application"
+    },
+    {
+     "name": "Optional: Unterstützungsschreiben der Klinik- oder Institutsleitung",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-67",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed",
+     "format_location": "confirmed",
+     "dates_deadline": "confirmed",
+     "cost_compensation": "confirmed",
+     "age_education": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-67",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Participants pay an own contribution of EUR 150; travel, accommodation and meals are covered."
+   },
+   "deadline": "2027-01-20",
+   "application_opens": "2026-09-01",
+   "program_start": "2027-04-15",
+   "city": "München",
+   "lat": 48.137,
+   "lng": 11.575,
+   "cost_amount": 150,
+   "cost_currency": "EUR"
+  },
+  {
+   "key": "de-dfg-spp-2453-mitochondria-proteostasis-2027",
+   "status": "verified",
+   "title": "DFG Priority Programme SPP 2453 “Integration of mitochondria into the cellular proteostasis network” – second funding period (deadline 27 January 2027)",
+   "category": "grant_award",
+   "subcategory": "Projektförderung im DFG-Schwerpunktprogramm",
+   "subjects": [
+    "biology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "The DFG invites proposals for the second three-year funding period of this Priority Programme on how mitochondrial precursor proteins are targeted, quality-controlled and removed. Only tandem or tridem projects that combine mitochondrial protein import expertise with cellular proteostasis expertise are funded; descriptive projects and work on mitophagy or apoptosis are out of scope.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Antragsberechtigt sind Wissenschaftler*innen mit abgeschlossener Promotion, die in Deutschland oder an einer deutschen Forschungseinrichtung im Ausland tätig sind (allgemeine DFG-Regeln, Merkblatt 50.01). Projects must be tandems or tridems spanning both fields.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "DFG project funding (staff, consumables and other direct costs) for the second three-year period of the Priority Programme; review colloquium 7–9 April 2027 in Bonn.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Proposals in English via elan by 27 January 2027 (first-time applicants register by 20 January 2027).",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-77",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-77",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-77",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Projektantrag in englischer Sprache über das elan-Portal nach dem Leitfaden für Projektanträge (DFG-Vordruck 54.01) und dem Merkblatt Schwerpunktprogramme (50.05, Teil B)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-77",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-77",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-27",
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-spp-2436-net-zero-concrete-2027",
+   "status": "verified",
+   "title": "DFG Priority Programme SPP 2436 “Net-Zero Concrete” – second funding period (deadline 13 January 2027)",
+   "category": "grant_award",
+   "subcategory": "Projektförderung im DFG-Schwerpunktprogramm",
+   "subjects": [
+    "engineering",
+    "sustainability"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Proposals are invited for the second three-year funding period of a Priority Programme seeking science-based routes to carbon-neutral concrete, from clinker and cement chemistry to aggregates, carbonation, carbon capture use, reinforcement and structural design.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Antragsberechtigt sind Wissenschaftler*innen mit abgeschlossener Promotion, die in Deutschland oder an einer deutschen Forschungseinrichtung im Ausland tätig sind (allgemeine DFG-Regeln, Merkblatt 50.01).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "DFG project funding for individual projects within the Priority Programme for the second three-year period.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Proposals in English via elan by 13 January 2027 (register in elan by 6 January 2027).",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-74",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-74",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-74",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Projektantrag in englischer Sprache über das elan-Portal nach dem Leitfaden für Projektanträge (DFG-Vordruck 54.01) und dem Merkblatt Schwerpunktprogramme (50.05, Teil B)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-74",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-74",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-13",
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-spp-527-iodp3-2027",
+   "status": "verified",
+   "title": "DFG Infrastructure Priority Programme SPP 527 “International Ocean Drilling Programme (IODP³)” – projects starting 2027 (deadline 2 February 2027)",
+   "category": "grant_award",
+   "subcategory": "Projektförderung im DFG-Schwerpunktprogramm",
+   "subjects": [
+    "environmental_science"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "The annual open call of the German IODP³ Priority Programme funds research projects of up to three years linked to international scientific ocean drilling (ECORD and Japan), for example on climate, plate tectonics, marine geohazards and life in the deep biosphere.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Antragsberechtigt sind Wissenschaftler*innen mit abgeschlossener Promotion, die in Deutschland oder an einer deutschen Forschungseinrichtung im Ausland tätig sind (allgemeine DFG-Regeln, Merkblatt 50.01).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "DFG project funding for up to three years starting in 2027.",
+   "availability": "open",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Proposals in English via elan by 2 February 2027 (register by 27 January 2027); the programme publishes a call every year until 2030.",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-80",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-80",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-80",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Projektantrag in englischer Sprache über das elan-Portal nach dem Leitfaden für Projektanträge (DFG-Vordruck 54.01) und dem Merkblatt Schwerpunktprogramme (50.05, Teil B)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-80",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-80",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-02-02",
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-spp-2433-messtechnik-fliegende-plattformen-2027",
+   "status": "verified",
+   "title": "DFG-Schwerpunktprogramm SPP 2433 „Messtechnik auf fliegenden Plattformen“ – zweite Förderperiode (Frist 31. Januar 2027)",
+   "category": "grant_award",
+   "subcategory": "Projektförderung im DFG-Schwerpunktprogramm",
+   "subjects": [
+    "engineering"
+   ],
+   "language": "de",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Die DFG lädt zu Anträgen für die zweite dreijährige Förderperiode dieses Schwerpunktprogramms zu drohnenbasierten Mess- und Sensorsystemen ein. Im Mittelpunkt stehen jetzt Mehrdrohnen- und kooperative Messsysteme sowie ressourcenschonende Sensorik, Signalverarbeitung und Kommunikation.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Antragsberechtigt sind Wissenschaftler*innen mit abgeschlossener Promotion, die in Deutschland oder an einer deutschen Forschungseinrichtung im Ausland tätig sind (allgemeine DFG-Regeln, Merkblatt 50.01). Voraussetzung ist ein bekanntes oder im Feld erprobtes Messkonzept für ein Einzeldrohnensystem mit vorhandener Datenbasis; jedes Projekt muss alle vier Themengebiete des Programms abdecken.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "DFG-Projektförderung (Sachbeihilfe) für die zweite dreijährige Förderperiode.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Anträge in englischer Sprache über elan bis 31. Januar 2027 (Registrierung bis 15. Januar 2027).",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-85",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-85",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-85",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Projektantrag in englischer Sprache über elan nach Merkblatt Sachbeihilfe (50.01) und Leitfaden Projektanträge (54.01)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-85",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-85",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-31",
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-jst-energy-joint-call-2026",
+   "status": "verified",
+   "title": "JST–DFG Japanese-German Joint Call 2026: fundamental research for next-generation energy technologies (deadline 14 January 2027)",
+   "category": "grant_award",
+   "subcategory": "Bilateral joint call (Japan–Germany)",
+   "subjects": [
+    "engineering",
+    "physics",
+    "chemistry"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "JST and the DFG jointly fund German–Japanese research projects on fundamental questions for next-generation energy technologies, such as degradation in energy conversion and storage devices and charge, heat and mass transport. Proposals are reviewed jointly; Japanese teams are funded by JST (ASPIRE) and German teams by the DFG.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Each project needs at least one research team in Japan and one in Germany. German applicants follow standard DFG eligibility and the scope is limited to the named DFG review boards; Japanese applicants follow JST rules.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "DFG project funding for the German team for up to 36 months; JST funds the Japanese team.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Submit the joint proposal to JST by 14 January 2027, 17:00 JST, and the same proposal to the DFG via elan by 14 January 2027 before 17:00 CET (elan registration by 7 January 2027). Decisions around June 2027.",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Joint proposal on the JST proposal form",
+     "stage": "application"
+    },
+    {
+     "name": "JST-DFG Lead Agency Procedure Project Data Form (DFG funds for the first 36 months)",
+     "stage": "application"
+    },
+    {
+     "name": "CV of each German partner (DFG form 53.200)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "One bilateral call; recorded once from the DFG notice (the JST side should not be recorded separately)."
+   },
+   "deadline": "2027-01-14",
+   "eligible_countries": [
+    "DE",
+    "JP"
+   ],
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-anr-geistes-sozialwissenschaften-2027",
+   "status": "verified",
+   "title": "ANR-DFG-Förderprogramm für deutsch-französische Forschungsprojekte in den Geistes- und Sozialwissenschaften 2027 (Frist 9. März 2027)",
+   "category": "grant_award",
+   "subcategory": "Deutsch-französisches Förderprogramm (bilateral)",
+   "subjects": [
+    "humanities",
+    "social_science"
+   ],
+   "language": "de",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Seit 2007 fördern die ANR und die DFG gemeinsam integrierte deutsch-französische Forschungsprojekte in den Geistes- und Sozialwissenschaften, ohne thematische Vorgaben. Auch Postdocs können mit Partnern im anderen Land eigene Anträge stellen. Die Anträge konkurrieren mit denen der Einzelförderung der DFG.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Deutsch-französische Teams; der deutsche Teil folgt den allgemeinen DFG-Regeln (inkl. Postdoktorand*innen), der französische Teil den Regeln der ANR. Überarbeitete Anträge sind frühestens in der übernächsten Runde möglich.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Projektförderung nach den Regeln der DFG-Einzelförderung für den deutschen Teil; die ANR fördert den französischen Teil.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Anträge bis 9. März 2027, 13 Uhr, gleichzeitig bei der DFG (elan) und der ANR einreichen; Erstantragstellende registrieren sich bis 2. März 2027.",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-95",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-95",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-95",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Beschreibung des Vorhabens (Formular des Programms)",
+     "stage": "application"
+    },
+    {
+     "name": "Lebenslauf (Vorlage des Programms)",
+     "stage": "application"
+    },
+    {
+     "name": "Antrag in elan nach Kurzanleitung",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-95",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-95",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "One bilateral call recorded once (the ANR page could not be read: bot challenge)."
+   },
+   "deadline": "2027-03-09",
+   "eligible_countries": [
+    "DE",
+    "FR"
+   ],
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-kolleg-forschungsgruppen-2027",
+   "status": "verified",
+   "title": "DFG Kolleg-Forschungsgruppen in den Geistes- und Sozialwissenschaften – Antragsskizzen bis 3. März 2027",
+   "category": "grant_award",
+   "subcategory": "Kolleg-Forschungsgruppe (Antragsskizze)",
+   "subjects": [
+    "humanities",
+    "social_science"
+   ],
+   "language": "de",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Kolleg-Forschungsgruppen bringen zwei bis drei ausgewiesene Wissenschaftler*innen an einem Ort zusammen, um ein offenes oder neuartiges geistes- oder sozialwissenschaftliches Thema zu bearbeiten, mit Freistellungen und einem Fellow-Programm für Gäste aus dem In- und Ausland. Die Förderung kann bis zu acht Jahre dauern; das Verfahren ist mehrstufig.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Antragsberechtigt sind Wissenschaftler*innen mit abgeschlossener Promotion, die in Deutschland oder an einer deutschen Forschungseinrichtung im Ausland tätig sind (allgemeine DFG-Regeln, Merkblatt 50.01). Vor der Skizze ist eine Beratung durch die zuständigen Ansprechpersonen der DFG-Geschäftsstelle erwünscht.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Förderung einer Kolleg-Forschungsgruppe für bis zu acht Jahre (u. a. Freistellungen der Verantwortlichen und Fellow-Programm).",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Antragsskizzen über elan bis 3. März 2027 (Registrierung bis 24. Februar 2027); ausgewählte Initiativen werden zum Vollantrag aufgefordert.",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Antragsskizze über elan nach Leitfaden 54.04 (Antragsskizze, Einrichtungs- und Fortsetzungsantrag Kolleg-Forschungsgruppe)",
+     "stage": "application"
+    },
+    {
+     "name": "Vollantrag nach Aufforderung",
+     "stage": "after_selection"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-03-03",
+   "city": "Bonn"
+  },
+  {
+   "key": "de-dfg-bernd-rendel-preis-2027",
+   "status": "unverified",
+   "title": "Bernd Rendel-Preis 2027 für Geowissenschaftler*innen vor der Promotion (Bewerbung bis 22. Februar 2027)",
+   "category": "competition",
+   "subcategory": "Preis für Geowissenschaftler*innen vor der Promotion",
+   "subjects": [
+    "environmental_science"
+   ],
+   "language": "de",
+   "organization": {
+    "name": "Deutsche Forschungsgemeinschaft (DFG)",
+    "website_url": "https://www.dfg.de/",
+    "country_code": "DE",
+    "city": "Bonn"
+   },
+   "description": "Die Bernd Rendel-Stiftung im Stifterverband vergibt mit der DFG voraussichtlich zwei Preise an noch nicht promovierte Geowissenschaftler*innen mit hohem Potenzial und besonders originellen Arbeiten, etwa einer Master- oder laufenden Doktorarbeit. Bewertet werden auch die Karrierepläne und die geplante Verwendung des Preisgeldes.",
+   "country_code": "DE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "students",
+    "young_adults"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Geowissenschaftler*innen, die (noch) nicht promoviert sind; Eigenbewerbungen und Vorschläge durch fachnahe Wissenschaftler*innen sind bis zum Tag der Disputation möglich. Vorgeschlagene müssen sich vorher selbst in elan registrieren.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Bernd Rendel-Preis (Preisgeld; Höhe auf der Ausschreibungsseite nicht genannt).",
+   "availability": "open",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "application_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-88",
+   "website_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-88",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-88",
+   "checked_at": "2026-12-14",
+   "source_key": "dfg",
+   "source_license": "Facts only from dfg.de \"Information für die Wissenschaft\" notices (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Anschreiben mit max. 1-seitiger Begründung",
+     "stage": "application"
+    },
+    {
+     "name": "Lebenslauf und Beschreibung laufender und geplanter Arbeiten (DFG-Vordruck 10.40)",
+     "stage": "application"
+    },
+    {
+     "name": "Masterarbeit (oder Diplomarbeit) und Publikationen",
+     "stage": "application"
+    },
+    {
+     "name": "Befürwortungsschreiben",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-88",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-88",
+      "publisher": "Deutsche Forschungsgemeinschaft (DFG)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-02-22",
+   "city": "Bonn",
+   "verification_note": "The prize amount is not stated in the DFG notice read on 2026-12-14 (only on the separate prize page, not checked)."
   }
  ]
 }

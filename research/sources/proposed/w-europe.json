@@ -43,6 +43,34 @@
    "attribution": "Source: NordForsk (nordforsk.org)",
    "robots": "robots.txt allows /calls for *",
    "notes": "Nordic and Nordic–Baltic calls, ~2 open at a time."
+  },
+  {
+   "key": "nawa-poland",
+   "name": "NAWA programmes and calls",
+   "url": "https://nawa.gov.pl/en/nawa-programmes/nawa-programmes-alias/ongoing",
+   "publisher": "Polish National Agency for Academic Exchange",
+   "country_code": "PL",
+   "kind": "official_site",
+   "approval": "pending_review",
+   "licence": "Not stated on pages read; facts only from call PDFs, LocalLink wording",
+   "terms_url": null,
+   "attribution": "Source: NAWA (nawa.gov.pl)",
+   "robots": "Allowed for the runner; many EN pages are thin, details are in PDFs",
+   "notes": ""
+  },
+  {
+   "key": "dfg",
+   "name": "DFG Information für die Wissenschaft (Ausschreibungen)",
+   "url": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/ausschreibungen",
+   "publisher": "Deutsche Forschungsgemeinschaft",
+   "country_code": "DE",
+   "kind": "official_site",
+   "approval": "pending_review",
+   "licence": "Not stated on pages read (Impressum not checked); facts only, LocalLink wording",
+   "terms_url": "https://www.dfg.de/de/service/impressum",
+   "attribution": "Quelle: DFG (dfg.de)",
+   "robots": "Allowed for the runner",
+   "notes": "Notices ifw-26-NN; ~30 calls per year with deadlines."
   }
  ]
 }

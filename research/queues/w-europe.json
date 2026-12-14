@@ -51,13 +51,13 @@
    "url": "https://www.dfg.de/",
    "family": "research council",
    "language": "de",
-   "status": "unexplored",
-   "licence_note": "",
-   "robots_note": "",
-   "candidates_seen": 0,
-   "verified": 0,
+   "status": "in_progress",
+   "licence_note": "Facts only",
+   "robots_note": "runner allowed",
+   "candidates_seen": 16,
+   "verified": 8,
    "rejected": 0,
-   "notes": "seeded by coordinator"
+   "notes": "Read notices ifw-26-67..96; earlier 2026 notices (1-66) not yet read; DMREF lead agency skipped (NSF record exists); I2I food security pre-call skipped (poster stage); Global Minds closed (LOI 8 Dec 2026)"
   },
   {
    "key": "nwo",
@@ -226,6 +226,20 @@
    "verified": 0,
    "rejected": 0,
    "notes": "Open calls are 3rd-party (IIASA YSSP, EUI PhD, NordForsk, JTC, NIH joint) or close 15 Dec 2026 (SRC programmes, consortia); main RCF calls open spring 2027 not yet published"
+  },
+  {
+   "key": "nawa-poland",
+   "name": "NAWA Poland",
+   "url": "https://nawa.gov.pl/en",
+   "family": "scholarship body",
+   "language": "en",
+   "status": "in_progress",
+   "licence_note": "Facts only",
+   "robots_note": "runner allowed",
+   "candidates_seen": 8,
+   "verified": 1,
+   "rejected": 0,
+   "notes": "TOP200 2026 verified; Polish Returns 2026 (to 22 Dec 2026) and 2027 joint research projects pending Polish-language pages"
   }
  ]
 }
