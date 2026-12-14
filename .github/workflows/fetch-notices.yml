@@ -22,7 +22,8 @@ jobs:
       - run: git fetch -q origin research-staging && git show origin/research-staging:staging/grantsgov.json > /tmp/gg.json
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - run: |
-          if [ '${{ inputs.pattern }}' = 'grantsgov-nofos' ]; then python3 scripts/opps/fetch-grantsgov-nofos.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
+          if [ '${{ inputs.pattern }}' = 'uk-find-a-grant' ]; then python3 scripts/opps/fetch-uk-find-a-grant.py "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
+          elif [ '${{ inputs.pattern }}' = 'grantsgov-nofos' ]; then python3 scripts/opps/fetch-grantsgov-nofos.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
           else python3 scripts/opps/fetch-notice-pages.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" '${{ inputs.pattern }}' | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"; fi
       - name: Commit to research-staging
         run: |
