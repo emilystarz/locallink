@@ -5,13 +5,14 @@
  "focus": "Wellcome research funding schemes (facts only).",
  "listings": [
   {
-   "key": "wellcome-wellcome-early-career-awards",
+   "key": "wellcome-early-career-awards",
    "status": "verified",
    "title": "Wellcome Early-Career Awards",
    "category": "grant_award",
    "subcategory": "Research funding — Early-career researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -117,13 +118,14 @@
    }
   },
   {
-   "key": "wellcome-wellcome-career-development-awards",
+   "key": "wellcome-career-development-awards",
    "status": "verified",
    "title": "Wellcome Career Development Awards",
    "category": "grant_award",
    "subcategory": "Research funding — Mid-career researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -229,13 +231,14 @@
    }
   },
   {
-   "key": "wellcome-wellcome-discovery-awards",
+   "key": "wellcome-discovery-awards",
    "status": "verified",
    "title": "Wellcome Discovery Awards",
    "category": "grant_award",
    "subcategory": "Research funding — Established researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -355,7 +358,8 @@
    "category": "grant_award",
    "subcategory": "Research funding — Established researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -450,7 +454,8 @@
    "category": "grant_award",
    "subcategory": "Research funding — Mid-career researcher , Established researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -539,13 +544,14 @@
    "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set)."
   },
   {
-   "key": "wellcome-wellcome-accelerator-awards",
+   "key": "wellcome-accelerator-awards",
    "status": "unverified",
    "title": "Wellcome Accelerator Awards",
    "category": "grant_award",
    "subcategory": "Research funding — Early-career researcher , Mid-career researcher",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -640,7 +646,8 @@
    "category": "grant_award",
    "subcategory": "Research funding — Postgraduate training",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -735,7 +742,8 @@
    "category": "grant_award",
    "subcategory": "Research funding — Leading a research programme",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",
@@ -830,7 +838,8 @@
    "category": "grant_award",
    "subcategory": "Research funding — Leading a research programme , Postdoctoral research",
    "subjects": [
-    "health",
+    "medicine",
+    "public_health",
     "biology"
    ],
    "language": "en",

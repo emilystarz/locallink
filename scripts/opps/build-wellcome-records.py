@@ -33,7 +33,7 @@ for f in sorted(glob.glob(os.path.join(d, '*--link*.txt'))):
     k1 = next((k for k, l in enumerate(L) if l.startswith('Information you need to provide')), None)
     info = [l for l in L[k1 + 1: k1 + 25] if re.search(r'^(a |an |\d\. )?(letter|quote|checklist|letters|completed|CV|budget|copy)', l, re.I)] if k1 is not None else []
     platform = bool(re.search(r'Wellcome Funding platform|Apply for this scheme on the Wellcome Funding', t))
-    slug = src.rstrip('/').rsplit('/', 1)[-1]; key = ('wellcome-' + slug)[:80].rstrip('-')
+    slug = src.rstrip('/').rsplit('/', 1)[-1]; key = ('wellcome-' + re.sub(r'^wellcome-', '', slug))[:80].rstrip('-')
     why = []
     if not (rolling or fut): why.append('no open basis or future deadline (recruits through partner programmes or dates not set)')
     if not (amount or re.search(r'£\s?[\d,]+', t[:20000])): why.append('funding not stated')
@@ -45,7 +45,7 @@ for f in sorted(glob.glob(os.path.join(d, '*--link*.txt'))):
     lmic = bool(re.search(r'low- or middle-income', where, re.I))
     recs.append({
         'key': key, 'status': 'verified' if ok else 'unverified', 'title': f'Wellcome {title}' if not title.lower().startswith('wellcome') else title,
-        'category': 'grant_award', 'subcategory': (f'Research funding — {stage}' if stage else 'Research funding')[:80], 'subjects': ['health', 'biology'], 'language': 'en',
+        'category': 'grant_award', 'subcategory': (f'Research funding — {stage}' if stage else 'Research funding')[:80], 'subjects': ['medicine', 'public_health', 'biology'], 'language': 'en',
         'organization': {'name': 'Wellcome', 'website_url': 'https://wellcome.org/', 'country_code': 'GB', 'city': 'London'},
         'description': cut(f"Wellcome funding for {stage.lower() or 'researchers'}: {amount or 'costs as stated on the scheme page'}{' over ' + dur.lower() if dur and len(dur) < 80 else ''}. The administering organisation must be in: {where or 'see page'}.", 420),
         'country_code': 'GB', 'city': 'London', 'location_precision': 'country', 'mode': 'in_person', 'lat': 51.5246, 'lng': -0.1340, 'coverage_level': 'multi_country' if lmic else 'country',

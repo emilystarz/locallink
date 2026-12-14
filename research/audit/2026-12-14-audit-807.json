@@ -7246,7 +7246,7 @@
   },
   {
    "file": "research/opportunities/wellcome-01.json",
-   "key": "wellcome-wellcome-early-career-awards",
+   "key": "wellcome-early-career-awards",
    "title": "Wellcome Early-Career Awards",
    "applicant_type": "individual",
    "from": "verified",
@@ -7255,7 +7255,7 @@
   },
   {
    "file": "research/opportunities/wellcome-01.json",
-   "key": "wellcome-wellcome-career-development-awards",
+   "key": "wellcome-career-development-awards",
    "title": "Wellcome Career Development Awards",
    "applicant_type": "individual",
    "from": "verified",
@@ -7264,7 +7264,7 @@
   },
   {
    "file": "research/opportunities/wellcome-01.json",
-   "key": "wellcome-wellcome-discovery-awards",
+   "key": "wellcome-discovery-awards",
    "title": "Wellcome Discovery Awards",
    "applicant_type": "individual",
    "from": "verified",
