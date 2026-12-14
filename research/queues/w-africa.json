@@ -1,0 +1,35 @@
+{
+ "worker": "w-africa",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "nrf-za",
+   "name": "National Research Foundation South Africa",
+   "url": "https://www.nrf.ac.za/",
+   "family": "research council",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "sassa",
+   "name": "(services — not opportunities)",
+   "url": "https://www.sassa.gov.za/",
+   "family": "government",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}

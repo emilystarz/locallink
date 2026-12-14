@@ -1,0 +1,49 @@
+{
+ "worker": "w-latam",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "secihti",
+   "name": "SECIHTI Mexico convocatorias",
+   "url": "https://secihti.mx/convocatorias/",
+   "family": "research council",
+   "language": "es",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "amexcid",
+   "name": "AMEXCID becas para extranjeros",
+   "url": "https://www.gob.mx/amexcid",
+   "family": "scholarship body",
+   "language": "es",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "fundacion-carolina",
+   "name": "Fundación Carolina",
+   "url": "https://www.fundacioncarolina.es/",
+   "family": "scholarship body",
+   "language": "es",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}

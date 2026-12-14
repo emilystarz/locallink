@@ -3,7 +3,7 @@ Usage: python3 scripts/opps/count.py  → prints a summary and writes research/C
 import glob, json, collections
 KIND_SERVICE = {'service'}
 seen, rows = {}, []
-HAND = ('2026-12-opps-0',)
+HAND = ('2026-12-opps-0', '/w-')
 files = sorted(glob.glob('research/opportunities/*.json') + glob.glob('research/services/*.json'))
 for f in files:
     if f.endswith('-rejected.json') or 'queue' in f: continue

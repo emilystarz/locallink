@@ -1,0 +1,21 @@
+{
+ "worker": "w-mena-casia",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "turkiye-burslari",
+   "name": "Türkiye Bursları",
+   "url": "https://www.turkiyeburslari.gov.tr/",
+   "family": "scholarship body",
+   "language": "tr",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}

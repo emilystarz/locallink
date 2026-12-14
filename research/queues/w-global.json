@@ -1,0 +1,35 @@
+{
+ "worker": "w-global",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "owsd",
+   "name": "OWSD fellowships",
+   "url": "https://owsd.net/",
+   "family": "international org",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "gcgh",
+   "name": "Grand Challenges (Gates)",
+   "url": "https://gcgh.grandchallenges.org/",
+   "family": "foundation",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}

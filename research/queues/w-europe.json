@@ -1,0 +1,77 @@
+{
+ "worker": "w-europe",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "stipendium-hungaricum",
+   "name": "Stipendium Hungaricum",
+   "url": "https://stipendiumhungaricum.hu/",
+   "family": "scholarship body",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "rcn-norway",
+   "name": "Research Council of Norway",
+   "url": "https://www.forskningsradet.no/",
+   "family": "research council",
+   "language": "no",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "snsf",
+   "name": "SNSF",
+   "url": "https://www.snf.ch/",
+   "family": "research council",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "dfg",
+   "name": "DFG",
+   "url": "https://www.dfg.de/",
+   "family": "research council",
+   "language": "de",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "nwo",
+   "name": "NWO",
+   "url": "https://www.nwo.nl/",
+   "family": "research council",
+   "language": "nl",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}

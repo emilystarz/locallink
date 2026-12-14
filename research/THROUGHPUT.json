@@ -248,7 +248,40 @@
   {
    "commit_time": "2026-12-14T09:23:14-05:00",
    "verified": 815
+  },
+  {
+   "commit_time": "2026-12-14T15:20:04-05:00",
+   "verified": 815
   }
  ],
- "worker_queues": {}
+ "worker_queues": {
+  "w-global": {
+   "unexplored": 2
+  },
+  "w-europe": {
+   "unexplored": 5
+  },
+  "w-east-asia": {
+   "unexplored": 2
+  },
+  "w-africa": {
+   "unexplored": 2
+  },
+  "w-latam": {
+   "unexplored": 3
+  },
+  "w-terms": {},
+  "w-north-america-oceania": {},
+  "w-mena-casia": {
+   "unexplored": 1
+  },
+  "w-south-se-asia": {
+   "unexplored": 1
+  },
+  "w-summaries": {},
+  "coordinator": {
+   "searched": 16,
+   "not_usable": 12
+  }
+ }
 }

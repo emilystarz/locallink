@@ -2,7 +2,7 @@
 does (hand-researched records win), with audit outcomes excluded. Community services are exported separately.
 Writes research/import/verified-opportunities.json (+ .manifest.json with counts and a checksum)."""
 import glob, json, hashlib, collections, datetime, re
-HAND = ('2026-12-opps-0',)
+HAND = ('2026-12-opps-0', '/w-')
 seen = {}
 for f in sorted(glob.glob('research/opportunities/*.json')):
     if re.search(r'rejected|queue', f): continue

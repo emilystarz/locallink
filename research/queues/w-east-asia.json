@@ -1,0 +1,35 @@
+{
+ "worker": "w-east-asia",
+ "scope": "see research/WORKERS.md",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "jsps",
+   "name": "JSPS international fellowships",
+   "url": "https://www.jsps.go.jp/english/e-fellow/",
+   "family": "research council",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  },
+  {
+   "key": "anso",
+   "name": "ANSO / CAS scholarships",
+   "url": "https://www.anso.org.cn/",
+   "family": "scholarship body",
+   "language": "en",
+   "status": "unexplored",
+   "licence_note": "",
+   "robots_note": "",
+   "candidates_seen": 0,
+   "verified": 0,
+   "rejected": 0,
+   "notes": "seeded by coordinator"
+  }
+ ]
+}
