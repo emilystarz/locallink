@@ -1,0 +1,252 @@
+{
+ "batch": "2026-12-opps-05",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "Hand-verified opportunities for applicants from developing countries (TWAS).",
+ "listings": [
+  {
+   "key": "br-twas-fapesp-postdoc-2027",
+   "status": "verified",
+   "title": "TWAS–FAPESP Postdoctoral Fellowships for researchers from developing countries (São Paulo, Brazil, 2027)",
+   "category": "fellowship",
+   "subcategory": "Postdoctoral fellowship (submitted by a São Paulo supervisor)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "FAPESP and TWAS/UNESCO",
+    "website_url": "https://twas.org/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Postdoctoral fellowships of up to 12 months at host institutions in São Paulo State, Brazil, for researchers who are natives and permanent residents of developing countries, in natural, applied and social sciences. The candidate agrees a project with a FAPESP-funded supervisor from the published list, and the supervisor submits the proposal.",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Candidates must be natives and permanent residents of a developing country on the TWAS list, with no residence visa for Brazil or any developed country and not already in Brazil; hold a doctorate in natural, applied or social sciences obtained within the last 7 years; have acceptance from a supervisor at a São Paulo host institution; and have sufficient English. Supervisors must be investigators on an ongoing FAPESP grant valid until at least August 2027 (supervisor list published 1 December 2026).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "FAPESP postdoctoral fellowship (stipend and benefits under FAPESP postdoctoral rules) for up to 12 months in São Paulo; full financial terms in the call document.",
+   "availability": "open",
+   "deadline": "2027-04-01",
+   "recurrence": "temporary",
+   "time_commitment": "full_time",
+   "next_cycle": "Full proposals due 1 April 2027 (midnight Brasília time); results from August 2027.",
+   "application_url": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+   "website_url": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+   "source_url": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+   "checked_at": "2026-12-14",
+   "source_key": "official-pages",
+   "source_license": "Facts only from twas.org and fapesp.br (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Summary of the linked FAPESP research grant (English)",
+     "stage": "application"
+    },
+    {
+     "name": "Research project, max. 4 pages (English)",
+     "stage": "application"
+    },
+    {
+     "name": "Summary CV of the supervisor (English)",
+     "stage": "application"
+    },
+    {
+     "name": "Complete official PhD academic record (transcript)",
+     "stage": "application"
+    },
+    {
+     "name": "Statement from the director of the host institution (template in SAGe)",
+     "stage": "application"
+    },
+    {
+     "name": "Host institution infrastructure information (Annex II)",
+     "stage": "application"
+    },
+    {
+     "name": "Data management plan, max. 2 pages",
+     "stage": "application"
+    },
+    {
+     "name": "Statement of English proficiency signed by the supervisor",
+     "stage": "application"
+    },
+    {
+     "name": "Statement from the grant holder, if the supervisor is not the grant PI",
+     "stage": "application"
+    },
+    {
+     "name": "Certificate of PhD completion",
+     "stage": "after_selection"
+    }
+   ],
+   "application_steps": [
+    "Choose a supervisor from the list published on the TWAS/FAPESP call page (1 December 2026) and obtain a conditional acceptance letter.",
+    "Register in FAPESP's SAGe system (ORCID or full registration).",
+    "The supervisor submits the proposal in SAGe, naming you as beneficiary, by 1 April 2027."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+      "publisher": "TWAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligible nationalities",
+       "timeline",
+       "eligibility of candidates and supervisors",
+       "mandatory documents",
+       "submission route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "call document and deadline"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The candidate does not submit alone: the São Paulo supervisor submits in SAGe. The supervisor expression-of-interest stage closed on 1 November 2026; candidates now approach listed supervisors.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "cn-anso-cas-twas-phd-2027",
+   "status": "unverified",
+   "title": "ANSO–CAS–TWAS/UNESCO PhD Scholarship (China, 2027 intake)",
+   "category": "scholarship",
+   "subcategory": "PhD scholarship in China for nationals of developing countries",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "ANSO, Chinese Academy of Sciences and TWAS/UNESCO",
+    "website_url": "https://twas.org/",
+    "country_code": "CN",
+    "city": "Beijing"
+   },
+   "description": "Up to 40 PhD scholarships a year for nationals of developing countries to study at USTC or UCAS (Chinese Academy of Sciences): tuition waiver, monthly stipend of 6,000–7,000 CNY for up to 48 months, health insurance, and a travel allowance and one-time visa from TWAS/UNESCO.",
+   "country_code": "CN",
+   "city": "Beijing",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "students"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Nationals of developing countries in the South (TWAS list), not Chinese citizens, born on or after 1 January 1992, holding an MSc, proficient in English or Chinese, meeting USTC/UCAS admission criteria, and not already enrolled in a PhD in China.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Tuition waiver; stipend 6,000 or 7,000 CNY/month up to 48 months; health insurance; application fee waiver; travel allowance and one-time visa (TWAS/UNESCO).",
+   "availability": "open",
+   "deadline": "2027-02-28",
+   "recurrence": "annual",
+   "time_commitment": "full_time",
+   "next_cycle": "Opened 17 November 2026; applicants and referees by 28 February 2027 (Beijing time).",
+   "application_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+   "website_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+   "source_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+   "checked_at": "2026-12-14",
+   "source_key": "official-pages",
+   "source_license": "Facts only from twas.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "twas:anso-cas-twas-phd-2027",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Apply through the USTC or UCAS international admission system, choosing the CAS-ANSO Scholarship and ticking the ANSO-CAS-TWAS/UNESCO option."
+   ],
+   "verification_note": "Not verified: the application materials are listed only on the USTC and UCAS admission guideline pages, which were not read.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+      "publisher": "TWAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "coverage",
+       "dates",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Documents to be read from the USTC/UCAS guidelines."
+   }
+  }
+ ]
+}

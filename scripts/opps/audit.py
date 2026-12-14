@@ -23,7 +23,7 @@ if os.path.exists('/tmp/gg.json'):
     gg = {('grantsgov:' + r['key'].replace('grantsgov-', '')): r for r in json.load(open('/tmp/gg.json'))['listings']}
 LICENCE_OK = re.compile(r'public domain|CC BY|2011/833|facts?(?: only)?|LocalLink summary|Open Government Licence', re.I)
 PLACEHOLDER = re.compile(r'not yet checked|see the full announcement|not stated in the grants\.gov', re.I)
-HAND_FILES = ('2026-12-opps-01', '2026-12-opps-02', '2026-12-opps-03', '2026-12-opps-04')
+HAND_FILES = ('2026-12-opps-01', '2026-12-opps-02', '2026-12-opps-03', '2026-12-opps-04', '2026-12-opps-05')
 
 def norm(s): return re.sub(r'[^a-z0-9]+', ' ', (s or '').lower()).strip()
 
