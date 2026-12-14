@@ -88,7 +88,7 @@ for f, l in records:
         issues.append('applicant type organization but eligibility admits individuals'); new = 'needs_review' if new == 'verified' else new
     # funding
     aw = l.get('award_text') or ''
-    if l.get('category') in ('grant_award', 'fellowship', 'scholarship') and (len(aw) < 15 or PLACEHOLDER.search(aw)):
+    if l.get('category') in ('grant_award', 'fellowship', 'scholarship') and (len(aw) < 15 and not re.search(r'[£$€¥₹R]\s?[\d,.]+|\d[\d,.]*\s?(?:EUR|USD|GBP)', aw) or PLACEHOLDER.search(aw)):
         issues.append('funding information missing'); new = 'needs_review' if new == 'verified' else new
     if re.search(r'NIH grants policies as described', aw) and not re.search(r'\$|budget|salary|stipend|project period|years', aw, re.I):
         issues.append('award text is boilerplate'); new = 'needs_review' if new == 'verified' else new

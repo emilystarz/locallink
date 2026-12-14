@@ -50,7 +50,7 @@ for f in sorted(glob.glob(os.path.join(d, '*.txt'))):
                          ('Eligibility or declarations', r'declaration|evidence of eligibility|eligibility check')] if re.search(x[1], howto, re.I)]
     if ok and len(docs) < 2: ok = False; why.append('application contents not described')
     recs.append({
-        'key': re.sub(r'[^a-z0-9-]+', '-', f'uk-{slug}'.lower())[:120], 'status': 'verified' if ok else 'unverified', 'title': title[:300], 'category': 'grant_award',
+        'key': re.sub(r'-+', '-', re.sub(r'[^a-z0-9-]+', '-', f'uk-{slug}'.lower()))[:80].rstrip('-'), 'status': 'verified' if ok else 'unverified', 'title': title[:300], 'category': 'grant_award',
         'subcategory': 'UK government grant', 'subjects': ['general'], 'language': 'en',
         'organization': {'name': 'UK government (Find a grant)', 'website_url': 'https://www.find-government-grants.service.gov.uk/', 'country_code': 'GB', 'city': 'London'},
         'description': cut(summary, 400) if len(summary) > 80 else cut(sec(t, 'Summary', ['Eligibility']), 400),

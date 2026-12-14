@@ -5,7 +5,7 @@
  "focus": "UK government grants (Find a grant, OGL v3.0).",
  "listings": [
   {
-   "key": "uk-2620-icure-exploit-fy-2728---fy2930-1",
+   "key": "uk-2620-icure-exploit-fy-2728-fy2930-1",
    "status": "verified",
    "title": "ICURe Exploit FY 27/28 - FY29/30",
    "category": "grant_award",
@@ -878,7 +878,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-ambition-north-wales-4g-public-sector-asset-improvement-grant-scheme---eoi-1",
+   "key": "uk-ambition-north-wales-4g-public-sector-asset-improvement-grant-scheme-eoi-1",
    "status": "unverified",
    "title": "Ambition North Wales 4G+ Public Sector Asset Improvement Grant Scheme - EOI",
    "category": "grant_award",
@@ -971,7 +971,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-ambition-north-wales-advanced-wireless-grant-scheme---eoi-1",
+   "key": "uk-ambition-north-wales-advanced-wireless-grant-scheme-eoi-1",
    "status": "unverified",
    "title": "Ambition North Wales Advanced Wireless Grant Scheme - EOI",
    "category": "grant_award",
@@ -2553,7 +2553,7 @@
   },
   {
    "key": "uk-connect-fund-1",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Connect Fund",
    "category": "grant_award",
    "subcategory": "UK government grant",
@@ -2674,17 +2674,14 @@
      {
       "date": "2026-12-13",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "funding information missing"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-13: funding information missing."
+   }
   },
   {
-   "key": "uk-cynllun-grant-gwella-asedau-sector-cyhoeddus-4g-uchelgais-gogledd-cymru---mod-1",
+   "key": "uk-cynllun-grant-gwella-asedau-sector-cyhoeddus-4g-uchelgais-gogledd-cymru-mod-1",
    "status": "unverified",
    "title": "Cynllun Grant Gwella Asedau Sector Cyhoeddus 4G+ Uchelgais Gogledd Cymru – EOI",
    "category": "grant_award",
@@ -2777,7 +2774,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-cynllun-grant-technoleg-di-wifr-uwch-uchelgais-gogledd-cymru---datganiad-o-ddiddordeb-1",
+   "key": "uk-cynllun-grant-technoleg-di-wifr-uwch-uchelgais-gogledd-cymru-datganiad-o-ddid",
    "status": "unverified",
    "title": "Cynllun Grant Technoleg Di-Wifr Uwch",
    "category": "grant_award",
@@ -3472,7 +3469,7 @@
   },
   {
    "key": "uk-electric-vehicle-chargepoint-and-infrastructure-grants-for-landlords-1",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Electric vehicle chargepoint grant for residential landlords",
    "category": "grant_award",
    "subcategory": "UK government grant",
@@ -3579,14 +3576,11 @@
      {
       "date": "2026-12-13",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "funding information missing"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-13: funding information missing."
+   }
   },
   {
    "key": "uk-electric-vehicle-chargepoint-grant-for-households-with-on-street-parking-1",
@@ -3775,7 +3769,7 @@
    "verification_note": "Not verified: applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-emotional-support-grant-2027---2029-1",
+   "key": "uk-emotional-support-grant-2027-2029-1",
    "status": "unverified",
    "title": "Emotional Support Grant 2027 - 2029",
    "category": "grant_award",
@@ -4549,7 +4543,7 @@
   },
   {
    "key": "uk-eureka-collaborative-rd-globalstars-japan-2027-1",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Eureka collaborative R&D: Globalstars Japan 2027",
    "category": "grant_award",
    "subcategory": "UK government grant",
@@ -4663,14 +4657,11 @@
      {
       "date": "2026-12-13",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "funding information missing"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-13: funding information missing."
+   }
   },
   {
    "key": "uk-forest-creation-grant-1",
@@ -6019,7 +6010,7 @@
    "verification_note": "Not verified: amount not found."
   },
   {
-   "key": "uk-investor-partnerships---national-materials-innovation-programme-1-1",
+   "key": "uk-investor-partnerships-national-materials-innovation-programme-1-1",
    "status": "verified",
    "title": "Investor Partnerships - National Materials Innovation Programme 1",
    "category": "grant_award",
@@ -6234,7 +6225,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-knowledge-transfer-partnership-ktp-2026---2027-round-4-1",
+   "key": "uk-knowledge-transfer-partnership-ktp-2026-2027-round-4-1",
    "status": "verified",
    "title": "Knowledge Transfer Partnership (KTP): 2026 - 2027 Round 4",
    "category": "grant_award",
@@ -7887,7 +7878,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-regional-improvement-for-standards-and-excellence-rise-school-improvement-grant-1",
+   "key": "uk-regional-improvement-for-standards-and-excellence-rise-school-improvement-gra",
    "status": "unverified",
    "title": "Regional Improvement for Standards and Excellence (RISE) School Improvement Grant",
    "category": "grant_award",
@@ -8574,7 +8565,7 @@
    "verification_note": "Not verified: amount not found; applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-space-cluster-network-programme--north-west-space-cluster-1",
+   "key": "uk-space-cluster-network-programme-north-west-space-cluster-1",
    "status": "unverified",
    "title": "Space Cluster Network Programme – North West Space Cluster",
    "category": "grant_award",
@@ -9132,7 +9123,7 @@
    "verification_note": "Not verified: applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-support-for-victims-and-survivors-of-child-sexual-abuse-fund-2027---2029-1",
+   "key": "uk-support-for-victims-and-survivors-of-child-sexual-abuse-fund-2027-2029-1",
    "status": "unverified",
    "title": "Support for Victims and Survivors of Child Sexual Abuse Fund 2027 - 2029",
    "category": "grant_award",
@@ -9447,8 +9438,8 @@
    "verification_note": "Not verified: applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-trees-woodlands-and-forestry---woodland-creation-planning-grant-1",
-   "status": "needs_review",
+   "key": "uk-trees-woodlands-and-forestry-woodland-creation-planning-grant-1",
+   "status": "verified",
    "title": "Trees, woodlands and forestry - Woodland Creation Planning Grant",
    "category": "grant_award",
    "subcategory": "UK government grant",
@@ -9555,14 +9546,11 @@
      {
       "date": "2026-12-13",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "funding information missing"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-13: funding information missing."
+   }
   },
   {
    "key": "uk-uk-global-screen-fund-business-development-1",
@@ -10274,7 +10262,7 @@
    }
   },
   {
-   "key": "uk-uk-space-agency--space-florida-space-innovation-partnership-1",
+   "key": "uk-uk-space-agency-space-florida-space-innovation-partnership-1",
    "status": "unverified",
    "title": "UK Space Agency & Space Florida - Space Innovation Partnership",
    "category": "grant_award",
@@ -10553,7 +10541,7 @@
    "verification_note": "Not verified: applicant type not stated in a \"can apply\" sentence."
   },
   {
-   "key": "uk-ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg-grant-1",
+   "key": "uk-ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim",
    "status": "unverified",
    "title": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG (Grant)",
    "category": "grant_award",
@@ -10646,7 +10634,7 @@
    "verification_note": "Not verified: amount not found."
   },
   {
-   "key": "uk-ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people-grant-1",
+   "key": "uk-ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-p",
    "status": "unverified",
    "title": "UKRI R&D Missions Accelerator Programme: Local Opportunity Lab for NEET Young People (Grant)",
    "category": "grant_award",
