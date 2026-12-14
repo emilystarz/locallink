@@ -1,0 +1,103 @@
+{
+ "batch": "minciencias-01",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "Colombia: convocatorias de Minciencias (español).",
+ "listings": [
+  {
+   "key": "co-minciencias-convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+   "status": "unverified",
+   "title": "Convocatoria Fortalecimiento De Capacidades Nacionales Para La Soberanía Sanitaria De Colombia",
+   "category": "grant_award",
+   "subcategory": "Convocatoria nacional de CTeI (Colombia)",
+   "subjects": [
+    "general"
+   ],
+   "language": "es",
+   "organization": {
+    "name": "Ministerio de Ciencia, Tecnología e Innovación (Minciencias)",
+    "website_url": "https://minciencias.gov.co/",
+    "country_code": "CO",
+    "city": "Bogotá"
+   },
+   "description": "Convocatoria  de Minciencias. Impulsar la investigación, el desarrollo y la innovación en salud para fortalecer las capacidades locales y territoriales, ampliar la disponibilidad de conocimientos, tecnologías y servicios innovadores, y consolidar la soberanía sanitaria del país mediante la promoción de soluciones que respondan a las necesidades en salud de la población.",
+   "country_code": "CO",
+   "city": "Bogotá",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 4.711,
+   "lng": -74.0721,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "CO"
+   ],
+   "international_applicants": "no",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Las propuestas deberán presentarse a través de una alianza estratégica conformada por una (1) entidad ejecutora y una (1) entidad coejecutora. La entidad ejecutora deberá contar con al menos un grupo de investigación reconocido por el Ministerio de Ciencia, Tecnología e Innovación. Con el fin de fortalecer la calidad científica de la propuesta, la alianza deberá integrar al menos un grupo de investigación clasificado en categoría A1, A, B o C, conforme a lo establecido en la Convocatoria 957 de 2025. Dicha clasificación deberá corresponder a la naturaleza de la línea temática y a las capacidades requeridas para el desarrollo del proyecto, y deberá encontrarse vigente en el GrupLAC al cierre de la convocatoria.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Recursos disponibles: $109.000.000.000 (COP, total de la convocatoria)",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": null,
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Apertura 2026-07-15; ",
+   "application_url": "https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+   "website_url": "https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+   "source_url": "https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+   "checked_at": "2026-12-14",
+   "source_key": "minciencias",
+   "source_license": "Hechos tomados de minciencias.gov.co; resumen propio de LocalLink (sin texto copiado)",
+   "checklist_type": "grant",
+   "external_id": "minciencias:https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Leer los términos de referencia y anexos publicados en la página de la convocatoria.",
+    "Presentar la propuesta por el medio indicado en los términos de referencia antes del cierre."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+    "process": "rules:minciencias 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://minciencias.gov.co/convocatorias/programa-y-proyectos-ctei/convocatoria-fortalecimiento-capacidades-nacionales-para-la",
+      "publisher": "Minciencias",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "estado",
+       "cronograma (apertura y cierre)",
+       "dirigida a",
+       "recursos",
+       "anexos"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial de la convocatoria leída en español."
+   },
+   "verification_note": "No verificado: fecha de cierre no encontrada."
+  }
+ ]
+}
