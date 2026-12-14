@@ -1,0 +1,111 @@
+# source: https://ised-isde.canada.ca/robots.txt
+# fetched: 2026-12-14T12:12:00Z
+User-agent: Slurp
+Crawl-delay: 5
+
+User-agent: dotbot
+Crawl-delay: 10
+
+User-agent: Lucidworks-Anda
+Crawl-delay: 5
+
+### OCA Consumer Hub
+# CSS, JS, Images
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.css$
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.css?
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.js$
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.js?
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.gif
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.jpg
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.jpeg
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.png
+Allow: /bureau-consommation-carrefour-consommateurs/core/*.svg
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.css$
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.css?
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.js$
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.js?
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.gif
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.jpg
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.jpeg
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.png
+Allow: /bureau-consommation-carrefour-consommateurs/profiles/*.svg
+# Directories
+Disallow: /bureau-consommation-carrefour-consommateurs/core/
+Disallow: /bureau-consommation-carrefour-consommateurs/profiles/
+# Files
+Disallow: /bureau-consommation-carrefour-consommateurs/README.txt
+Disallow: /bureau-consommation-carrefour-consommateurs/web.config
+# Paths (clean URLs)
+Disallow: /bureau-consommation-carrefour-consommateurs/admin/
+Disallow: /bureau-consommation-carrefour-consommateurs/comment/reply/
+Disallow: /bureau-consommation-carrefour-consommateurs/filter/tips
+Disallow: /bureau-consommation-carrefour-consommateurs/node/add/
+Disallow: /bureau-consommation-carrefour-consommateurs/search/
+Disallow: /bureau-consommation-carrefour-consommateurs/user/register/
+Disallow: /bureau-consommation-carrefour-consommateurs/user/password/
+Disallow: /bureau-consommation-carrefour-consommateurs/user/login/
+Disallow: /bureau-consommation-carrefour-consommateurs/user/logout/
+Disallow: /bureau-consommation-carrefour-consommateurs/taxonomy/term/*
+Disallow: /bureau-consommation-carrefour-consommateurs/en/taxonomy/term/*
+Disallow: /bureau-consommation-carrefour-consommateurs/fr/taxonomy/term/*
+Disallow: /bureau-consommation-carrefour-consommateurs/search-facet/*
+Disallow: /bureau-consommation-carrefour-consommateurs/node/*
+Disallow: /bureau-consommation-carrefour-consommateurs/en/node/*
+Disallow: /bureau-consommation-carrefour-consommateurs/fr/node/*
+Disallow: /bureau-consommation-carrefour-consommateurs/complaint-link/*
+Disallow: /bureau-consommation-carrefour-consommateurs/en/complaint-link/*
+Disallow: /bureau-consommation-carrefour-consommateurs/fr/complaint-link/*
+Disallow: /bureau-consommation-carrefour-consommateurs/info-link/*
+Disallow: /bureau-consommation-carrefour-consommateurs/en/info-link/*
+Disallow: /bureau-consommation-carrefour-consommateurs/fr/info-link/*
+
+User-agent: *
+# CSS, JS, Images
+Allow: /office-consumer-affairs-consumer-hub/core/*.css$
+Allow: /office-consumer-affairs-consumer-hub/core/*.css?
+Allow: /office-consumer-affairs-consumer-hub/core/*.js$
+Allow: /office-consumer-affairs-consumer-hub/core/*.js?
+Allow: /office-consumer-affairs-consumer-hub/core/*.gif
+Allow: /office-consumer-affairs-consumer-hub/core/*.jpg
+Allow: /office-consumer-affairs-consumer-hub/core/*.jpeg
+Allow: /office-consumer-affairs-consumer-hub/core/*.png
+Allow: /office-consumer-affairs-consumer-hub/core/*.svg
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.css$
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.css?
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.js$
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.js?
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.gif
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.jpg
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.jpeg
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.png
+Allow: /office-consumer-affairs-consumer-hub/profiles/*.svg
+# Directories
+Disallow: /office-consumer-affairs-consumer-hub/core/
+Disallow: /office-consumer-affairs-consumer-hub/profiles/
+# Files
+Disallow: /office-consumer-affairs-consumer-hub/README.txt
+Disallow: /office-consumer-affairs-consumer-hub/web.config
+# Paths (clean URLs)
+Disallow: /office-consumer-affairs-consumer-hub/admin/
+Disallow: /office-consumer-affairs-consumer-hub/comment/reply/
+Disallow: /office-consumer-affairs-consumer-hub/filter/tips
+Disallow: /office-consumer-affairs-consumer-hub/node/add/
+Disallow: /office-consumer-affairs-consumer-hub/search/
+Disallow: /office-consumer-affairs-consumer-hub/user/register/
+Disallow: /office-consumer-affairs-consumer-hub/user/password/
+Disallow: /office-consumer-affairs-consumer-hub/user/login/
+Disallow: /office-consumer-affairs-consumer-hub/user/logout/
+Disallow: /office-consumer-affairs-consumer-hub/taxonomy/term/*
+Disallow: /office-consumer-affairs-consumer-hub/en/taxonomy/term/*
+Disallow: /office-consumer-affairs-consumer-hub/fr/taxonomy/term/*
+Disallow: /office-consumer-affairs-consumer-hub/search-facet/*
+Disallow: /office-consumer-affairs-consumer-hub/node/*
+Disallow: /office-consumer-affairs-consumer-hub/en/node/*
+Disallow: /office-consumer-affairs-consumer-hub/fr/node/*
+Disallow: /office-consumer-affairs-consumer-hub/complaint-link/*
+Disallow: /office-consumer-affairs-consumer-hub/en/complaint-link/*
+Disallow: /office-consumer-affairs-consumer-hub/fr/complaint-link/*
+Disallow: /office-consumer-affairs-consumer-hub/info-link/*
+Disallow: /office-consumer-affairs-consumer-hub/en/info-link/*
+Disallow: /office-consumer-affairs-consumer-hub/fr/info-link/*
+### /OCA Consumer Hub

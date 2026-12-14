@@ -1,0 +1,7 @@
+# source: https://www2.daad.de/robots.txt
+# fetched: 2026-12-14T12:11:56Z
+   403 Forbidden 
+Request forbidden by administrative rules.
+  
+
+
