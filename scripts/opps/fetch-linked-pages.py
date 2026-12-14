@@ -1,0 +1,43 @@
+"""For each listed official page, stages the page and the pages it links to with an apply/guidelines link, as text.
+Read-only; robots.txt of every host respected; 1 request/second; at most 3 linked pages per source page.
+Usage: python3 fetch-linked-pages.py <urls.txt> <anchor-regex> <out.tar.gz>"""
+import html, io, re, sys, tarfile, time, urllib.parse, urllib.request, urllib.robotparser
+lst, arx, out = sys.argv[1:4]
+UA = 'LocalLink research (github.com/emilystarz/locallink)'; RP = {}
+def allowed(u):
+    b = '{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(u))
+    if b not in RP:
+        rp = urllib.robotparser.RobotFileParser(b + '/robots.txt')
+        try: rp.read()
+        except Exception: rp = None   # unreadable robots.txt: do not fetch that host
+        RP[b] = rp
+    return RP[b] is not None and RP[b].can_fetch(UA, u)
+def get(u):
+    if not allowed(u): raise Exception('robots disallow or unreadable')
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60)
+    if 'pdf' in (r.headers.get('Content-Type') or ''): raise Exception('pdf skipped')
+    return r.geturl(), r.read().decode('utf-8', 'ignore')
+def text(h):
+    h = re.sub(r'(?is)<(script|style|noscript|svg|header|footer|nav)[^>]*>.*?</\1>', ' ', h)
+    h = re.sub(r'(?i)<(br|/p|/div|/h\d|/li|/tr|/dt|/dd|/th|/td|h\d[^>]*)>', '\n', h)
+    return re.sub(r'\n\s*\n+', '\n', re.sub(r'[ \t\r\f\v]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))))
+def add(tf, name, src, body):
+    b = f'# source: {src}\n# fetched: {time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}\n{body}'.encode()
+    ti = tarfile.TarInfo(name); ti.size = len(b); tf.addfile(ti, io.BytesIO(b))
+tf = tarfile.open(out, 'w:gz'); n = m = 0
+for u in [l.strip() for l in open(lst) if l.strip()]:
+    slug = re.sub(r'[^a-z0-9-]+', '-', urllib.parse.urlparse(u).path.lower()).strip('-')[:110]
+    try: final, h = get(u)
+    except Exception as e: print('fail', u, e); time.sleep(1); continue
+    add(tf, f'{slug}.txt', u, text(h)); n += 1; time.sleep(1)
+    links = []
+    for href, a in re.findall(r'(?is)<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h):
+        a = re.sub(r'<[^>]+>|\s+', ' ', html.unescape(a)).strip()
+        if re.search(arx, a, re.I):
+            v = urllib.parse.urljoin(final, html.unescape(href))
+            if v.startswith('https://') and v != final and v not in links: links.append(v)
+    for i, v in enumerate(links[:3]):
+        try: f2, h2 = get(v); add(tf, f'{slug}--link{i}.txt', f2, f'# linked-from: {u}\n# anchor-target: {v}\n' + text(h2)); m += 1
+        except Exception as e: print('link fail', v, e)
+        time.sleep(1)
+tf.close(); print('pages', n, 'linked pages', m)

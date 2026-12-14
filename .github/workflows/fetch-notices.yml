@@ -16,7 +16,7 @@ concurrency: staging-fetch-notices
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v7
       - run: git fetch -q origin research-staging && git show origin/research-staging:staging/grantsgov.json > /tmp/gg.json
@@ -24,6 +24,7 @@ jobs:
       - run: |
           if [ '${{ inputs.pattern }}' = 'nih-active' ]; then python3 scripts/opps/fetch-nih-active.py "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
           elif case '${{ inputs.pattern }}' in sitemap\|*) true;; *) false;; esac; then P='${{ inputs.pattern }}'; P="${P#sitemap|}"; python3 scripts/opps/fetch-sitemap-pages.py "${P%%|*}" "${P#*|}" "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
+          elif case '${{ inputs.pattern }}' in linked\|*) true;; *) false;; esac; then P='${{ inputs.pattern }}'; P="${P#linked|}"; python3 scripts/opps/fetch-linked-pages.py "${P%%|*}" "${P#*|}" "/tmp/${{ inputs.name }}.tar.gz" | tail -40 | tee -a "$GITHUB_STEP_SUMMARY";
           elif [ '${{ inputs.pattern }}' = 'uk-find-a-grant' ]; then python3 scripts/opps/fetch-uk-find-a-grant.py "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
           elif [ '${{ inputs.pattern }}' = 'grantsgov-nofos' ]; then python3 scripts/opps/fetch-grantsgov-nofos.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" | tail -30 | tee -a "$GITHUB_STEP_SUMMARY";
           else python3 scripts/opps/fetch-notice-pages.py /tmp/gg.json "/tmp/${{ inputs.name }}.tar.gz" '${{ inputs.pattern }}' | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"; fi
