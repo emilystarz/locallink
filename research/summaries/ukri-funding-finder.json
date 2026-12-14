@@ -84,5 +84,205 @@
   "eligibility": "Only for researchers already supported by BBSRC: the project lead must hold a current BBSRC grant (the traveller can be someone else on it), with at least six months remaining. Students are not eligible. Only travel and subsistence are covered. Apply at least eight weeks before the trip.",
   "written_at": "2026-12-14",
   "written_by": "w-summaries"
+ },
+ "ukri-bbsrc-new-investigator-award-applicant-led-mode": {
+  "award_text": "Up to £2 million (full economic cost); BBSRC pays 80%",
+  "description": "BBSRC grant that gives newly appointed lecturers, institute researchers and fellows their first major funding to lead bioscience research in any area BBSRC covers. Projects can cost up to £2 million (full economic cost) and run for up to five years; applications are taken at any time.",
+  "eligibility": "The lead must be based at a UK research organisation eligible for BBSRC funding and must not have previously led competitively won funding that paid for research staff (start-up support from the employer does not count). Only one new investigator bid may be under review at a time. People based overseas or in businesses can join only as project partners. BBSRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-bbsrc-standard-research-grant-applicant-led-mode": {
+  "award_text": "Up to £2 million (full economic cost); BBSRC pays 80%",
+  "description": "BBSRC's main grant for researcher-led bioscience projects on plants, microbes, animals, humans, and research tools and technologies. Projects can cost up to £2 million (full economic cost) and last up to five years; there is no closing date.",
+  "eligibility": "Open to applicants based at UK research organisations eligible for BBSRC funding, who must also meet BBSRC's individual eligibility rules. Researchers based overseas or in businesses cannot apply but may take part as project partners with a statement of support. BBSRC pays 80% of full economic cost and the host organisation covers the remainder.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-centres-of-excellence-for-regulatory-science-and-innovation": {
+  "description": "MRC-led funding, with the MHRA and the Office for Life Sciences, to set up Centres of Excellence for Regulatory Science and Innovation (CERSI). Around four centres, one per theme, can each receive up to £5 million over five years from a £20 million fund, starting 1 April 2027.",
+  "eligibility": "A single UK research organisation eligible for MRC funding, or a partnership of eligible organisations, may apply, with one project lead based in the UK. Staff of businesses and charities cannot lead or co-lead unless their body is an approved independent research organisation; they can be partners. Overseas researchers may be international co-leads. Applicants must contact the MHRA first. UKRI usually pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-collaboration-for-a-sustainable-future-coordinating-groups": {
+  "award_text": "£10,000 to £100,000 (100% of full economic cost)",
+  "description": "Research England funding for groups that bring English universities and colleges together to identify obstacles to working jointly and share practical answers in accessible outputs. It does not fund research itself. Awards of £10,000 to £100,000 for up to 12 months, paid at 100% of full economic cost.",
+  "eligibility": "For coordinating groups that enable joint working across several English higher education providers, such as sector alliances, associations, non-profits or groups formed for this call. Groups covering only one provider, and collaborative research projects, are not eligible. The applying organisation must be eligible for UKRI funding or complete a due diligence form.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-collaboration-for-a-sustainable-future-pilots-uk-seed-funding": {
+  "award_text": "England pilots £100,000 to £1 million; cross-UK seed £1 million to £5 million",
+  "description": "Research England funding for universities to test new forms of collaboration between institutions. It has two strands: England-only pilots worth £100,000 to £1 million each, and UK-wide seed funding of £1 million to £5 million each, from a £19 million total. Not a research grant.",
+  "eligibility": "Must be led by a higher education provider and involve at least two providers. England pilots are for providers registered with the Office for Students in the approved (fee cap) category; the cross-UK strand also admits eligible providers in Wales, Scotland and Northern Ireland. Single-provider changes and research projects are not eligible. Funding covers 100% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-doctoral-focal-award-chemical-threat-reduction": {
+  "description": "EPSRC-led doctoral training award in chemical threat reduction, linked to UK defence, health and security needs. One award of up to £11.7 million funds about 40 to 50 PhD students in up to three cohorts over 78 months from 1 April 2027.",
+  "eligibility": "Universities, research council institutes, eligible independent research organisations, Catapults and public sector research establishments may apply; the bid must include a degree-awarding organisation. One lead bid per organisation, and an intent-to-submit survey was required first. Funded students must pay UK home fees, and all involved need BPSS security checks. Private partners are expected to add at least £1.25 per £1 from UKRI.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-engineering-biology-programme-foundational-technology-hubs": {
+  "description": "UKRI funding for large interdisciplinary hubs that build engineering biology tools and platforms and ease bottlenecks in the design-build-test-learn cycle. Hubs can cost up to £12 million (full economic cost) over up to five years, starting by 15 November 2027.",
+  "eligibility": "The lead must be based at a UK organisation eligible for UKRI funding, with its backing, and live in the UK for the project. Overseas organisations and businesses cannot lead or co-lead, though businesses are encouraged as partners. Each hub needs at least one co-lead from economic or social science, plus end-user partners and an advisory board. A person may lead only one bid. UKRI pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-engineering-biology-programme-mission-hubs": {
+  "description": "UKRI funding for applied engineering biology hubs, each focused on a mission that tackles an industrial or societal problem. Hubs can cost up to £15 million (full economic cost) over up to five years, with grants starting by 15 November 2027.",
+  "eligibility": "The lead must be based at a UK organisation eligible for UKRI funding and live in the UK for the project; overseas organisations and businesses cannot lead or co-lead. Each bid needs at least one industry partner, private-sector cash equal to at least 20% of UKRI's share, a co-lead from economic or social science and an independent advisory board. One lead bid per person. UKRI pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-epsrc-strategic-infrastructure-outlines-september-2026": {
+  "description": "EPSRC funding for strategic research equipment that strengthens UK research capability. Route one pays for buying and installing new equipment costing at least £400,000; route two, by invitation only, supports resources for existing kit. Bids are batched in periods rather than tied to one closing date.",
+  "eligibility": "The host must be a UK research organisation eligible for EPSRC funding, and the lead must meet UKRI individual eligibility rules; research technical professionals may lead. Each institution may send at most three bids per batching period. Route two needs prior agreement from an EPSRC theme lead. Capital costs can be funded at up to 100%, other costs at 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-esrc-applicant-led-explore-awards": {
+  "award_text": "£300,000 to £2 million (full economic cost); ESRC pays 80%",
+  "description": "ESRC funding for bold, curiosity-driven social science that stretches disciplinary, methodological or conceptual limits. Projects cost £300,000 to £2 million (full economic cost) and can last up to 60 months. Applications are accepted at any time.",
+  "eligibility": "Researchers at any career stage may apply, alone or as a core team of up to four (one lead and up to three co-leads). The lead must be based at a UK research organisation eligible for ESRC funding, and social science must make up more than half of the work. International co-leads and UK business, third sector or government co-leads are allowed. ESRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-esrc-applicant-led-grow-awards": {
+  "award_text": "£100,000 to £500,000 (full economic cost); ESRC pays 80%",
+  "description": "ESRC awards that help individual social scientists develop their careers, for example by gaining new skills, becoming independent, moving into a new field or learning advanced methods. Projects cost £100,000 to £500,000 (full economic cost) and last 18 to 60 months; no closing date.",
+  "eligibility": "The lead can be at any career stage and must be based at a UK research organisation eligible for ESRC funding. Social science must account for more than half of the work. Co-leads based abroad, or in UK businesses, charities or government, may join. ESRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-esrc-responsive-mode-ukri-sbe-lead-agency-round-two": {
+  "award_text": "£350,000 to £1 million (UK full economic cost); ESRC pays 80%",
+  "description": "Route for joint UK and US social science projects funded by ESRC and NSF-SBE through a single review. The UK share costs £350,000 to £1 million (full economic cost), for up to 60 months. The official page lists this route as paused until further notice.",
+  "eligibility": "The UK lead must be at an organisation eligible for ESRC funding, meet UKRI rules and hold a doctorate or equivalent experience. US researchers join as international co-leads and must be eligible for NSF-SBE support. An expression of interest comes first. ESRC pays 80% of the UK full economic cost; NSF-SBE funds the US side.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-esrc-responsive-mode-working-with-brazilian-researchers-round-two": {
+  "award_text": "£350,000 to £1 million (UK full economic cost); ESRC pays 80%",
+  "description": "Joint ESRC and FAPESP funding for social science projects run by UK teams with researchers in São Paulo state, Brazil. The UK share costs £350,000 to £1 million (full economic cost), for up to 60 months. There is no closing date.",
+  "eligibility": "The UK lead, at any career stage, must be at an organisation eligible for ESRC funding for the whole grant; leads outside the UK are not accepted. São Paulo partners must be at an eligible public or non-profit higher education or research body, confirm eligibility with FAPESP and join as international co-leads. The proposal goes to FAPESP first. ESRC pays 80% of UK full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-esrc-responsive-mode-working-with-luxembourg-researchers-round-two": {
+  "award_text": "£350,000 to £1 million (UK full economic cost); ESRC pays 80%",
+  "description": "Joint ESRC and FNR funding for social science projects carried out by UK teams with researchers in Luxembourg. The UK share costs £350,000 to £1 million (full economic cost), for up to 60 months; applications are accepted at any time.",
+  "eligibility": "The UK lead, at any career stage, must be at a UK research organisation eligible for ESRC funding; leads outside the UK are not accepted. Luxembourg partners must be at an FNR-eligible institution, such as the University of Luxembourg or a public research centre, and submit to FNR within seven days of the UKRI bid. ESRC pays 80% of UK full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-experimental-medicine-to-define-mechanisms-of-gambling-disorder": {
+  "description": "MRC funding for experimental medicine studies in people that investigate the biological and psychosocial causes of gambling disorder. Grants of up to £3 million (full economic cost) for up to three years, from a £10 million fund; this is the first stage of a two-stage process.",
+  "eligibility": "The lead must be based at a UK research organisation eligible for MRC funding; overseas researchers can join only as international co-leads. Early-career researchers may apply via a new investigator route. Studies must include an experimental intervention or challenge in humans. The gambling industry cannot fund or co-fund the work, and a declaration of interests is required. MRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-growth-roundtable": {
+  "description": "ESRC-led funding for one applied policy research programme on how regulation and institutions affect investment and growth, especially through AI and other technologies. A single award of up to £2.95 million for up to 36 months, including a fund for commissioning small projects; start by 1 April 2027.",
+  "eligibility": "Open to organisations eligible for UKRI funding, and also to charities, NGOs, government departments, social enterprises and colleges, which go through extra checks. The lead must meet UKRI individual rules; overseas researchers can be international co-leads. One project lead per bid. UKRI pays 80% of full economic cost, up to the cap.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-international-placement-scheme-2027": {
+  "award_text": "£3,927 to £18,500 per placement",
+  "description": "AHRC-funded research placements of two to five months at partner institutions abroad, including major libraries and museums in the US, Japan, China and South Africa. Awards of about £3,900 to £18,500 cover travel, visa and monthly living costs; total fund £391,074.",
+  "eligibility": "Open to current AHRC-funded PhD students (the placement must fit within their funded period) and to early-career arts and humanities researchers with a doctorate or equivalent experience, employed at an eligible UK research organisation. Research must fall within AHRC's subject areas. Students need approval from their organisation and supervisor; early-career staff need their head of department's approval.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-is8-life-sciences-uk-first-in-disease-accelerator-networks-ukfan": {
+  "award_text": "£3 million to £5 million; UKRI pays 80% of full economic cost",
+  "description": "UKRI funding to set up UK First-in-Disease Accelerator Networks that move life sciences innovations quickly towards clinical proof of concept. Awards of £3 million to £5 million over three years from a £25 million fund, in areas such as therapeutics, diagnostics, digital health, advanced therapies and rare diseases.",
+  "eligibility": "UK-based organisations can lead, including universities, accelerators, Catapults, NHS bodies, SMEs, charities and public bodies; for-profit applicants must contact UKRI first. Overseas organisations and individuals are not eligible. Each network needs several eligible organisations, at least one industry partner and partner contributions. UKRI pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-mathematical-sciences-early-independence-fellowship": {
+  "award_text": "Up to £1.25 million (full economic cost); EPSRC pays 80%",
+  "description": "EPSRC fellowship that helps postdoctoral mathematical scientists become independent research leaders. It can cost up to £1.25 million (full economic cost) over up to five years, with part-time options; around four are expected each year. Bids are reviewed in two batches a year (30 April and 30 September).",
+  "eligibility": "Applicants need a PhD and postdoctoral experience (or equivalent) and early signs of research leadership; there is no limit on years since the PhD. Any nationality may apply, but the fellowship must be hosted by a UK research organisation eligible for EPSRC funding. Established academics and those who already hold a similar fellowship, or have led grants supervising research staff, are not eligible.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-mathematical-sciences-small-grants": {
+  "award_text": "£10,000 to £80,000 (up to £100,000 full economic cost); EPSRC pays 80%",
+  "description": "EPSRC small grants for short, original research projects in the mathematical sciences, lasting up to 12 months. Awards range from £10,000 to £80,000 (up to £100,000 full economic cost), from a budget of about £2 million a year. Networking or impact-only work is not funded.",
+  "eligibility": "Standard EPSRC eligibility applies and any eligible UK research organisation can host. Interdisciplinary projects are accepted if most of the work is mathematical sciences. Leads and co-leads may hold only one of these grants at a time. A Norway-based international co-lead is allowed. EPSRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-mid-range-equipment-for-biosciences-research-alert-2026": {
+  "award_text": "£200,000 to £1.5 million (100% of full economic cost)",
+  "description": "BBSRC grants for a single item of mid-range equipment, or a linked pipeline or platform, for bioscience research. Awards are £200,000 to £1.5 million, funded at 100% of full economic cost, from an indicative £13 million budget; the purchase must start by 3 August 2027.",
+  "eligibility": "The lead must be based at a UK research organisation eligible for BBSRC funding. Each person may lead one bid, and each organisation may submit at most three. Research technical professionals are especially encouraged to lead or co-lead. Researchers based abroad cannot apply but may be partners. Contact BBSRC first if the equipment is a pipeline or platform.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-mrc-centre-of-research-excellence-round-five": {
+  "description": "MRC outline stage for Centres of Research Excellence (CoREs) that take on complex, interdisciplinary health problems. A centre can receive up to £26.25 million (full economic cost) for its first seven years and may run up to 14 years; one or two are funded each year from a £50 million pot.",
+  "eligibility": "The lead must be based at a UK research organisation eligible for MRC funding and belong to the proposed leadership team. Each organisation may submit only one outline as lead in this round. Businesses, charities and overseas organisations cannot lead (two MRC units in Africa are exceptions); overseas researchers can be international co-leads. MRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-national-research-and-training-hub-electromagnetic-environment": {
+  "description": "EPSRC and MOD funding for one national hub combining research and doctoral training in electromagnetic environment skills for UK defence and security. Up to £14.4 million in total (a research grant up to £8 million plus training up to £6.4 million) for 78 months from 1 April 2027, training 30 PhD students.",
+  "eligibility": "Universities, research council institutes, eligible independent research organisations, Catapults and public sector research establishments may apply; the consortium must include a degree-awarding body. One lead bid per organisation, and the lead must host at least one student per intake after completing an intent-to-submit survey. Studentships are for UK home-fee students. Partners should add at least £1.25 per £1 from UKRI.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-nerc-urgency-funding-open": {
+  "award_text": "Up to £100,000 (full economic cost); NERC pays 80%",
+  "description": "NERC rapid-response grants for studying short-lived environmental events, such as earthquakes, floods, droughts or brief ecosystem changes, before the chance is lost. Projects can cost up to £100,000 (full economic cost) and last up to one year. Applications are accepted at any time.",
+  "eligibility": "The lead and co-leads must be based at a UK research organisation eligible for NERC funding. Anyone who led or co-led another full bid to this scheme in the past two years cannot be named. An outline is due within four weeks of the event starting. Overseas organisations are not funded, except some costs of a Norway-based co-lead. NERC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-open-source-semiconductor-security-platform-development": {
+  "award_text": "Up to £240,000 (EPSRC 80% of up to £300,000 full economic cost)",
+  "description": "EPSRC grants, co-funded by BIST, to develop hardware security technologies, methods and tools on the open-source Secure Hardware Lab platform. Each project receives up to £240,000 (up to £300,000 full economic cost) for 12 months, running 1 April 2027 to 31 March 2028; the total fund is £2.4 million.",
+  "eligibility": "The lead must be based at a UK research organisation eligible for EPSRC funding, and every staff member must be named and already employed by an eligible organisation. Each person may lead one bid and co-lead one more; each organisation may lead up to three. International co-leads and international partners are not allowed; partners must be UK-based. EPSRC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-pushing-the-frontiers-of-environmental-research": {
+  "award_text": "Up to £950,000 (full economic cost); NERC pays 80%",
+  "description": "NERC's open grant for ambitious, curiosity-led environmental science that may be high risk, whether pure, applied, technology-driven or policy-related. Projects can cost up to £950,000 (full economic cost) and usually last three to four years. There is no closing date.",
+  "eligibility": "Research groups and individuals at any career stage may apply if based at a UK research organisation eligible for NERC funding. One project lead per bid; an international co-lead may be based only in Norway, and other overseas collaborators join as self-funded partners. PhD studentships are not funded. NERC pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-return-to-research-support-bursary": {
+  "award_text": "Up to £2,500",
+  "description": "STFC bursary of up to £2,500 to help researchers coming back after a career break prepare an application to STFC's fellowship scheme. It can pay for activities such as reading, training on equipment, meetings and visits to a host, plus travel and care costs. Decisions come within about a month.",
+  "eligibility": "Applicants need a PhD in an STFC area (for example nuclear or particle physics, accelerator science, cosmology, astronomy, or solar and planetary science) and a career break, usually of two years or more, for reasons such as caring, illness or work outside research. They must find a UK host with relevant expertise and obtain a letter of support from it.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-sector-transition-ukri-policy-fellowships-2027": {
+  "description": "UKRI fellowships placing researchers for 18 months with government and policy organisations, so knowledge and skills move between research and policymaking. There are 56 specific posts; each is worth up to £180,000 or £220,000 (full economic cost) depending on the strand, and starts 1 October 2027.",
+  "eligibility": "For early- or mid-career researchers with a doctorate or equivalent research experience and relevant expertise, based at a UK organisation eligible for UKRI funding and living in the UK. Previous holders of a UKRI policy fellowship cannot apply. Fellows need the right to work in the UK, and some posts require security clearance or have nationality conditions. UKRI pays 80% of full economic cost.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-small-molecule-high-throughput-screen-using-astrazeneca-facilities": {
+  "award_text": "Up to £270,000 (full economic cost); total fund £1,000,000",
+  "description": "MRC-funded chance to run a small-molecule high-throughput screen with AstraZeneca's compound library and facilities in Cambridge to find early drug discovery leads. Projects receive up to £270,000 (full economic cost) and normally run 12 to 18 months; up to four are funded each year.",
+  "eligibility": "Open to researchers at organisations with standard UKRI eligibility who will direct the work; each person may lead one bid. Commercially led bids, and extra commercial collaborators, are not accepted. Leads at overseas research organisations are not eligible, except two MRC units in The Gambia and Uganda. AstraZeneca is a partner on every award under a fixed collaboration agreement.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
+ },
+ "ukri-uk-compute-roadmap-community-centres-of-excellence": {
+  "award_text": "Up to £2 million (100% of full economic cost)",
+  "description": "UKRI funding, at outline stage, to create Community Centres of Excellence that support researchers and innovators using UKRI's national compute resources. Each centre can receive up to £2 million (100% of full economic cost) for up to three years from a £20 million fund, starting by 1 June 2027.",
+  "eligibility": "Organisations eligible for UKRI funding may apply alone or in partnership, as may others that complete UKRI's non-standard eligibility checks before an award. There is one project lead, and each host organisation needs an eligible co-lead; research technical professionals may lead. Successful outlines are invited to a full proposal.",
+  "written_at": "2026-12-14",
+  "written_by": "w-summaries"
  }
 }
