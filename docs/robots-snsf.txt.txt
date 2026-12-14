@@ -1,0 +1,13 @@
+# source: https://www.snf.ch/robots.txt
+# fetched: 2026-12-14T13:49:24Z
+
+Sitemap: https://www.snf.ch/api/sitemap
+
+User-agent: *
+Allow: /
+Disallow: /api
+Disallow: /media-noindex
+Disallow: /SiteCollectionDocuments
+Allow: /api/sitemap
+Allow: /api/media
+
