@@ -1,0 +1,12 @@
+# source: https://www.gob.mx/robots.txt
+# fetched: 2026-12-14T20:57:46Z
+User-agent: Googlebot
+Disallow: 
+User-agent: googlebot-image
+Disallow: 
+User-agent: googlebot-mobile
+Disallow: 
+User-agent: AdsBot-Google
+Disallow: 
+
+

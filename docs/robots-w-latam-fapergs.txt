@@ -1,0 +1,4 @@
+# source: https://fapergs.rs.gov.br/robots.txt
+# fetched: 2026-12-14T20:57:54Z
+User-agent: *
+Allow: / 

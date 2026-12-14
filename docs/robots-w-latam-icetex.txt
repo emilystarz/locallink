@@ -1,0 +1,15 @@
+# source: https://web.icetex.gov.co/robots.txt
+# fetched: 2026-12-14T20:57:51Z
+User-Agent: *
+Disallow:
+
+User-agent: Googlebot
+Disallow:
+
+User-agent: AdsBot-Google
+Disallow:
+
+User-agent: Googlebot-Image
+Disallow:
+
+Sitemap: https://web.icetex.gov.co/sitemap.xml

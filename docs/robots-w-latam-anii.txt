@@ -1,0 +1,4 @@
+# source: https://www.anii.org.uy/robots.txt
+# fetched: 2026-12-14T20:57:35Z
+User-agent: *
+Disallow:

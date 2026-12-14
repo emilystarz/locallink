@@ -1,0 +1,10 @@
+# source: https://www.fundacioncarolina.es/robots.txt
+# fetched: 2026-12-14T20:57:27Z
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+User-agent: MJ12bot
+Disallow: /
+
+Sitemap: https://www.fundacioncarolina.es/sitemap_index.xml
+

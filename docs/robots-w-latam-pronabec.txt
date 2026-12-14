@@ -1,0 +1,10 @@
+# source: https://www.pronabec.gob.pe/robots.txt
+# fetched: 2026-12-14T20:57:44Z
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+#Ticket 114961
+Disallow: /inicio/*
+
+Sitemap: https://www.pronabec.gob.pe/wp-sitemap.xml
+

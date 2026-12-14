@@ -1,0 +1,11 @@
+# source: https://secihti.mx/robots.txt
+# fetched: 2026-12-14T20:57:49Z
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://secihti.mx/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

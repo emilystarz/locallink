@@ -1,0 +1,26 @@
+# source: https://www.faperj.br/robots.txt
+# fetched: 2026-12-14T20:57:38Z
+User-agent: *
+Disallow: /busca
+Disallow: /arquivo_noticias.phtml
+Disallow: /arquivo_boletins.phtml
+Disallow: /fale_conosco.phtml
+User-agent: SiteAuditBot
+Disallow: /
+User-agent: SemrushBot-BA
+Disallow: /
+User-agent: SemrushBot-SI
+Disallow: /
+User-agent: SemrushBot-SWA
+Disallow: /
+User-agent: SemrushBot-CT
+Disallow: /
+User-agent: SemrushBot-BM
+Disallow: /
+User-agent: SplitSignalBot
+Disallow: /
+User-agent: SemrushBot-COUB
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+
