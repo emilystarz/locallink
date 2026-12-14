@@ -13,5 +13,5 @@ jobs:
       - name: Commit to research-staging
         run: |
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
-          git fetch -q origin research-staging && git checkout -q research-staging && mkdir -p staging && cp /tmp/erasmus-mundus.tar.gz staging/
-          git add staging && git commit -qm "Erasmus Mundus pages $(date -u +%F)" && for i in 1 2 3 4 5; do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep 10; done
+          cp scripts/staging-crypt.sh scripts/staging-public.pem /tmp/ && /tmp/staging-crypt.sh enc /tmp/erasmus-mundus.tar.gz && git fetch -q origin research-staging && git checkout -q research-staging && mkdir -p staging && cp /tmp/erasmus-mundus.tar.gz.enc staging/ && git rm -q --ignore-unmatch staging/erasmus-mundus.tar.gz
+          git add staging && git commit -qm "Erasmus Mundus pages $(date -u +%F)" && for i in $(seq 1 15); do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep $((5 + RANDOM % 20)); done

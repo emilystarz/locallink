@@ -12,7 +12,9 @@ on:
         default: 'nih-notices'
 permissions:
   contents: write
-concurrency: staging-fetch-notices-${{ inputs.name }}
+concurrency:
+  group: staging-fetch-notices-${{ inputs.name }}
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -31,5 +33,5 @@ jobs:
       - name: Commit to research-staging
         run: |
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
-          git checkout -q research-staging && mkdir -p staging && cp "/tmp/${{ inputs.name }}.tar.gz" staging/
-          git add staging && git commit -qm "Notices: ${{ inputs.name }} $(date -u +%F)" && for i in 1 2 3 4 5; do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep 10; done
+          cp scripts/staging-crypt.sh scripts/staging-public.pem /tmp/ && git checkout -q research-staging && mkdir -p staging && /tmp/staging-crypt.sh enc "/tmp/${{ inputs.name }}.tar.gz" && cp "/tmp/${{ inputs.name }}.tar.gz.enc" staging/ && git rm -q --ignore-unmatch "staging/${{ inputs.name }}.tar.gz"
+          git add staging && git commit -qm "Notices: ${{ inputs.name }} $(date -u +%F)" && for i in $(seq 1 15); do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep $((5 + RANDOM % 20)); done

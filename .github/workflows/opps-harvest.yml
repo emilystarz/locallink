@@ -39,4 +39,6 @@ jobs:
           git config user.name "locallink-research-bot"; git config user.email "actions@users.noreply.github.com"
           git fetch origin research-staging && git checkout research-staging || git checkout --orphan research-staging
           mkdir -p staging && cp /tmp/stage/* staging/
-          git add staging && git commit -qm "Staging: ${{ inputs.sources }} $(date -u +%F)" && for i in 1 2 3 4 5; do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep 10; done
+          # Public-domain US federal API data stays readable (it seeds other workflows); everything else is encrypted.
+          for f in staging/*; do case "$f" in staging/grantsgov.json|*.enc) ;; *) git show origin/main:scripts/staging-crypt.sh > /tmp/staging-crypt.sh; git show origin/main:scripts/staging-public.pem > /tmp/staging-public.pem; chmod +x /tmp/staging-crypt.sh; /tmp/staging-crypt.sh enc "$f"; git rm -q --cached --ignore-unmatch "$f";; esac; done
+          git add staging && git commit -qm "Staging: ${{ inputs.sources }} $(date -u +%F)" && for i in $(seq 1 15); do git pull -q --rebase origin research-staging && git push -q origin research-staging && break; sleep $((5 + RANDOM % 20)); done
