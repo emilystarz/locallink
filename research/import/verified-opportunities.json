@@ -78563,6 +78563,1814 @@
    }
   },
   {
+   "key": "au-202627-supporting-women-in-business-grants-nsw",
+   "status": "verified",
+   "title": "2026-27 Supporting Women in Business Grants NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program funds women-led NSW organisations to implement tailored projects that support women from focus communities overcome barriers to starting and growing micro or small businesses.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "NSW women-owned and led small businesses. To be eligible, businesses must: have an active Australian business number (ABN) be a majority women-owned and led small business based in NSW be a single business that will accept responsibility for the delivery of the project.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "4 payments of $100,000 over 4 financial years (2026/27 to 2029/30).",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-11",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-11.",
+   "application_url": "https://business.gov.au/grants-and-programs/202627-supporting-women-in-business-grants-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/202627-supporting-women-in-business-grants-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/202627-supporting-women-in-business-grants-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:202627-supporting-women-in-business-grants-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    },
+    {
+     "name": "Insurance certificate",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-01-11."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/202627-supporting-women-in-business-grants-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/202627-supporting-women-in-business-grants-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/2026-27-supporting-women-business-grants",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-abalone-financial-guidance-and-training-support-program-nsw",
+   "status": "verified",
+   "title": "Abalone Financial Guidance and Training Support Program NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to support abalone shareholders transition to a new management framework for the commercial abalone fishery.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "NSW abalone shareholders. To be eligible, applicants must: provide evidence of ownership of a fishing business, which includes abalone shares have an Australian business number (ABN) be registered for goods and services tax (GST).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $1,000 for a financial guidance grant and up to $9,000 for a training grant.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-06-08",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-06-08.",
+   "application_url": "https://business.gov.au/grants-and-programs/abalone-financial-guidance-and-training-support-program-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/abalone-financial-guidance-and-training-support-program-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/abalone-financial-guidance-and-training-support-program-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:abalone-financial-guidance-and-training-support-program-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Documents listed in the application form (e.g. certificates)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-06-08."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/abalone-financial-guidance-and-training-support-program-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/abalone-financial-guidance-and-training-support-program-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/abalone-financial-guidance-and-training-support-program",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-australian-jewish-community-priority-projects",
+   "status": "verified",
+   "title": "Australian Jewish Community Priority Projects Grant",
+   "category": "grant_award",
+   "subcategory": "Australian government grant",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Canberra"
+   },
+   "description": "​​The Australian Jewish Community Priority Projects Grant gives Jewish and other organisations with a connection to the Australian Jewish community up to $300,000 to fund community strengthening initiatives.​",
+   "country_code": "AU",
+   "city": "Canberra",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": -35.2809,
+   "lng": 149.13,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "​​Jewish organisations and other organisations located in Australia that can demonstrate a connection to the Australian Jewish community or communities the project will serve.​ You can apply if you meet the eligibility criteria. The eligibility criteria are a set of rules that describe who we can consider for this grant. You can apply if you: are an eligible entity have an eligible project have eligible expenditure. The rules are in the grant opportunity guidelines. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "​​Grants of up to $300,000, to cover up to 100% of eligible expenditure.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-05",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-05.",
+   "application_url": "https://business.gov.au/grants-and-programs/australian-jewish-community-priority-projects",
+   "website_url": "https://business.gov.au/grants-and-programs/australian-jewish-community-priority-projects",
+   "source_url": "https://business.gov.au/grants-and-programs/australian-jewish-community-priority-projects",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:australian-jewish-community-priority-projects",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Project budget",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-01-05."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/australian-jewish-community-priority-projects",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/australian-jewish-community-priority-projects",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://portal.business.gov.au/",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-boating-infrastructure-emergency-repair-pool-nsw",
+   "status": "verified",
+   "title": "Boating Infrastructure Emergency Repair Pool NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides organisations with funding to help with the costs of repairing, replacing, or improving public boating infrastructure damaged by natural disasters or severe weather events.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "Owners, operators or managers of public boating infrastructure in NSW. Applications may be made by local councils, government agencies, community groups and the private sector.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of between $5,000 and $300,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2028-06-30",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2028-06-30.",
+   "application_url": "https://business.gov.au/grants-and-programs/boating-infrastructure-emergency-repair-pool-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/boating-infrastructure-emergency-repair-pool-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/boating-infrastructure-emergency-repair-pool-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:boating-infrastructure-emergency-repair-pool-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Project budget",
+     "stage": "application"
+    },
+    {
+     "name": "Letters of support",
+     "stage": "application"
+    },
+    {
+     "name": "Project plan",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    },
+    {
+     "name": "Maps, permits or approvals",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2028-06-30."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/boating-infrastructure-emergency-repair-pool-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/boating-infrastructure-emergency-repair-pool-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/boating-infrastructure-emergency-repair-pool",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-event-support-wa",
+   "status": "verified",
+   "title": "Event Support WA",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (Western Australia)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / Western Australia Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Perth"
+   },
+   "description": "This program provides funding for events that support the promotion of trade and investment prospects for WA.",
+   "country_code": "AU",
+   "city": "Perth",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -31.9523,
+   "lng": 115.8613,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Events that support the promotion of trade and investment prospects for Western Australia (WA) in priority sectors. To be eligible, the event must: be considered a business event such as an expo, trade show, trade and investment forum, business conference or similar and can be a hybrid, virtual or in-person event be held in WA or overseas strengthen the connections between WA and international markets of strategic importance.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $10,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-06-30",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-06-30.",
+   "application_url": "https://business.gov.au/grants-and-programs/event-support-wa",
+   "website_url": "https://business.gov.au/grants-and-programs/event-support-wa",
+   "source_url": "https://business.gov.au/grants-and-programs/event-support-wa",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:event-support-wa",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Project budget",
+     "stage": "application"
+    },
+    {
+     "name": "Letters of support",
+     "stage": "application"
+    },
+    {
+     "name": "Insurance certificate",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-06-30."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/event-support-wa",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/event-support-wa",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.investandtrade.wa.gov.au/news-events/invest-and-trade-wa-event-support",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+   "status": "verified",
+   "title": "Exceptional Disaster Assistance Recovery Grants – North QLD Monsoon Trough",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (Queensland)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / Queensland Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Brisbane"
+   },
+   "description": "This program provides funding to primary producers and businesses impacted by the North QLD monsoon trough, Cyclone Koji, Cyclone Narelle and severe weather, commencing 24 December 2025.",
+   "country_code": "AU",
+   "city": "Brisbane",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -27.4698,
+   "lng": 153.0251,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "Primary producers and businesses affected by North QLD monsoon trough, Cyclone Koji, Cyclone Narelle and severe weather, commencing 24 December 2025. To be eligible, you must: hold an Australian business number (ABN) and have held that ABN at the time of the disaster be located in the defined disaster area for the eligible disaster that has suffered direct damage as a result of the eligible disaster be primarily responsible for meeting the costs claimed in the application intend to re-establish the undertaking in the same area.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $75,000 for primary producers and up to $50,000 for small businesses.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-01-06",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-01-06.",
+   "application_url": "https://business.gov.au/grants-and-programs/exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+   "website_url": "https://business.gov.au/grants-and-programs/exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+   "source_url": "https://business.gov.au/grants-and-programs/exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Quotes for proposed costs",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Evidence of eligibility (e.g. ABN)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-01-06."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.qrida.qld.gov.au/program/exceptional-disaster-assistance-recovery-grants-nq-monsoon-trough",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-forestry-industry-supply-chain-support-program-planning-and-transition-grants",
+   "status": "verified",
+   "title": "Forestry Industry Supply Chain Support Program: Planning and Transition Grants NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program supports businesses impacted by the reduction in timber supply following the moratorium on harvesting in the GKNP.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "NSW businesses significantly impacted by the GKNP moratorium. To be eligible, applicants must: be an impacted business that can demonstrate a greater than 25% reduction in business revenue, or a greater than 25% increase in operating costs associated with business dealings with a sawmill or a harvest or haulage contractor as a result of the moratorium on harvesting in the GKNP operate as a sole trader, partnership, trust or company in Australia have an active Australian business number (ABN) be registered for goods and services tax (GST).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $275,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-06-08",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-06-08.",
+   "application_url": "https://business.gov.au/grants-and-programs/forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    },
+    {
+     "name": "Project plan",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Documents listed in the application form (e.g. certificates)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-06-08."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/forestry-industry-supply-chain-support-program-planning-and-transition-grants-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/forestry-industry-supply-chain-support-program-planning-and-transition-grants",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-grants-for-aboriginal-water-projects-nsw",
+   "status": "verified",
+   "title": "Grants for Aboriginal Water Projects NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding for Aboriginal legal entities in NSW to increase their utilisation of water rights and entitlements.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "NSW Aboriginal organisations. To be eligible, applicants must: be an Aboriginal legal entity be based in NSW have a legal right to take water have a legal right to access the land in NSW where the proposed project will occur have, or be able to obtain, any approvals required to deliver the proposed project demonstrate that the proposed project supports increased utilisation of water rights and entitlements.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $20,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-05-30",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-05-30.",
+   "application_url": "https://business.gov.au/grants-and-programs/grants-for-aboriginal-water-projects-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/grants-for-aboriginal-water-projects-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/grants-for-aboriginal-water-projects-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:grants-for-aboriginal-water-projects-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Project budget",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-05-30."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/grants-for-aboriginal-water-projects-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/grants-for-aboriginal-water-projects-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/grants-for-aboriginal-water-projects",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-h5-ai-wildlife-management-grant-program-2627-nsw",
+   "status": "verified",
+   "title": "H5 AI Wildlife Management Grant Program 26-27 NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to registered veterinary practices operating within NSW already able to receive, assess and triage wildlife as part of an H5 avian influenza surveillance.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "NSW veterinary practices. To be eligible, applicants must: hold a valid Australian business number (ABN) be registered for goods and services tax (GST) hold a veterinary hospital licence issued by the NSW Veterinary Practitioners Board operate a veterinary practice located in NSW provide clinical services to native wildlife, including assessment of birds for wildlife carers, as part of their normal veterinary practice be able to provide data on wildlife cases treated, including species, number of presentations, and treatment outcomes, if requested.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of between $1,000 and $2,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-28",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-02-28.",
+   "application_url": "https://business.gov.au/grants-and-programs/h5-ai-wildlife-management-grant-program-2627-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/h5-ai-wildlife-management-grant-program-2627-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/h5-ai-wildlife-management-grant-program-2627-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:h5-ai-wildlife-management-grant-program-2627-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Evidence of eligibility (e.g. ABN)",
+     "stage": "application"
+    },
+    {
+     "name": "Documents listed in the application form (e.g. certificates)",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-02-28."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/h5-ai-wildlife-management-grant-program-2627-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/h5-ai-wildlife-management-grant-program-2627-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/h5-ai-wildlife-management-grant-program-26-27",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-housing-innovation-in-construction-fund-nsw",
+   "status": "verified",
+   "title": "Housing Innovation in Construction Fund NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to established MMC providers to support the delivery of mid-rise and high-rise housing in NSW.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "Manufacturers with MMC manufacturing capability. To be eligible to apply, your business must be an established MMC provider with demonstrated capability, such as: domestic Class 1 (detached/semi residential) MMC provider seeking to expand into Class 2 (mid/high rise) solutions in NSW existing international Class 2-equivalent capability seeking to enter NSW/Australia existing manufacturing/construction capability seeking to develop an MMC offering for Class 2 solutions in NSW. Additionally, applicants must also: have a clear plan for the feasibility study/review plan have a minimum turnover of AUD $2.5 million per year for the last 3 years demonstrate experience in delivering industrialised construction solutions over the last 3 years be registered with an Australian business number (ABN) (or equivalent for international businesses).",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding between $20,000 to $150,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-05-31",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-05-31.",
+   "application_url": "https://business.gov.au/grants-and-programs/housing-innovation-in-construction-fund-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/housing-innovation-in-construction-fund-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/housing-innovation-in-construction-fund-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:housing-innovation-in-construction-fund-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Quotes for proposed costs",
+     "stage": "application"
+    },
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-05-31."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/housing-innovation-in-construction-fund-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/housing-innovation-in-construction-fund-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/housing-innovation-construction-fund-hic",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-powering-the-regions-fund-safeguard-transformation-stream-round-2",
+   "status": "verified",
+   "title": "Powering the Regions Fund – Safeguard Transformation Stream Round 2",
+   "category": "grant_award",
+   "subcategory": "Australian government grant",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Canberra"
+   },
+   "description": "The Powering the Regions Fund – Safeguard Transformation Stream Round 2 grant opportunity will provide up to $50 million to trade exposed facilities to reduce their emissions and contribute to meeting Australia’s emissions reduction targets.",
+   "country_code": "AU",
+   "city": "Canberra",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": -35.2809,
+   "lng": 149.13,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "Owners or operators of a trade-exposed Safeguard Mechanism facility that is not a new or expanded coal or gas production facility. You can apply if you meet the eligibility criteria. The eligibility criteria are a set of rules that describe who we can consider for this grant. You can apply if you: are an eligible entity have an eligible project have eligible expenditure. The rules are in the grant opportunity guidelines. Eligible entities You can apply if you: are an owner or operator of a trade-exposed safeguard mechanism facility that is not a new or expanded gas or coal facility have an Australian business number (ABN) And are one of the following entities: an entity incorporated in Australia company limited by guarantee incorporated association. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "A grant of $500,000 to $50,000,000 to cover up to 50% of eligible project expenditure.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-05-06",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-05-06.",
+   "application_url": "https://business.gov.au/grants-and-programs/powering-the-regions-fund-safeguard-transformation-stream-round-2",
+   "website_url": "https://business.gov.au/grants-and-programs/powering-the-regions-fund-safeguard-transformation-stream-round-2",
+   "source_url": "https://business.gov.au/grants-and-programs/powering-the-regions-fund-safeguard-transformation-stream-round-2",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:powering-the-regions-fund-safeguard-transformation-stream-round-2",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-05-06."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/powering-the-regions-fund-safeguard-transformation-stream-round-2",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/powering-the-regions-fund-safeguard-transformation-stream-round-2",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://portal.business.gov.au/",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-primary-industries-reimbursement-program-nsw",
+   "status": "verified",
+   "title": "Primary Industries Reimbursement Program NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to primary producers impacted by the October 2023 far north NSW bushfires (AGRN 1075) to help cover out-of-pocket recovery costs and restore agricultural productivity.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "NSW primary producers impacted by the October 2023 far north NSW bushfires (AGRN 1075). To be eligible, applicants must be a primary producer operating a primary production enterprise in one of the following local government areas (LGAs) at the time of the eligible event: Tenterfield Kyogle Inverell Clarence Valley. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $25,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-04-01",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-04-01.",
+   "application_url": "https://business.gov.au/grants-and-programs/primary-industries-reimbursement-program-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/primary-industries-reimbursement-program-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/primary-industries-reimbursement-program-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:primary-industries-reimbursement-program-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    },
+    {
+     "name": "Evidence of eligibility (e.g. ABN)",
+     "stage": "application"
+    },
+    {
+     "name": "Photos or supporting material",
+     "stage": "application"
+    },
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-04-01."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/primary-industries-reimbursement-program-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/primary-industries-reimbursement-program-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/primary-industries-reimbursement-program",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-smart-farming-program-nsw",
+   "status": "verified",
+   "title": "Smart Farming Program NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to primary producers in the Central-West Orana Renewable Energy Zone to adopt smart agriculture technologies.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "Primary producers in the Central-West Orana Renewable Energy Zone (REZ). To be eligible, you must: hold a valid Australian business number (ABN) have an ANZSIC primary producer classification be geographically located within the eligible area , and install the funded AgTech at that location have an annual average gross income from primary production of at least $40,000 have completed a DPIRD Farms of the Future (FOTF) AgTech Fundamentals Workshop hold a DPIRD FOTF approved AgTech Plan and Certificate of Completion commit to providing a 30% cash co-contribution toward the approved AgTech items.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to $35,000.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-03-26",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-03-26.",
+   "application_url": "https://business.gov.au/grants-and-programs/smart-farming-program-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/smart-farming-program-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/smart-farming-program-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:smart-farming-program-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Project budget",
+     "stage": "application"
+    },
+    {
+     "name": "Financial statements or accountant declaration",
+     "stage": "application"
+    },
+    {
+     "name": "Evidence of eligibility (e.g. ABN)",
+     "stage": "application"
+    },
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-03-26."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/smart-farming-program-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/smart-farming-program-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/smart-farming-program-round-1",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "au-solar-for-apartment-residents-soar-grant-program-nsw",
+   "status": "verified",
+   "title": "Solar for Apartment Residents (SoAR) Grant Program NSW",
+   "category": "grant_award",
+   "subcategory": "Australian government grant (New South Wales)",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Australian Government — business.gov.au / New South Wales Government program",
+    "website_url": "https://business.gov.au/",
+    "country_code": "AU",
+    "city": "Sydney"
+   },
+   "description": "This program provides funding to support the installation of solar panels on eligible apartment buildings and other multi-unit dwellings in NSW.",
+   "country_code": "AU",
+   "city": "Sydney",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "AU"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "both",
+   "eligibility": "NSW residential owners corporations. As defined under the program guidelines, an eligible applicant must be either: a NSW residential owners corporation responsible for the management of a strata scheme under the Strata Schemes Management Act 2015 strata managing agents, building managers, consultants or nominated residents if authorised to do so by the owners corporation.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funding of up to $150,000 per project.",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-06-30",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "closes 2027-06-30.",
+   "application_url": "https://business.gov.au/grants-and-programs/solar-for-apartment-residents-soar-grant-program-nsw",
+   "website_url": "https://business.gov.au/grants-and-programs/solar-for-apartment-residents-soar-grant-program-nsw",
+   "source_url": "https://business.gov.au/grants-and-programs/solar-for-apartment-residents-soar-grant-program-nsw",
+   "checked_at": "2026-12-14",
+   "source_key": "business-gov-au",
+   "source_license": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU; facts only, LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "bgau:solar-for-apartment-residents-soar-grant-program-nsw",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form (online or as provided)",
+     "stage": "application"
+    },
+    {
+     "name": "Quotes for proposed costs",
+     "stage": "application"
+    },
+    {
+     "name": "Project justification / responses to criteria",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility on the business.gov.au page, then follow \"Apply now\" / \"Learn how to apply\" to the program's application.",
+    "Applications close 2027-06-30."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://business.gov.au/grants-and-programs/solar-for-apartment-residents-soar-grant-program-nsw",
+    "process": "rules:business-gov-au 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://business.gov.au/grants-and-programs/solar-for-apartment-residents-soar-grant-program-nsw",
+      "publisher": "business.gov.au (Australian Government)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status",
+       "closing date",
+       "what you get",
+       "who it is for",
+       "eligibility checks"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.nsw.gov.au/grants-and-funding/solar-for-apartment-residents-soar-grant-program",
+      "publisher": "program page linked from business.gov.au",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "how to apply / what to include"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant type from the \"Who is this for?\" text.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
    "key": "em-101048961",
    "status": "verified",
    "title": "Erasmus Mundus scholarship — European Master in Advanced Structural Analysis and Design using Composite Materials",

@@ -11,7 +11,7 @@ MON = {m: i for i, m in enumerate(['january','february','march','april','may','j
 STATE = {'nsw': ('Sydney', -33.8688, 151.2093, 'New South Wales'), 'vic': ('Melbourne', -37.8136, 144.9631, 'Victoria'), 'qld': ('Brisbane', -27.4698, 153.0251, 'Queensland'),
          'wa': ('Perth', -31.9523, 115.8613, 'Western Australia'), 'sa': ('Adelaide', -34.9285, 138.6007, 'South Australia'), 'tas': ('Hobart', -42.8821, 147.3272, 'Tasmania'),
          'nt': ('Darwin', -12.4634, 130.8456, 'Northern Territory'), 'act': ('Canberra', -35.2809, 149.13, 'Australian Capital Territory')}
-SKIP = r'\bloans?\b|\btax\b|depreciation|guarantee|concession|insurance|directory|offset|rebate scheme|energy savings scheme'
+SKIP = r'\bloans?\b|\btax\b|depreciation|guarantee|concession|insurance|directory|offset|rebate|energy savings scheme'
 def date(s):
     m = re.search(r'(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})', s or '')
     return datetime.date(int(m.group(3)), MON[m.group(2).lower()], int(m.group(1))) if m else None
@@ -31,12 +31,15 @@ DOCRX = [('Application form (online or as provided)', r'application form|apply o
          ('Financial statements or accountant declaration', r'financial statements?|accountant declaration|financial reports?'),
          ('Project plan', r'project plan|work ?plan|business plan'), ('Evidence of eligibility (e.g. ABN)', r'\bABN\b|evidence of (?:eligibility|ownership|insurance)|certificate of currency'),
          ('CV or résumé', r'\bCVs?\b|résumé|resume'), ('Insurance certificate', r'public liability|insurance certificate'),
-         ('Photos or supporting material', r'support(?:ing)? material|photos?|evidence of (?:the )?damage|invoices?|receipts?')]
+         ('Photos or supporting material', r'support(?:ing)? material|photos?|evidence of (?:the )?damage|invoices?|receipts?'),
+         ('Documents listed in the application form (e.g. certificates)', r'documents listed in the application form|copy of your [A-Za-z -]{3,40}certificate'),
+         ('Project justification / responses to criteria', r'project justification|address(?:ing)? the (?:assessment|merit) criteria|selection criteria responses'),
+         ('Maps, permits or approvals', r'\bmaps?\b|permits? or approvals|development approval')]
 def docs_from(txts):
     found = []
     for t in txts:
         # only text inside a section about what to submit
-        for m in re.finditer(r'(?is)(key documents|what (?:you )?(?:will )?need|supporting documents?|you (?:will|must) (?:need to )?(?:provide|attach|include|submit|upload)|documents? (?:required|to (?:attach|include|submit|upload))|attachments|what to include|how to apply)(.{0,1800})', t):
+        for m in re.finditer(r'(?is)(key documents|what your application needs to include|prepare your application with this checklist|what (?:you )?(?:will )?need|supporting documents?|you (?:will|must) (?:need to )?(?:provide|attach|include|submit|upload)|documents? (?:required|to (?:attach|include|submit|upload))|attachments|what to include|how to apply)(.{0,1800})', t):
             seg = m.group(2)
             for name, rx in DOCRX:
                 if re.search(rx, seg, re.I) and name not in found: found.append(name)
@@ -54,6 +57,8 @@ for f in sorted(glob.glob(os.path.join(d, 'grants-and-programs-*.txt'))):
     opening = date((re.search(r'Opening date:\s*\n\s*([^\n]+)', t)).group(1)) if re.search(r'Opening date:', t) else None
     if st == 'Closed' or (closing and closing < today):
         rejected.append({'key': key, 'title': title, 'reason': f'closed ({closing or "status Closed"})'}); continue
+    if not re.search(r'\nWhat do you get\?\n|\nWho is this for\?\n', t):
+        reasons['not a program page (guide or index)'] = reasons.get('not a program page (guide or index)', 0) + 1; continue
     why = []
     if st not in ('Open', 'Coming soon'): why.append('status not shown as Open or Coming soon')
     if not closing: why.append('no closing date (standing program: application basis not confirmed)')
@@ -80,7 +85,7 @@ for f in sorted(glob.glob(os.path.join(d, 'grants-and-programs-*.txt'))):
     sub = re.sub(r'^(?:eligible |the )', '', who.split('.')[0], flags=re.I)
     ind = re.search(r'\b(individuals?|people|persons?|artists?|arts? workers?|students?|researchers?|scientists?|teachers?|young people|graduates?|writers?|musicians?|sole traders?|farmers?|primary producers?|fishers?|owners?|landholders?|residents?)\b', sub, re.I)
     org = re.search(r'\b(businesses|business|organisations?|organizations?|companies|SMEs?|enterprises?|councils?|services?|providers?|consortia|groups?|clubs?|associations?|schools?|universit|institutions?|operators?|manufacturers?|exporters?|charit|not-for-profits?|bodies|entities|organisers?|organizers?|practices|governments?|corporations?|dealerships?|repairers?|producers?|founders?|holders?|shareholders?|events?)\b', sub, re.I)
-    if re.search(r'sole traders?|farmers?|producers?|fishers?|owners?|landholders?|shareholders?', sub, re.I): ind = org = True
+    if re.search(r'sole traders?|farmers?|producers?|fishers?|landholders?|shareholders?', sub, re.I): ind = org = True
     if not ind and org and re.search(r'\bABN\b|incorporated|registered business|business must|organisations must', elig): ind = None
     at = 'both' if ind and org else 'individual' if ind else 'organization'
     if not ind and not org: why.append('applicant type unclear')
