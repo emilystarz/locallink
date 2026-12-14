@@ -21639,6 +21639,526 @@
     "Check eligibility and the notice-specific instructions.",
     "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
    ]
+  },
+  {
+   "key": "nih-par-27-026",
+   "status": "verified",
+   "title": "Avant Garde/Avenir Awards for Investigators Conducting High Risk/High Reward Research on HIV and Substance Use (or Substance Use Disorders) (DP1 Clinical Trial Optional) (PAR-27-026)",
+   "category": "fellowship",
+   "subcategory": "Individual fellowship/career award, submitted through an institution",
+   "language": "en",
+   "subjects": [
+    "public_health"
+   ],
+   "organization": {
+    "name": "National Institutes of Health — National Institute on Drug Abuse (NIDA) Note: Not all NIH Institutes, Centers, and Offices (ICOs) participate in Announcements. Applicants should care",
+    "website_url": "https://www.nih.gov/",
+    "country_code": "US",
+    "city": "Bethesda"
+   },
+   "description": "NIH DP1 funding opportunity PAR-27-026 from National Institute on Drug Abuse (NIDA) Note: Not all NIH Institutes, Centers, and Offices (ICOs) participate in Announc. Supports a named individual (fellowship or career development); the application is submitted by the applicant institution. Next due date 2027-09-25.",
+   "country_code": "US",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "eligible_countries": [],
+   "applicant_type": "organization",
+   "audiences": [
+    "professionals"
+   ],
+   "eligibility": "Applicant organisations: . Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply. Individuals: Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application for support. For institutions/organizations proposing multiple PDs/PIs, visit the Multiple Program Director/Principal Investigator Policy and submission details in the Senior/Key Person Profile (Expanded) Component of the How to Apply - Application Guide. Established investigators are required to commit at least 35% or 4.2 person months of their research ef",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_min": null,
+   "award_max": null,
+   "award_currency": null,
+   "award_text": "Application budgets are limited to $700,000 in total costs per year for established investigators. For early stage investigators (ESIs) application budgets are limited to $375,000/year in total costs. Award Project Period The maximum project period allowed is 5 years. NIH grants policies as described in the NIH Grants Policy Statement will apply to the applications submitted and awards made from this NOFO.",
+   "deadline": "2027-09-25",
+   "availability": "open",
+   "recurrence": "recurring",
+   "application_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-026.html",
+   "website_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-026.html",
+   "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-026.html",
+   "documents_status": "specified",
+   "checked_at": "2026-12-13",
+   "source_key": "nih-guide",
+   "source_license": "NIH Guide for Grants and Contracts (US federal, public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "grantsgov:358991",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-026.html",
+    "process": "rules:nih-guide-structure 2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-026.html",
+      "publisher": "NIH Guide for Grants and Contracts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "components",
+       "activity code",
+       "due dates",
+       "expiration",
+       "eligible organisations",
+       "foreign eligibility",
+       "eligible individuals",
+       "award budget",
+       "application instructions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is an organisation; individual awards are submitted through the institution."
+   },
+   "city": "Bethesda",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "international_applicants": "yes",
+   "education_levels": [],
+   "time_commitment": "unknown",
+   "next_cycle": "Due dates in this notice: 2027-09-25, 2028-09-25; expires 2028-09-26.",
+   "required_documents": [
+    {
+     "name": "SF424 (R&R) application per the NIH How to Apply – Application Guide (Research (R) instructions)",
+     "stage": "application"
+    },
+    {
+     "name": "Notice-specific instructions in Section IV (page limits per the NIH page-limits table)",
+     "stage": "application"
+    },
+    {
+     "name": "Registrations: SAM.gov (UEI), Grants.gov, eRA Commons",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility and the notice-specific instructions.",
+    "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
+   ]
+  },
+  {
+   "key": "nih-pa-27-034",
+   "status": "unverified",
+   "title": "NIH Research Education Program - Courses, Curriculum & Methods (Parent R25 - Clinical Trial Not Allowed) (PA-27-034)",
+   "category": "grant_award",
+   "subcategory": "US federal research grant (NIH)",
+   "language": "en",
+   "subjects": [
+    "public_health"
+   ],
+   "organization": {
+    "name": "National Institutes of Health — Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood Institute (NHLBI) National Hum",
+    "website_url": "https://www.nih.gov/",
+    "country_code": "US",
+    "city": "Bethesda"
+   },
+   "description": "NIH R25 funding opportunity PA-27-034 from Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood . Research funding applied for by an eligible organisation. Next due date 2027-01-25.",
+   "country_code": "US",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "applicant_type": "organization",
+   "audiences": [
+    "professionals"
+   ],
+   "eligibility": "Applicant organisations: .  Individuals: Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application for support.For institutions/organizations proposing multiple PDs/PIs, visit the Multiple Program Director/Principal Investigator Policy and submission details in the Senior/Key Person Profile (Expanded) Component of the How to Apply - Application Guide.The PD/PI should have the required experience and expertise required to provide both administrative and s",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_min": null,
+   "award_max": null,
+   "award_currency": null,
+   "award_text": "Information",
+   "deadline": "2027-01-25",
+   "availability": "open",
+   "recurrence": "recurring",
+   "application_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-034.html",
+   "website_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-034.html",
+   "source_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-034.html",
+   "documents_status": "unknown",
+   "checked_at": "2026-12-13",
+   "source_key": "nih-guide",
+   "source_license": "NIH Guide for Grants and Contracts (US federal, public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "grantsgov:359703",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-034.html",
+    "process": "rules:nih-guide-structure 2026-12-13",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-034.html",
+      "publisher": "NIH Guide for Grants and Contracts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "components",
+       "activity code",
+       "due dates",
+       "expiration",
+       "eligible organisations",
+       "foreign eligibility",
+       "eligible individuals",
+       "award budget",
+       "application instructions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is an organisation; individual awards are submitted through the institution."
+   },
+   "verification_note": "Not verified: eligible organisations or foreign-organisation rule not found.",
+   "city": "Bethesda",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "international_applicants": "no",
+   "education_levels": [],
+   "time_commitment": "unknown",
+   "next_cycle": "Due dates in this notice: 2027-01-25, 2027-05-25, 2027-09-25, 2028-01-25, 2028-05-25, 2028-09-25, 2029-01-25, 2029-05-25; expires 2029-05-26.",
+   "required_documents": [],
+   "application_steps": [
+    "Check eligibility and the notice-specific instructions.",
+    "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
+   ]
+  },
+  {
+   "key": "nih-pa-27-036",
+   "status": "unverified",
+   "title": "NIH Research Education Program - Research Experiences (Parent R25 - Clinical Trial Not Allowed) (PA-27-036)",
+   "category": "grant_award",
+   "subcategory": "US federal research grant (NIH)",
+   "language": "en",
+   "subjects": [
+    "public_health"
+   ],
+   "organization": {
+    "name": "National Institutes of Health — Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood Institute (NHLBI) National Hum",
+    "website_url": "https://www.nih.gov/",
+    "country_code": "US",
+    "city": "Bethesda"
+   },
+   "description": "NIH R25 funding opportunity PA-27-036 from Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood . Research funding applied for by an eligible organisation. Next due date 2027-01-25.",
+   "country_code": "US",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "applicant_type": "organization",
+   "audiences": [
+    "professionals"
+   ],
+   "eligibility": "Applicant organisations: .  Individuals: Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application for support.For institutions/organizations proposing multiple PDs/PIs, visit the Multiple Program Director/Principal Investigator Policy and submission details in the Senior/Key Person Profile (Expanded) Component of the How to Apply - Application Guide.The PD/PI should have the required experience and expertise required to provide both administrative and s",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_min": null,
+   "award_max": null,
+   "award_currency": null,
+   "award_text": "Information",
+   "deadline": "2027-01-25",
+   "availability": "open",
+   "recurrence": "recurring",
+   "application_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-036.html",
+   "website_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-036.html",
+   "source_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-036.html",
+   "documents_status": "unknown",
+   "checked_at": "2026-12-13",
+   "source_key": "nih-guide",
+   "source_license": "NIH Guide for Grants and Contracts (US federal, public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "grantsgov:361159",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-036.html",
+    "process": "rules:nih-guide-structure 2026-12-13",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-036.html",
+      "publisher": "NIH Guide for Grants and Contracts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "components",
+       "activity code",
+       "due dates",
+       "expiration",
+       "eligible organisations",
+       "foreign eligibility",
+       "eligible individuals",
+       "award budget",
+       "application instructions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is an organisation; individual awards are submitted through the institution."
+   },
+   "verification_note": "Not verified: eligible organisations or foreign-organisation rule not found.",
+   "city": "Bethesda",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "international_applicants": "no",
+   "education_levels": [],
+   "time_commitment": "unknown",
+   "next_cycle": "Due dates in this notice: 2027-01-25, 2027-05-25, 2027-09-25, 2028-01-25, 2028-05-25, 2028-09-25, 2029-01-25, 2029-05-25; expires 2029-05-26.",
+   "required_documents": [],
+   "application_steps": [
+    "Check eligibility and the notice-specific instructions.",
+    "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
+   ]
+  },
+  {
+   "key": "nih-pa-27-035",
+   "status": "unverified",
+   "title": "NIH Research Educational Program - Mentoring Activities & Networks (Parent R25/UE5 - Clinical Trial Not Allowed) (PA-27-035)",
+   "category": "grant_award",
+   "subcategory": "US federal research grant (NIH)",
+   "language": "en",
+   "subjects": [
+    "public_health"
+   ],
+   "organization": {
+    "name": "National Institutes of Health — Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood Institute (NHLBI) National Hum",
+    "website_url": "https://www.nih.gov/",
+    "country_code": "US",
+    "city": "Bethesda"
+   },
+   "description": "NIH R25 funding opportunity PA-27-035 from Office of The Director, National Institutes of Health (OD) National Eye Institute (NEI) National Heart, Lung, and Blood . Research funding applied for by an eligible organisation. Next due date 2027-01-25.",
+   "country_code": "US",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "US"
+   ],
+   "applicant_type": "organization",
+   "audiences": [
+    "professionals"
+   ],
+   "eligibility": "Applicant organisations: .  Individuals: Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application for support.For institutions/organizations proposing multiple PDs/PIs, visit the Multiple Program Director/Principal Investigator Policy and submission details in the Senior/Key Person Profile (Expanded) Component of the How to Apply - Application Guide.The PD/PI should be able to provide both administrative and scientific leadership to the development and",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_min": null,
+   "award_max": null,
+   "award_currency": null,
+   "award_text": "Information",
+   "deadline": "2027-01-25",
+   "availability": "open",
+   "recurrence": "recurring",
+   "application_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-035.html",
+   "website_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-035.html",
+   "source_url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-035.html",
+   "documents_status": "unknown",
+   "checked_at": "2026-12-13",
+   "source_key": "nih-guide",
+   "source_license": "NIH Guide for Grants and Contracts (US federal, public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "grantsgov:361160",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-035.html",
+    "process": "rules:nih-guide-structure 2026-12-13",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://grants.nih.gov/grants/guide/pa-files/PA-27-035.html",
+      "publisher": "NIH Guide for Grants and Contracts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "components",
+       "activity code",
+       "due dates",
+       "expiration",
+       "eligible organisations",
+       "foreign eligibility",
+       "eligible individuals",
+       "award budget",
+       "application instructions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is an organisation; individual awards are submitted through the institution."
+   },
+   "verification_note": "Not verified: eligible organisations or foreign-organisation rule not found.",
+   "city": "Bethesda",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "international_applicants": "no",
+   "education_levels": [],
+   "time_commitment": "unknown",
+   "next_cycle": "Due dates in this notice: 2027-01-25, 2027-05-25, 2027-09-25, 2028-01-25, 2028-05-25, 2028-09-25, 2029-01-25, 2029-05-25; expires 2029-05-26.",
+   "required_documents": [],
+   "application_steps": [
+    "Check eligibility and the notice-specific instructions.",
+    "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
+   ]
+  },
+  {
+   "key": "nih-par-27-053",
+   "status": "verified",
+   "title": "Exploratory Clinical Neuroscience Research on Substance Use Disorders (R61/R33 Clinical Trial Optional) (PAR-27-053)",
+   "category": "grant_award",
+   "subcategory": "US federal research grant (NIH)",
+   "language": "en",
+   "subjects": [
+    "public_health"
+   ],
+   "organization": {
+    "name": "National Institutes of Health — NATIONAL INSTITUTE ON DRUG ABUSE (NIDA)",
+    "website_url": "https://www.nih.gov/",
+    "country_code": "US",
+    "city": "Bethesda"
+   },
+   "description": "NIH R61/R33 funding opportunity PAR-27-053 from NATIONAL INSTITUTE ON DRUG ABUSE (NIDA). Research funding applied for by an eligible organisation. Next due date 2027-02-19.",
+   "country_code": "US",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "eligible_countries": [],
+   "applicant_type": "organization",
+   "audiences": [
+    "professionals"
+   ],
+   "eligibility": "Applicant organisations: . Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply. Individuals: Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application for support.For institutions/organizations proposing multiple PDs/PIs, visit the Multiple Program Director/Principal Investigator Policy and submission details in the Senior/Key Person Profile (Expanded) Component of the How to Apply-Application Guide.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_min": null,
+   "award_max": null,
+   "award_currency": null,
+   "award_text": "For the R61 planning phase, the combined budget for direct costs for up to two years may not exceed $500,000. For the R33 phase, budgets are not limited, but need to reflect the actual needs of the proposed project. Award Project Period The maximum period of the combined R61 and R33 phases is 5 years, with up to 2 years for the R61 phase and up to 3 years for the R33 phase. The scope of the proposed project should determine the requested project period. NIH grants policies as described in the NI",
+   "deadline": "2027-02-19",
+   "availability": "open",
+   "recurrence": "recurring",
+   "application_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-053.html",
+   "website_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-053.html",
+   "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-053.html",
+   "documents_status": "specified",
+   "checked_at": "2026-12-13",
+   "source_key": "nih-guide",
+   "source_license": "NIH Guide for Grants and Contracts (US federal, public domain); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "grantsgov:361518",
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-053.html",
+    "process": "rules:nih-guide-structure 2026-12-13",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-27-053.html",
+      "publisher": "NIH Guide for Grants and Contracts",
+      "accessed": "2026-12-13",
+      "updated": null,
+      "claims": [
+       "components",
+       "activity code",
+       "due dates",
+       "expiration",
+       "eligible organisations",
+       "foreign eligibility",
+       "eligible individuals",
+       "award budget",
+       "application instructions"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Applicant is an organisation; individual awards are submitted through the institution."
+   },
+   "city": "Bethesda",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "international_applicants": "yes",
+   "education_levels": [],
+   "time_commitment": "unknown",
+   "next_cycle": "Due dates in this notice: 2027-02-19, 2027-06-17, 2027-10-20, 2028-02-22, 2028-06-16; expires 2028-06-17.",
+   "required_documents": [
+    {
+     "name": "SF424 (R&R) application per the NIH How to Apply – Application Guide (Research (R) instructions)",
+     "stage": "application"
+    },
+    {
+     "name": "Notice-specific instructions in Section IV (page limits per the NIH page-limits table)",
+     "stage": "application"
+    },
+    {
+     "name": "Registrations: SAM.gov (UEI), Grants.gov, eRA Commons",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility and the notice-specific instructions.",
+    "The applicant organisation submits via NIH ASSIST, Grants.gov Workspace or a system-to-system solution by 5:00 p.m. local time on a due date."
+   ]
   }
  ]
 }

@@ -56,7 +56,7 @@ with tarfile.open(tgz) as tf:
         if not award: why.append('award information not found')
         if not prep: why.append('proposal preparation instructions not found')
         if not fut and not anytime: why.append('no future deadline in the solicitation' + (' (annual rule only)' if annually else ''))
-        individual = bool(re.search(r'awards? (are|is) (made )?to individuals|submitted directly by the (fellowship )?(candidate|proposer|individual)', who_sub + who_pi, re.I))
+        individual = bool(re.search(r'(awards?|fellowships?) (are|is) (made |awarded )?to individuals|are awards to individuals|submitted (directly )?(to NSF )?(directly )?by (the )?(fellowship )?(candidate|proposer|individual)s?|individuals who meet the eligibility', who_sub + who_pi, re.I))
         ok = not why
         amt = re.search(r'Anticipated Funding Amount:?\s*\$([\d,]+)', t)
         nawards = re.search(r'Estimated Number of Awards:?\s*([^\n]{1,80})', t)

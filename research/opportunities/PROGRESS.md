@@ -1,5 +1,22 @@
 # Research progress — cumulative
 
+Updated 2026-12-13 (session 4, standing authority — see research/OPERATING.md). Research records only: nothing has
+been imported or published. Counts are produced by `python3 scripts/opps/count.py` (deduplicated by external id).
+
+## Milestone 1 — 590 verified opportunities
+
+| | Count |
+|---|---|
+| Verified opportunities (research records) | **590** — individual 9, organisation-only 576, both 5 |
+| Unverified / needs review | 150 / 2 (each with its reason) |
+| Rejected or closed, recorded in `*-rejected.json` | 354 |
+| Community services verified / unverified (separate, not counted) | 10 / 3 |
+
+Sources verified this session: Horizon Europe open and forthcoming topics (call conditions + 2026-27 General Annexes),
+other EU programmes (call documents: Erasmus+, Creative Europe, CERV, EU4Health, DIGITAL, …), NIH (NIH Guide
+announcements), NSF (program solicitations). The earlier session detail follows.
+
+
 Updated 2026-12-13 (session 3). Research records only: **nothing has been imported or published.** Opportunities count
 toward the 25,000 target; community services are tracked separately and never counted toward it.
 

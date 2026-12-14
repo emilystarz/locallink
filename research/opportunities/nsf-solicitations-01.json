@@ -2004,8 +2004,8 @@
    "key": "nsf-nsf-22-639",
    "status": "verified",
    "title": "Atmospheric and Geospace Sciences Postdoctoral Research Fellowships (AGS-PRF) (22-639)",
-   "category": "grant_award",
-   "subcategory": "US federal research or education grant (NSF)",
+   "category": "fellowship",
+   "subcategory": "Individual fellowship (applicant submits directly)",
    "language": "en",
    "subjects": [
     "general"
@@ -2016,7 +2016,7 @@
     "country_code": "US",
     "city": "Alexandria"
    },
-   "description": "NSF program solicitation NSF 22-639. Proposals are submitted by eligible organisations. Proposals accepted anytime.",
+   "description": "NSF program solicitation NSF 22-639. Awards go to individuals who apply directly. Proposals accepted anytime.",
    "country_code": "US",
    "location_precision": "country",
    "mode": "in_person",
@@ -2025,7 +2025,7 @@
    "eligible_countries": [
     "US"
    ],
-   "applicant_type": "organization",
+   "applicant_type": "individual",
    "audiences": [
     "professionals"
    ],
@@ -2080,7 +2080,7 @@
       "contradictions": null
      }
     ],
-    "note": "Organisation applies; PI eligibility as stated."
+    "note": "Individual award: applicant submits directly."
    },
    "city": "Alexandria",
    "lat": 38.8048,
@@ -7492,8 +7492,8 @@
    "key": "nsf-nsf-26-504",
    "status": "verified",
    "title": "Postdoctoral Research Fellowships in Biology (PRFB) (26-504)",
-   "category": "grant_award",
-   "subcategory": "US federal research or education grant (NSF)",
+   "category": "fellowship",
+   "subcategory": "Individual fellowship (applicant submits directly)",
    "language": "en",
    "subjects": [
     "general"
@@ -7504,7 +7504,7 @@
     "country_code": "US",
     "city": "Alexandria"
    },
-   "description": "NSF program solicitation NSF 26-504. Proposals are submitted by eligible organisations. Next deadline 2027-09-28.",
+   "description": "NSF program solicitation NSF 26-504. Awards go to individuals who apply directly. Next deadline 2027-09-28.",
    "country_code": "US",
    "location_precision": "country",
    "mode": "in_person",
@@ -7513,7 +7513,7 @@
    "eligible_countries": [
     "US"
    ],
-   "applicant_type": "organization",
+   "applicant_type": "individual",
    "audiences": [
     "professionals"
    ],
@@ -7568,7 +7568,7 @@
       "contradictions": null
      }
     ],
-    "note": "Organisation applies; PI eligibility as stated."
+    "note": "Individual award: applicant submits directly."
    },
    "city": "Alexandria",
    "lat": 38.8048,
