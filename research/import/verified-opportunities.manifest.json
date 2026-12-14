@@ -1,22 +1,22 @@
 {
  "created": "2026-12-13",
- "records": 687,
- "sha256": "d8742be3b3297c0049cc8812b8a3ea6490e00ba8670255dcee2e6ee4734da789",
+ "records": 686,
+ "sha256": "2df791894b39c7450f6b3179e533d33bef9567d2482a3ae9286bf37b1d6b8e0b",
  "title_duplicates_dropped": 0,
  "by_applicant": {
   "individual": 43,
   "both": 6,
-  "organization": 638
+  "organization": 637
  },
  "by_category": {
   "scholarship": 38,
   "fellowship": 35,
-  "grant_award": 614
+  "grant_award": 613
  },
  "by_source": {
   "official-pages": 6,
   "grants-gov": 74,
-  "eu-funding-tenders": 320,
+  "eu-funding-tenders": 319,
   "erasmus-mundus": 37,
   "nih-guide": 178,
   "nsf-solicitations": 72

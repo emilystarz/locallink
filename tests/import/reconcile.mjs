@@ -14,7 +14,11 @@ const check = (ok, name, info = '') => { if (!ok) failed++; lines.push(`- ${ok ?
 async function count(q) { const { count, error } = await q; if (error) throw error; return count; }
 const before = { people: await count(db.from('resources').select('id', { count: 'exact', head: true }).eq('source_type', 'people_sent')),
   reviews: await count(db.from('reviews').select('id', { count: 'exact', head: true })) };
-const run = (n) => { const t0 = Date.now(); const o = execFileSync('node', ['scripts/import-batch.mjs', file, '--apply', '--limit', String(recs.length + 10)], { encoding: 'utf8', maxBuffer: 64e6 }); lines.push(`Run ${n}: ${((Date.now() - t0) / 1000).toFixed(1)} s`); return o; };
+const run = (n) => {
+  const t0 = Date.now();
+  try { const o = execFileSync('node', ['scripts/import-batch.mjs', file, '--apply', '--limit', String(recs.length + 10)], { encoding: 'utf8', maxBuffer: 64e6 }); lines.push(`Run ${n}: ${((Date.now() - t0) / 1000).toFixed(1)} s`); return o; }
+  catch (e) { const o = String(e.stdout || ''); console.log(`Run ${n} exited ${e.status}. Last output:\n` + o.split('\n').filter((l) => !/^\| create \|/.test(l)).slice(-60).join('\n')); check(false, `import run ${n} completed`, `exit ${e.status}`); return o; }
+};
 const o1 = run(1);
 const written1 = Number((o1.match(/(?:Wrote|written)[^\d]*(\d+)/i) || [])[1] ?? NaN);
 const o2 = run(2);

@@ -99,6 +99,8 @@ for f, l in records:
     if not LICENCE_OK.search(l.get('source_license') or ''):
         issues.append('reuse basis not recorded'); new = 'needs_review' if new == 'verified' else new
     # inclusion
+    if re.search(r'\bcancell?ed\b|\bwithdrawn\b', l['title'] + ' ' + (l.get('external_id') or ''), re.I):
+        issues.append('call cancelled or withdrawn'); new = 'rejected'
     if l.get('recurrence') == 'one_time':
         issues.append('one-time event'); new = 'rejected'
     if not (l.get('application_url') or l.get('website_url')):

@@ -300,12 +300,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -601,12 +595,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -912,12 +900,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -1213,12 +1195,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -1524,12 +1500,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -1825,12 +1795,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -2136,12 +2100,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -2442,12 +2400,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -2743,12 +2695,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -3329,12 +3275,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -3636,19 +3576,13 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
   },
   {
    "key": "eu-horizon-eie-2027-01-connect-01-cancelled",
-   "status": "verified",
+   "status": "unverified",
    "title": "Startup Europe - CANCELLED — Horizon Europe Coordination and Support Action (HORIZON-EIE-2027-01-CONNECT-01-CANCELLED)",
    "category": "grant_award",
    "subcategory": "EU research and innovation grant (organisations, usually in a consortium)",
@@ -3864,25 +3798,8 @@
    "source_license": "European Commission, Funding & Tenders Portal and Work Programme — reuse under Decision 2011/833/EU (CC BY 4.0); LocalLink summary",
    "checklist_type": "grant",
    "external_id": "sedia:HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
-   "documents_status": "specified",
-   "required_documents": [
-    {
-     "name": "Part A (online administrative forms: participants, budget, call questions)",
-     "stage": "application"
-    },
-    {
-     "name": "Part B technical description (max 28 pages) including a dissemination and exploitation plan",
-     "stage": "application"
-    },
-    {
-     "name": "Annexes and supporting documents required in the submission system",
-     "stage": "application"
-    },
-    {
-     "name": "Participant Identification Code (PIC) for each organisation",
-     "stage": "application"
-    }
-   ],
+   "documents_status": "unknown",
+   "required_documents": [],
    "application_steps": [
     "Register each organisation in the EU Participant Register (PIC).",
     "Build the consortium.",
@@ -3893,14 +3810,14 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-01-cancelled",
     "process": "rules:HE-general-annexes-2026-27+topic-conditions 2026-12-13",
     "checklist": {
-     "provider": "confirmed",
-     "applicant_type": "confirmed",
-     "eligibility": "confirmed",
-     "funding": "confirmed",
-     "application_route": "confirmed",
-     "status_or_cycle": "confirmed",
-     "deadline": "confirmed",
-     "documents": "confirmed"
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
     },
     "sources": [
      {
@@ -3934,22 +3851,9 @@
       "contradictions": null
      }
     ],
-    "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
-    "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     }
-    ]
-   }
+    "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
+   },
+   "verification_note": "Unverified: topic cancelled."
   },
   {
    "key": "eu-horizon-eie-2027-01-connect-03",
@@ -4241,12 +4145,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -4552,12 +4450,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -4853,12 +4745,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -5164,12 +5050,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -5465,12 +5345,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -5776,12 +5650,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -6077,12 +5945,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -6388,12 +6250,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -6689,12 +6545,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -7000,12 +6850,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -7301,12 +7145,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -7612,12 +7450,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -7913,12 +7745,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -8224,12 +8050,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -8525,12 +8345,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -8836,12 +8650,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -9137,12 +8945,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -9724,12 +9526,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -10030,12 +9826,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -10331,12 +10121,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -10917,12 +10701,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -11218,12 +10996,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -11525,12 +11297,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -12112,12 +11878,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -12693,12 +12453,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -12994,12 +12748,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -13581,12 +13329,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -13882,12 +13624,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -14193,12 +13929,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -14494,12 +14224,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -14805,12 +14529,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -15106,12 +14824,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -15417,12 +15129,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -15718,12 +15424,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -16171,12 +15871,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -16472,12 +16166,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -16783,12 +16471,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -17084,12 +16766,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -17395,12 +17071,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -17696,12 +17366,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -18282,12 +17946,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -18582,12 +18240,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -18888,12 +18540,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -19474,12 +19120,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -19774,12 +19414,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -20084,12 +19718,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -20384,12 +20012,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -20970,12 +20592,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -21271,12 +20887,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -21582,12 +21192,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -21883,12 +21487,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -22194,12 +21792,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -22495,12 +22087,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -23225,12 +22811,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -23508,7 +23088,7 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme."
    },
-   "verification_note": "Unverified: budget or deadline missing in official data."
+   "verification_note": "Unverified: topic cancelled; budget or deadline missing in official data."
   },
   {
    "key": "eu-horizon-cl3-2027-01-infra-01",
@@ -23801,12 +23381,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -24106,12 +23680,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -24417,12 +23985,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -24718,12 +24280,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -25029,12 +24585,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -25330,12 +24880,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -25641,12 +25185,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -25947,12 +25485,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -26248,12 +25780,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -26835,12 +26361,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -27135,12 +26655,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -27446,12 +26960,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -27747,12 +27255,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -28058,12 +27560,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -28359,12 +27855,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -28670,12 +28160,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -28971,12 +28455,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -29282,12 +28760,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -29583,12 +29055,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -29894,12 +29360,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -30200,12 +29660,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -30501,12 +29955,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -31088,12 +30536,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -31388,12 +30830,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -31975,12 +31411,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -32276,12 +31706,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -32587,12 +32011,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -32888,12 +32306,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -33199,12 +32611,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -33500,12 +32906,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -33811,12 +33211,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -34117,12 +33511,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -34418,12 +33806,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -35278,12 +34660,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -35579,12 +34955,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -35890,12 +35260,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -36191,12 +35555,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -36502,12 +35860,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -36803,12 +36155,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -37114,12 +36460,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -37414,12 +36754,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -37725,12 +37059,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -38030,12 +37358,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -38330,12 +37652,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -38911,12 +38227,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -39771,12 +39081,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -40346,12 +39650,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -40932,12 +40230,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -41232,12 +40524,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -41542,12 +40828,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -41842,12 +41122,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -42153,12 +41427,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -42454,12 +41722,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -42765,12 +42027,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -43071,12 +42327,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -43372,12 +42622,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -43958,12 +43202,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -44259,12 +43497,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -44570,12 +43802,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -44871,12 +44097,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -45182,12 +44402,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -45483,12 +44697,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -45794,12 +45002,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -46095,12 +45297,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -46406,12 +45602,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -46707,12 +45897,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -47018,12 +46202,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -47319,12 +46497,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -47630,12 +46802,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -47931,12 +47097,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -48242,12 +47402,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -48543,12 +47697,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -48854,12 +48002,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -49155,12 +48297,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -49466,12 +48602,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -49766,12 +48896,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -50077,12 +49201,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -50378,12 +49496,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -50690,12 +49802,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -50992,12 +50098,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -51303,12 +50403,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -51604,12 +50698,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -51915,12 +51003,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -52216,12 +51298,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -52527,12 +51603,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -52828,12 +51898,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -53414,12 +52478,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -53721,12 +52779,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -54023,12 +53075,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -54612,12 +53658,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -54914,12 +53954,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -55500,12 +54534,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -55801,12 +54829,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -56112,12 +55134,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -56413,12 +55429,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -56725,12 +55735,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -57027,12 +56031,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -57338,12 +56336,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -57644,12 +56636,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -57944,12 +56930,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -58255,12 +57235,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -58556,12 +57530,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -58867,12 +57835,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -59168,12 +58130,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -59479,12 +58435,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -59780,12 +58730,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -60087,12 +59031,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -60673,12 +59611,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -60975,12 +59907,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -61286,12 +60212,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -61592,12 +60512,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -61893,12 +60807,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -62479,12 +61387,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -62784,12 +61686,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -63084,12 +61980,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -63395,12 +62285,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -63696,12 +62580,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -64007,12 +62885,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -64308,12 +63180,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -64619,12 +63485,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -64920,12 +63780,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -65231,12 +64085,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -65532,12 +64380,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -65843,12 +64685,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -66144,12 +64980,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -66455,12 +65285,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -66756,12 +65580,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -67344,12 +66162,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -67645,12 +66457,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -68233,12 +67039,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -68534,12 +67334,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -68846,12 +67640,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -69147,12 +67935,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -69458,12 +68240,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -69759,12 +68535,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -70650,12 +69420,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -70951,12 +69715,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -71262,12 +70020,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -71563,12 +70315,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -72152,12 +70898,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -72453,12 +71193,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -72764,12 +71498,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -73065,12 +71793,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -73796,12 +72518,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -74097,12 +72813,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -74408,12 +73118,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -74709,12 +73413,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -75020,12 +73718,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -75321,12 +74013,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -75633,12 +74319,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -75939,12 +74619,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -76240,12 +74914,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -76827,12 +75495,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -77128,12 +75790,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -77713,12 +76369,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -78018,12 +76668,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -78318,12 +76962,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -78903,12 +77541,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -79483,12 +78115,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -79788,12 +78414,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -80088,12 +78708,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -80399,12 +79013,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -80700,12 +79308,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -81011,12 +79613,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -81312,12 +79908,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -81623,12 +80213,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -81924,12 +80508,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -82235,12 +80813,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -82536,12 +81108,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -82847,12 +81413,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -83148,12 +81708,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -83459,12 +82013,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -83759,12 +82307,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -84069,12 +82611,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -84374,12 +82910,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -84674,12 +83204,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -85674,12 +84198,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -86810,12 +85328,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -87394,12 +85906,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -87695,12 +86201,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -88006,12 +86506,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -88307,12 +86801,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -88618,12 +87106,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -88924,12 +87406,6 @@
       "from": "verified",
       "to": "verified",
       "reasons": []
-     },
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
      }
     ]
    }
@@ -89225,12 +87701,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",
@@ -90081,12 +88551,6 @@
     ],
     "note": "For organisations; not for individuals. Recurrence \"temporary\": a one-off topic in the 2026-27 work programme.",
     "audit": [
-     {
-      "date": "2026-12-13",
-      "from": "verified",
-      "to": "verified",
-      "reasons": []
-     },
      {
       "date": "2026-12-13",
       "from": "verified",

@@ -56,6 +56,7 @@ for t in json.load(open(src))['topics']:
     budget = [b for v in ((t.get('budget') or {}).get('budgetTopicActionMap') or {}).values() for b in (v if isinstance(v, list) else []) if isinstance(b, dict) and b.get('action', '').startswith(tid + ' ')]
     b = budget[0] if budget else None
     why = []
+    if re.search(r'cancel', tid + ' ' + t['title'], re.I): why.append('topic cancelled')
     if act not in NAMES: why.append(f'type of action {act or "unknown"} has its own rules')
     if not re.search(r'eligible countries[^.]{0,60}described in annex b', cond, re.I): why.append('eligible countries not referred to Annex B')
     adm = seg(cond, r'1\.\s*Admissibility conditions?:?', r'2\.\s*Eligible')
