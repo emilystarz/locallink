@@ -1,0 +1,697 @@
+{
+ "batch": "w-europe-01",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "w-europe: European national and regional opportunities, hand-verified on official pages.",
+ "listings": [
+  {
+   "key": "ie-research-ireland-vantage-programme",
+   "status": "verified",
+   "title": "Research Ireland Vantage Programme (strategic research partnerships, rolling call)",
+   "category": "grant_award",
+   "subcategory": "Co-funded collaborative research programme",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "Vantage, the successor to the Strategic Partnership Programme, funds large collaborative research programmes in which researchers at Irish research bodies work with companies, public bodies, charities or philanthropic partners. Partners must put in at least half of the total project cost in cash, and Research Ireland matches it. All disciplines are welcome.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "A Lead Applicant and at least one Co-Applicant, each based at an eligible Irish research body, holding a PhD (or equivalent) with at least three years of postdoctoral experience and an academic appointment covering the award. The applicant team must not be more than 70% one gender. At least one co-funding partner must contribute 50% or more of the total project cost in cash.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Research Ireland requests of EUR 1,000,000 to 7,000,000 (direct costs), matched at least 1:1 in cash by partners; projects of 12–60 months.",
+   "availability": "rolling",
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Rolling call with no submission deadline: complete the Vantage enquiry form, discuss with the programme team, then submit an Expression of Interest; invited applicants submit a Full Proposal.",
+   "application_url": "https://www.researchireland.ie/funding/vantage/",
+   "website_url": "https://www.researchireland.ie/funding/vantage/",
+   "source_url": "https://www.researchireland.ie/funding/vantage/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Vantage enquiry form (first contact)",
+     "stage": "application"
+    },
+    {
+     "name": "Expression of Interest (template), endorsed by the Research Office",
+     "stage": "application"
+    },
+    {
+     "name": "Full proposal (template) and full proposal budget template",
+     "stage": "after_selection"
+    }
+   ],
+   "application_steps": [
+    "Complete the Vantage enquiry form and discuss the proposed partnership with the programme team.",
+    "Submit an Expression of Interest in the Research Ireland grants system after Research Office endorsement.",
+    "If invited, submit a Full Proposal for international peer review."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/vantage/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_applicable",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/vantage/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Rolling call; downloads list call document, submission guidance, EoI template, full proposal template and budget template."
+   },
+   "award_min": 1000000,
+   "award_max": 7000000,
+   "award_currency": "EUR",
+   "duration_text": "12–60 months"
+  },
+  {
+   "key": "ie-research-ireland-cyber-security-challenge-2026",
+   "status": "verified",
+   "title": "Research Ireland Cyber Security Innovation Challenge 2026 (with the National Cyber Security Centre)",
+   "category": "grant_award",
+   "subcategory": "Challenge-based research funding",
+   "subjects": [
+    "computer_science",
+    "technology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "A challenge-funding competition run with the National Cyber Security Centre for interdisciplinary teams working on Irish cyber resilience: threat detection and response, post-quantum cryptography, SME resilience, critical infrastructure and disruptive ideas. Up to eight teams receive concept funding, the best progress to a seed phase, and one team can win a EUR 1 million prize award.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Teams of two researchers (a Team Lead and a Team Co-Lead) who hold a PhD and are academic staff or contract researchers at an eligible Irish research body. Teams from STEM and from arts, humanities and social sciences are both welcome. Teams applying under the Disruptive Ideas area had to notify their intention to apply by 30 November 2026.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to EUR 250,000 direct costs over 24 months (concept phase up to EUR 50,000, seed phase up to EUR 200,000); one prize award of up to EUR 1 million.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Applications in SESAME close 19 January 2027 at 13:00 Irish time.",
+   "application_url": "https://www.researchireland.ie/funding/cyber-security/",
+   "website_url": "https://www.researchireland.ie/funding/cyber-security/",
+   "source_url": "https://www.researchireland.ie/funding/cyber-security/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application on the programme templates (see Call Document)",
+     "stage": "application"
+    },
+    {
+     "name": "Narrative CVs of the Team Lead and Team Co-Lead (Research Ireland CV template)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the Call Document and challenge areas.",
+    "Prepare the application using the templates provided.",
+    "Submit through Research Ireland SESAME by 19 January 2027, 13:00 Irish time."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/cyber-security/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/cyber-security/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-10-07",
+   "award_max": 250000,
+   "award_currency": "EUR",
+   "duration_text": "24 months"
+  },
+  {
+   "key": "ie-research-ireland-industry-fellowship-2027",
+   "status": "verified",
+   "title": "Research Ireland Industry Fellowship Programme (researcher placements in companies)",
+   "category": "fellowship",
+   "subcategory": "Mobility fellowship into industry",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "Funds researchers to spend time embedded in a company on a jointly developed research project, building links between Irish academic research and enterprise. Applications can be submitted at any time and are assessed in batches; the next assessment deadlines are 31 March 2027 and 30 September 2027.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Open to academic staff (Category A), postdoctoral researchers (Category B) and late-stage PhD candidates who finish their PhD before the fellowship starts (Category C). Applicants need support from an eligible Irish research body (the employer) and one for-profit industry partner, which may be in Ireland or abroad, plus an industry mentor. From 2027, Category B applicants must have a PhD from, or research experience at, an eligible Irish research body. Public bodies cannot be industry partners.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to EUR 130,000 direct costs (salary or teaching buy-out, travel and training, open-access costs), including a fixed EUR 10,000 travel and training allowance; 1–12 months full-time or up to 24 months part-time.",
+   "availability": "open",
+   "recurrence": "recurring",
+   "time_commitment": "unknown",
+   "next_cycle": "Rolling submissions in SESAME; batch assessment deadlines 31 March 2027 and 30 September 2027 (13:00 Irish time).",
+   "application_url": "https://www.researchireland.ie/funding/industry-fellowship/",
+   "website_url": "https://www.researchireland.ie/funding/industry-fellowship/",
+   "source_url": "https://www.researchireland.ie/funding/industry-fellowship/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Main proposal (template)",
+     "stage": "application"
+    },
+    {
+     "name": "Budget (template)",
+     "stage": "application"
+    },
+    {
+     "name": "Industry partner financial declaration (template)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Agree a project with an eligible industry partner and identify an industry mentor.",
+    "Prepare the proposal, budget and industry partner declaration using the templates.",
+    "Submit in SESAME; applications are assessed at the next batch deadline."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/industry-fellowship/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/industry-fellowship/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-03-31",
+   "award_max": 130000,
+   "award_currency": "EUR"
+  },
+  {
+   "key": "ie-research-ireland-us-ireland-rd-partnership",
+   "status": "verified",
+   "title": "US-Ireland R&D Partnership Programme (Republic of Ireland applicants, rolling)",
+   "category": "grant_award",
+   "subcategory": "Tri-jurisdictional collaborative research",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "Supports joint research projects between researchers in the United States, the Republic of Ireland and Northern Ireland, with each agency funding the work done in its own jurisdiction. Themes include sensors, nanoscience, telecommunications, energy, cybersecurity, health and agriculture. The US partner submits the joint proposal to NSF or NIH; Research Ireland funds the Republic of Ireland element.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Each proposal needs at least one academic applicant from each of the three jurisdictions, with significant participation by all. Researchers should be at mid or senior career stage. Republic of Ireland applicants must be eligible for Research Ireland funding (and, for health, Research Ireland/HRB) under the call documentation.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "EUR 350,000–700,000 for the Republic of Ireland part of a project lasting up to 5 years.",
+   "availability": "rolling",
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Rolling: Intention to Submit forms and draft proposals go to the Irish agencies ahead of the relevant NSF or NIH deadline (see call documents).",
+   "application_url": "https://www.researchireland.ie/funding/us-ireland/",
+   "website_url": "https://www.researchireland.ie/funding/us-ireland/",
+   "source_url": "https://www.researchireland.ie/funding/us-ireland/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Mandatory Intention to Submit form (sent by the Research Office)",
+     "stage": "application"
+    },
+    {
+     "name": "Draft tri-partite proposal for prior review by the Irish agencies",
+     "stage": "application"
+    },
+    {
+     "name": "ROI full application cover sheet",
+     "stage": "application"
+    },
+    {
+     "name": "ROI full application budget table",
+     "stage": "application"
+    },
+    {
+     "name": "Infrastructure agreement form (NIH route)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Form a team with partners in the US and Northern Ireland.",
+    "Send the Intention to Submit form to Research Ireland via your Research Office.",
+    "Submit the draft tri-partite proposal to the Irish agencies for approval.",
+    "The US partner submits the final proposal to NSF or NIH with the funding commitment letters."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/us-ireland/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_applicable",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/us-ireland/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "award_min": 350000,
+   "award_max": 700000,
+   "award_currency": "EUR",
+   "eligible_countries": [
+    "IE",
+    "GB",
+    "US"
+   ]
+  },
+  {
+   "key": "ie-research-ireland-epsrc-joint-funding",
+   "status": "verified",
+   "title": "EPSRC – Research Ireland Joint Funding (UK–Ireland lead-agency research grants, rolling)",
+   "category": "grant_award",
+   "subcategory": "Lead-agency joint research grant",
+   "subjects": [
+    "engineering",
+    "physics",
+    "chemistry",
+    "mathematics",
+    "computer_science"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "Joint UK–Ireland research projects in EPSRC subject areas (chemistry, engineering, ICT, materials, mathematics and physics) are submitted as one proposal to EPSRC and reviewed under its standard research grant process. EPSRC funds the UK team and Research Ireland funds the Republic of Ireland team. Proposals are accepted at any time.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "UK applicants must meet normal EPSRC eligibility. Irish co-leads must be based at an institution eligible for Research Ireland funding, hold a PhD or equivalent, and be academic staff or recognised independent contract researchers with a contract covering the grant.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to EUR 500,000 direct costs for the Irish team (plus an overhead contribution) over 12–60 months.",
+   "availability": "rolling",
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Rolling: submit the joint proposal to EPSRC (UKRI Funding Service) at any time; the title must start with \"EPSRC – Research Ireland:\".",
+   "application_url": "https://www.researchireland.ie/funding/epsrc/",
+   "website_url": "https://www.researchireland.ie/funding/epsrc/",
+   "source_url": "https://www.researchireland.ie/funding/epsrc/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Joint proposal in standard EPSRC format via the UKRI Funding Service",
+     "stage": "application"
+    },
+    {
+     "name": "Research Ireland application form (attached as a single PDF)",
+     "stage": "application"
+    },
+    {
+     "name": "Research Ireland budget template",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/epsrc/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_applicable",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/epsrc/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "award_max": 500000,
+   "award_currency": "EUR",
+   "eligible_countries": [
+    "IE",
+    "GB"
+   ]
+  },
+  {
+   "key": "ie-research-ireland-frontiers-for-the-future-awards",
+   "status": "verified",
+   "title": "Research Ireland Frontiers for the Future Programme – Awards stream",
+   "category": "grant_award",
+   "subcategory": "Investigator-led research award",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "Funds independent investigators in Ireland to lead larger, innovative and collaborative research programmes with potential economic and societal impact. An Emerging Investigator category gives more weight to the research plan for people new to major Research Ireland awards or returning from leave. The application form is open in SESAME.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Independent researchers hosted by an eligible Irish research body who have held a PhD (or equivalent) for at least three years and have been senior author on at least three international peer-reviewed articles. Postdoctoral researchers cannot apply, and applicant salaries are not an eligible cost. Budgets above EUR 1 million need prior approval.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "EUR 600,000–1,500,000 direct costs over 4–5 years.",
+   "availability": "rolling",
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "The Awards stream application form is available in SESAME; the call page lists the deadline as rolling.",
+   "application_url": "https://www.researchireland.ie/funding/frontiers/",
+   "website_url": "https://www.researchireland.ie/funding/frontiers/",
+   "source_url": "https://www.researchireland.ie/funding/frontiers/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application in SESAME",
+     "stage": "application"
+    },
+    {
+     "name": "Applicant and co-applicant narrative CV (template)",
+     "stage": "application"
+    },
+    {
+     "name": "Collaborator CV (template)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/frontiers/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "not_applicable",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/frontiers/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "award_min": 600000,
+   "award_max": 1500000,
+   "award_currency": "EUR"
+  },
+  {
+   "key": "ie-research-ireland-education-futures-challenge",
+   "status": "unverified",
+   "title": "Research Ireland – Education Futures Challenge (with the Department of Education and Youth)",
+   "category": "grant_award",
+   "subcategory": "Challenge-based research funding",
+   "subjects": [
+    "education"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Research Ireland",
+    "website_url": "https://www.researchireland.ie/",
+    "country_code": "IE"
+   },
+   "description": "A challenge competition with the Department of Education and Youth for interdisciplinary teams developing solutions for Irish schools and youth services, from workforce and governance to inclusive learning. Up to eight teams receive concept funding, up to four progress to a seed phase, and one can win a prize award of up to EUR 1 million.",
+   "country_code": "IE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Teams of two researchers (Team Lead and Co-Lead) who are academic staff or contract researchers at an eligible Irish research body, plus a Societal Impact Champion from outside academia. Disruptive Ideas applicants must send an Expression of Interest by 26 February 2027.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Up to EUR 180,000 direct costs over 24 months (concept up to EUR 30,000, seed up to EUR 150,000); prize award up to EUR 1 million.",
+   "availability": "unknown",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+   "website_url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+   "source_url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+   "checked_at": "2026-12-14",
+   "source_key": "research-ireland",
+   "source_license": "Facts only from researchireland.ie (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "not_published",
+   "required_documents": [],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "unknown",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+      "publisher": "Research Ireland",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "all checklist items"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-04-08",
+   "award_max": 180000,
+   "award_currency": "EUR",
+   "verification_note": "Listed as upcoming: the call is indicated to open on 15 December 2026 and the Programme Document and templates were not yet published on 2026-12-14, so the application contents are not confirmed."
+  }
+ ]
+}

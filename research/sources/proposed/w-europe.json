@@ -1,0 +1,20 @@
+{
+ "worker": "w-europe",
+ "updated": "2026-12-14",
+ "sources": [
+  {
+   "key": "research-ireland",
+   "name": "Research Ireland funding calls",
+   "url": "https://www.researchireland.ie/funding/",
+   "publisher": "Research Ireland",
+   "country_code": "IE",
+   "kind": "official_site",
+   "approval": "pending_review",
+   "licence": "Not stated on the pages read; facts only, LocalLink wording",
+   "terms_url": null,
+   "attribution": "Source: Research Ireland (researchireland.ie)",
+   "robots": "Allowed for the runner (fetch-linked-pages)",
+   "notes": "Records use facts only (names, dates, amounts, document names) with LocalLink-written descriptions."
+  }
+ ]
+}
