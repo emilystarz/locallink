@@ -118,7 +118,9 @@ for f, l in records:
         l['evidence'] = ev
         if new in ('duplicate', 'rejected', 'expired'): l['_audit_outcome'] = new
     elif APPLY:
-        ev.setdefault('audit', []).append({'date': today, 'from': 'verified', 'to': 'verified', 'reasons': []}); l['evidence'] = ev
+        a = ev.setdefault('audit', []); e = {'date': today, 'from': 'verified', 'to': 'verified', 'reasons': []}
+        if e not in a: a.append(e)  # one pass entry per day
+        l['evidence'] = ev
 
 os.makedirs('research/audit', exist_ok=True)
 summary = {'date': today, 'audited': len(records), 'outcomes': dict(outcome),
