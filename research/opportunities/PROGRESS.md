@@ -3,6 +3,21 @@
 Updated 2026-12-13 (session 4, standing authority — see research/OPERATING.md). Research records only: nothing has
 been imported or published. Counts are produced by `python3 scripts/opps/count.py` (deduplicated by external id).
 
+## Pipeline status (2026-12-13, after the audit)
+
+| Stage | Opportunities |
+|---|---|
+| 1. Discovered | 1,691 records from official sources (plus 85 duplicates dropped before staging) |
+| 2. Researched (full official source read) | 1,606 |
+| 3. Verified in staging | **705** (individual 43, organisation-only 654, both 8) |
+| 4. Approved for import | 0 — approval package ready: `research/import/APPROVAL-PACKAGE.md` |
+| 5. Imported into production | 0 |
+| 6. Published and visible | 0 |
+
+Unverified 515 · Needs review 30 · Expired/closed 333 · Rejected (not qualifying, cancelled, non-financial) 26 ·
+Duplicates removed 8 (5 by audit, 3 NSF fellowships). Audit of the original 590: 581 passed (`research/audit/AUDIT-590.md`).
+Import test on a disposable database with all verified candidates: all checks passed.
+
 ## Milestone 1 — 590 verified opportunities
 
 | | Count |

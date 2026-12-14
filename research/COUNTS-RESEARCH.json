@@ -1,17 +1,18 @@
 {
  "opportunities": {
-  "verified": 687,
-  "unverified": 415,
+  "verified": 705,
+  "unverified": 515,
   "needs_review": 30
  },
  "verified_by_applicant": {
-  "organization": 638,
+  "organization": 654,
   "individual": 43,
-  "both": 6
+  "both": 8
  },
  "verified_by_country": {
-  "BE": 357,
+  "BE": 356,
   "US": 325,
+  "GB": 19,
   "HU": 1,
   "DE": 1,
   "MA": 1,
@@ -19,7 +20,7 @@
   "TN": 1
  },
  "verified_by_language": {
-  "en": 687
+  "en": 705
  },
  "services": {
   "verified": 10,
@@ -37,5 +38,5 @@
   "ZA"
  ],
  "rejected_or_closed_in_files": 356,
- "files": 17
+ "files": 19
 }
