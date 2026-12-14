@@ -1,0 +1,5 @@
+# source: https://fapesp.br/robots.txt
+# fetched: 2026-12-14T13:48:06Z
+User-agent: *
+Disallow:
+

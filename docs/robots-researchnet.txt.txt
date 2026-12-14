@@ -1,0 +1,5 @@
+# source: https://www.researchnet-recherchenet.ca/robots.txt
+# fetched: 2026-12-14T13:48:00Z
+User-agent: *
+Disallow: /
+

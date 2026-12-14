@@ -1,0 +1,8 @@
+# source: https://www.forskningsradet.no/robots.txt
+# fetched: 2026-12-14T13:48:09Z
+User-agent: *
+Disallow: /episerver/
+Disallow: /EPIserver
+Disallow: /utils/
+Disallow: */Download
+
