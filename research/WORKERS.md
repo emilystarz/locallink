@@ -52,7 +52,7 @@ Read `research/VERIFICATION.md`, `research/OPERATING.md` and `research/sources/D
    and a unique `inputs[name]=<worker>-<site>`; then `scripts/staging-get.sh staging/<name>.tar.gz /tmp/x.tgz`.
 6. **Counting.** Do not count businesses, information pages, services, closed calls, past events, duplicates,
    announcements without an application route, or one multi-country programme split by country.
-7. **Git.** Work in your own worktree. Commit only your files, then
+7. **Git.** Work in your own clone: `git clone https://github.com/emilystarz/locallink /home/claude/workers/<worker>` and run every command there (the staging decryption key is at `/root/.locallink-keys/`). Commit only your files, then
    `for i in $(seq 1 10); do git pull -q --rebase origin main && git push -q origin main && break; sleep $((RANDOM % 15 + 5)); done`.
    Never run `scripts/opps/audit.py --apply` or `export-verified.py` (the coordinator runs them). Never touch Supabase.
 8. **Stop and report** when your top sources are exhausted or after about 3 hours of work, with: sources searched,
