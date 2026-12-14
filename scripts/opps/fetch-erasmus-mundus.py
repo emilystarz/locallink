@@ -42,7 +42,7 @@ tf = tarfile.open(out, 'w:gz')
 def add(name, s):
     b = s.encode(); ti = tarfile.TarInfo(name); ti.size = len(b); tf.addfile(ti, io.BytesIO(b))
 add('catalogue.json', json.dumps(progs, ensure_ascii=False, indent=1))
-KEY = re.compile(r'admission|apply|application|scholarship|deadline|fee|candidat|how-to|entry', re.I)
+KEY = re.compile(r'admission|apply|application|scholarship|deadline|fee|candidat|how-to|entry|calendar|dates|faq|requirements|eligib|grant|funding|prospective', re.I)
 for x in progs:
     parts = []
     try:
@@ -53,7 +53,7 @@ for x in progs:
             u = urllib.parse.urljoin(final, html.unescape(href))
             if urllib.parse.urlparse(u).netloc == urllib.parse.urlparse(final).netloc and (KEY.search(text(label)) or KEY.search(href)) and u not in links and u != final:
                 links.append(u)
-        for u in links[:5]:
+        for u in links[:12]:
             time.sleep(1)
             if not ok(u): continue
             try: f2, h2 = get(u); parts.append(f'## PAGE {f2}\n' + text(h2)[:20000])
