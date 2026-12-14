@@ -1,0 +1,8 @@
+# source: https://www.nrf.ac.za/robots.txt
+# fetched: 2026-12-14T12:35:13Z
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.nrf.ac.za/wp-sitemap.xml
+
