@@ -1,0 +1,7 @@
+# source: https://business.gov.au/robots.txt
+# fetched: 2026-12-14T12:01:37Z
+User-agent: *
+
+Disallow: /SearchResult?resultsNum=*
+Disallow: /*/Result?*
+Sitemap: https://business.gov.au/sitemap.xml

@@ -1,0 +1,10 @@
+# source: https://cscuk.fcdo.gov.uk/robots.txt
+# fetched: 2026-12-14T12:01:52Z
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://cscuk.fcdo.gov.uk/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

@@ -1,0 +1,13 @@
+# source: https://www.myscheme.gov.in/robots.txt
+# fetched: 2026-12-14T12:01:32Z
+# *
+User-agent: *
+Allow: /
+Disallow: /404
+
+# Host
+Host: https://www.myscheme.gov.in
+
+# Sitemaps
+Sitemap: https://www.myscheme.gov.in/sitemap.xml
+

@@ -1,0 +1,46 @@
+# source: https://scholarships.gov.in/robots.txt
+# fetched: 2026-12-14T12:01:42Z
+
+
+
+
+
+
+ 
+ 
+     
+         
+          National Scholarship Portal 
+ 
+ -->
+          
+         
+        
+
+ 
+ -->
+     
+     
+        
+           
+           
+        
+         
+              
+                  
+                        
+                     
+ HTTP 404 -->
+                   Page Not Found.  
+                     Click on home button to login again. 
+                          
+                      
+                 
+             
+         
+        
+           
+           
+     
+ 
+
