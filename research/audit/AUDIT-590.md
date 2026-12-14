@@ -1,6 +1,6 @@
 # Audit of the 590 verified opportunity research records (2026-12-13)
 
-Script: `scripts/opps/audit.py` (results: `research/audit/2026-12-13-audit.json`; each changed record carries
+Script: `scripts/opps/audit.py` (results: `research/audit/2026-12-13-audit-590.json`; each changed record carries
 `evidence.audit[]` with date, old and new status and reasons).
 
 **Result: 581 of the original 590 passed.**

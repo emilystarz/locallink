@@ -121,7 +121,7 @@ for f, l in records:
 os.makedirs('research/audit', exist_ok=True)
 summary = {'date': today, 'audited': len(records), 'outcomes': dict(outcome),
            'issue_counts': dict(collections.Counter(re.sub(r'\d{4}-\d\d-\d\d|of \S+|close date \S+', 'X', i) for r in results for i in r['issues']).most_common())}
-json.dump({'summary': summary, 'records': results}, open(f'research/audit/{today}-audit.json', 'w'), ensure_ascii=False, indent=1)
+json.dump({'summary': summary, 'records': results}, open(f'research/audit/{today}-audit-{len(records)}.json', 'w'), ensure_ascii=False, indent=1)
 if APPLY:
     for f, b in batches.items(): json.dump(b, open(f, 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(summary, indent=1))
