@@ -20,6 +20,26 @@ Status: **approved by the owner on 2026-12-13 (23:50 ET)**, conditional on §2 (
 Send the backup row counts and the preflight output; I compare them with `supabase/preflight/expected-schema.json`
 and the counts from the earlier read-only check (269 listings, 1 profile, 0 reviews, 564 revisions).
 
+### 2a. Source licences still need your decision (found 2026-12-14)
+
+`research/VERIFICATION.md` says records from a source are imported only when that source is `approved` or
+`approved_with_conditions` in `research/sources/registry.json`. The bulk opportunity sources were never entered there,
+so I have added them as **`pending_review`** with the licence as I read it. Approving them is your decision, not mine.
+Until you do, `scripts/import-batch.mjs --apply` refuses records from these sources (only the throwaway test database
+is exempt). The 50-record pilot has 44 records from these sources.
+
+| Source key | Licence as read | Records in staging |
+|---|---|---|
+| grants-gov, nih-guide, nsf-solicitations | US federal works, public domain | see counts |
+| eu-funding-tenders | CC BY 4.0 (Decision 2011/833); third-party calls facts only | |
+| erasmus-mundus | catalogue CC BY 4.0; consortium sites facts only | |
+| uk-find-a-grant | Open Government Licence v3.0 | |
+| ukri-funding-finder | site CC BY-NC-SA 4.0; facts only, no text reused | |
+| business-gov-au | CC BY 3.0 AU, except logos and third-party content | |
+| minciencias | provider copyright; facts only | |
+
+To approve, set `approval` for each key in the registry (or tell me which ones you approve and I will record it).
+
 ## 3. What the migrations change
 
 | Migration | Change | Existing data |

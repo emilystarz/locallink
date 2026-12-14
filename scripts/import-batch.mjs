@@ -40,6 +40,18 @@ const db = createClient(URL_, KEY, { auth: { persistSession: false } });
 const batch = JSON.parse(readFileSync(file, 'utf8'));
 let listings = batch.listings;
 if (ONLY) listings = listings.filter((l) => ONLY.has(l.key));
+// A record is importable only when its source is approved in research/sources/registry.json (research/VERIFICATION.md).
+// TEST_DISPOSABLE_DB=1 is set only by the CI job that writes to a throwaway local database.
+{
+  const reg = JSON.parse(readFileSync(new URL('../research/sources/registry.json', import.meta.url), 'utf8'));
+  const ok = new Set(reg.sources.filter((s) => ['approved', 'approved_with_conditions'].includes(s.approval)).map((s) => s.key));
+  const blocked = [...new Set(listings.filter((l) => l.source_key && !ok.has(l.source_key)).map((l) => l.source_key))];
+  if (blocked.length) {
+    const msg = `Source(s) not approved in research/sources/registry.json: ${blocked.join(', ')}.`;
+    if (APPLY && process.env.TEST_DISPOSABLE_DB !== '1') fail(msg + ' The owner must approve these sources before import.');
+    console.log(`Warning: ${msg}`);
+  }
+}
 const today = new Date().toISOString().slice(0, 10);
 
 async function fetchAll(table, cols, soft = false) {
