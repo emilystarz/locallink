@@ -1,7 +1,0 @@
-# source: https://www.myscheme.gov.in/sitemap.xml
-# fetched: 2026-12-14T12:02:48Z
- 
- 
-  https://www.myscheme.gov.in/sitemap-0.xml  
-  https://www.myscheme.gov.in/sitemap.xml  
- 
