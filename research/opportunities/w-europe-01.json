@@ -1256,6 +1256,132 @@
    "city": "Warsaw"
   },
   {
+   "key": "pl-nawa-polskie-powroty-2026",
+   "status": "verified",
+   "title": "Polskie Powroty NAWA 2026 – powrót naukowców z zagranicy do polskich instytucji (nabór do 22 grudnia 2026)",
+   "category": "fellowship",
+   "subcategory": "Grant na zatrudnienie powracającego naukowca (Junior/Senior Fellow)",
+   "subjects": [
+    "general"
+   ],
+   "language": "pl",
+   "organization": {
+    "name": "Polish National Agency for Academic Exchange (NAWA)",
+    "website_url": "https://nawa.gov.pl/en",
+    "country_code": "PL",
+    "city": "Warsaw"
+   },
+   "description": "Program NAWA finansuje zatrudnienie w polskiej uczelni lub instytucie naukowca z polskim obywatelstwem, który pracuje naukowo za granicą i chce wrócić, wraz z utworzeniem własnej grupy projektowej. Są dwie ścieżki, Junior Fellow i Senior Fellow, a projekt może obejmować dodatkowy komponent badawczy NCN lub aplikacyjny NCBR.",
+   "country_code": "PL",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "both",
+   "eligibility": "Wniosek składa instytucja planująca zatrudnić kierownika projektu. Kierownik musi mieć obywatelstwo polskie i stopień doktora oraz pracować naukowo za granicą: w ścieżce Junior Fellow co najmniej ostatni rok (doktorat nie starszy niż 7 lat), w ścieżce Senior Fellow ostatnie 4 lata, z doświadczeniem w kierowaniu zespołem lub projektem. Kierownik może występować tylko w jednym wniosku.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Maksymalnie 1 243 200 zł (Junior Fellow, 24–36 miesięcy) lub 2 377 600 zł (Senior Fellow, 36–48 miesięcy) na wynagrodzenia kierownika, grupy projektowej i osoby zapraszającej; możliwy dodatkowy komponent NCN lub NCBR.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Wnioski w języku angielskim w systemie programs.nawa.gov.pl do 22 grudnia 2026, godz. 15:00; start projektów między 1 września 2027 a 1 kwietnia 2028.",
+   "application_url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
+   "website_url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
+   "source_url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
+   "checked_at": "2026-12-14",
+   "source_key": "nawa-poland",
+   "source_license": "Facts only from nawa.gov.pl call documents (no text reused); LocalLink summary. Site terms check pending.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Wniosek (w języku angielskim) w systemie teleinformatycznym NAWA",
+     "stage": "application"
+    },
+    {
+     "name": "Pełnomocnictwo dla osoby składającej wniosek (po polsku, wzór w załączniku)",
+     "stage": "application"
+    },
+    {
+     "name": "Skan dyplomu doktorskiego kierownika projektu",
+     "stage": "application"
+    },
+    {
+     "name": "Informacja o zaproszeniu kierownika projektu podpisana przez Osobę Zapraszającą",
+     "stage": "application"
+    },
+    {
+     "name": "Dokumenty potwierdzające pracę naukową za granicą",
+     "stage": "application"
+    },
+    {
+     "name": "3–5 najważniejszych publikacji kierownika projektu",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
+      "publisher": "NAWA",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "call page and documents"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://nawa.gov.pl/images/Polskie-Powroty/2026/Ogloszenie-Polskie-Powroty-2026-.pdf",
+      "publisher": "NAWA",
+      "accessed": "2026-12-14",
+      "updated": "2026-09-29",
+      "claims": [
+       "eligibility",
+       "deadline",
+       "budget",
+       "attachments",
+       "submission route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Ogłoszenie nr 30/2026 z 29.09.2026. Applicant is the employing institution; opportunity is for the returning researcher."
+   },
+   "deadline": "2026-12-22",
+   "application_opens": "2026-09-29",
+   "program_start": "2027-09-01",
+   "award_max": 2377600,
+   "award_currency": "PLN",
+   "city": "Warsaw"
+  },
+  {
    "key": "de-dfg-nachwuchsakademie-gefaesschirurgie-2027",
    "status": "verified",
    "title": "DFG-Nachwuchsakademie „Gefäßchirurgie – von der Bench bis zur klinischen Forschung“ (Bewerbung bis 20. Januar 2027)",
