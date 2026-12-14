@@ -1,0 +1,1434 @@
+{
+ "batch": "w-africa-01",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "Africa: national research councils, scholarship boards, regional bodies and African foundations (worker w-africa).",
+ "listings": [
+  {
+   "key": "za-stias-iso-lomso-fellowship-2027-call",
+   "status": "verified",
+   "title": "STIAS Iso Lomso Fellowship for early-career African scholars (2027 call, residencies from 2028)",
+   "category": "fellowship",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Stellenbosch Institute for Advanced Study (STIAS)",
+    "website_url": "https://www.stias.ac.za/",
+    "country_code": "ZA",
+    "city": "Stellenbosch"
+   },
+   "description": "A three-year affiliation with the Stellenbosch Institute for Advanced Study for early-career African researchers in any discipline. Fellows spend up to ten months in total in residence (in periods of ten weeks to five months), mostly at STIAS, and can ask for support for conferences, a stay at a partner institute abroad, limited project costs or a workshop. The 2027 call covers fellowships starting with a first residency in 2028.",
+   "country_code": "ZA",
+   "city": "Stellenbosch",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.9321,
+   "lng": 18.8602,
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "eligible_countries": [
+    "DZ",
+    "AO",
+    "BJ",
+    "BW",
+    "BF",
+    "BI",
+    "CV",
+    "CM",
+    "CF",
+    "TD",
+    "KM",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "EG",
+    "GQ",
+    "ER",
+    "SZ",
+    "ET",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LS",
+    "LR",
+    "LY",
+    "MG",
+    "MW",
+    "ML",
+    "MR",
+    "MU",
+    "MA",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SC",
+    "SL",
+    "SO",
+    "ZA",
+    "SS",
+    "SD",
+    "TZ",
+    "TG",
+    "TN",
+    "UG",
+    "ZM",
+    "ZW",
+    "EH"
+   ],
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "max_age": 42,
+   "applicant_type": "individual",
+   "eligibility": "Open to nationals of any African country who hold a post at a university or research institution in Africa and expect to keep it. Applicants need a doctorate obtained from 1 January 2019 onwards, must have completed a postdoctoral fellowship or equivalent post-PhD research, and must be 42 or younger on 1 January 2027. Application documents must be in English.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Residencies at STIAS with return travel, accommodation, an office, a monthly living stipend and a childcare subsidy; optional support for conferences, a residency abroad, limited project costs and a workshop. The home institution may claim a staff replacement subsidy.",
+   "funding_covers": [
+    "accommodation",
+    "living",
+    "research",
+    "travel"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "open",
+   "application_opens": "2026-10-15",
+   "deadline": "2027-02-15",
+   "duration_text": "Three-year affiliation; up to 10 months of residency in total",
+   "recurrence": "annual",
+   "next_cycle": "2027 call: applications close 15 February 2027 (12:00 UTC); selection usually announced in June 2027.",
+   "application_url": "https://www.stias.ac.za/fellowships/apply/iso-lomso/",
+   "website_url": "https://www.stias.ac.za/fellowships/",
+   "source_url": "https://www.stias.ac.za/fellowships/",
+   "additional_sources": [
+    "https://www.stias.ac.za/fellowships/apply/iso-lomso/"
+   ],
+   "contact_email": "applicant-support@stias.ac.za",
+   "checked_at": "2026-12-14",
+   "source_key": "stias",
+   "source_license": "Facts only from STIAS official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Doctoral certificate (PDF)",
+     "stage": "application"
+    },
+    {
+     "name": "Letter of support from the home institution (PDF)",
+     "stage": "application"
+    },
+    {
+     "name": "Project pre-proposal of 2–4 pages (up to 2,000 words)",
+     "stage": "application"
+    },
+    {
+     "name": "CV with list of publications",
+     "stage": "application"
+    },
+    {
+     "name": "One recent sample publication (a second is optional)",
+     "stage": "application"
+    },
+    {
+     "name": "Project summary (max. 200 words) in the form",
+     "stage": "application"
+    },
+    {
+     "name": "Reference letters from two referees, submitted by them through the system before the deadline",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the fellowship overview and FAQs and contact two referees.",
+    "Complete the online form on the STIAS site and upload the documents.",
+    "Referees receive an e-mail link and must upload their letters before 15 February 2027."
+   ],
+   "selection_criteria": "Academic excellence and originality, innovation, interdisciplinarity, relevance for knowledge production in Africa, feasibility.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.stias.ac.za/fellowships/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.stias.ac.za/fellowships/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "benefits while in residence",
+       "call dates (opens 15 Oct 2026, closes 15 Feb 2027)",
+       "selection criteria",
+       "proposal guidance"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.stias.ac.za/fellowships/apply/iso-lomso/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "online application form",
+       "eligibility checklist",
+       "required uploads",
+       "deadline 15 February 2027 12:00 UTC"
+      ],
+      "level": "confirmed",
+      "contradictions": "The overview page text mentions a doctorate within the preceding seven years in one paragraph and eight years in the eligibility list; the application form uses \"after 1 January 2019\" (eight years), which is recorded here."
+     }
+    ],
+    "note": "Overview page and application form read on 2026-12-14. Minor wording difference on the PhD window (seven vs eight years) recorded as a contradiction; the form and the formal eligibility list agree on eight years.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-stias-individual-fellowship-2028-s2",
+   "status": "verified",
+   "title": "STIAS Individual Fellowship (second semester 2028; call opens 1 January 2027)",
+   "category": "fellowship",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Stellenbosch Institute for Advanced Study (STIAS)",
+    "website_url": "https://www.stias.ac.za/",
+    "country_code": "ZA",
+    "city": "Stellenbosch"
+   },
+   "description": "Residential research fellowships of one semester at the Stellenbosch Institute for Advanced Study, South Africa, for scholars and scientists working on original, preferably interdisciplinary projects. The call for the second semester of 2028 (mid-July to mid-December) opens on 1 January 2027.",
+   "country_code": "ZA",
+   "city": "Stellenbosch",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.9321,
+   "lng": 18.8602,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Open to researchers of any nationality, discipline or affiliation; selection is based on academic excellence and the originality of the project. Fellows are expected to live in Stellenbosch for the residency and take part in the weekly fellows' seminars. Former fellows may reapply two years after their residency.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Economy return airfare (or road travel reimbursement), accommodation in Stellenbosch, a pro-rata monthly residency stipend, weekday lunches, an office and Stellenbosch University library access.",
+   "funding_covers": [
+    "accommodation",
+    "living",
+    "travel"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "unknown",
+   "application_opens": "2027-01-01",
+   "deadline": "2027-04-30",
+   "recurrence": "annual",
+   "next_cycle": "Second semester 2028 (mid-July to mid-December 2028): applications 1 January – 30 April 2027; feedback by 30 September 2027.",
+   "application_url": "https://www.stias.ac.za/fellowships/",
+   "website_url": "https://www.stias.ac.za/fellowships/",
+   "source_url": "https://www.stias.ac.za/fellowships/",
+   "additional_sources": [
+    "https://www.stias.ac.za/fellowships/faqs/"
+   ],
+   "checked_at": "2026-12-14",
+   "source_key": "stias",
+   "source_license": "Facts only from STIAS official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Cover letter with a motivation statement",
+     "stage": "application"
+    },
+    {
+     "name": "Project proposal of 2–4 pages",
+     "stage": "application"
+    },
+    {
+     "name": "Comprehensive CV with publication list",
+     "stage": "application"
+    },
+    {
+     "name": "One or two recent publications or outputs",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Use the online application form linked from the STIAS fellowships page once the call opens on 1 January 2027."
+   ],
+   "selection_criteria": "Level, innovation, interdisciplinarity, relevance to South Africa and Africa, feasibility.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.stias.ac.za/fellowships/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.stias.ac.za/fellowships/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "semester dates",
+       "call timetable (opens 1 Jan, closes 30 Apr)",
+       "required uploads",
+       "selection criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.stias.ac.za/fellowships/faqs/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "what a STIAS fellowship provides (airfare, accommodation, pro-rata monthly stipend, lunches, library access)",
+       "stipend payment and tax"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Fellowship page (call timetable, criteria, uploads) and FAQ (benefits) read on 2026-12-14. The call is not yet open; its dates are officially published as a fixed annual cycle.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-stias-team-fellowship-2028-s2",
+   "status": "verified",
+   "title": "STIAS Team Fellowship (second semester 2028; call opens 1 January 2027)",
+   "category": "fellowship",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Stellenbosch Institute for Advanced Study (STIAS)",
+    "website_url": "https://www.stias.ac.za/",
+    "country_code": "ZA",
+    "city": "Stellenbosch"
+   },
+   "description": "Residential fellowships at the Stellenbosch Institute for Advanced Study for teams of usually two to five researchers working together on one project, ideally in residence at the same time for about two and a half months. Teams may also ask for support for a workshop for up to 12 participants during the residency.",
+   "country_code": "ZA",
+   "city": "Stellenbosch",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.9321,
+   "lng": 18.8602,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Open to teams of researchers of any nationality and discipline; STIAS recommends teams that include leading scholars from different regions, including Africa. Each member is assessed like an individual applicant and the proposal must show each member's contribution.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Economy return airfare (or road travel reimbursement), accommodation in Stellenbosch, a pro-rata monthly residency stipend, weekday lunches, an office and Stellenbosch University library access.",
+   "funding_covers": [
+    "accommodation",
+    "living",
+    "travel"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "unknown",
+   "application_opens": "2027-01-01",
+   "deadline": "2027-04-30",
+   "recurrence": "annual",
+   "next_cycle": "Second semester 2028 (mid-July to mid-December 2028): applications 1 January – 30 April 2027; feedback by 30 September 2027.",
+   "application_url": "https://www.stias.ac.za/fellowships/",
+   "website_url": "https://www.stias.ac.za/fellowships/",
+   "source_url": "https://www.stias.ac.za/fellowships/",
+   "additional_sources": [
+    "https://www.stias.ac.za/fellowships/faqs/"
+   ],
+   "checked_at": "2026-12-14",
+   "source_key": "stias",
+   "source_license": "Facts only from STIAS official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Team project proposal showing each member's contribution",
+     "stage": "application"
+    },
+    {
+     "name": "Cover letter with motivation",
+     "stage": "application"
+    },
+    {
+     "name": "CV and publication list for each member",
+     "stage": "application"
+    },
+    {
+     "name": "Recent publications or outputs",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Use the online application form linked from the STIAS fellowships page once the call opens on 1 January 2027."
+   ],
+   "selection_criteria": "Same criteria as individual fellowships, applied to each team member, plus the added value of convening the team at STIAS.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.stias.ac.za/fellowships/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.stias.ac.za/fellowships/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "semester dates",
+       "call timetable (opens 1 Jan, closes 30 Apr)",
+       "required uploads",
+       "selection criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.stias.ac.za/fellowships/faqs/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "what a STIAS fellowship provides (airfare, accommodation, pro-rata monthly stipend, lunches, library access)",
+       "stipend payment and tax"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Fellowship page (call timetable, criteria, uploads) and FAQ (benefits) read on 2026-12-14. The call is not yet open; its dates are officially published as a fixed annual cycle.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-stias-artist-fellowship-2028-s2",
+   "status": "verified",
+   "title": "STIAS Artist-in-Residence Fellowship (second semester 2028; call opens 1 January 2027)",
+   "category": "artist_residency",
+   "subjects": [
+    "arts"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Stellenbosch Institute for Advanced Study (STIAS)",
+    "website_url": "https://www.stias.ac.za/",
+    "country_code": "ZA",
+    "city": "Stellenbosch"
+   },
+   "description": "Residencies at the Stellenbosch Institute for Advanced Study for established artists in any discipline, such as composers, visual and performing artists, film makers, writers, choreographers and designers, to pursue a clearly defined creative project. STIAS does not provide specialised studio space.",
+   "country_code": "ZA",
+   "city": "Stellenbosch",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -33.9321,
+   "lng": 18.8602,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Open to artists of any nationality with an established, recognised creative career (for example awards or strong reviews). Relevance to South Africa or Africa is an advantage but not required.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Economy return airfare (or road travel reimbursement), accommodation in Stellenbosch, a pro-rata monthly residency stipend, weekday lunches, an office and Stellenbosch University library access.",
+   "funding_covers": [
+    "accommodation",
+    "living",
+    "travel"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "unknown",
+   "application_opens": "2027-01-01",
+   "deadline": "2027-04-30",
+   "recurrence": "annual",
+   "next_cycle": "Second semester 2028 (mid-July to mid-December 2028): applications 1 January – 30 April 2027; feedback by 30 September 2027.",
+   "application_url": "https://www.stias.ac.za/fellowships/",
+   "website_url": "https://www.stias.ac.za/fellowships/",
+   "source_url": "https://www.stias.ac.za/fellowships/",
+   "additional_sources": [
+    "https://www.stias.ac.za/fellowships/faqs/"
+   ],
+   "checked_at": "2026-12-14",
+   "source_key": "stias",
+   "source_license": "Facts only from STIAS official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Cover letter with a motivation statement",
+     "stage": "application"
+    },
+    {
+     "name": "Project proposal of 2–4 pages",
+     "stage": "application"
+    },
+    {
+     "name": "Detailed CV including works produced",
+     "stage": "application"
+    },
+    {
+     "name": "One or two recent samples of creative work",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Use the online application form linked from the STIAS fellowships page once the call opens on 1 January 2027."
+   ],
+   "selection_criteria": "Established creative career and recognition, interdisciplinary resonance, a clear and feasible project.",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.stias.ac.za/fellowships/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.stias.ac.za/fellowships/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "semester dates",
+       "call timetable (opens 1 Jan, closes 30 Apr)",
+       "required uploads",
+       "selection criteria"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.stias.ac.za/fellowships/faqs/",
+      "publisher": "STIAS",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "what a STIAS fellowship provides (airfare, accommodation, pro-rata monthly stipend, lunches, library access)",
+       "stipend payment and tax"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Fellowship page (call timetable, criteria, uploads) and FAQ (benefits) read on 2026-12-14. The call is not yet open; its dates are officially published as a fixed annual cycle.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "sn-codesria-research-grants-university-ecosystems-2027",
+   "status": "verified",
+   "title": "CODESRIA Research Grants on University Ecosystems: gender, academic freedom and associational life (deadline 16 January 2027)",
+   "category": "grant_award",
+   "subjects": [
+    "social_science",
+    "education",
+    "humanities"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Council for the Development of Social Science Research in Africa (CODESRIA)",
+    "website_url": "https://codesria.org/",
+    "country_code": "SN"
+   },
+   "description": "Research grants, funded with support from the Carnegie foundation, for studies of African higher education focused on gender and campus associational life, and on academic and intellectual freedom. Grantees are supported for 15 months to carry out original research, join knowledge-exchange workshops, publish at least one manuscript and a policy brief, and report on progress. Proposed budgets range from USD 5,000 to USD 15,000.",
+   "country_code": "SN",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "specific_countries",
+   "eligible_countries": [
+    "DZ",
+    "AO",
+    "BJ",
+    "BW",
+    "BF",
+    "BI",
+    "CV",
+    "CM",
+    "CF",
+    "TD",
+    "KM",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "EG",
+    "GQ",
+    "ER",
+    "SZ",
+    "ET",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LS",
+    "LR",
+    "LY",
+    "MG",
+    "MW",
+    "ML",
+    "MR",
+    "MU",
+    "MA",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SC",
+    "SL",
+    "SO",
+    "ZA",
+    "SS",
+    "SD",
+    "TZ",
+    "TG",
+    "TN",
+    "UG",
+    "ZM",
+    "ZW",
+    "EH"
+   ],
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Applicants must be affiliated with a recognised higher education or research institution in Africa; African scholars in the diaspora should apply together with colleagues based at an African institution. Individual proposals and team proposals (three to five members) are accepted. Women, early-career academics and staff of less well-resourced universities are encouraged; applicants with overdue deliverables on CODESRIA projects are discouraged.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Research grant with a draft budget of USD 5,000 to USD 15,000 for a 15-month project, plus participation in workshops and peer-learning forums.",
+   "award_min": 5000,
+   "award_max": 15000,
+   "award_currency": "USD",
+   "funding_covers": [
+    "research"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "open",
+   "deadline": "2027-01-16",
+   "duration_text": "15 months",
+   "recurrence": "temporary",
+   "application_url": "https://apply.codesria.org/grants-subventions/",
+   "website_url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+   "source_url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+   "contact_email": "tgf@codesria.org",
+   "checked_at": "2026-12-14",
+   "source_key": "codesria",
+   "source_license": "Facts only from CODESRIA official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "CV of the principal investigator (and of every team member)",
+     "stage": "application"
+    },
+    {
+     "name": "Proposal synopsis of up to 4,000 words with research question, literature, framework, methodology, work plan and outputs",
+     "stage": "application"
+    },
+    {
+     "name": "Draft budget (USD 5,000–15,000)",
+     "stage": "application"
+    },
+    {
+     "name": "Letter of affiliation or endorsement from a recognised higher education or research institution",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Prepare the proposal and documents.",
+    "Submit online through apply.codesria.org (grants) by 16 January 2027; late applications are not considered."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+      "publisher": "CODESRIA",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "themes",
+       "eligibility",
+       "grant period 15 months",
+       "budget range USD 5,000–15,000",
+       "required documents",
+       "submission link",
+       "deadline 16 January 2027"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Call page dated 23 October 2026 read on 2026-12-14.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-samrc-ip3-filovirus-bundibugyo-rfa-2026-05",
+   "status": "verified",
+   "title": "SAMRC / IP³ rapid-response research grants: African readiness for filovirus (Bundibugyo Ebola) outbreaks (closes 12 February 2027)",
+   "category": "grant_award",
+   "subjects": [
+    "public_health",
+    "medicine",
+    "biology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "South African Medical Research Council (SAMRC) with the Institute for Preparedness and Prevention of Pandemics (IP³)",
+    "website_url": "https://www.samrc.ac.za/",
+    "country_code": "ZA"
+   },
+   "description": "Rapid-response research funding for South African-led projects on Bundibugyo virus and wider filovirus outbreak preparedness, funded through IP³ with support from the Department of Science, Technology and Innovation and the NRF, and administered by the SAMRC. Priority areas include health-system preparedness, community and behavioural aspects, legal and ethics frameworks, diagnostics and laboratory readiness, and clinical countermeasures. About ZAR 10 million is available for 4–10 projects, usually lasting 12 months (up to 24 if justified).",
+   "country_code": "ZA",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "applicant_type": "both",
+   "eligibility": "The principal investigator must be a South African citizen or permanent resident employed by an eligible South African research institution (public university, research entity, science council, national facility or similar) that can administer the grant. Each PI may lead only one proposal. Companies, foreign entities and organisations not focused on research may take part only as collaborators.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Up to ZAR 5 million per project (total envelope ZAR 10 million for about 4–10 projects); indirect costs capped at 5%; preferably 12 months, up to 24 months if strongly justified.",
+   "award_max": 5000000,
+   "award_currency": "ZAR",
+   "funding_covers": [
+    "research"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "open",
+   "deadline": "2027-02-12",
+   "duration_text": "12 months (up to 24 months if justified)",
+   "recurrence": "temporary",
+   "application_url": "https://www.samrc.ac.za/funding/building-african-readiness-filovirus-outbreaks-addressing-critical-research-gaps-bundibugyo",
+   "website_url": "https://www.samrc.ac.za/funding/building-african-readiness-filovirus-outbreaks-addressing-critical-research-gaps-bundibugyo",
+   "source_url": "https://www.samrc.ac.za/funding/building-african-readiness-filovirus-outbreaks-addressing-critical-research-gaps-bundibugyo",
+   "additional_sources": [
+    "https://www.samrc.ac.za/funding/request-for-applications"
+   ],
+   "contact_email": "GIPD.RFA@mrc.ac.za",
+   "checked_at": "2026-12-14",
+   "source_key": "samrc",
+   "source_license": "Facts only from SAMRC official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Full research proposal on the SAMRC template, signed by the PI and an authorised institutional representative",
+     "stage": "application"
+    },
+    {
+     "name": "Detailed budget on the SAMRC budget template (max. 5% indirect costs)",
+     "stage": "application"
+    },
+    {
+     "name": "CVs of the principal investigator and all co-investigators",
+     "stage": "application"
+    },
+    {
+     "name": "Online form: PI and institution details, title, themes, summary, co-investigators, requested amount and duration",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Download the full RFA and templates from the SAMRC page.",
+    "Submit through the SAMRC REDCap portal (no e-mail submissions) by 12 February 2027, 23:59 SAST.",
+    "Awards are expected around May 2027 after screening and external peer review."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://www.samrc.ac.za/funding/building-african-readiness-filovirus-outbreaks-addressing-critical-research-gaps-bundibugyo",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://www.samrc.ac.za/funding/building-african-readiness-filovirus-outbreaks-addressing-critical-research-gaps-bundibugyo",
+      "publisher": "SAMRC",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "RFA reference SAMRC-RFA-GIPD-05-2026-IP³",
+       "priority areas",
+       "funding envelope and maximum award",
+       "eligibility",
+       "REDCap submission",
+       "required uploads",
+       "closing date extended to 12 Feb 2027"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://www.samrc.ac.za/funding/request-for-applications",
+      "publisher": "SAMRC",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "listing shows the call as current with deadline 12 February 2027"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Call announced 23 November 2026; closing date extended from 20 January to 12 February 2027 (stated on the SAMRC page). The PI applies but the grant is administered by the employing institution, so applicant_type is both.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-aims-ai-for-science-masters-2027-28",
+   "status": "verified",
+   "title": "AIMS South Africa AI for Science Master's with Google DeepMind scholarships (2027-28 intake)",
+   "category": "scholarship",
+   "subjects": [
+    "artificial_intelligence",
+    "mathematics",
+    "computer_science",
+    "physics"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "African Institute for Mathematical Sciences (AIMS) South Africa",
+    "website_url": "https://ai.aims.ac.za/",
+    "country_code": "ZA",
+    "city": "Cape Town (Muizenberg)"
+   },
+   "description": "A one-year, fully residential taught master's with a research component in Muizenberg, Cape Town, combining artificial intelligence and machine learning with the sciences (for example cosmology, epidemiology and ecology). About 40 students are admitted each year as Google DeepMind Scholars; the scholarship covers study costs plus equipment and computing. The September 2027 intake is the programme's final cohort.",
+   "country_code": "ZA",
+   "city": "Cape Town (Muizenberg)",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -34.1048,
+   "lng": 18.4703,
+   "coverage_level": "country",
+   "eligibility_scope": "specific_countries",
+   "eligible_countries": [
+    "DZ",
+    "AO",
+    "BJ",
+    "BW",
+    "BF",
+    "BI",
+    "CV",
+    "CM",
+    "CF",
+    "TD",
+    "KM",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "EG",
+    "GQ",
+    "ER",
+    "SZ",
+    "ET",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LS",
+    "LR",
+    "LY",
+    "MG",
+    "MW",
+    "ML",
+    "MR",
+    "MU",
+    "MA",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SC",
+    "SL",
+    "SO",
+    "ZA",
+    "SS",
+    "SD",
+    "TZ",
+    "TG",
+    "TN",
+    "UG",
+    "ZM",
+    "ZW",
+    "EH"
+   ],
+   "international_applicants": "yes",
+   "audiences": [
+    "students",
+    "young_adults"
+   ],
+   "education_levels": [
+    "graduate",
+    "recent_graduate"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Applicants must be citizens of an African country and live in Africa when applying (the residence rule does not apply to people displaced by war). By August 2027 they need a four-year bachelor's degree or a three-year degree plus honours (an M1 year in the French LMD system) in physics, mathematics, statistics, computer science, engineering or another strongly mathematical subject. People who already held a scholarship at an AIMS centre are not eligible.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "yes",
+   "award_text": "Full Google DeepMind scholarship for the one-year residential master's, including equipment and computation costs.",
+   "funding_covers": [
+    "equipment",
+    "tuition"
+   ],
+   "compensation": "unknown",
+   "time_commitment": "full_time",
+   "availability": "unknown",
+   "application_opens": "2027-01-04",
+   "deadline": "2027-03-08",
+   "duration_text": "One year (residential)",
+   "recurrence": "annual",
+   "next_cycle": "2027-28 intake (final cohort): applications open 4 January 2027; first-round deadline 8 March 2027, 23:59 SAST; online interviews in May 2027; studies start September 2027.",
+   "application_url": "https://apply.aims.ac.za/",
+   "website_url": "https://ai.aims.ac.za/apply",
+   "source_url": "https://ai.aims.ac.za/apply",
+   "additional_sources": [
+    "https://ai.aims.ac.za/"
+   ],
+   "checked_at": "2026-12-14",
+   "source_key": "aims-ai",
+   "source_license": "Facts only from AIMS South Africa official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Curriculum vitae",
+     "stage": "application"
+    },
+    {
+     "name": "Motivation letter (about 500 words)",
+     "stage": "application"
+    },
+    {
+     "name": "Academic transcripts",
+     "stage": "application"
+    },
+    {
+     "name": "Representative examples of your work in the mathematical sciences (as set on the application site)",
+     "stage": "application"
+    },
+    {
+     "name": "Coding problem (on the application site)",
+     "stage": "application"
+    },
+    {
+     "name": "Short online interview (finalists)",
+     "stage": "interview"
+    }
+   ],
+   "application_steps": [
+    "Register at apply.aims.ac.za when applications open in January 2027.",
+    "Upload the documents and complete the coding problem before 8 March 2027, 23:59 SAST.",
+    "Shortlisted applicants are interviewed online in May 2027."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://ai.aims.ac.za/apply",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://ai.aims.ac.za/apply",
+      "publisher": "AIMS South Africa",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "eligibility",
+       "application window (opens January 2027, closes 8 March 2027)",
+       "required uploads",
+       "interviews May 2027",
+       "full Google DeepMind scholarship for 40 students"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://ai.aims.ac.za/",
+      "publisher": "AIMS South Africa",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "programme description",
+       "scholarship covers full scholarship, equipment and computation",
+       "application dates for 2027-28"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Read on ai.aims.ac.za (robots allows the generic agent). The main aims.ac.za site disallows all crawling and was not fetched; apply.aims.ac.za is only cited as the application route.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "af-arua-early-career-research-fellowship-2027",
+   "status": "unverified",
+   "title": "ARUA Early Career Research Fellowships, cohort 3 (2027) with Mastercard Foundation support",
+   "category": "fellowship",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "African Research Universities Alliance (ARUA)",
+    "website_url": "https://arua.org/",
+    "country_code": "ZA"
+   },
+   "description": "Six-month research fellowships, May/June to October/November 2027, for 40 early-career African researchers at institutions hosting ARUA Centres of Excellence or Africa–Europe Clusters of Research Excellence. Fellows are placed outside their home country to focus on research with mentorship, away from teaching duties. At least 70% of places are reserved for women.",
+   "country_code": "ZA",
+   "location_precision": "country",
+   "mode": "in_person",
+   "coverage_level": "multi_country",
+   "eligibility_scope": "specific_countries",
+   "eligible_countries": [
+    "DZ",
+    "AO",
+    "BJ",
+    "BW",
+    "BF",
+    "BI",
+    "CV",
+    "CM",
+    "CF",
+    "TD",
+    "KM",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "EG",
+    "GQ",
+    "ER",
+    "SZ",
+    "ET",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LS",
+    "LR",
+    "LY",
+    "MG",
+    "MW",
+    "ML",
+    "MR",
+    "MU",
+    "MA",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SC",
+    "SL",
+    "SO",
+    "ZA",
+    "SS",
+    "SD",
+    "TZ",
+    "TG",
+    "TN",
+    "UG",
+    "ZM",
+    "ZW",
+    "EH"
+   ],
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [
+    "graduate"
+   ],
+   "max_age": 35,
+   "applicant_type": "individual",
+   "eligibility": "African nationals with a PhD in a relevant field who are 35 or younger when applying; an age-limit exemption is possible for economic disadvantage or refugee/displacement (with disability as a compounding factor).",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "unknown",
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "open",
+   "deadline": "2027-02-15",
+   "duration_text": "Six months (May/June to October/November 2027)",
+   "recurrence": "annual",
+   "application_url": "https://arua.org/early-career-research-fellowships",
+   "website_url": "https://arua.org/early-career-research-fellowships",
+   "source_url": "https://arua.org/early-career-research-fellowships",
+   "checked_at": "2026-12-14",
+   "source_key": "arua",
+   "source_license": "Facts only from ARUA official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Cover letter",
+     "stage": "application"
+    },
+    {
+     "name": "Full CV",
+     "stage": "application"
+    },
+    {
+     "name": "Institutional letter of support",
+     "stage": "application"
+    },
+    {
+     "name": "Evidence of the PhD award",
+     "stage": "application"
+    },
+    {
+     "name": "Brief concept note",
+     "stage": "application"
+    },
+    {
+     "name": "Two academic writing samples",
+     "stage": "application"
+    },
+    {
+     "name": "Passport biodata page",
+     "stage": "application"
+    },
+    {
+     "name": "Contact details of two academic referees",
+     "stage": "application"
+    },
+    {
+     "name": "Personal statement and evidence (only if requesting an age-limit exemption)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Choose an ARUA Centre of Excellence or Africa–Europe CoRE.",
+    "Complete the online form on the ARUA page and upload the documents by 15 February 2027."
+   ],
+   "verification_note": "The ARUA page confirms the call, deadline (15 February 2027), eligibility and uploads, but the stipend/what the fellowship pays is only in the call PDF, which could not be read (a later fetch met a bot-verification page, which was not bypassed).",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://arua.org/early-career-research-fellowships",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://arua.org/early-career-research-fellowships",
+      "publisher": "ARUA",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "call for cohort 3",
+       "fellowship period",
+       "deadline 15 Feb 2027",
+       "eligibility and age limit",
+       "online form uploads"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "unverified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "za-african-leadership-academy-diploma-class-2027",
+   "status": "unverified",
+   "title": "African Leadership Academy two-year Diploma Programme, Class of 2027 (regular decision deadline 15 January 2027)",
+   "category": "education_program",
+   "subjects": [
+    "general"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "African Leadership Academy",
+    "website_url": "https://www.africanleadershipacademy.org/",
+    "country_code": "ZA",
+    "city": "Johannesburg"
+   },
+   "description": "Two-year pre-university diploma programme at the African Leadership Academy boarding school in Johannesburg for young people from Africa and beyond who want to lead change. Applications for the 2027-28 school year are made through the academy's online portal, which is available in English, French and Portuguese.",
+   "country_code": "ZA",
+   "city": "Johannesburg",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -26.0355,
+   "lng": 28.011,
+   "coverage_level": "country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "teens",
+    "students"
+   ],
+   "education_levels": [
+    "secondary"
+   ],
+   "applicant_type": "individual",
+   "eligibility": "Applicants must be born on or after 1 September 2007. The early decision round closed on 15 October 2026; the regular decision round closes on 15 January 2027. Each applicant may submit only once.",
+   "cost_type": "unknown",
+   "application_fee": "unknown",
+   "funding_available": "unknown",
+   "compensation": "unknown",
+   "time_commitment": "unknown",
+   "availability": "open",
+   "deadline": "2027-01-15",
+   "recurrence": "annual",
+   "application_url": "https://ala2.submittable.com/submit/360300/2027-diploma-program-eng",
+   "website_url": "https://ala2.submittable.com/submit/360300/2027-diploma-program-eng",
+   "source_url": "https://ala2.submittable.com/submit/360300/2027-diploma-program-eng",
+   "checked_at": "2026-12-14",
+   "source_key": "ala",
+   "source_license": "Facts only from African Leadership Academy official pages (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "documents_status": "not_published",
+   "required_documents": [],
+   "application_steps": [],
+   "verification_note": "Official application portal confirms the cycle and deadline, but the required documents, fees and financial-aid terms are in an Application Guide that was not read; the academy's main site could not be fetched (robots.txt unreadable by the runner).",
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://ala2.submittable.com/submit/360300/2027-diploma-program-eng",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "unknown",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://ala2.submittable.com/submit/360300/2027-diploma-program-eng",
+      "publisher": "African Leadership Academy",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "portal open for Class of 2027",
+       "age rule",
+       "deadlines",
+       "languages",
+       "single submission"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": null,
+      "to": "unverified",
+      "reasons": []
+     }
+    ]
+   }
+  }
+ ]
+}
