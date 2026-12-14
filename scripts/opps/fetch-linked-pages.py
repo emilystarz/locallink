@@ -31,7 +31,8 @@ def get(u, hops=0):
             txt = subprocess.run(['pdftotext', '-layout', tf_.name, '-'], capture_output=True, text=True, timeout=120).stdout
         return r.geturl(), '<pre>' + html.escape(txt) + '</pre>'
     h = data.decode('utf-8', 'ignore')
-    m = re.search(r'(?is)<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+content=["\'][^"\']*url=([^"\'>]+)', h)
+    m = (re.search(r'(?is)<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+content=["\'][^>]*?url=\s*[\'"]?([^"\'>\s]+)', h)
+         or re.search(r'(?is)(?:window\.)?location(?:\.href)?\s*=\s*["\']([^"\']+)["\']', h) or re.search(r'(?is)location\.replace\(\s*["\']([^"\']+)', h))
     if m and hops < 2 and len(h) < 5000:  # a redirect page: follow it once more
         time.sleep(1); return get(urllib.parse.urljoin(r.geturl(), html.unescape(m.group(1).strip())), hops + 1)
     return r.geturl(), h
