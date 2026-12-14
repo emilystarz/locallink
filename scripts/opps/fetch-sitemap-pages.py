@@ -8,8 +8,10 @@ base = '{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(sm))
 rp = urllib.robotparser.RobotFileParser(base + '/robots.txt')
 try: rp.read()
 except Exception as e: print('robots.txt unreadable:', e); sys.exit(1)
+CD = max(1, float(rp.crawl_delay(UA) or 1))
 def get(u):
     if not rp.can_fetch(UA, u): raise Exception('robots disallow')
+    time.sleep(CD - 1)  # honour Crawl-delay
     return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60).read().decode('utf-8', 'ignore')
 def text(h):
     h = re.sub(r'(?is)<(script|style|noscript|svg|header|footer|nav)[^>]*>.*?</\1>', ' ', h)

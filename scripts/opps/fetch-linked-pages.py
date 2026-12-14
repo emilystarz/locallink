@@ -1,8 +1,8 @@
 """For each listed official page, stages the page and the pages it links to with an apply/guidelines link, as text.
 Read-only; robots.txt of every host respected; 1 request/second; at most 3 linked pages per source page.
-Usage: python3 fetch-linked-pages.py <urls.txt> <anchor-regex> <out.tar.gz>"""
+Usage: python3 fetch-linked-pages.py <urls.txt> <anchor-regex> <out.tar.gz> [max-links-per-page]"""
 import html, io, re, sys, tarfile, time, urllib.parse, urllib.request, urllib.robotparser
-lst, arx, out = sys.argv[1:4]
+lst, arx, out = sys.argv[1:4]; MAXL = int(sys.argv[4]) if len(sys.argv) > 4 else 3
 UA = 'LocalLink research (github.com/emilystarz/locallink)'; RP = {}
 def allowed(u):
     b = '{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(u))
@@ -12,8 +12,13 @@ def allowed(u):
         except Exception: rp = None   # unreadable robots.txt: do not fetch that host
         RP[b] = rp
     return RP[b] is not None and RP[b].can_fetch(UA, u)
+def delay(u):
+    rp = RP.get('{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(u)))
+    try: return max(1, float(rp.crawl_delay(UA) or 1)) if rp else 1
+    except Exception: return 1
 def get(u):
     if not allowed(u): raise Exception('robots disallow or unreadable')
+    time.sleep(delay(u) - 1)  # honour Crawl-delay (the loop already waits 1 s)
     r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60)
     if 'pdf' in (r.headers.get('Content-Type') or ''): raise Exception('pdf skipped')
     return r.geturl(), r.read().decode('utf-8', 'ignore')
@@ -36,7 +41,7 @@ for u in [l.strip() for l in open(lst) if l.strip()]:
         if re.search(arx, a, re.I):
             v = urllib.parse.urljoin(final, html.unescape(href))
             if v.startswith('https://') and v != final and v not in links: links.append(v)
-    for i, v in enumerate(links[:3]):
+    for i, v in enumerate(links[:MAXL]):
         try: f2, h2 = get(v); add(tf, f'{slug}--link{i}.txt', f2, f'# linked-from: {u}\n# anchor-target: {v}\n' + text(h2)); m += 1
         except Exception as e: print('link fail', v, e)
         time.sleep(1)
