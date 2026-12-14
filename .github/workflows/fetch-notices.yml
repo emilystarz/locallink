@@ -12,7 +12,7 @@ on:
         default: 'nih-notices'
 permissions:
   contents: write
-concurrency: staging-fetch-notices
+concurrency: staging-fetch-notices-${{ inputs.name }}
 jobs:
   fetch:
     runs-on: ubuntu-latest
