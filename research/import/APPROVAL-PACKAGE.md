@@ -1,6 +1,6 @@
 # Production approval package — first migration and first opportunity import
 
-Status: **waiting for the owner.** Nothing in this package has been applied to production.
+Status: **approved by the owner on 2026-12-13 (23:50 ET)**, conditional on §2 (independent backup + preflight). Nothing has been applied to production yet: the backup and the SQL-editor steps are still outstanding.
 
 ## 1. What you are asked to approve
 
