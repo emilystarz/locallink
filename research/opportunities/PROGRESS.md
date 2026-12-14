@@ -147,3 +147,23 @@ Their recurrence is recorded as "temporary" (a one-off topic in the 2026-27 work
 | grants.gov.au (GrantConnect), anid.cl, gobusiness.gov.sg | Not reachable | HTTP 403 from the CDN to automated requests; not worked around. |
 | myScheme (India) | Not used | Pages render only with JavaScript and the data sits behind an API key; not worked around. |
 | Türkiye Scholarships 2027 | Still Unverified | Official site lists the 2026 call only; the 2027 call is not yet published. |
+
+### Added later on 2026-12-14
+
+| Source | Verified | Notes |
+|---|---|---|
+| UKRI Funding Finder | 50 | 123 open/upcoming read; 1,568 closed. Invitation-only stages and Innovation Funding Service stubs not verified. |
+| Innovate UK (Innovation Funding Service) | 15 | All 16 listed competitions read; one is business support with no direct funding (not verified). |
+| business.gov.au | 14 | 561 pages; 243 closed; most open items are standing programs with no closing date, or their program pages do not say what to submit. Loans, tax measures, rebates excluded. |
+| FAPESP (Brazil, Portuguese) | 7 | 13 open calls read (PDF and HTML). |
+| Royal Society | 8 | Dates cross-checked against the official 2027 table; invitation-only stages excluded. |
+| Wellcome | 3 | Apply-anytime schemes; schemes recruiting through partner programmes not verified. |
+| TWAS (hand) | 1 | TWAS–FAPESP postdoc for developing-country researchers; ANSO–CAS–TWAS PhD unverified (documents on university pages). |
+| Minciencias (Colombia) | 0 | All 8 calls read are closed for 2026. |
+
+Also not used: data.iledefrance.fr API (robots.txt disallows `/api`), IDRC funding pages (robots.txt), AUF (browser challenge),
+researchnet-recherchenet.ca (robots.txt disallows all), forskningsradet.no (robots check failed), ICTP schools (open calls with
+deadlines, but what to submit is only visible after sign-in: left for later as Unverified).
+
+**Licence decisions needed:** the bulk sources are now listed in `research/sources/registry.json` as `pending_review`
+(see `research/import/APPROVAL-PACKAGE.md` §2a). Until the owner approves them, the importer refuses their records.
