@@ -1,0 +1,8 @@
+# source: https://royalsociety.org/robots.txt
+# fetched: 2026-12-14T14:15:31Z
+User-agent: *
+Allow: /
+Disallow: /search#?query=
+Disallow: /Blog/tagsearchresult/?
+Sitemap: https://royalsociety.org/sitemaps/sitemap.xml
+sitemap: https://royalsociety.org/sitemaps/sitemap_content.xml
