@@ -57,7 +57,7 @@ for f in sorted(glob.glob(os.path.join(d, '*.txt'))):
     agency = re.sub(r'\s*\n.*', '', base['organization']['name'])
     base.pop('_conditions_excerpt', None)
     base.update({
-        'status': 'verified' if ok else 'unverified', 'recurrence': 'annual' if re.search(r'annual(?:ly)? (?:competition|solicitation)|each year|every year', flat, re.I) else 'temporary', 'applicant_type': 'both' if indiv else 'organization',
+        'subcategory': (base.get('subcategory') or '')[:80], 'status': 'verified' if ok else 'unverified', 'recurrence': 'annual' if re.search(r'annual(?:ly)? (?:competition|solicitation)|each year|every year', flat, re.I) else 'temporary', 'applicant_type': 'both' if indiv else 'organization',
         'eligibility': cut(elig, 900) if elig else base.get('eligibility'),
         'award_text': cut(award, 400) if award else base.get('award_text'),
         'documents_status': 'specified' if ok else base.get('documents_status', 'unknown'),

@@ -102,6 +102,7 @@ export function validateListing(l, { strict = false, format = strict ? 2 : 1 } =
   if (l.key && !/^[a-z0-9][a-z0-9-]{2,80}$/.test(l.key)) p.push('key must be lowercase letters, digits and dashes');
   for (const [k, vals] of Object.entries(ENUMS)) if (l[k] != null && !vals.includes(l[k])) p.push(`${k} must be one of ${vals.join('/')}`);
   if (l.category && !CATEGORIES.includes(l.category)) p.push(`unknown category ${l.category}`);
+  if (l.subcategory && l.subcategory.length > 80) p.push('subcategory longer than 80 characters (database limit)');
   for (const s of l.subjects ?? []) if (!SUBJECTS.includes(s)) p.push(`unknown subject ${s}`);
   for (const e of l.education_levels ?? []) if (!EDUCATION.includes(e)) p.push(`unknown education level ${e}`);
   if (l.country_code && !/^[A-Z]{2}$/.test(l.country_code)) p.push('country_code must be 2 capital letters');

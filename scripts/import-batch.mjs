@@ -94,7 +94,7 @@ let imported = 0; const errors = []; const verifiedIds = [];
 if (APPLY) {
   for (const p of writable.slice(0, LIMIT)) {
     const l = p.listing;
-    try {
+    for (let attempt = 1; attempt <= 3; attempt++) try {
       // organization: reuse a matching one (by name + country, or same website), else create an AI Found one
       const o = l.organization;
       let org = orgs.find((x) => normKey(x.name) === normKey(o.name) && (!x.country_code || x.country_code === (o.country_code ?? l.country_code)))
@@ -136,7 +136,12 @@ if (APPLY) {
         }
       }
       imported++; verifiedIds.push(row.id);
-    } catch (e) { errors.push(`${l.key}: ${e.message}`); }
+      break;
+    } catch (e) {
+      // network blips are retried (the write is an idempotent upsert); data errors are reported at once
+      if (/fetch failed|ECONNRESET|socket hang up|timeout/i.test(e.message) && attempt < 3) { await new Promise((r) => setTimeout(r, 1000 * attempt)); continue; }
+      errors.push(`${l.key}: ${e.message}`); break;
+    }
   }
   const after = await fetchAll('resources', 'id,source_type');
   const peopleSentAfter = after.filter((r) => r.source_type === 'people_sent').length;
