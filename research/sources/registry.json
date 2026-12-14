@@ -378,6 +378,20 @@
    "reviewed": "2026-12-14",
    "approval": "pending_review",
    "notes": "Licence as read by the assistant; approval is the owner's decision."
+  },
+  {
+   "key": "royal-society",
+   "name": "Royal Society grant schemes",
+   "url": "https://royalsociety.org/grants/",
+   "owner": "The Royal Society",
+   "license": "Copyright of the provider; facts only, no text reused",
+   "terms_url": "—",
+   "allowed_use": "To be decided by the owner",
+   "attribution": "Link the scheme page",
+   "restrictions": "Not importable until the owner sets approval",
+   "reviewed": "2026-12-14",
+   "approval": "pending_review",
+   "notes": "Licence as read by the assistant; approval is the owner's decision."
   }
  ]
 }

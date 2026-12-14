@@ -1,17 +1,17 @@
 {
  "created": "2026-12-14",
- "records": 807,
- "sha256": "09362dba12a4b1ab90341117d21c9c33a02c9ce007441141dc550316d30178d7",
+ "records": 815,
+ "sha256": "06657a105f3e407a8f7dfd6151f9d647843098d5d975c3ee28b7a1918dfdb17c",
  "title_duplicates_dropped": 0,
  "by_applicant": {
-  "individual": 65,
+  "individual": 73,
   "both": 15,
   "organization": 727
  },
  "by_category": {
   "scholarship": 50,
   "fellowship": 36,
-  "grant_award": 721
+  "grant_award": 729
  },
  "by_source": {
   "official-pages": 7,
@@ -23,6 +23,7 @@
   "innovate-uk-ifs": 15,
   "nih-guide": 178,
   "nsf-solicitations": 72,
+  "royal-society": 8,
   "uk-find-a-grant": 19,
   "ukri-funding-finder": 50,
   "wellcome": 3

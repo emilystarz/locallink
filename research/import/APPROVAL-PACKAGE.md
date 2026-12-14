@@ -40,6 +40,7 @@ is exempt). The 50-record pilot has 44 records from these sources.
 | innovate-uk-ifs | GOV.UK service, licence statement not captured; facts only | |
 | fapesp | provider copyright; facts only | |
 | wellcome | provider copyright; facts only | |
+| royal-society | provider copyright; facts only | |
 
 To approve, set `approval` for each key in the registry (or tell me which ones you approve and I will record it).
 

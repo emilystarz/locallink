@@ -1,0 +1,1603 @@
+{
+ "batch": "royal-society-01",
+ "format": 3,
+ "created": "2026-12-14",
+ "focus": "Royal Society grant schemes (facts only).",
+ "listings": [
+  {
+   "key": "royalsoc-industry-fellowships",
+   "status": "unverified",
+   "title": "Royal Society Industry Fellowships",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme enables the movement of talented scientists and engineers between Academia and Industry. These secondments support researchers' development, foster knowledge exchange, stimulate longer-term collaborations, and establish personal, scientific and corporate links between researchers in different sectors. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have a PhD or are of equivalent standing in your profession You hold a permanent post or have an 'open-ended contract' in either a university, not-for-profit research organisation or industry in the UK You are at a stage in your career when you would particularly benefit from establishing or strengthening personal or corporate links between academia and industry, as a foundation for long-term collaboration and development Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Fellowships can be held for a period of two years full-time, or pro rata, ie could be held at minimum 50% part-time for four years, enabling industry fellows to maintain links with their employing institution more easily. Applicants are permitted to apply for up to £168,000. …",
+   "availability": "unknown",
+   "application_opens": "2027-02-03",
+   "deadline": "2027-03-31",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-02-03; closes 2027-03-31.",
+   "application_url": "https://royalsociety.org/grants/industry-fellowships/",
+   "website_url": "https://royalsociety.org/grants/industry-fellowships/",
+   "source_url": "https://royalsociety.org/grants/industry-fellowships/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:industry-fellowships",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/industry-fellowships/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/industry-fellowships/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Industry Fellowship)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-research-professorship",
+   "status": "verified",
+   "title": "Royal Society Research Professorship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "The Royal Society Research Professorships are the Society's premier research awards, which provide long term support to world-class researchers of outstanding achievement. Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90 …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You are a world-class researcher of outstanding achievement and promise who is currently prevented from achieving full research capability by competing duties (ie already based in the UK), or You are a world-class researcher of outstanding achievement and promise who wishes to relocate to the UK to undertake research, and Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society The scheme is open to applicants of all nationalities; applications are particularly welcomed from internationally renowned researchers currently residing outside of the UK. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90,000 per annum Indirect and estate costs Equipment costs and research expenses including consumables …",
+   "availability": "unknown",
+   "application_opens": "2027-02-25",
+   "deadline": "2027-04-08",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-02-25; closes 2027-04-08.",
+   "application_url": "https://royalsociety.org/grants/research-professorship/",
+   "website_url": "https://royalsociety.org/grants/research-professorship/",
+   "source_url": "https://royalsociety.org/grants/research-professorship/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:research-professorship",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Research proposal / project description",
+     "stage": "application"
+    },
+    {
+     "name": "Track record / CV",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/research-professorship/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/research-professorship/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Next open stage from the official Application dates table (Royal Society Research Professorship – Stage 1); Stage 2 is by invitation.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-paul-instrument",
+   "status": "unverified",
+   "title": "Royal Society Paul Instrument Fund",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme is for scientists in the UK who want to design and construct a novel instrument to measure phenomena in the physical sciences. Applicants can apply for up to £200,000 over 1-3 years. Funds can cover: Staff costs: Up to 30% of the total amount requested. This can include a buy-out of a proportion of the PI’s time, or costed ti …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You hold a PhD You are based at an eligible UK host institution You have sufficient tenure in your post to cover the duration of the award Your proposed instrument will measure phenomena in the physical sciences, including pure and applied physics, biophysics and medical physics Read the scheme note for further information on eligibility. Please ensure that you meet all eligibility requirements before applying. The application and assessment process You will apply through our application and grant management system, Flexi-Grant® . See the application and assessment process page for a general overview of the application and selection steps. Further detail on the application and assessment process for this scheme is available in the scheme notes. Assessment of your application will be overseen by the Paul Instrument Fund Committee. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Applicants can apply for up to £200,000 over 1-3 years. Funds can cover: Staff costs: Up to 30% of the total amount requested. This can include a buy-out of a proportion of the PI’s time, or costed time for collaborators, PDRAs or technicians to work on the project Research expenses: Including consu …",
+   "availability": "unknown",
+   "application_opens": "2027-03-31",
+   "deadline": "2027-06-02",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-03-31; closes 2027-06-02.",
+   "application_url": "https://royalsociety.org/grants/paul-instrument/",
+   "website_url": "https://royalsociety.org/grants/paul-instrument/",
+   "source_url": "https://royalsociety.org/grants/paul-instrument/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:paul-instrument",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/paul-instrument/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/paul-instrument/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-short-industry-fellowships",
+   "status": "unverified",
+   "title": "Royal Society Short Industry Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme, part of the Royal Society's Industry programme, enables scientists employed in industry or academia and/or their postdoctoral researcher to have shorter more dynamic engagements between academia and industry, working on a mutually beneficial and collaborative project. Awards can be held full time for three to six months. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You hold a PhD or are of equivalent standing in your profession You hold a post in either a UK university, a not-for-profit research organisation or UK industry, which is either a permanent or fixed-term position with an end date after the expected end of the Short Industry Fellowship Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Note that Royal Society-funded early career researchers, ie holders of a University Research Fellowship or a Dorothy Hodgkin Fellowship, are not eligible for this scheme as they are encouraged to collaborate with industry partners as per the terms of their fellowships. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Awards can be held full time for three to six months. Alternatively, they can be held at 50% part-time for up to 12 months, enabling fellows to maintain links with their employing institution more easily. …",
+   "availability": "unknown",
+   "application_opens": "2027-04-01",
+   "deadline": "2027-05-27",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-04-01; closes 2027-05-27.",
+   "application_url": "https://royalsociety.org/grants/short-industry-fellowships/",
+   "website_url": "https://royalsociety.org/grants/short-industry-fellowships/",
+   "source_url": "https://royalsociety.org/grants/short-industry-fellowships/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:short-industry-fellowships",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/short-industry-fellowships/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/short-industry-fellowships/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Short Industry Fellowship Round 1)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-royal-society-wolfson-fellowship",
+   "status": "verified",
+   "title": "Royal Society Wolfson Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "The five-year Royal Society Wolfson Fellowships enable UK universities and not-for-profit research institutions to attract and recruit outstanding emerging or established international research leaders wishing to relocate to the UK to their organisation. This scheme provides up to five years of funding. Up to £300,000 can be requested. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You are an established senior career researcher or exceptionally, an outstanding mid-career research leader, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and will receive a firm offer of employment from the UK host organisation if an award is made. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "This scheme provides up to five years of funding. Up to £300,000 can be requested. Funds can cover: Salary enhancement – The institution may include a salary enhancement for the researcher. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-10",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2026-12-09; closes 2027-02-10.",
+   "application_url": "https://royalsociety.org/grants/royal-society-wolfson-fellowship/",
+   "website_url": "https://royalsociety.org/grants/royal-society-wolfson-fellowship/",
+   "source_url": "https://royalsociety.org/grants/royal-society-wolfson-fellowship/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:royal-society-wolfson-fellowship",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Track record / CV",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/royal-society-wolfson-fellowship/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/royal-society-wolfson-fellowship/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Open.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-royal-society-wolfson-visiting-fellowship",
+   "status": "verified",
+   "title": "Royal Society Wolfson Visiting Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "The Royal Society Wolfson Visiting Fellowships provide an opportunity for outstanding emerging or established international research leaders to undertake a flexible 12-month period of sabbatical leave in a UK university or research institution, to foster international collaborative links and enrich scientific research in the host organisation, as well as the wider UK science base. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You are a talented mid-career researcher or exceptionally, an established senior career researcher, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as a keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and have not developed significant collaborations with the host institution before this fellowship. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Royal Society Wolfson Visiting Fellowships can be for 12 months full-time or can be spread over a 24-month period, with a minimum 3-month visit period at any time over the course of the 24 months (totalling 12 months). Candidates can request up to £125,000. …",
+   "availability": "open",
+   "application_opens": null,
+   "deadline": "2027-02-10",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2026-12-09; closes 2027-02-10.",
+   "application_url": "https://royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/",
+   "website_url": "https://royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/",
+   "source_url": "https://royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:royal-society-wolfson-visiting-fellowship",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Head of Department / host organisation support",
+     "stage": "application"
+    },
+    {
+     "name": "Track record / CV",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Open. Dates from the official Application dates table (Royal Society Wolfson Fellowship).",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-university-research",
+   "status": "unverified",
+   "title": "Royal Society University Research Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme is for outstanding scientists who are in the early stages of their research career and have the potential to become leaders in their field. These long-term fellowships provide the opportunity and freedom to build an independent research career in the UK or Republic of Ireland and pursue cutting-edge scientific research. Applicants can apply for up to a maximum of £1,907,400 over eight years. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have between three and eight years of research experience, excluding career breaks, since the award of your PhD by the closing date of the round; please refer to the scheme notes for further detail about the review of career breaks Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to, biological research and biomedical sciences, chemistry, engineering, mathematics and physics. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Applicants can apply for up to a maximum of £1,907,400 over eight years. Funds can cover: Contribution to the award holder’s salary Indirect and estate costs Equipment costs and research expenses including consumables, travel, etc",
+   "availability": "unknown",
+   "application_opens": "2027-07-13",
+   "deadline": "2027-09-08",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-07-13; closes 2027-09-08.",
+   "application_url": "https://royalsociety.org/grants/university-research/",
+   "website_url": "https://royalsociety.org/grants/university-research/",
+   "source_url": "https://royalsociety.org/grants/university-research/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:university-research",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/university-research/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/university-research/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (University Research Fellowship)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-dorothy-hodgkin-fellowship",
+   "status": "unverified",
+   "title": "Royal Society Dorothy Hodgkin Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "We offer an exciting first step for outstanding researchers to develop an independent research career based on excellent research ideas, while benefiting from a flexible working pattern due to personal circumstances.",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "This scheme is for you if you have a current and ongoing need for flexible support due to personal circumstances, eg being a primary carer or having a clinically diagnosed health condition. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "£1,907,400",
+   "availability": "unknown",
+   "application_opens": "2027-09-07",
+   "deadline": "2027-11-03",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-09-07; closes 2027-11-03.",
+   "application_url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+   "website_url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+   "source_url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:dorothy-hodgkin-fellowship",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Dorothy Hodgkin Fellowship)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-career-development-fellowship",
+   "status": "unverified",
+   "title": "Royal Society Career Development Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme provides the most talented early career scientists from underrepresented groups in STEM with research funding and high-quality training opportunities to build a strong base for a successful research career. Applicants can apply for up to £703,800 over four years. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You self-identify as being from a Black heritage, including mixed Black background; You are a UK national or you have completed a part of your education in the UK through your Undergraduate, Master’s or PhD degree studies or you hold/have held a postdoctoral researcher position in the UK; You have a PhD, or will have one by the time the funding starts, but have less than 24 months post-doctoral experience and Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Both UK and non-UK domiciled researchers who wish to conduct their research in the UK are eligible. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Applicants can apply for up to £703,800 over four years. Funds can cover: Contribution to the Research Fellow’s salary and associated on-costs (at 80%) Directly allocated costs (at 80%) Research expenses (at 100%)",
+   "availability": "unknown",
+   "application_opens": "2027-09-21",
+   "deadline": "2027-11-17",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-09-21; closes 2027-11-17.",
+   "application_url": "https://royalsociety.org/grants/career-development-fellowship/",
+   "website_url": "https://royalsociety.org/grants/career-development-fellowship/",
+   "source_url": "https://royalsociety.org/grants/career-development-fellowship/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:career-development-fellowship",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/career-development-fellowship/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/career-development-fellowship/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Career Development Fellowship)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-faraday-discovery-fellowships",
+   "status": "verified",
+   "title": "Royal Society Faraday Discovery Fellowships",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "The Faraday Discovery Fellowships are prestigious long-term awards that will support the most talented mid-career research leaders to undertake high-quality, original research. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You are a mid-career researcher (see definition below) Your primary area of research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Definition of mid-career We would expect applicants to this scheme to have 10-20 years research experience post-PhD or equivalent research experience (exceptional candidates with fewer years’ experience will be considered). Candidates who have had changes in discipline or research direction, or time working on industrial research, will be welcomed. As standard, career breaks and non-linear career paths will be taken into consideration. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Applicants can apply for up to a maximum value of £8 million over 10 years, comprised of up to £6 million of core funding over 10 years with an additional £2 million available subject to further, specific justification. …",
+   "availability": "unknown",
+   "application_opens": "2027-08-04",
+   "deadline": "2027-09-21",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-08-04; closes 2027-09-21.",
+   "application_url": "https://royalsociety.org/grants/faraday-discovery-fellowships/",
+   "website_url": "https://royalsociety.org/grants/faraday-discovery-fellowships/",
+   "source_url": "https://royalsociety.org/grants/faraday-discovery-fellowships/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:faraday-discovery-fellowships",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Track record / CV",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/faraday-discovery-fellowships/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/faraday-discovery-fellowships/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Next open stage from the official Application dates table (Faraday Discovery Fellowship – Stage 1); Stage 2 is by invitation.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-leverhulme-trust-senior-research",
+   "status": "verified",
+   "title": "Royal Society Leverhulme Trust Senior Research Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This scheme is for experienced senior and mid-career researchers who would benefit from a period of full-time research without teaching, administration and pastoral care duties. It is funded by the Leverhulme Trust. The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host u …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have a PhD or equivalent You hold a permanent post at a UK university or not-for-profit institution You are at a stage in your career when you would particularly benefit from a period of full-time research. Applications from mid-career candidates are particularly encouraged. Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Read the scheme notes for further information on eligibility. Please ensure that you meet all eligibility requirements before applying. The application and assessment process You will apply through our application and grant management system, Flexi-Grant®. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host university) Research expenses up to a maximum of £5,000 to cover the costs of consumables, equipment  …",
+   "availability": "unknown",
+   "application_opens": "2027-09-07",
+   "deadline": "2027-11-02",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-09-07; closes 2027-11-02.",
+   "application_url": "https://royalsociety.org/grants/leverhulme-trust-senior-research/",
+   "website_url": "https://royalsociety.org/grants/leverhulme-trust-senior-research/",
+   "source_url": "https://royalsociety.org/grants/leverhulme-trust-senior-research/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:leverhulme-trust-senior-research",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Nominated reference(s)",
+     "stage": "application"
+    },
+    {
+     "name": "Research proposal / project description",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/leverhulme-trust-senior-research/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/leverhulme-trust-senior-research/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Leverhulme Trust Senior Research Fellowship).",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-newton-international",
+   "status": "verified",
+   "title": "Royal Society Newton International Fellowships",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This fellowship is for non-UK scientists who are at an early stage of their research career and wish to conduct research in the UK. The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton Int …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have a PhD, or will have successfully defended your doctoral thesis before the closing date for applications You have no more than five years of active full-time postdoctoral experience post-PhD at the time of application (discounting career breaks, but including teaching experience and/or time spent in industry on research) You are based outside the UK You do not hold UK citizenship You are competent in oral and written English Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Applications for the humanities and social sciences should be made to the British Academy. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton International Fellows and their dependents (partner and children). …",
+   "availability": "unknown",
+   "application_opens": "2027-01-13",
+   "deadline": "2027-03-10",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-01-13; closes 2027-03-10.",
+   "application_url": "https://royalsociety.org/grants/newton-international/",
+   "website_url": "https://royalsociety.org/grants/newton-international/",
+   "source_url": "https://royalsociety.org/grants/newton-international/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:newton-international",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Nominated reference(s)",
+     "stage": "application"
+    },
+    {
+     "name": "Head of Department / host organisation support",
+     "stage": "application"
+    },
+    {
+     "name": "UK sponsor support",
+     "stage": "application"
+    },
+    {
+     "name": "Research proposal / project description",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/newton-international/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/newton-international/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-international-exchanges",
+   "status": "unverified",
+   "title": "Royal Society International Exchanges",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "These grants are for scientists based in the UK who want to stimulate new research collaborations with leading scientists overseas through either a one-off visit or bilateral travel. Funds can cover travel, subsistence and research expenses. Global rounds The funding available is dependent upon the length of the visit: up to £3,000 for a one-off visit lasting up to three months up …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have a PhD or have equivalent research experience You hold a fixed or permanent contract at an eligible organisation for the duration of the project (ineligible organisations include industrial, private and commercial organisations, university spin-out companies and government bodies) You are based in the respective countries/territories at the time of application Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Collaborations should be based on a single project and travel can only take place between the UK and a country/territory where the overseas collaborator is based. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Funds can cover travel, subsistence and research expenses. Global rounds The funding available is dependent upon the length of the visit: up to £3,000 for a one-off visit lasting up to three months up to £6,000 for multiple visits to be completed within one year",
+   "availability": "unknown",
+   "application_opens": "2027-01-14",
+   "deadline": "2027-03-11",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-01-14; closes 2027-03-11.",
+   "application_url": "https://royalsociety.org/grants/international-exchanges/",
+   "website_url": "https://royalsociety.org/grants/international-exchanges/",
+   "source_url": "https://royalsociety.org/grants/international-exchanges/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:international-exchanges",
+   "documents_status": "unknown",
+   "required_documents": [],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/international-exchanges/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "unknown",
+     "applicant_type": "unknown",
+     "eligibility": "unknown",
+     "funding": "unknown",
+     "application_route": "unknown",
+     "status_or_cycle": "unknown",
+     "deadline": "unknown",
+     "documents": "unknown"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/international-exchanges/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (International Exchanges Global Round 1)."
+   },
+   "verification_note": "Not verified: application components not named."
+  },
+  {
+   "key": "royalsoc-jsps-postdoctoral",
+   "status": "verified",
+   "title": "Royal Society JSPS Postdoctoral Fellowship",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "This fellowship is for scientists in the UK who are at an early stage of their career and wish to conduct research in Japan. Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (a …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "worldwide",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You have a PhD or will have a PhD by the time the funding starts You have not received your PhD more than six years prior to application You are a UK resident and citizen of a country that has diplomatic relations with Japan You have a research proposal agreed with a Japanese host scientist Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (approximately £1,000)",
+   "availability": "unknown",
+   "application_opens": "2027-01-14",
+   "deadline": "2027-03-11",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-01-14; closes 2027-03-11.",
+   "application_url": "https://royalsociety.org/grants/jsps-postdoctoral/",
+   "website_url": "https://royalsociety.org/grants/jsps-postdoctoral/",
+   "source_url": "https://royalsociety.org/grants/jsps-postdoctoral/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:jsps-postdoctoral",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Research proposal / project description",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/jsps-postdoctoral/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/jsps-postdoctoral/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "royalsoc-research-grants",
+   "status": "verified",
+   "title": "Royal Society Research grants",
+   "category": "grant_award",
+   "subcategory": "Royal Society grant scheme",
+   "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "mathematics",
+    "engineering"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "The Royal Society",
+    "website_url": "https://royalsociety.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "A scheme for scientists in the UK who are at an early stage in their career or returning from a career break and want to purchase specialised equipment and consumables. The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5063,
+   "lng": -0.1324,
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "eligible_countries": [
+    "GB"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Eligibility This scheme is for you if: You hold a PhD or equivalent qualification You are within the first five years of an independent research post at the time of application. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "availability": "unknown",
+   "application_opens": "2027-01-28",
+   "deadline": "2027-03-25",
+   "recurrence": "annual",
+   "time_commitment": "unknown",
+   "next_cycle": "Opens 2027-01-28; closes 2027-03-25.",
+   "application_url": "https://royalsociety.org/grants/research-grants/",
+   "website_url": "https://royalsociety.org/grants/research-grants/",
+   "source_url": "https://royalsociety.org/grants/research-grants/",
+   "checked_at": "2026-12-14",
+   "source_key": "royal-society",
+   "source_license": "Facts only from royalsociety.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "royalsoc:research-grants",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Online application form (Flexi-Grant)",
+     "stage": "application"
+    },
+    {
+     "name": "Research proposal / project description",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Read the scheme notes on the scheme page.",
+    "Apply through the Royal Society's Flexi-Grant system between the open and close dates."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://royalsociety.org/grants/research-grants/",
+    "process": "rules:royal-society 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://royalsociety.org/grants/research-grants/",
+      "publisher": "The Royal Society",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "status and dates",
+       "offer",
+       "eligibility",
+       "application route"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Status: Closed. Dates from the official Application dates table (Research Grants).",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  }
+ ]
+}
