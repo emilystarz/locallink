@@ -3,7 +3,9 @@ Read-only; robots.txt of every host respected; 1 request/second; at most 3 linke
 Usage: python3 fetch-linked-pages.py <urls.txt> <anchor-regex> <out.tar.gz> [max-links-per-page]"""
 import socket; socket.setdefaulttimeout(60)
 import html, io, re, sys, tarfile, time, urllib.parse, urllib.request, urllib.robotparser
-lst, arx, out = sys.argv[1:4]; MAXL = int(sys.argv[4]) if len(sys.argv) > 4 else 3
+lst, arx, out = sys.argv[1:4]; HREF = None
+if '|href=' in arx: arx, HREF = arx.split('|href=', 1)
+MAXL = int(sys.argv[4]) if len(sys.argv) > 4 else 3
 UA = 'LocalLink research (github.com/emilystarz/locallink)'; RP = {}
 def allowed(u):
     b = '{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(u))
@@ -41,7 +43,7 @@ for u in [l.strip() for l in open(lst) if l.strip()]:
         a = re.sub(r'<[^>]+>|\s+', ' ', html.unescape(a)).strip()
         if re.search(arx, a, re.I):
             v = urllib.parse.urljoin(final, html.unescape(href))
-            if v.startswith('https://') and v != final and v not in links: links.append(v)
+            if v.startswith('https://') and v != final and v not in links and (not HREF or re.search(HREF, v)): links.append(v)
     for i, v in enumerate(links[:MAXL]):
         try: f2, h2 = get(v); add(tf, f'{slug}--link{i}.txt', f2, f'# linked-from: {u}\n# anchor-target: {v}\n' + text(h2)); m += 1
         except Exception as e: print('link fail', v, e)
