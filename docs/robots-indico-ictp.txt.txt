@@ -1,0 +1,25 @@
+# source: https://indico.ictp.it/robots.txt
+# fetched: 2026-12-14T14:06:48Z
+# recommended robots.txt for indico
+
+User-agent: *
+Disallow: /categoryMap.py
+Disallow: /wcalendar.py
+Disallow: /categOverview.py
+Disallow: /search.py
+Disallow: /scripts/export.py
+Disallow: /api
+# Do not index Pascos event
+Disallow: /event/a14275
+
+Crawl-delay: 10
+# ICTP specific:
+Disallow: *.xml
+Disallow: */event/*/program.pdf
+Disallow: */user/*
+Disallow: */user/register
+Disallow: /export/*
+Request-rate: 1/5
+Visit-time: 2000-0800
+
+
