@@ -1,6 +1,7 @@
 """For each listed official page, stages the page and the pages it links to with an apply/guidelines link, as text.
 Read-only; robots.txt of every host respected; 1 request/second; at most 3 linked pages per source page.
 Usage: python3 fetch-linked-pages.py <urls.txt> <anchor-regex> <out.tar.gz> [max-links-per-page]"""
+import socket; socket.setdefaulttimeout(60)
 import html, io, re, sys, tarfile, time, urllib.parse, urllib.request, urllib.robotparser
 lst, arx, out = sys.argv[1:4]; MAXL = int(sys.argv[4]) if len(sys.argv) > 4 else 3
 UA = 'LocalLink research (github.com/emilystarz/locallink)'; RP = {}

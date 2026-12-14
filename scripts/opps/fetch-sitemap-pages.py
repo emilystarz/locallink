@@ -1,6 +1,7 @@
 """Stages official pages listed in a site's sitemap, as text. Read-only; robots.txt respected; 1 request/second.
 Usage: python3 fetch-sitemap-pages.py <sitemap-url> <url-regex> <out.tar.gz> [max-pages]
 Sitemap indexes are followed one level. Only URLs matching the regex are fetched."""
+import socket; socket.setdefaulttimeout(60)
 import html, io, re, sys, tarfile, time, urllib.parse, urllib.request, urllib.robotparser
 sm, rx, out = sys.argv[1:4]; mx = int(sys.argv[4]) if len(sys.argv) > 4 else 2000
 UA = 'LocalLink research (github.com/emilystarz/locallink)'
