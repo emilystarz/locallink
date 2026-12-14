@@ -1,8 +1,8 @@
 {
  "opportunities": {
   "verified": 782,
-  "unverified": 568,
-  "needs_review": 39
+  "unverified": 575,
+  "needs_review": 46
  },
  "verified_by_applicant": {
   "organization": 718,
@@ -37,6 +37,6 @@
   "US",
   "ZA"
  ],
- "rejected_or_closed_in_files": 1925,
- "files": 23
+ "rejected_or_closed_in_files": 1934,
+ "files": 27
 }
