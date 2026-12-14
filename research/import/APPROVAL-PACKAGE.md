@@ -20,7 +20,11 @@ Status: **approved by the owner on 2026-12-13 (23:50 ET)**, conditional on §2 (
 Send the backup row counts and the preflight output; I compare them with `supabase/preflight/expected-schema.json`
 and the counts from the earlier read-only check (269 listings, 1 profile, 0 reviews, 564 revisions).
 
-### 2a. Source licences still need your decision (found 2026-12-14)
+### 2a. Source licences (decided 2026-12-14 — see research/sources/DECISIONS-2026-12-14.md)
+
+**Update:** the pilot is now `research/import/pilot-opportunities-02.json` (50 records, all from approved sources and with LocalLink wording). `pilot-opportunities-01.json` is superseded: 16 of its records came from Grants.gov and Erasmus Mundus, which are still held.
+
+_Original note:_
 
 `research/VERIFICATION.md` says records from a source are imported only when that source is `approved` or
 `approved_with_conditions` in `research/sources/registry.json`. The bulk opportunity sources were never entered there,
