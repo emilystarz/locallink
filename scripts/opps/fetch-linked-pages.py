@@ -19,12 +19,22 @@ def delay(u):
     rp = RP.get('{0.scheme}://{0.netloc}'.format(urllib.parse.urlparse(u)))
     try: return max(1, float(rp.crawl_delay(UA) or 1)) if rp else 1
     except Exception: return 1
-def get(u):
+def get(u, hops=0):
     if not allowed(u): raise Exception('robots disallow or unreadable')
     time.sleep(delay(u) - 1)  # honour Crawl-delay (the loop already waits 1 s)
     r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60)
-    if 'pdf' in (r.headers.get('Content-Type') or ''): raise Exception('pdf skipped')
-    return r.geturl(), r.read().decode('utf-8', 'ignore')
+    data = r.read()
+    if data[:4] == b'%PDF' or 'pdf' in (r.headers.get('Content-Type') or ''):
+        import subprocess, tempfile
+        with tempfile.NamedTemporaryFile(suffix='.pdf') as tf_:
+            tf_.write(data); tf_.flush()
+            txt = subprocess.run(['pdftotext', '-layout', tf_.name, '-'], capture_output=True, text=True, timeout=120).stdout
+        return r.geturl(), '<pre>' + html.escape(txt) + '</pre>'
+    h = data.decode('utf-8', 'ignore')
+    m = re.search(r'(?is)<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+content=["\'][^"\']*url=([^"\'>]+)', h)
+    if m and hops < 2 and len(h) < 5000:  # a redirect page: follow it once more
+        time.sleep(1); return get(urllib.parse.urljoin(r.geturl(), html.unescape(m.group(1).strip())), hops + 1)
+    return r.geturl(), h
 def text(h):
     h = re.sub(r'(?is)<(script|style|noscript|svg|header|footer|nav)[^>]*>.*?</\1>', ' ', h)
     h = re.sub(r'(?i)<(br|/p|/div|/h\d|/li|/tr|/dt|/dd|/th|/td|h\d[^>]*)>', '\n', h)
