@@ -132,3 +132,18 @@ Their recurrence is recorded as "temporary" (a one-off topic in the 2026-27 work
 - **Languages read:** en, es, fr, pt, tr, id, hi (UIDAI site), zh (Judicial Yuan).
 - **Gaps:** Africa beyond South Africa and Morocco; Arabic- and Chinese-language sources; food and housing services;
   individual grants outside the US; EU calls not yet checked call by call.
+
+## Source decisions (2026-12-14)
+
+| Source | Decision | Reason |
+|---|---|---|
+| business.gov.au (AU federal and state grants) | Staging; builder `build-bgau-records.py` | CC BY 3.0 AU (© Commonwealth of Australia); robots.txt allows grant pages. 561 grant pages: 302 open, 244 closed. Program apply/guidelines pages fetched for what to include. Loans, tax measures, guarantees and directories excluded. |
+| UKRI Funding Finder | Staging (facts only) | Site is CC BY-NC-SA 4.0; only facts are taken, descriptions are LocalLink's own. robots.txt allows `/opportunity/`. |
+| Minciencias (Colombia) convocatorias | Staging | Spanish-language national calls; robots.txt Crawl-delay 10 s honoured. |
+| EURAXESS funding offers | Not used | robots.txt disallows `/jobs/*` and query URLs; 121 funding offers, mostly reposted by an aggregator. |
+| European Youth Portal (Solidarity Corps placements) | Not used for now | Returned HTTP 429 (rate limit) to the first request; not retried. |
+| Commonwealth Scholarships (CSC UK) | Rejected for this cycle | Master's, PhD and Shared Scholarships 2027/28 closed (20 Oct and 10 Dec 2026); Commonwealth Fellowships closed 5 Nov 2026. Next cycle not yet announced. |
+| Indonesia KNB scholarship | Not fetched | robots.txt disallows the site. |
+| grants.gov.au (GrantConnect), anid.cl, gobusiness.gov.sg | Not reachable | HTTP 403 from the CDN to automated requests; not worked around. |
+| myScheme (India) | Not used | Pages render only with JavaScript and the data sits behind an API key; not worked around. |
+| Türkiye Scholarships 2027 | Still Unverified | Official site lists the 2026 call only; the 2027 call is not yet published. |
