@@ -1,0 +1,46 @@
+# source: https://www.ukri.org/sitemap.xml
+# fetched: 2026-12-14T12:38:55Z
+   
+ 
+ 	 
+		 https://www.ukri.org/sitemap-misc.xml 
+		 2026-12-14T12:37:10+00:00 
+	 
+	 
+		 https://www.ukri.org/council-sitemap.xml 
+		 2026-12-09T14:21:38+00:00 
+	 
+	 
+		 https://www.ukri.org/news-sitemap.xml 
+		 2026-12-14T10:04:45+00:00 
+	 
+	 
+		 https://www.ukri.org/event-sitemap.xml 
+		 2026-12-07T11:28:11+00:00 
+	 
+	 
+		 https://www.ukri.org/publication-sitemap.xml 
+		 2026-12-14T08:37:52+00:00 
+	 
+	 
+		 https://www.ukri.org/publication-sitemap2.xml 
+		 2026-12-14T08:37:52+00:00 
+	 
+	 
+		 https://www.ukri.org/opportunity-sitemap.xml 
+		 2026-12-14T11:33:59+00:00 
+	 
+	 
+		 https://www.ukri.org/opportunity-sitemap2.xml 
+		 2026-12-14T11:33:59+00:00 
+	 
+	 
+		 https://www.ukri.org/page-sitemap.xml 
+		 2026-12-14T12:37:10+00:00 
+	 
+	 
+		 https://www.ukri.org/page-sitemap2.xml 
+		 2026-12-14T12:37:10+00:00 
+	 
+  
+
