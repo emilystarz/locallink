@@ -1,0 +1,24 @@
+{
+ "created": "2026-12-13",
+ "records": 687,
+ "sha256": "d8742be3b3297c0049cc8812b8a3ea6490e00ba8670255dcee2e6ee4734da789",
+ "title_duplicates_dropped": 0,
+ "by_applicant": {
+  "individual": 43,
+  "both": 6,
+  "organization": 638
+ },
+ "by_category": {
+  "scholarship": 38,
+  "fellowship": 35,
+  "grant_award": 614
+ },
+ "by_source": {
+  "official-pages": 6,
+  "grants-gov": 74,
+  "eu-funding-tenders": 320,
+  "erasmus-mundus": 37,
+  "nih-guide": 178,
+  "nsf-solicitations": 72
+ }
+}

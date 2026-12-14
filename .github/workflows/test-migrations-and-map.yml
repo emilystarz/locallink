@@ -79,9 +79,14 @@ jobs:
           psql "$DB_URL" -v ON_ERROR_STOP=1 -f tests/paging/seed-opps.sql
           npx -y esbuild@0.28 tests/paging/equivalence.ts --bundle --platform=node --format=esm --outfile=/tmp/equivalence.mjs --log-level=warning
           node /tmp/equivalence.mjs
+      - name: Import test — all verified opportunity candidates into the disposable database, twice, then reconcile
+        env:
+          SUPABASE_URL: ${{ env.API_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ env.SERVICE_ROLE_KEY }}
+        run: node tests/import/reconcile.mjs
       - name: Print reports
         if: always()
-        run: cat tests/migration/report.md tests/perf/report-real.md tests/perf/report.md tests/paging/report.md 2>/dev/null || true
+        run: cat tests/migration/report.md tests/perf/report-real.md tests/perf/report.md tests/paging/report.md tests/import/report.md 2>/dev/null || true
       - uses: actions/upload-artifact@v7
         if: always()
         with:
