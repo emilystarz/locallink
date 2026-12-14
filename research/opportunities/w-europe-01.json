@@ -2109,6 +2109,1186 @@
    "deadline": "2027-02-22",
    "city": "Bonn",
    "verification_note": "The prize amount is not stated in the DFG notice read on 2026-12-14 (only on the separate prize page, not checked)."
+  },
+  {
+   "key": "se-vinnova-2025-04831",
+   "status": "verified",
+   "title": "Vinnova Innovativa Startups 2026 – upp till 500 000 kr för unga innovativa aktiebolag (stänger 12 januari 2027)",
+   "category": "entrepreneurship",
+   "subcategory": "Bidrag till unga kunskapsintensiva bolag",
+   "subjects": [
+    "entrepreneurship",
+    "business"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Bidrag till små, unga och kunskapsintensiva svenska aktiebolag i ett tidigt skede som vill ta nästa steg med en innovation som är svår att kopiera. Projektet får pågå i högst nio månader från mars 2027. Ansökningar bedöms av tre experter; likvärdiga ansökningar av hög kvalitet fördelas genom lottning (partiell randomisering).",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "entrepreneurs",
+    "young_adults",
+    "adults"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Svenska aktiebolag med verksamhet i Sverige, högst 10 år gamla vid beslutsdatum 23 mars 2027, högst 10 anställda och högst 10 miljoner kronor i omsättning eller balansomslutning, ej börsnoterade och utan vinstutdelning senaste räkenskapsåret. Bolag som fick bidrag i Innovativa Startups 2025, eller som bildats genom fusion eller förvärv, kan inte söka. En ansökan per bolag.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Upp till 500 000 kr och upp till 100 % av projektkostnaderna (GBER art. 22 för bolag under 5 år, annars stöd av mindre betydelse).",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Ansökan i e-tjänsten stänger 12 januari 2027 kl. 14:00.",
+   "application_url": "https://ansok.vinnova.se/utlysning/0382e83b-4c96-404d-bed1-08deab387617?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2025-04831_9",
+   "source_url": "https://data.vinnova.se/api/file/2025-04831_9",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst med svar på frågor om företaget och projektet (på svenska eller engelska)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2025-04831_9",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2025-04831_9",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-12",
+   "application_opens": "2026-10-12",
+   "program_start": "2027-03-23",
+   "award_max": 500000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2025-04831"
+  },
+  {
+   "key": "se-vinnova-2026-01891",
+   "status": "verified",
+   "title": "Vinnova: Cybersäkerhet, AI och resiliens – samverkansprojekt (stänger 19 januari 2027)",
+   "category": "grant_award",
+   "subcategory": "Samverkansprojekt (FoI)",
+   "subjects": [
+    "computer_science",
+    "artificial_intelligence"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Finansierar forsknings- och innovationsprojekt som stärker industrins förmåga att förebygga och hantera cyberhot och utveckla säker, tillförlitlig industriell AI. Projekten ska utgå från industrins behov, pågå 12–24 månader och följa en av två inriktningar: AI för cybersäkerhet eller säker industriell AI.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Konsortier med minst två projektparter, varav minst ett svenskt företag; industri, akademi, institut och offentlig sektor kan delta. Alla parter ska vara juridiska personer (inte fysiska personer eller enskilda firmor). Koordinatorn ska vara en svensk juridisk person med verksamhet i Sverige; utländska aktörer som får bidrag måste ha filial eller driftställe i Sverige.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "1–10 miljoner kr per projekt, högst 50 % av stödberättigande kostnader; preliminär total budget 30 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Stänger 19 januari 2027 kl. 14:00; tidigaste projektstart 19 mars 2027.",
+   "application_url": "https://ansok.vinnova.se/utlysning/e4b28ee4-05d4-4e1d-713c-08df17abb26c?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-01891_14",
+   "source_url": "https://data.vinnova.se/api/file/2026-01891_14",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall (max 10 A4-sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektsammanfattning enligt mall (max 1 sida)",
+     "stage": "application"
+    },
+    {
+     "name": "CV-bilaga för projektledare och nyckelpersoner (minst ett CV per projektpart, max 1 sida per CV)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-01891_14",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-01891_14",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-10-13",
+   "award_min": 1000000,
+   "award_max": 10000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-01891"
+  },
+  {
+   "key": "se-vinnova-2026-01892",
+   "status": "verified",
+   "title": "Vinnova: Effektiv produktutveckling av cyberfysiska system genom avancerad digitalisering (stänger 19 januari 2027)",
+   "category": "grant_award",
+   "subcategory": "Samverkansprojekt (Avancerad digitalisering)",
+   "subjects": [
+    "engineering",
+    "artificial_intelligence"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Del av programmet Avancerad digitalisering. Stödjer industridrivna projekt som tar fram metoder, verktyg och arbetssätt för att använda AI genom hela utvecklingskedjan för system som kombinerar mjuk- och hårdvara, från kravställning till verifiering och regelefterlevnad. Projekten pågår 12–24 månader.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Konsortier med minst två deltagare, varav minst två industriella projektparter i form av företag; akademi, institut och offentlig sektor kan medverka. Alla parter ska vara juridiska personer (inte fysiska personer eller enskilda firmor). Koordinatorn ska vara en svensk juridisk person med verksamhet i Sverige; utländska aktörer som får bidrag måste ha filial eller driftställe i Sverige.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Upp till 8 miljoner kr per projekt, högst 50 % av stödberättigande kostnader; preliminär budget 40 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/aedd8745-2a6c-4af8-726e-08df237ab60c?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-01892_11",
+   "source_url": "https://data.vinnova.se/api/file/2026-01892_11",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall (max 10 A4-sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektsammanfattning enligt mall (max 1 sida)",
+     "stage": "application"
+    },
+    {
+     "name": "CV-bilaga för projektledare och nyckelpersoner (minst ett CV per projektpart, max 1 sida per CV)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-01892_11",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-01892_11",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-10-13",
+   "award_max": 8000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-01892"
+  },
+  {
+   "key": "se-vinnova-2026-02019",
+   "status": "verified",
+   "title": "Vinnova: Industriell flexibel energistyrning med avancerad digitalisering (stänger 19 januari 2027)",
+   "category": "grant_award",
+   "subcategory": "Samverkansprojekt (Avancerad digitalisering)",
+   "subjects": [
+    "engineering",
+    "sustainability"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Finansierar samverkansprojekt som hjälper industrin att planera och optimera sin elförsörjning med digital teknik, antingen som industriell forskning (nya metoder, modeller och beslutsstöd) eller experimentell utveckling (test och demonstration i industriell miljö).",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Minst två projektparter, varav minst en behovsägare från svensk industri och minst ett företag; elnätsbolag, SMF, lärosäten och institut kan delta. Alla parter ska vara juridiska personer (inte fysiska personer eller enskilda firmor). Koordinatorn ska vara en svensk juridisk person med verksamhet i Sverige; utländska aktörer som får bidrag måste ha filial eller driftställe i Sverige.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "2–8 miljoner kr per projekt, högst 50 % av stödberättigande kostnader; preliminär budget 20 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/4eee6a9a-1453-4f32-0017-08df15776219?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-02019_12",
+   "source_url": "https://data.vinnova.se/api/file/2026-02019_12",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall (max 10 A4-sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektsammanfattning enligt mall (max 1 sida)",
+     "stage": "application"
+    },
+    {
+     "name": "CV-bilaga för projektledare och nyckelpersoner (minst ett CV per projektpart, max 1 sida per CV)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-02019_12",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-02019_12",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-10-13",
+   "award_min": 2000000,
+   "award_max": 8000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-02019"
+  },
+  {
+   "key": "se-vinnova-2026-02219",
+   "status": "verified",
+   "title": "Vinnova: 5G och automatisering för operativ industrinytta (stänger 19 januari 2027)",
+   "category": "grant_award",
+   "subcategory": "Samverkansprojekt (Avancerad digitalisering)",
+   "subjects": [
+    "technology",
+    "engineering"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Stödjer projekt som utvecklar, testar och verifierar industriella tillämpningar där 5G Standalone och automatisering ger operativ nytta i produktion, drift, övervakning och optimering. Projekten ska pågå 12–36 månader och en behovsägare som tänker införa lösningen ska delta.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Konsortier med minst två projektparter, varav minst ett svenskt aktiebolag och en engagerad industriell behovsägare. Alla parter ska vara juridiska personer (inte fysiska personer eller enskilda firmor). Koordinatorn ska vara en svensk juridisk person med verksamhet i Sverige; utländska aktörer som får bidrag måste ha filial eller driftställe i Sverige.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "3–15 miljoner kr per projekt, högst 50 % av stödberättigande kostnader; preliminär budget 40 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/7a946e8f-1ee0-4d57-417c-08df24511a20?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-02219_8",
+   "source_url": "https://data.vinnova.se/api/file/2026-02219_8",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall (max 10 A4-sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektsammanfattning enligt mall (max 1 sida)",
+     "stage": "application"
+    },
+    {
+     "name": "CV-bilaga för projektledare och nyckelpersoner (minst ett CV per projektpart, max 1 sida per CV)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-02219_8",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-02219_8",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-01-19",
+   "application_opens": "2026-10-13",
+   "award_min": 3000000,
+   "award_max": 15000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-02219"
+  },
+  {
+   "key": "se-vinnova-2026-01895",
+   "status": "verified",
+   "title": "Vinnova: Framtidens innovativa lösningar inom life science (stänger 9 februari 2027)",
+   "category": "grant_award",
+   "subcategory": "Samverkansprojekt (Avancerad life science)",
+   "subjects": [
+    "biology",
+    "medicine",
+    "technology"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Första utlysningen i regeringsuppdraget Avancerad life science. Företag, akademi och andra aktörer kan få stöd för samarbetsprojekt på högst 12 månader som tar fram innovativa och hållbara tekniker, produkter och processer inom life science, med prioritet för lösningar som kan förbättra människors hälsa.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Projekt med minst tre fristående parter, varav minst ett företag och ett universitet eller en högskola. Utländska företag behöver filial eller driftställe i Sverige. Projektet ska vara medfinansierat med minst 50 % och får inte starta före ansökan. Små och medelstora företag ska ha nettoomsättning eller eget kapital på minst 25 % av sina projektkostnader.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Upp till 3 miljoner kr per projekt, högst 50 % av stödberättigande kostnader; löptid högst 12 månader.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/cee570aa-590c-45ed-3afe-08df1d3bb6d1?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-01895_3",
+   "source_url": "https://data.vinnova.se/api/file/2026-01895_3",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst (svenska eller engelska)",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt Vinnovas mall (max 10 sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "CV-bilaga för samtliga nyckelpersoner (max 1 sida per person)",
+     "stage": "application"
+    },
+    {
+     "name": "Revisorsintyg om företaget inte uppfyller kraven på omsättning eller eget kapital",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-01895_3",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-01895_3",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-02-09",
+   "application_opens": "2026-10-01",
+   "award_max": 3000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-01895"
+  },
+  {
+   "key": "se-vinnova-2026-04214",
+   "status": "verified",
+   "title": "Vinnova: Mobilisera innovationssamarbete med Ukraina – genomförare 2027–2030 (stänger 16 februari 2027)",
+   "category": "grant_award",
+   "subcategory": "Genomförare av innovationssamarbete",
+   "subjects": [
+    "technology",
+    "international_relations"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Vinnova söker en aktör eller grupp av aktörer som under tre år ska vara svensk samarbetsnod mot en ukrainsk partner (finansierad av Sida) och koppla ihop svenska och ukrainska företag, lärosäten och innovationsmiljöer inom banbrytande digital teknik, till exempel AI och autonoma system. Ett projekt finansieras.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Alla typer av juridiska personer som uppfyller utlysningens krav, ensamma eller i grupp: innovationsfrämjande aktörer, företag, lärosäten, forskningsinstitut och offentliga organisationer. Projektet ska starta senast 1 april 2027.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Högst 2,5 miljoner kr per år och totalt högst 7 miljoner kr för 2027–2030; upp till 100 % av stödberättigande kostnader där stödreglerna medger.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/fe10e56b-42e8-4bcd-8e06-08df5200a917?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-04214_11",
+   "source_url": "https://data.vinnova.se/api/file/2026-04214_11",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning (max 10 sidor) med treårig arbetsplan",
+     "stage": "application"
+    },
+    {
+     "name": "CV för projektledare och nyckelpersoner (max 1 sida per person)",
+     "stage": "application"
+    },
+    {
+     "name": "Intyg om stöd av mindre betydelse för varje part som söker sådant stöd",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-04214_11",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-04214_11",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Interviews with a final shortlist are planned."
+   },
+   "deadline": "2027-02-16",
+   "application_opens": "2026-12-07",
+   "award_max": 7000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-04214"
+  },
+  {
+   "key": "se-vinnova-2026-04251",
+   "status": "verified",
+   "title": "Vinnova ShiftSweden: innovationsprojekt i omställningslabb för framtidens livsmiljöer (stänger 8 mars 2027)",
+   "category": "grant_award",
+   "subcategory": "Innovationsprojekt i ShiftSwedens omställningslabb",
+   "subjects": [
+    "sustainability",
+    "architecture"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Innovationsprogrammet ShiftSweden ska under tio år visa hur Sverige kan ställa om till fossilfria och resurssmarta livsmiljöer. Utlysningen öppnar för utforskande eller test-och-skala-projekt inom byggd miljö och mobilitet i fyra nya och fem befintliga omställningslabb.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Minst två projektparter, varav minst en behovsägare; företag, offentliga aktörer, ideella organisationer och akademi kan delta enligt utlysningens villkor.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "2–6 miljoner kr per projekt beroende på tema och projekttyp, stödnivå upp till 75 %; total budget 125 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/430b9f60-ad7f-4064-733f-08df59d47e2a?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-04251_5",
+   "source_url": "https://data.vinnova.se/api/file/2026-04251_5",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall för innovationsprojekt (max 18 sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Ifylld och signerad SMF-försäkran (för företag och ideella organisationer som vill räknas som SMF)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-04251_5",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-04251_5",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-03-08",
+   "application_opens": "2026-12-14",
+   "award_min": 2000000,
+   "award_max": 6000000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-04251"
+  },
+  {
+   "key": "se-vinnova-2026-04252",
+   "status": "verified",
+   "title": "Vinnova ShiftSweden: labbsamordnare till omställningslabb för framtidens livsmiljöer (stänger 8 mars 2027)",
+   "category": "grant_award",
+   "subcategory": "Labbsamordning i ShiftSwedens omställningslabb",
+   "subjects": [
+    "sustainability",
+    "architecture"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Finansierar samordningsprojekt som leder samverkan, lärande och skalning i ett av fem omställningslabb inom ShiftSweden, programmet för fossilfria och resurssmarta livsmiljöer. I varje projekt får en eller högst två parter ingå.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "En eller högst två projektparter (juridiska personer) per labbsamordningsprojekt enligt utlysningens villkor.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Upp till 3,5 miljoner kr per projekt (upp till 2,5 miljoner kr för labbet Bygga nytt, hållbart och flexibelt); total budget 16,5 miljoner kr.",
+   "availability": "open",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "application_url": "https://ansok.vinnova.se/utlysning/c9e7496d-35cf-44dc-733e-08df59d47e2a?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2026-04252_8",
+   "source_url": "https://data.vinnova.se/api/file/2026-04252_8",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall för labbsamordningsprojekt (max 18 sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "Ifylld och signerad SMF-försäkran (för företag och ideella organisationer som vill räknas som SMF)",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2026-04252_8",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2026-04252_8",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-03-08",
+   "application_opens": "2026-12-14",
+   "award_max": 3500000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2026-04252"
+  },
+  {
+   "key": "se-vinnova-2025-04692",
+   "status": "verified",
+   "title": "Vinnova: stöd till små och medelstora företag för att använda Chips JU-pilotlinor inom halvledarteknik (löpande till 29 juli 2027)",
+   "category": "grant_award",
+   "subcategory": "Stöd till SMF för användning av Chips JU-pilotlinor",
+   "subjects": [
+    "engineering",
+    "technology"
+   ],
+   "language": "sv",
+   "organization": {
+    "name": "Vinnova (Sveriges innovationsmyndighet)",
+    "website_url": "https://www.vinnova.se/",
+    "country_code": "SE",
+    "city": "Stockholm"
+   },
+   "description": "Svenska små och medelstora företag kan få stöd för att använda någon av de europeiska Chips JU-pilotlinorna för test och prototyper inom halvledarteknik, till exempel för processutveckling, nya kretsar eller proof-of-concept. Ansökningar tas emot löpande och projekten får pågå till och med oktober 2027.",
+   "country_code": "SE",
+   "location_precision": "country",
+   "mode": "remote",
+   "coverage_level": "country",
+   "eligibility_scope": "national",
+   "international_applicants": "no",
+   "audiences": [
+    "professionals",
+    "entrepreneurs"
+   ],
+   "education_levels": [
+    "adult"
+   ],
+   "applicant_type": "organization",
+   "eligibility": "Svenska små och medelstora företag (SMF) som har fått godkänd tillgång till en Chips JU-pilotlinas tjänster.",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Upp till 3,5 miljoner kr per projekt.",
+   "availability": "rolling",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Ansökningar skickas löpande (daglig avläsning) fram till 29 juli 2027 kl. 14:00.",
+   "application_url": "https://ansok.vinnova.se/utlysning/71906547-ba29-46fa-ae75-08de6e00a7ec?opencall=true",
+   "website_url": "https://data.vinnova.se/api/file/2025-04692_1",
+   "source_url": "https://data.vinnova.se/api/file/2025-04692_1",
+   "checked_at": "2026-12-14",
+   "source_key": "vinnova",
+   "source_license": "Vinnova open data (data.vinnova.se) is published under the Public Domain Mark (Vinnova \"Open API\" document v2.0); facts used, LocalLink wording.",
+   "checklist_type": "grant",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Ansökan i Vinnovas e-tjänst",
+     "stage": "application"
+    },
+    {
+     "name": "Intyg från Chips JU-pilotlinan om godkänd tillgång och tidsperiod",
+     "stage": "application"
+    },
+    {
+     "name": "Projektbeskrivning enligt mall (max 10 sidor)",
+     "stage": "application"
+    },
+    {
+     "name": "CV för projektledaren",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [],
+   "evidence": {
+    "source_kind": "official_document",
+    "url": "https://data.vinnova.se/api/file/2025-04692_1",
+    "process": "hand:2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://data.vinnova.se/api/file/2025-04692_1",
+      "publisher": "Vinnova (utlysningstext)",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "villkor",
+       "målgrupp",
+       "bidrag",
+       "bilagor"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     },
+     {
+      "url": "https://data.vinnova.se/api/ansokningsomgangar/2026-09-01",
+      "publisher": "Vinnova öppna data",
+      "accessed": "2026-12-14",
+      "updated": "2026-12-14",
+      "claims": [
+       "öppnings- och stängningsdatum",
+       "ansökningslänk"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": ""
+   },
+   "deadline": "2027-07-29",
+   "application_opens": "2026-02-25",
+   "award_max": 3500000,
+   "award_currency": "SEK",
+   "city": "Stockholm",
+   "source_attribution": "Källa: Vinnova (öppna data, Public Domain Mark)",
+   "external_id": "vinnova:2025-04692"
   }
  ]
 }

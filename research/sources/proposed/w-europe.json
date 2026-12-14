@@ -71,6 +71,20 @@
    "attribution": "Quelle: DFG (dfg.de)",
    "robots": "Allowed for the runner",
    "notes": "Notices ifw-26-NN; ~30 calls per year with deadlines."
+  },
+  {
+   "key": "vinnova",
+   "name": "Vinnova open data API (calls and application rounds)",
+   "url": "https://data.vinnova.se/api/ansokningsomgangar/",
+   "publisher": "Vinnova",
+   "country_code": "SE",
+   "kind": "official_dataset",
+   "approval": "pending_review",
+   "licence": "Public Domain Mark (Vinnova 'Open API' documentation v2.0: open data may be used freely without fees or restrictions)",
+   "terms_url": "https://www.vinnova.se/globalassets/huvudsajt/om-oss/om-webbplatsen/dokument/open-data-version-2.0_eng.pdf",
+   "attribution": "Källa: Vinnova (öppna data)",
+   "robots": "data.vinnova.se robots.txt returns 404 (no restrictions); fetched via runner",
+   "notes": "Bulk-builder candidate: JSON APIs /api/utlysningar/<date>, /api/ansokningsomgangar/<date> (open/close dates, Publik, Extern, links, document list) and /api/file/<id> (call text PDF). ~914 rounds changed since 2025-01-01; ~18 open at any time (12 run by Vinnova). Call texts give eligibility, amounts and attachments."
   }
  ]
 }

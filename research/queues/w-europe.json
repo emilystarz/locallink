@@ -240,6 +240,20 @@
    "verified": 1,
    "rejected": 0,
    "notes": "TOP200 2026 verified; Polish Returns 2026 (to 22 Dec 2026) and 2027 joint research projects pending Polish-language pages"
+  },
+  {
+   "key": "vinnova",
+   "name": "Vinnova (open data API)",
+   "url": "https://data.vinnova.se/",
+   "family": "government database",
+   "language": "sv",
+   "status": "searched",
+   "licence_note": "Public Domain Mark (open data doc v2.0)",
+   "robots_note": "no robots.txt (404)",
+   "candidates_seen": 18,
+   "verified": 10,
+   "rejected": 0,
+   "notes": "All 12 Vinnova-run open rounds read; 10 recorded verified; FutureFoodS and EP PerMed JTC rounds skipped (multi-country JTC); 6 external rounds (Eureka, Eurostars, Chips JU, RAMP) are third-party calls. Good small bulk builder."
   }
  ]
 }
