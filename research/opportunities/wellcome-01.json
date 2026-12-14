@@ -375,7 +375,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome Mental Health Award: Transforming mental health outcomes for young people — funding from Wellcome for individual applicants. Amounts stated: £200,000, £5 million, £8 million. Dates as announced on the official page.",
+   "description": "Wellcome Mental Health Award: Transforming mental health outcomes for young people — funding from Wellcome for individual applicants. Amounts stated: £200,000,, £5 million, £8 million. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -398,7 +398,7 @@
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "£200,000, £5 million, £8 million",
+   "award_text": "£200,000,, £5 million, £8 million",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
