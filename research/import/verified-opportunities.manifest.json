@@ -1,17 +1,17 @@
 {
  "created": "2026-12-14",
- "records": 804,
- "sha256": "5d4b8ad063dd58a6df27fdd4cd7bc4564673f4102a406369f6e96bb09551d583",
+ "records": 807,
+ "sha256": "fca23cda3dce3b57bc62d3ccc87b26438f5cefc211ef620998249601d91a85e1",
  "title_duplicates_dropped": 0,
  "by_applicant": {
-  "individual": 62,
+  "individual": 65,
   "both": 15,
   "organization": 727
  },
  "by_category": {
   "scholarship": 50,
   "fellowship": 36,
-  "grant_award": 718
+  "grant_award": 721
  },
  "by_source": {
   "official-pages": 7,
@@ -24,6 +24,7 @@
   "nih-guide": 178,
   "nsf-solicitations": 72,
   "uk-find-a-grant": 19,
-  "ukri-funding-finder": 50
+  "ukri-funding-finder": 50,
+  "wellcome": 3
  }
 }

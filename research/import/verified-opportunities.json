@@ -150600,6 +150600,350 @@
      }
     ]
    }
+  },
+  {
+   "key": "wellcome-wellcome-early-career-awards",
+   "status": "verified",
+   "title": "Wellcome Early-Career Awards",
+   "category": "grant_award",
+   "subcategory": "Research funding — Early-career researcher",
+   "subjects": [
+    "health",
+    "biology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Wellcome",
+    "website_url": "https://wellcome.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "Wellcome funding for early-career researcher: Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information.. The administering organisation must be in: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China).",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5246,
+   "lng": -0.134,
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Career stage: Early-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). The data show: applications are often withdrawn by Wellcome because the applicant is ineligible Applications for the Wellcome Early-Career Award are often withdrawn by Wellcome before shortlisting because the researcher does not meet eligibility requirements. Check your eligibility using our self-assessment tool. Check your eligibility Lead applicant career stage and experience You should be able to demonstrate the ability to conduct independent, original research that makes a meaningful contribution to knowledge. This can be achieved through: completion of a PhD or equivalent higher research degree. You must have passed your thesis defence (Viva examination) by the date you submit your application. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information. …",
+   "availability": "open",
+   "deadline": null,
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Apply anytime (no deadlines).",
+   "application_url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+   "website_url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+   "source_url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+   "checked_at": "2026-12-14",
+   "source_key": "wellcome",
+   "source_license": "Facts only from wellcome.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "wellcome:wellcome-early-career-awards",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form on the Wellcome Funding platform (research proposal, skills and experience, research environment, costs)",
+     "stage": "application"
+    },
+    {
+     "name": "a letter of support from the person overseeing your clinical training if you are intending to complete clinical training during the award",
+     "stage": "application"
+    },
+    {
+     "name": "a letter of support from the director of finance at your administering organisation if you are requesting overheads.",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility with the scheme page and the self-assessment tool.",
+    "Complete the application on the Wellcome Funding platform; your administering organisation approves and submits it."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+    "process": "rules:wellcome 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+      "publisher": "Wellcome",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "scheme at a glance",
+       "key dates",
+       "who can apply",
+       "how to apply",
+       "information to provide"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "wellcome-wellcome-career-development-awards",
+   "status": "verified",
+   "title": "Wellcome Career Development Awards",
+   "category": "grant_award",
+   "subcategory": "Research funding — Mid-career researcher",
+   "subjects": [
+    "health",
+    "biology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Wellcome",
+    "website_url": "https://wellcome.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "Wellcome funding for mid-career researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. The annual expenditure for a Career Development Award is usually below £250,000 excluding the applicant’s salary. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5246,
+   "lng": -0.134,
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Career stage: Mid-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Career Development Award if you are a mid-career researcher and you are ready to lead a substantial and innovative research programme. You must aim to make a key contribution to your field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. During the award, we expect you to: develop your research capabilities and leadership skills support others to undertake research responsibly and promote a positive and inclusive culture start training the next generation of researchers and develop their research skills and careers. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. …",
+   "availability": "open",
+   "deadline": null,
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Apply anytime (no deadlines).",
+   "application_url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+   "website_url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+   "source_url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+   "checked_at": "2026-12-14",
+   "source_key": "wellcome",
+   "source_license": "Facts only from wellcome.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "wellcome:wellcome-career-development-awards",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form on the Wellcome Funding platform (research proposal, skills and experience, research environment, costs)",
+     "stage": "application"
+    },
+    {
+     "name": "a letter of support from the director of finance at your administering organisation if you are requesting overheads",
+     "stage": "application"
+    },
+    {
+     "name": "a quote if you wish to purchase a piece of equipment costing £100,000 or more.",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility with the scheme page and the self-assessment tool.",
+    "Complete the application on the Wellcome Funding platform; your administering organisation approves and submits it."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+    "process": "rules:wellcome 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+      "publisher": "Wellcome",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "scheme at a glance",
+       "key dates",
+       "who can apply",
+       "how to apply",
+       "information to provide"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "wellcome-wellcome-discovery-awards",
+   "status": "verified",
+   "title": "Wellcome Discovery Awards",
+   "category": "grant_award",
+   "subcategory": "Research funding — Established researcher",
+   "subjects": [
+    "health",
+    "biology"
+   ],
+   "language": "en",
+   "organization": {
+    "name": "Wellcome",
+    "website_url": "https://wellcome.org/",
+    "country_code": "GB",
+    "city": "London"
+   },
+   "description": "Wellcome funding for established researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. Applications above £5 million will be subject to additional scrutiny.. …",
+   "country_code": "GB",
+   "city": "London",
+   "location_precision": "country",
+   "mode": "in_person",
+   "lat": 51.5246,
+   "lng": -0.134,
+   "coverage_level": "multi_country",
+   "eligibility_scope": "unknown",
+   "international_applicants": "yes",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Career stage: Established researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Discovery Award if you are a researcher who wants to pursue bold and creative research ideas. You must aim to make a major contribution to your research field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. An award can be held by an established researcher or a team of researchers led by an established researcher. If you are applying as a team of researchers Team size will depend on the proposed research. It will usually range from two to eight applicants, including the lead applicant. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. …",
+   "availability": "open",
+   "deadline": null,
+   "recurrence": "ongoing",
+   "time_commitment": "unknown",
+   "next_cycle": "Apply anytime (no deadlines).",
+   "application_url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+   "website_url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+   "source_url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+   "checked_at": "2026-12-14",
+   "source_key": "wellcome",
+   "source_license": "Facts only from wellcome.org (no text reused); LocalLink summary",
+   "checklist_type": "grant",
+   "external_id": "wellcome:wellcome-discovery-awards",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Application form on the Wellcome Funding platform (research proposal, skills and experience, research environment, costs)",
+     "stage": "application"
+    },
+    {
+     "name": "a letter from a senior member at the administering organisation or any indirectly funded organisation requesting applicant salary costs, con",
+     "stage": "application"
+    },
+    {
+     "name": "a letter from a senior member at the administering organisation or any indirectly funded organisation requesting teaching buyout costs, conf",
+     "stage": "application"
+    },
+    {
+     "name": "a letter of support from the director of finance at the administering organisation or any indirectly funded organisation requesting overhead",
+     "stage": "application"
+    },
+    {
+     "name": "a quote if you wish to purchase a piece of equipment costing £100,000 or more",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Check eligibility with the scheme page and the self-assessment tool.",
+    "Complete the application on the Wellcome Funding platform; your administering organisation approves and submits it."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+    "process": "rules:wellcome 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+      "publisher": "Wellcome",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "scheme at a glance",
+       "key dates",
+       "who can apply",
+       "how to apply",
+       "information to provide"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
   }
  ]
 }
