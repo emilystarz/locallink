@@ -24,7 +24,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme enables the movement of talented scientists and engineers between Academia and Industry. These secondments support researchers' development, foster knowledge exchange, stimulate longer-term collaborations, and establish personal, scientific and corporate links between researchers in different sectors. …",
+   "description": "Royal Society Industry Fellowships — funding from The Royal Society for individual applicants. Amounts stated: £168,000.. Deadline 2027-03-31.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -40,11 +40,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or are of equivalent standing in your profession You hold a permanent post or have an 'open-ended contract' in either a university, not-for-profit research organisation or industry in the UK You are at a stage in your career when you would particularly benefit from establishing or strengthening personal or corporate links between academia and industry, as a foundation for long-term collaboration and development Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Fellowships can be held for a period of two years full-time, or pro rata, ie could be held at minimum 50% part-time for four years, enabling industry fellows to maintain links with their employing institution more easily. Applicants are permitted to apply for up to £168,000. …",
+   "award_text": "£168,000.",
    "availability": "unknown",
    "application_opens": "2027-02-03",
    "deadline": "2027-03-31",
@@ -97,7 +97,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (Industry Fellowship)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-research-professorship",
@@ -119,7 +121,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Royal Society Research Professorships are the Society's premier research awards, which provide long term support to world-class researchers of outstanding achievement. Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90 …",
+   "description": "Royal Society Research Professorship — funding from The Royal Society for individual applicants. Amounts stated: £3million, £90,000. Deadline 2027-04-08.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -138,11 +140,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a world-class researcher of outstanding achievement and promise who is currently prevented from achieving full research capability by competing duties (ie already based in the UK), or You are a world-class researcher of outstanding achievement and promise who wishes to relocate to the UK to undertake research, and Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society The scheme is open to applicants of all nationalities; applications are particularly welcomed from internationally renowned researchers currently residing outside of the UK. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90,000 per annum Indirect and estate costs Equipment costs and research expenses including consumables …",
+   "award_text": "£3million, £90,000",
    "availability": "unknown",
    "application_opens": "2027-02-25",
    "deadline": "2027-04-08",
@@ -215,7 +217,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-paul-instrument",
@@ -237,7 +241,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme is for scientists in the UK who want to design and construct a novel instrument to measure phenomena in the physical sciences. Applicants can apply for up to £200,000 over 1-3 years. Funds can cover: Staff costs: Up to 30% of the total amount requested. This can include a buy-out of a proportion of the PI’s time, or costed ti …",
+   "description": "Royal Society Paul Instrument Fund — funding from The Royal Society for individual applicants. Amounts stated: £200,000. Deadline 2027-06-02.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -256,11 +260,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You hold a PhD You are based at an eligible UK host institution You have sufficient tenure in your post to cover the duration of the award Your proposed instrument will measure phenomena in the physical sciences, including pure and applied physics, biophysics and medical physics Read the scheme note for further information on eligibility. Please ensure that you meet all eligibility requirements before applying. The application and assessment process You will apply through our application and grant management system, Flexi-Grant® . See the application and assessment process page for a general overview of the application and selection steps. Further detail on the application and assessment process for this scheme is available in the scheme notes. Assessment of your application will be overseen by the Paul Instrument Fund Committee. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Applicants can apply for up to £200,000 over 1-3 years. Funds can cover: Staff costs: Up to 30% of the total amount requested. This can include a buy-out of a proportion of the PI’s time, or costed time for collaborators, PDRAs or technicians to work on the project Research expenses: Including consu …",
+   "award_text": "£200,000",
    "availability": "unknown",
    "application_opens": "2027-03-31",
    "deadline": "2027-06-02",
@@ -313,7 +317,9 @@
     ],
     "note": "Status: Closed."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-short-industry-fellowships",
@@ -335,7 +341,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme, part of the Royal Society's Industry programme, enables scientists employed in industry or academia and/or their postdoctoral researcher to have shorter more dynamic engagements between academia and industry, working on a mutually beneficial and collaborative project. Awards can be held full time for three to six months. …",
+   "description": "Royal Society Short Industry Fellowship — funding from The Royal Society for individual applicants. Deadline 2027-05-27.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -354,11 +360,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You hold a PhD or are of equivalent standing in your profession You hold a post in either a UK university, a not-for-profit research organisation or UK industry, which is either a permanent or fixed-term position with an end date after the expected end of the Short Industry Fellowship Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Note that Royal Society-funded early career researchers, ie holders of a University Research Fellowship or a Dorothy Hodgkin Fellowship, are not eligible for this scheme as they are encouraged to collaborate with industry partners as per the terms of their fellowships. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Awards can be held full time for three to six months. Alternatively, they can be held at 50% part-time for up to 12 months, enabling fellows to maintain links with their employing institution more easily. …",
+   "award_text": null,
    "availability": "unknown",
    "application_opens": "2027-04-01",
    "deadline": "2027-05-27",
@@ -411,7 +417,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (Short Industry Fellowship Round 1)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-royal-society-wolfson-fellowship",
@@ -433,7 +441,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The five-year Royal Society Wolfson Fellowships enable UK universities and not-for-profit research institutions to attract and recruit outstanding emerging or established international research leaders wishing to relocate to the UK to their organisation. This scheme provides up to five years of funding. Up to £300,000 can be requested. …",
+   "description": "Royal Society Wolfson Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £300,000. Deadline 2027-02-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -449,11 +457,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are an established senior career researcher or exceptionally, an outstanding mid-career research leader, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and will receive a firm offer of employment from the UK host organisation if an award is made. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "This scheme provides up to five years of funding. Up to £300,000 can be requested. Funds can cover: Salary enhancement – The institution may include a salary enhancement for the researcher. …",
+   "award_text": "£300,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-10",
@@ -522,7 +530,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-royal-society-wolfson-visiting-fellowship",
@@ -544,7 +554,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Royal Society Wolfson Visiting Fellowships provide an opportunity for outstanding emerging or established international research leaders to undertake a flexible 12-month period of sabbatical leave in a UK university or research institution, to foster international collaborative links and enrich scientific research in the host organisation, as well as the wider UK science base. …",
+   "description": "Royal Society Wolfson Visiting Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £125,000.. Deadline 2027-02-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -560,11 +570,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a talented mid-career researcher or exceptionally, an established senior career researcher, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as a keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and have not developed significant collaborations with the host institution before this fellowship. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Royal Society Wolfson Visiting Fellowships can be for 12 months full-time or can be spread over a 24-month period, with a minimum 3-month visit period at any time over the course of the 24 months (totalling 12 months). Candidates can request up to £125,000. …",
+   "award_text": "£125,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-10",
@@ -637,7 +647,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-university-research",
@@ -659,7 +671,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme is for outstanding scientists who are in the early stages of their research career and have the potential to become leaders in their field. These long-term fellowships provide the opportunity and freedom to build an independent research career in the UK or Republic of Ireland and pursue cutting-edge scientific research. Applicants can apply for up to a maximum of £1,907,400 over eight years. …",
+   "description": "Royal Society University Research Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £1,907,400. Deadline 2027-09-08.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -675,11 +687,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have between three and eight years of research experience, excluding career breaks, since the award of your PhD by the closing date of the round; please refer to the scheme notes for further detail about the review of career breaks Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to, biological research and biomedical sciences, chemistry, engineering, mathematics and physics. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Applicants can apply for up to a maximum of £1,907,400 over eight years. Funds can cover: Contribution to the award holder’s salary Indirect and estate costs Equipment costs and research expenses including consumables, travel, etc",
+   "award_text": "£1,907,400",
    "availability": "unknown",
    "application_opens": "2027-07-13",
    "deadline": "2027-09-08",
@@ -732,7 +744,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (University Research Fellowship)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-dorothy-hodgkin-fellowship",
@@ -754,7 +768,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "We offer an exciting first step for outstanding researchers to develop an independent research career based on excellent research ideas, while benefiting from a flexible working pattern due to personal circumstances.",
+   "description": "Royal Society Dorothy Hodgkin Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £1,907,400. Deadline 2027-11-03.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -773,7 +787,7 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "This scheme is for you if you have a current and ongoing need for flexible support due to personal circumstances, eg being a primary carer or having a clinically diagnosed health condition. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -830,7 +844,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (Dorothy Hodgkin Fellowship)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-career-development-fellowship",
@@ -852,7 +868,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme provides the most talented early career scientists from underrepresented groups in STEM with research funding and high-quality training opportunities to build a strong base for a successful research career. Applicants can apply for up to £703,800 over four years. …",
+   "description": "Royal Society Career Development Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £703,800. Deadline 2027-11-17.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -868,11 +884,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You self-identify as being from a Black heritage, including mixed Black background; You are a UK national or you have completed a part of your education in the UK through your Undergraduate, Master’s or PhD degree studies or you hold/have held a postdoctoral researcher position in the UK; You have a PhD, or will have one by the time the funding starts, but have less than 24 months post-doctoral experience and Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Both UK and non-UK domiciled researchers who wish to conduct their research in the UK are eligible. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Applicants can apply for up to £703,800 over four years. Funds can cover: Contribution to the Research Fellow’s salary and associated on-costs (at 80%) Directly allocated costs (at 80%) Research expenses (at 100%)",
+   "award_text": "£703,800",
    "availability": "unknown",
    "application_opens": "2027-09-21",
    "deadline": "2027-11-17",
@@ -925,7 +941,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (Career Development Fellowship)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-faraday-discovery-fellowships",
@@ -947,7 +965,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Faraday Discovery Fellowships are prestigious long-term awards that will support the most talented mid-career research leaders to undertake high-quality, original research. …",
+   "description": "Royal Society Faraday Discovery Fellowships — funding from The Royal Society for individual applicants. Amounts stated: £8 million, £6 million, £2 million. Deadline 2027-09-21.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -963,11 +981,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a mid-career researcher (see definition below) Your primary area of research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Definition of mid-career We would expect applicants to this scheme to have 10-20 years research experience post-PhD or equivalent research experience (exceptional candidates with fewer years’ experience will be considered). Candidates who have had changes in discipline or research direction, or time working on industrial research, will be welcomed. As standard, career breaks and non-linear career paths will be taken into consideration. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Applicants can apply for up to a maximum value of £8 million over 10 years, comprised of up to £6 million of core funding over 10 years with an additional £2 million available subject to further, specific justification. …",
+   "award_text": "£8 million, £6 million, £2 million",
    "availability": "unknown",
    "application_opens": "2027-08-04",
    "deadline": "2027-09-21",
@@ -1036,7 +1054,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-leverhulme-trust-senior-research",
@@ -1058,7 +1078,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme is for experienced senior and mid-career researchers who would benefit from a period of full-time research without teaching, administration and pastoral care duties. It is funded by the Leverhulme Trust. The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host u …",
+   "description": "Royal Society Leverhulme Trust Senior Research Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £5,000. Deadline 2027-11-02.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -1077,11 +1097,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or equivalent You hold a permanent post at a UK university or not-for-profit institution You are at a stage in your career when you would particularly benefit from a period of full-time research. Applications from mid-career candidates are particularly encouraged. Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Read the scheme notes for further information on eligibility. Please ensure that you meet all eligibility requirements before applying. The application and assessment process You will apply through our application and grant management system, Flexi-Grant®. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host university) Research expenses up to a maximum of £5,000 to cover the costs of consumables, equipment  …",
+   "award_text": "£5,000",
    "availability": "unknown",
    "application_opens": "2027-09-07",
    "deadline": "2027-11-02",
@@ -1154,7 +1174,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-newton-international",
@@ -1176,7 +1198,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This fellowship is for non-UK scientists who are at an early stage of their research career and wish to conduct research in the UK. The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton Int …",
+   "description": "Royal Society Newton International Fellowships — funding from The Royal Society for individual applicants. Amounts stated: £280,000. Deadline 2027-03-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -1192,11 +1214,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD, or will have successfully defended your doctoral thesis before the closing date for applications You have no more than five years of active full-time postdoctoral experience post-PhD at the time of application (discounting career breaks, but including teaching experience and/or time spent in industry on research) You are based outside the UK You do not hold UK citizenship You are competent in oral and written English Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Applications for the humanities and social sciences should be made to the British Academy. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton International Fellows and their dependents (partner and children). …",
+   "award_text": "£280,000",
    "availability": "unknown",
    "application_opens": "2027-01-13",
    "deadline": "2027-03-10",
@@ -1277,7 +1299,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-international-exchanges",
@@ -1299,7 +1323,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "These grants are for scientists based in the UK who want to stimulate new research collaborations with leading scientists overseas through either a one-off visit or bilateral travel. Funds can cover travel, subsistence and research expenses. Global rounds The funding available is dependent upon the length of the visit: up to £3,000 for a one-off visit lasting up to three months up …",
+   "description": "Royal Society International Exchanges — funding from The Royal Society for individual applicants. Amounts stated: £3,000, £6,000. Deadline 2027-03-11.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -1315,11 +1339,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or have equivalent research experience You hold a fixed or permanent contract at an eligible organisation for the duration of the project (ineligible organisations include industrial, private and commercial organisations, university spin-out companies and government bodies) You are based in the respective countries/territories at the time of application Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Collaborations should be based on a single project and travel can only take place between the UK and a country/territory where the overseas collaborator is based. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funds can cover travel, subsistence and research expenses. Global rounds The funding available is dependent upon the length of the visit: up to £3,000 for a one-off visit lasting up to three months up to £6,000 for multiple visits to be completed within one year",
+   "award_text": "£3,000, £6,000",
    "availability": "unknown",
    "application_opens": "2027-01-14",
    "deadline": "2027-03-11",
@@ -1372,7 +1396,9 @@
     ],
     "note": "Status: Closed. Dates from the official Application dates table (International Exchanges Global Round 1)."
    },
-   "verification_note": "Not verified: application components not named."
+   "verification_note": "Not verified: application components not named.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-jsps-postdoctoral",
@@ -1394,7 +1420,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This fellowship is for scientists in the UK who are at an early stage of their career and wish to conduct research in Japan. Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (a …",
+   "description": "Royal Society JSPS Postdoctoral Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £1,900, £1,000. Deadline 2027-03-11.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -1410,11 +1436,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or will have a PhD by the time the funding starts You have not received your PhD more than six years prior to application You are a UK resident and citizen of a country that has diplomatic relations with Japan You have a research proposal agreed with a Japanese host scientist Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (approximately £1,000)",
+   "award_text": "£1,900, £1,000",
    "availability": "unknown",
    "application_opens": "2027-01-14",
    "deadline": "2027-03-11",
@@ -1483,7 +1509,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "royalsoc-research-grants",
@@ -1505,7 +1533,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "A scheme for scientists in the UK who are at an early stage in their career or returning from a career break and want to purchase specialised equipment and consumables. The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "description": "Royal Society Research grants — funding from The Royal Society for individual applicants. Amounts stated: £30,000. Deadline 2027-03-25.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -1524,11 +1552,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You hold a PhD or equivalent qualification You are within the first five years of an independent research post at the time of application. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "award_text": "£30,000",
    "availability": "unknown",
    "application_opens": "2027-01-28",
    "deadline": "2027-03-25",
@@ -1597,7 +1625,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   }
  ]
 }

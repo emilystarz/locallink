@@ -20,7 +20,7 @@
     "country_code": "CO",
     "city": "Bogotá"
    },
-   "description": "Convocatoria  de Minciencias. Impulsar la investigación, el desarrollo y la innovación en salud para fortalecer las capacidades locales y territoriales, ampliar la disponibilidad de conocimientos, tecnologías y servicios innovadores, y consolidar la soberanía sanitaria del país mediante la promoción de soluciones que respondan a las necesidades en salud de la población.",
+   "description": "Convocatoria Fortalecimiento De Capacidades Nacionales Para La Soberanía Sanitaria De Colombia — convocatoria de Ministerio de Ciencia, Tecnología e Innovación (Minciencias) dirigida a entidades. Montos: $109.000.000.000. Fechas según la página oficial.",
    "country_code": "CO",
    "city": "Bogotá",
    "location_precision": "country",
@@ -39,11 +39,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Las propuestas deberán presentarse a través de una alianza estratégica conformada por una (1) entidad ejecutora y una (1) entidad coejecutora. La entidad ejecutora deberá contar con al menos un grupo de investigación reconocido por el Ministerio de Ciencia, Tecnología e Innovación. Con el fin de fortalecer la calidad científica de la propuesta, la alianza deberá integrar al menos un grupo de investigación clasificado en categoría A1, A, B o C, conforme a lo establecido en la Convocatoria 957 de 2025. Dicha clasificación deberá corresponder a la naturaleza de la línea temática y a las capacidades requeridas para el desarrollo del proyecto, y deberá encontrarse vigente en el GrupLAC al cierre de la convocatoria.",
+   "eligibility": "Dirigida a entidades; ver las condiciones completas en la página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Recursos disponibles: $109.000.000.000 (COP, total de la convocatoria)",
+   "award_text": "$109.000.000.000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -97,7 +97,9 @@
     ],
     "note": "Página oficial de la convocatoria leída en español."
    },
-   "verification_note": "No verificado: fecha de cierre no encontrada."
+   "verification_note": "No verificado: fecha de cierre no encontrada.",
+   "summary_pending": true,
+   "_templated": true
   }
  ]
 }

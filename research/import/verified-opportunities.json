@@ -78578,7 +78578,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program funds women-led NSW organisations to implement tailored projects that support women from focus communities overcome barriers to starting and growing micro or small businesses.",
+   "description": "2026-27 Supporting Women in Business Grants NSW — funding from Australian Government — business.gov.au / New South Wales Government program for organisations. Amounts stated: $100,000. Deadline 2027-01-11.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -78597,11 +78597,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "NSW women-owned and led small businesses. To be eligible, businesses must: have an active Australian business number (ABN) be a majority women-owned and led small business based in NSW be a single business that will accept responsibility for the delivery of the project.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "4 payments of $100,000 over 4 financial years (2026/27 to 2029/30).",
+   "award_text": "$100,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-11",
@@ -78686,7 +78686,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-abalone-financial-guidance-and-training-support-program-nsw",
@@ -78704,7 +78705,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to support abalone shareholders transition to a new management framework for the commercial abalone fishery.",
+   "description": "Abalone Financial Guidance and Training Support Program NSW — funding from Australian Government — business.gov.au / New South Wales Government program for individuals and organisations. Amounts stated: $1,000, $9,000. Deadline 2027-06-08.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -78723,11 +78724,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "NSW abalone shareholders. To be eligible, applicants must: provide evidence of ownership of a fishing business, which includes abalone shares have an Australian business number (ABN) be registered for goods and services tax (GST).",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $1,000 for a financial guidance grant and up to $9,000 for a training grant.",
+   "award_text": "$1,000, $9,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-06-08",
@@ -78812,7 +78813,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-australian-jewish-community-priority-projects",
@@ -78952,7 +78954,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides organisations with funding to help with the costs of repairing, replacing, or improving public boating infrastructure damaged by natural disasters or severe weather events.",
+   "description": "Boating Infrastructure Emergency Repair Pool NSW — funding from Australian Government — business.gov.au / New South Wales Government program for individuals and organisations. Amounts stated: $5,000, $300,000.. Deadline 2028-06-30.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -78971,11 +78973,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "Owners, operators or managers of public boating infrastructure in NSW. Applications may be made by local councils, government agencies, community groups and the private sector.",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of between $5,000 and $300,000.",
+   "award_text": "$5,000, $300,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2028-06-30",
@@ -79076,7 +79078,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-event-support-wa",
@@ -79094,7 +79097,7 @@
     "country_code": "AU",
     "city": "Perth"
    },
-   "description": "This program provides funding for events that support the promotion of trade and investment prospects for WA.",
+   "description": "Event Support WA — funding from Australian Government — business.gov.au / Western Australia Government program for organisations. Amounts stated: $10,000.. Deadline 2027-06-30.",
    "country_code": "AU",
    "city": "Perth",
    "location_precision": "city",
@@ -79113,11 +79116,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Events that support the promotion of trade and investment prospects for Western Australia (WA) in priority sectors. To be eligible, the event must: be considered a business event such as an expo, trade show, trade and investment forum, business conference or similar and can be a hybrid, virtual or in-person event be held in WA or overseas strengthen the connections between WA and international markets of strategic importance.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $10,000.",
+   "award_text": "$10,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-06-30",
@@ -79210,7 +79213,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-exceptional-disaster-assistance-recovery-grants-north-qld-monsoon-trough",
@@ -79228,7 +79232,7 @@
     "country_code": "AU",
     "city": "Brisbane"
    },
-   "description": "This program provides funding to primary producers and businesses impacted by the North QLD monsoon trough, Cyclone Koji, Cyclone Narelle and severe weather, commencing 24 December 2025.",
+   "description": "Exceptional Disaster Assistance Recovery Grants – North QLD Monsoon Trough — funding from Australian Government — business.gov.au / Queensland Government program for individuals and organisations. Amounts stated: $75,000, $50,000. Deadline 2027-01-06.",
    "country_code": "AU",
    "city": "Brisbane",
    "location_precision": "city",
@@ -79247,11 +79251,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "Primary producers and businesses affected by North QLD monsoon trough, Cyclone Koji, Cyclone Narelle and severe weather, commencing 24 December 2025. To be eligible, you must: hold an Australian business number (ABN) and have held that ABN at the time of the disaster be located in the defined disaster area for the eligible disaster that has suffered direct damage as a result of the eligible disaster be primarily responsible for meeting the costs claimed in the application intend to re-establish the undertaking in the same area.",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $75,000 for primary producers and up to $50,000 for small businesses.",
+   "award_text": "$75,000, $50,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-06",
@@ -79336,7 +79340,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-forestry-industry-supply-chain-support-program-planning-and-transition-grants",
@@ -79354,7 +79359,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program supports businesses impacted by the reduction in timber supply following the moratorium on harvesting in the GKNP.",
+   "description": "Forestry Industry Supply Chain Support Program: Planning and Transition Grants NSW — funding from Australian Government — business.gov.au / New South Wales Government program for organisations. Amounts stated: $275,000.. Deadline 2027-06-08.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -79373,11 +79378,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "NSW businesses significantly impacted by the GKNP moratorium. To be eligible, applicants must: be an impacted business that can demonstrate a greater than 25% reduction in business revenue, or a greater than 25% increase in operating costs associated with business dealings with a sawmill or a harvest or haulage contractor as a result of the moratorium on harvesting in the GKNP operate as a sole trader, partnership, trust or company in Australia have an active Australian business number (ABN) be registered for goods and services tax (GST).",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $275,000.",
+   "award_text": "$275,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-06-08",
@@ -79470,7 +79475,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-grants-for-aboriginal-water-projects-nsw",
@@ -79488,7 +79494,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding for Aboriginal legal entities in NSW to increase their utilisation of water rights and entitlements.",
+   "description": "Grants for Aboriginal Water Projects NSW — funding from Australian Government — business.gov.au / New South Wales Government program for organisations. Amounts stated: $20,000.. Deadline 2027-05-30.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -79507,11 +79513,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "NSW Aboriginal organisations. To be eligible, applicants must: be an Aboriginal legal entity be based in NSW have a legal right to take water have a legal right to access the land in NSW where the proposed project will occur have, or be able to obtain, any approvals required to deliver the proposed project demonstrate that the proposed project supports increased utilisation of water rights and entitlements.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $20,000.",
+   "award_text": "$20,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-05-30",
@@ -79596,7 +79602,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-h5-ai-wildlife-management-grant-program-2627-nsw",
@@ -79614,7 +79621,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to registered veterinary practices operating within NSW already able to receive, assess and triage wildlife as part of an H5 avian influenza surveillance.",
+   "description": "H5 AI Wildlife Management Grant Program 26-27 NSW — funding from Australian Government — business.gov.au / New South Wales Government program for organisations. Amounts stated: $1,000, $2,000.. Deadline 2027-02-28.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -79633,11 +79640,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "NSW veterinary practices. To be eligible, applicants must: hold a valid Australian business number (ABN) be registered for goods and services tax (GST) hold a veterinary hospital licence issued by the NSW Veterinary Practitioners Board operate a veterinary practice located in NSW provide clinical services to native wildlife, including assessment of birds for wildlife carers, as part of their normal veterinary practice be able to provide data on wildlife cases treated, including species, number of presentations, and treatment outcomes, if requested.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of between $1,000 and $2,000.",
+   "award_text": "$1,000, $2,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-28",
@@ -79726,7 +79733,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-housing-innovation-in-construction-fund-nsw",
@@ -79744,7 +79752,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to established MMC providers to support the delivery of mid-rise and high-rise housing in NSW.",
+   "description": "Housing Innovation in Construction Fund NSW — funding from Australian Government — business.gov.au / New South Wales Government program for organisations. Amounts stated: $20,000, $150,000.. Deadline 2027-05-31.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -79763,11 +79771,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Manufacturers with MMC manufacturing capability. To be eligible to apply, your business must be an established MMC provider with demonstrated capability, such as: domestic Class 1 (detached/semi residential) MMC provider seeking to expand into Class 2 (mid/high rise) solutions in NSW existing international Class 2-equivalent capability seeking to enter NSW/Australia existing manufacturing/construction capability seeking to develop an MMC offering for Class 2 solutions in NSW. Additionally, applicants must also: have a clear plan for the feasibility study/review plan have a minimum turnover of AUD $2.5 million per year for the last 3 years demonstrate experience in delivering industrialised construction solutions over the last 3 years be registered with an Australian business number (ABN) (or equivalent for international businesses).",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding between $20,000 to $150,000.",
+   "award_text": "$20,000, $150,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-05-31",
@@ -79860,7 +79868,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-powering-the-regions-fund-safeguard-transformation-stream-round-2",
@@ -80000,7 +80009,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to primary producers impacted by the October 2023 far north NSW bushfires (AGRN 1075) to help cover out-of-pocket recovery costs and restore agricultural productivity.",
+   "description": "Primary Industries Reimbursement Program NSW — funding from Australian Government — business.gov.au / New South Wales Government program for individuals and organisations. Amounts stated: $25,000.. Deadline 2027-04-01.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -80019,11 +80028,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "NSW primary producers impacted by the October 2023 far north NSW bushfires (AGRN 1075). To be eligible, applicants must be a primary producer operating a primary production enterprise in one of the following local government areas (LGAs) at the time of the eligible event: Tenterfield Kyogle Inverell Clarence Valley. …",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $25,000.",
+   "award_text": "$25,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-04-01",
@@ -80112,7 +80121,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-smart-farming-program-nsw",
@@ -80130,7 +80140,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to primary producers in the Central-West Orana Renewable Energy Zone to adopt smart agriculture technologies.",
+   "description": "Smart Farming Program NSW — funding from Australian Government — business.gov.au / New South Wales Government program for individuals and organisations. Amounts stated: $35,000.. Deadline 2027-03-26.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -80149,11 +80159,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "Primary producers in the Central-West Orana Renewable Energy Zone (REZ). To be eligible, you must: hold a valid Australian business number (ABN) have an ANZSIC primary producer classification be geographically located within the eligible area , and install the funded AgTech at that location have an annual average gross income from primary production of at least $40,000 have completed a DPIRD Farms of the Future (FOTF) AgTech Fundamentals Workshop hold a DPIRD FOTF approved AgTech Plan and Certificate of Completion commit to providing a 30% cash co-contribution toward the approved AgTech items.",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Up to $35,000.",
+   "award_text": "$35,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-26",
@@ -80242,7 +80252,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "au-solar-for-apartment-residents-soar-grant-program-nsw",
@@ -80260,7 +80271,7 @@
     "country_code": "AU",
     "city": "Sydney"
    },
-   "description": "This program provides funding to support the installation of solar panels on eligible apartment buildings and other multi-unit dwellings in NSW.",
+   "description": "Solar for Apartment Residents (SoAR) Grant Program NSW — funding from Australian Government — business.gov.au / New South Wales Government program for individuals and organisations. Amounts stated: $150,000. Deadline 2027-06-30.",
    "country_code": "AU",
    "city": "Sydney",
    "location_precision": "city",
@@ -80279,11 +80290,11 @@
    ],
    "education_levels": [],
    "applicant_type": "both",
-   "eligibility": "NSW residential owners corporations. As defined under the program guidelines, an eligible applicant must be either: a NSW residential owners corporation responsible for the management of a strata scheme under the Strata Schemes Management Act 2015 strata managing agents, building managers, consultants or nominated residents if authorised to do so by the owners corporation.",
+   "eligibility": "Open to individuals and organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Funding of up to $150,000 per project.",
+   "award_text": "$150,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-06-30",
@@ -80368,7 +80379,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "em-101048961",
@@ -98628,7 +98640,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "description": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para empresas ou instituições. Valores: R$ 500.000,00. Prazo 2027-01-26.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -98647,11 +98659,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "eligibility": "Para empresas ou instituições; ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "award_text": "R$ 500.000,00",
    "availability": "open",
    "deadline": "2027-01-26",
    "recurrence": "temporary",
@@ -98736,7 +98748,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-18256-chamada-conjunta-de-propostas-fapespconfapramp",
@@ -98754,7 +98767,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP. Modalidade de Apoio: Auxílio à Pesquisa Regular (APR)",
+   "description": "Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 600.000,00. Prazo 2027-02-15.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -98773,11 +98786,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Procedimentos para participação na Chamada 4.1. Condições Gerais: a. A submissão acontece em duas etapas: pré-propostas e propostas completas. Apenas consórcios de pesquisa cujas pré-propostas tenham sido aprovadas podem submeter propostas completas. b. Cada Pesquisador Responsável poderá submeter apenas uma pré-proposta nesta Chamada e não poderá ser alterado na proposta completa. c. Cada proposta deverá ter um Pesquisador Responsável no estado de São Paulo e, de acordo com as diretrizes da Chamada RAMP 2026, reunir em um consórcio pelo menos outros dois pesquisadores parceiros que solicitem financiamento em três países participantes da chamada. Pelo menos dois desses países devem ser Estados-membros da União Europeia ou países associados ao programa Horizon Europe . d. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: Auxílio à Pesquisa Regular (APR); Valores citados na chamada, p. ex. R$ 600.000,00",
+   "award_text": "R$ 600.000,00",
    "availability": "open",
    "deadline": "2027-02-15",
    "recurrence": "temporary",
@@ -98854,7 +98867,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-18444-chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pes",
@@ -98872,7 +98886,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático. Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático",
+   "description": "Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 21.000.000,00. Prazo 2027-02-22.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -98891,11 +98905,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "5. Elegibilidade Os critérios de elegibilidade são detalhados abaixo. É muito importante que os proponentes salientem explicitamente em sua Súmula Curricular os elementos que demonstrem que os critérios abaixo são satisfeitos. Caso tais elementos não sejam explicitamente caracterizados na Súmula, a proposta poderá ser considerada não elegível e denegada pela FAPESP, conforme previsto nas normas da FAPESP. A Súmula Curricular modelo FAPESP é um documento obrigatório para a submissão, devendo ser elaborada conforme o roteiro descrito em www.fapesp.br/sumula . …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático; Valores citados na chamada, p. ex. R$ 21.000.000,00",
+   "award_text": "R$ 21.000.000,00",
    "availability": "open",
    "deadline": "2027-02-22",
    "recurrence": "temporary",
@@ -98976,7 +98990,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-18456-chamada-de-propostas-biota-sintese-e-transformacao",
@@ -98994,7 +99009,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas Biota Síntese e Transformação. Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular",
+   "description": "Chamada de Propostas Biota Síntese e Transformação — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 15.000.000,00. Prazo 2027-02-22.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -99013,11 +99028,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular; Valores citados na chamada, p. ex. R$ 15.000.000,00",
+   "award_text": "R$ 15.000.000,00",
    "availability": "open",
    "deadline": "2027-02-22",
    "recurrence": "temporary",
@@ -99098,7 +99113,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-18531-chamada-de-propostas-fapesp-cern-2026",
@@ -99116,7 +99132,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP - CERN 2026. Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1)",
+   "description": "Chamada de Propostas FAPESP - CERN 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 7.500.000,00. Prazo 2027-03-30.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -99135,11 +99151,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1); Valores citados na chamada, p. ex. R$ 7.500.000,00",
+   "award_text": "R$ 7.500.000,00",
    "availability": "open",
    "deadline": "2027-03-30",
    "recurrence": "temporary",
@@ -99212,7 +99228,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-comunicarciencia",
@@ -99230,7 +99247,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP para pesquisadores e instituições do estado de São Paulo: Edital Comunicar Ciência – 2026. ",
+   "description": "Edital Comunicar Ciência – 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 1.140,00. Prazo 2027-01-06.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -99249,11 +99266,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Elegibilidade 4.1. São elegíveis para esta Chamada: 4.1.1. Pesquisadores: Pesquisadores Responsáveis ou Principais de projetos apoiados pela FAPESP nas modalidades: Projeto Temático, Centros de Pesquisa, Inovação e Difusão (CEPID), Centros de Pesquisa em Engenharia/Centros de Pesquisa Aplicada (CPE/CPA), Centros de Ciências para o Desenvolvimento (NPOP/CCD), Programa de Pesquisa em Políticas Públicas, Projeto Inicial (PI), Projeto Geração, Auxílio à Pesquisa Regular (APR, incluindo Primeiros Projetos) e Jovem Pesquisador (JP, incluindo JP-2 e Internacional). 4.1.1.1. O número do processo do Auxílio à Pesquisa em andamento deverá ser inserido no campo “Processo Vinculado” da proposta no SAGe. 4.1.1.2. O Auxílio à pesquisa em andamento, ao qual a Bolsa é vinculada, deve estar vigente pelo menos até setembro de 2027. 4.1.2. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Valores citados na chamada, p. ex. R$ 1.140,00",
+   "award_text": "R$ 1.140,00",
    "availability": "open",
    "deadline": "2027-01-06",
    "recurrence": "temporary",
@@ -99330,7 +99347,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "br-fapesp-18434-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-te",
@@ -99348,7 +99366,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "description": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para empresas ou instituições. Valores: R$ 500.000,00. Prazo 2027-01-13.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -99367,11 +99385,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "eligibility": "Para empresas ou instituições; ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "award_text": "R$ 500.000,00",
    "availability": "open",
    "deadline": "2027-01-13",
    "recurrence": "temporary",
@@ -99456,7 +99474,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "grantsgov-329436",
@@ -141392,7 +141411,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Royal Society Research Professorships are the Society's premier research awards, which provide long term support to world-class researchers of outstanding achievement. Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90 …",
+   "description": "Royal Society Research Professorship — funding from The Royal Society for individual applicants. Amounts stated: £3million, £90,000. Deadline 2027-04-08.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141411,11 +141430,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a world-class researcher of outstanding achievement and promise who is currently prevented from achieving full research capability by competing duties (ie already based in the UK), or You are a world-class researcher of outstanding achievement and promise who wishes to relocate to the UK to undertake research, and Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society The scheme is open to applicants of all nationalities; applications are particularly welcomed from internationally renowned researchers currently residing outside of the UK. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Research Professors are appointed for up to ten years and funding can be requested up to £3million to cover this period. Funds can cover: A contribution to the award holder's basic salary of up to £90,000 per annum Indirect and estate costs Equipment costs and research expenses including consumables …",
+   "award_text": "£3million, £90,000",
    "availability": "unknown",
    "application_opens": "2027-02-25",
    "deadline": "2027-04-08",
@@ -141488,7 +141507,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-royal-society-wolfson-fellowship",
@@ -141510,7 +141530,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The five-year Royal Society Wolfson Fellowships enable UK universities and not-for-profit research institutions to attract and recruit outstanding emerging or established international research leaders wishing to relocate to the UK to their organisation. This scheme provides up to five years of funding. Up to £300,000 can be requested. …",
+   "description": "Royal Society Wolfson Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £300,000. Deadline 2027-02-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141526,11 +141546,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are an established senior career researcher or exceptionally, an outstanding mid-career research leader, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and will receive a firm offer of employment from the UK host organisation if an award is made. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "This scheme provides up to five years of funding. Up to £300,000 can be requested. Funds can cover: Salary enhancement – The institution may include a salary enhancement for the researcher. …",
+   "award_text": "£300,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-10",
@@ -141599,7 +141619,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-royal-society-wolfson-visiting-fellowship",
@@ -141621,7 +141642,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Royal Society Wolfson Visiting Fellowships provide an opportunity for outstanding emerging or established international research leaders to undertake a flexible 12-month period of sabbatical leave in a UK university or research institution, to foster international collaborative links and enrich scientific research in the host organisation, as well as the wider UK science base. …",
+   "description": "Royal Society Wolfson Visiting Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £125,000.. Deadline 2027-02-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141637,11 +141658,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a talented mid-career researcher or exceptionally, an established senior career researcher, with a proven track record for high-quality scientific research, which may include, as appropriate: a strong publication record, being invited to conferences as a keynote speaker and evidence of scientific leadership and/or supervising or mentoring junior researchers You are at a stage in your career where you have a well-established, fully independent research programme, and can demonstrate significant contributions to your field of research. The applicant should also consider how the scheme will impact their career trajectory and scientific area You are currently based overseas, and have not developed significant collaborations with the host institution before this fellowship. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Royal Society Wolfson Visiting Fellowships can be for 12 months full-time or can be spread over a 24-month period, with a minimum 3-month visit period at any time over the course of the 24 months (totalling 12 months). Candidates can request up to £125,000. …",
+   "award_text": "£125,000.",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-10",
@@ -141714,7 +141735,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-faraday-discovery-fellowships",
@@ -141736,7 +141758,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "The Faraday Discovery Fellowships are prestigious long-term awards that will support the most talented mid-career research leaders to undertake high-quality, original research. …",
+   "description": "Royal Society Faraday Discovery Fellowships — funding from The Royal Society for individual applicants. Amounts stated: £8 million, £6 million, £2 million. Deadline 2027-09-21.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141752,11 +141774,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You are a mid-career researcher (see definition below) Your primary area of research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Definition of mid-career We would expect applicants to this scheme to have 10-20 years research experience post-PhD or equivalent research experience (exceptional candidates with fewer years’ experience will be considered). Candidates who have had changes in discipline or research direction, or time working on industrial research, will be welcomed. As standard, career breaks and non-linear career paths will be taken into consideration. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Applicants can apply for up to a maximum value of £8 million over 10 years, comprised of up to £6 million of core funding over 10 years with an additional £2 million available subject to further, specific justification. …",
+   "award_text": "£8 million, £6 million, £2 million",
    "availability": "unknown",
    "application_opens": "2027-08-04",
    "deadline": "2027-09-21",
@@ -141825,7 +141847,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-leverhulme-trust-senior-research",
@@ -141847,7 +141870,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This scheme is for experienced senior and mid-career researchers who would benefit from a period of full-time research without teaching, administration and pastoral care duties. It is funded by the Leverhulme Trust. The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host u …",
+   "description": "Royal Society Leverhulme Trust Senior Research Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £5,000. Deadline 2027-11-02.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141866,11 +141889,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or equivalent You hold a permanent post at a UK university or not-for-profit institution You are at a stage in your career when you would particularly benefit from a period of full-time research. Applications from mid-career candidates are particularly encouraged. Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Read the scheme notes for further information on eligibility. Please ensure that you meet all eligibility requirements before applying. The application and assessment process You will apply through our application and grant management system, Flexi-Grant®. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The award lasts between one term and one academic year. Funds can cover: Salary cost of a teaching replacement (up to the equivalent of the minimum point on the lectureship scale as paid by the host university) Research expenses up to a maximum of £5,000 to cover the costs of consumables, equipment  …",
+   "award_text": "£5,000",
    "availability": "unknown",
    "application_opens": "2027-09-07",
    "deadline": "2027-11-02",
@@ -141943,7 +141966,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-newton-international",
@@ -141965,7 +141989,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This fellowship is for non-UK scientists who are at an early stage of their research career and wish to conduct research in the UK. The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton Int …",
+   "description": "Royal Society Newton International Fellowships — funding from The Royal Society for individual applicants. Amounts stated: £280,000. Deadline 2027-03-10.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -141981,11 +142005,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD, or will have successfully defended your doctoral thesis before the closing date for applications You have no more than five years of active full-time postdoctoral experience post-PhD at the time of application (discounting career breaks, but including teaching experience and/or time spent in industry on research) You are based outside the UK You do not hold UK citizenship You are competent in oral and written English Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. For a full list, please see the breakdown of subject groups and areas supported by the Royal Society. Applications for the humanities and social sciences should be made to the British Academy. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The maximum award value will be £280,000 over two years. Funds can cover: basic salary as set by the host institution and associated on-costs research expenses relocation and visa costs for Newton International Fellows and their dependents (partner and children). …",
+   "award_text": "£280,000",
    "availability": "unknown",
    "application_opens": "2027-01-13",
    "deadline": "2027-03-10",
@@ -142066,7 +142090,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-jsps-postdoctoral",
@@ -142088,7 +142113,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "This fellowship is for scientists in the UK who are at an early stage of their career and wish to conduct research in Japan. Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (a …",
+   "description": "Royal Society JSPS Postdoctoral Fellowship — funding from The Royal Society for individual applicants. Amounts stated: £1,900, £1,000. Deadline 2027-03-11.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -142104,11 +142129,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You have a PhD or will have a PhD by the time the funding starts You have not received your PhD more than six years prior to application You are a UK resident and citizen of a country that has diplomatic relations with Japan You have a research proposal agreed with a Japanese host scientist Your research is within the Royal Society’s remit of natural sciences, which includes but is not limited to biological research and biomedical sciences, chemistry, engineering, mathematics and physics. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Fellowships can be held for between 12 and 24 months. Funds can cover: round-trip air ticket monthly maintenance allowance of 362,000 yen (approximately £1,900) settling-in allowance of 200,000 yen (approximately £1,000)",
+   "award_text": "£1,900, £1,000",
    "availability": "unknown",
    "application_opens": "2027-01-14",
    "deadline": "2027-03-11",
@@ -142177,7 +142202,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "royalsoc-research-grants",
@@ -142199,7 +142225,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "A scheme for scientists in the UK who are at an early stage in their career or returning from a career break and want to purchase specialised equipment and consumables. The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "description": "Royal Society Research grants — funding from The Royal Society for individual applicants. Amounts stated: £30,000. Deadline 2027-03-25.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -142218,11 +142244,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Eligibility This scheme is for you if: You hold a PhD or equivalent qualification You are within the first five years of an independent research post at the time of application. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "The scheme provides up to £30,000 of funding for up to 12 months. Funds can cover: equipment consumables travel costs and subsistence for essential field research",
+   "award_text": "£30,000",
    "availability": "unknown",
    "application_opens": "2027-01-28",
    "deadline": "2027-03-25",
@@ -142291,7 +142317,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "uk-2620-icure-exploit-fy-2728-fy2930-1",
@@ -144804,7 +144831,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Natural Environment Research Council (NERC) , Innovate UK , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Engineering and Physical Sciences Research Council (EPSRC) , Economic and Social Research Council (ESRC) Funders: Natural Environment Research Council (NERC) , Innovate UK , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological  …",
+   "description": "Advancing solutions for critical mineral production and recycling — funding from Natural Environment Research Council (NERC) , Innovate UK , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Engineering and Physical Scie for organisations. Amounts stated: £305,000, £1,500,000. Deadline 2027-01-07.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -144823,11 +144850,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £305,000; Total fund £1,500,000",
+   "award_text": "£305,000, £1,500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-07",
@@ -144917,7 +144944,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-catalyst-awards-applicant-led-mode",
@@ -144935,7 +144963,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £100,000 - £300,000.",
+   "description": "AHRC Catalyst Awards: applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £100,000, £300,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -144954,11 +144982,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000 - £300,000",
+   "award_text": "£100,000, £300,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145048,7 +145076,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-responsive-mode-collaborate-with-researchers-in-luxembourg",
@@ -145066,7 +145095,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £300,000 - £1,500,000.",
+   "description": "AHRC Collaborate with researchers in Luxembourg: applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £300,000, £1,500,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145085,11 +145114,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £300,000 - £1,500,000",
+   "award_text": "£300,000, £1,500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145179,7 +145208,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-responsive-mode-curiosity-award",
@@ -145197,7 +145227,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £100,000.",
+   "description": "AHRC Curiosity Award: applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £100,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145216,11 +145246,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000",
+   "award_text": "£100,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145306,7 +145336,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-responsive-mode-standard-research-grant",
@@ -145324,7 +145355,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £300,000 - £1,500,000.",
+   "description": "AHRC Standard research grant: applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £300,000, £1,500,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145343,11 +145374,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £300,000 - £1,500,000",
+   "award_text": "£300,000, £1,500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145433,7 +145464,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-responsive-mode-ukri-nsf-sbe-lead-agency",
@@ -145451,7 +145483,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £300,000 - £1,500,000.",
+   "description": "AHRC UKRI NSF-SBE lead agency: applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £300,000, £1,500,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145470,11 +145502,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Refer to our website as to whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £300,000 - £1,500,000",
+   "award_text": "£300,000, £1,500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145564,7 +145596,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ahrc-responsive-mode-working-with-brazilian-researchers",
@@ -145582,7 +145615,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £300,000 - £1,500,000.",
+   "description": "AHRC Working with Brazilian researchers: Applicant-led mode — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £300,000, £1,500,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145601,11 +145634,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Refer to our website as to whether your proposed research is within the subject remit of AHRC .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £300,000 - £1,500,000",
+   "award_text": "£300,000, £1,500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -145695,7 +145728,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-arctic-frontier-accelerating-innovation-in-ocean-autonomy",
@@ -145713,7 +145747,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Natural Environment Research Council (NERC) Funders: UK Research and Innovation. Funding type: Grant. Maximum award £75,000 - £250,000. Total fund £1,200,000.",
+   "description": "Arctic frontier: accelerating innovation in ocean autonomy — funding from UK Research and Innovation for organisations. Amounts stated: £75,000, £250,000, £1,200,000. Deadline 2027-02-02.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145732,11 +145766,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £75,000 - £250,000; Total fund £1,200,000",
+   "award_text": "£75,000, £250,000, £1,200,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-02",
@@ -145822,7 +145856,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-arctic-frontier-shifts-in-science",
@@ -145840,7 +145875,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Natural Environment Research Council (NERC) Funders: UK Research and Innovation. Funding type: Grant. Maximum award £500,000 - £780,000. Total fund £780,000.",
+   "description": "Arctic frontier: shifts in science — funding from UK Research and Innovation for organisations. Amounts stated: £500,000, £780,000. Deadline 2027-02-02.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145859,11 +145894,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £500,000 - £780,000; Total fund £780,000",
+   "award_text": "£500,000, £780,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-02",
@@ -145949,7 +145984,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-astronomy-observation-and-theory-small-awards-2027",
@@ -145967,7 +146003,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Science and Technology Facilities Council (STFC) Funders: Science and Technology Facilities Council (STFC). Funding type: Grant. Total fund £24,000,000.",
+   "description": "Astronomy observation and theory small awards 2027 — funding from Science and Technology Facilities Council (STFC) for organisations. Amounts stated: £24,000,000. Deadline 2027-03-09.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -145986,11 +146022,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . You may submit up to two applications to the small award round (across both funding opportunities), only one of which can be as the project lead subject to the 2027 eligibility for project leads. You must adhere to the full-time equivalent limits set out in the ‘what we are looking for’ section.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Total fund £24,000,000",
+   "award_text": "£24,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-09",
@@ -146076,7 +146112,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-astronomy-solar-and-planetary-small-awards-2027",
@@ -146094,7 +146131,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Science and Technology Facilities Council (STFC) Funders: Science and Technology Facilities Council (STFC). Funding type: Grant. Total fund £24,000,000.",
+   "description": "Astronomy solar and planetary small awards 2027 — funding from Science and Technology Facilities Council (STFC) for organisations. Amounts stated: £24,000,000. Deadline 2027-03-09.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146113,11 +146150,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . You may submit up to two applications to the small award round (across both funding opportunities), only one of which can be as the project lead subject to the 2027 eligibility for project leads. You must adhere to the full-time equivalent limits set out in the ‘what we are looking for’ section.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Total fund £24,000,000",
+   "award_text": "£24,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-09",
@@ -146203,7 +146240,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-bbsrc-brazil-pump-priming-award-fappa",
@@ -146221,7 +146259,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Biotechnology and Biological Sciences Research Council (BBSRC) Funders: Biotechnology and Biological Sciences Research Council (BBSRC). Funding type: Grant. Maximum award £35,000.",
+   "description": "BBSRC Brazil pump-priming award (FAPPA) — funding from Biotechnology and Biological Sciences Research Council (BBSRC) for organisations. Amounts stated: £35,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146240,11 +146278,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £35,000",
+   "award_text": "£35,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -146326,7 +146364,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-bbsrc-international-travel-award-scheme",
@@ -146344,7 +146383,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Biotechnology and Biological Sciences Research Council (BBSRC) Funders: Biotechnology and Biological Sciences Research Council (BBSRC). Funding type: Grant. Maximum award £3,000.",
+   "description": "International Travel Award Scheme for the Biological Sciences — funding from Biotechnology and Biological Sciences Research Council (BBSRC) for organisations. Amounts stated: £3,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146363,11 +146402,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £3,000",
+   "award_text": "£3,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -146445,7 +146484,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-bbsrc-new-investigator-award-applicant-led-mode",
@@ -146463,7 +146503,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Biotechnology and Biological Sciences Research Council (BBSRC) Funders: Biotechnology and Biological Sciences Research Council (BBSRC). Funding type: Grant. Maximum award £2,000,000.",
+   "description": "BBSRC new investigator award: applicant-led mode — funding from Biotechnology and Biological Sciences Research Council (BBSRC) for organisations. Amounts stated: £2,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146482,11 +146522,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £2,000,000",
+   "award_text": "£2,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -146600,7 +146640,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-bbsrc-standard-research-grant-applicant-led-mode",
@@ -146618,7 +146659,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Biotechnology and Biological Sciences Research Council (BBSRC) Funders: Biotechnology and Biological Sciences Research Council (BBSRC). Funding type: Grant. Maximum award £2,000,000.",
+   "description": "BBSRC standard research grant: applicant-led mode — funding from Biotechnology and Biological Sciences Research Council (BBSRC) for organisations. Amounts stated: £2,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146637,11 +146678,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check if you meet the individual eligibility criteria . Who is not eligible to apply Organisations based overseas, and business-based applicants, are not eligible to apply. Overseas and business-based collaborators can be added as project partners on an application, please see Roles in funding applications: eligibility, responsibilities and costings guidance for more information. If you are applying via the IPA or LINK scheme, please include details of industry partner in the ‘Project partners’ section. Resubmissions We will not accept uninvited resubmissions of projects that have been submitted to UK Research and Innovation (UKRI) or any other funder. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £2,000,000",
+   "award_text": "£2,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -146743,7 +146784,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-centres-of-excellence-for-regulatory-science-and-innovation",
@@ -146761,7 +146803,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to establish a Centre of Excellence for Regulatory Science and Innovation (CERSI) to address strategic regulatory science priorities through sustained programmes of research. Funders: Medical Research Council (MRC). Funding type: Grant. Total fund £20,000,000.",
+   "description": "Centres of Excellence for Regulatory Science and Innovation — funding from Medical Research Council (MRC) for organisations. Amounts stated: £20,000,000. Deadline 2027-01-12.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146780,11 +146822,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations based in the UK with standard eligibility. Check if your organisation is eligible This funding opportunity is open to all eligible applicants and is not restricted to organisations or individuals that have previously received funding for a CERSI.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Total fund £20,000,000",
+   "award_text": "£20,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-12",
@@ -146890,7 +146932,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-collaboration-for-a-sustainable-future-coordinating-groups",
@@ -146908,7 +146951,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "You must meet the unique eligibility of this funding opportunity please see eligibility section for details. Funders: Research England. Funding type: Other. Maximum award £10,000 - £100,000. Total fund £750,000.",
+   "description": "Collaboration for a Sustainable Future: coordinating groups — funding from Research England for organisations. Amounts stated: £10,000, £100,000, £750,000. Deadline 2027-01-07.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -146927,11 +146970,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This is not a research grant opportunity. This opportunity is open to organisations with standard or non-standard eligibility Check if your organisation is eligible and who meet the eligibility of this opportunity detailed below. If you meet the criteria for this funding opportunity detailed by Research England, but are not currently registered to be eligible for UK Research and Innovation (UKRI) funding and would like to be considered for this opportunity. You can apply for UKRI eligibility by completing the due diligence form listed in the link above, alongside applying for this funding opportunity. Research England will discount any application which does not meet the eligibility criteria of this funding opportunity. If you are unsure, please contact the UKRI Funding Service Helpdesk.",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £10,000 - £100,000; Total fund £750,000",
+   "award_text": "£10,000, £100,000, £750,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-07",
@@ -147009,7 +147052,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-collaboration-for-a-sustainable-future-pilots-uk-seed-funding",
@@ -147027,7 +147071,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Research England , UK Research and Innovation Funders: Research England , UK Research and Innovation. Funding type: Other. Maximum award £100,000 - £5,000,000. Total fund £19,000,000.",
+   "description": "Collaboration for a Sustainable Future: pilots & UK seed funding — funding from Research England , UK Research and Innovation for organisations. Amounts stated: £100,000, £5,000,000, £19,000,000. Deadline 2027-02-04.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147046,11 +147090,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This is not a research grant opportunity. This funding opportunity consists of two elements: England-only pilots (around £4 million) and cross-UK innovation partnerships seed funding (£15 million). The latter (UK-wide) of which has different eligibility to the former (England only). Throughout this funding opportunity, you should assume all text is relevant to the entire funding opportunity (including England-only pilots and cross-UK innovation partnerships seed funding), with any specific cross-UK innovation partnerships conditions as additional, unless expressly stated otherwise. This funding opportunity is open to organisations with standard eligibility Check if your organisation is eligible and who meet the eligibility of this opportunity detailed below. Research England will discount any application which does not meet the eligibility criteria. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000 - £5,000,000; Total fund £19,000,000",
+   "award_text": "£100,000, £5,000,000, £19,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-04",
@@ -147148,7 +147192,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-doctoral-focal-award-chemical-threat-reduction",
@@ -147166,7 +147211,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Grant. Maximum award £11,700,000. Total fund £11,700,000.",
+   "description": "Doctoral focal award: chemical threat reduction — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £11,700,000. Deadline 2027-01-19.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147185,11 +147230,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "If you intend to apply as a lead applicant, your research organisation must complete the intent to submit survey by 11:59pm on 1 December 2026. You will not be permitted to apply to the funding opportunity if your research organisation has not completed the survey. We require this information in order to effectively plan the assessment process. This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible UKRI individual eligibility rules apply. For full details, visit UKRI’s eligibility page .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £11,700,000; Total fund £11,700,000",
+   "award_text": "£11,700,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-19",
@@ -147283,7 +147328,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-engineering-biology-programme-foundational-technology-hubs",
@@ -147301,7 +147347,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to deliver an interdisciplinary research and innovation programme that develops foundational engineering biology technologies, platforms and capabilities. Funders: UK Research and Innovation. Funding type: Grant. Maximum award £12,000,000.",
+   "description": "Engineering Biology Programme: foundational technology hubs — funding from UK Research and Innovation for organisations. Amounts stated: £12,000,000. Deadline 2027-03-16.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147320,11 +147366,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Who is eligible to apply This opportunity is open to organisations on the standard eligibility list. It is not open to organisations based overseas. To apply, you must be: the project lead (or the fellow, if applying for a fellowship) based at an organisation eligible for UKRI funding and have their support resident in the UK when you apply, or will be resident in the UK for the duration of the project This funding opportunity is open to applicants who meet the individual eligibility criteria . Building on the Technician Commitment UKRI Action Plan and the UKRI people and teams action plan , we particularly encourage the inclusion of research technical professionals in the ‘Core team’ section. Where appropriate, we encourage applications that include research technical professionals as project lead (PL) or project co-leads (PcLs). …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £12,000,000",
+   "award_text": "£12,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-16",
@@ -147434,7 +147480,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-engineering-biology-programme-mission-hubs",
@@ -147452,7 +147499,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to pursue a flagship applied research and innovation programme aimed at harnessing engineering biology to address major industrial and societal challenges through a mission focus. Funders: UK Research and Innovation. Funding type: Grant. Maximum award £15,000,000.",
+   "description": "Engineering Biology Programme: mission hubs — funding from UK Research and Innovation for organisations. Amounts stated: £15,000,000. Deadline 2027-03-16.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147471,11 +147518,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Who is eligible to apply This opportunity is open to organisations on the standard eligibility list. It is not open to organisations based overseas. To apply, you must be: the project lead (or the fellow, if applying for a fellowship) based at a UKRI-approved organisation and have their support resident in the UK when you apply, or will be resident in the UK for the duration of the project Building on the Technician Commitment UKRI Action Plan and the UKRI people and teams action plan , we particularly encourage the inclusion of research technical professionals in the ‘Core team’ section. Where appropriate, we encourage applications that include research technical professionals as project lead (PL) or project co-leads. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £15,000,000",
+   "award_text": "£15,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-16",
@@ -147585,7 +147632,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-epsrc-strategic-infrastructure-outlines-september-2026",
@@ -147603,7 +147651,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Grant. Maximum award £400,000.",
+   "description": "EPSRC Strategic Infrastructure outlines: September 2026 — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £400,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147622,11 +147670,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility only. Check if your organisation is eligible . UKRI individual eligibility rules apply. For full details visit UKRI’s individual eligibility page . UKRI has introduced new role types for funding opportunities being run on the new UKRI Funding Service. For full details, visit Roles in funding applications . A research technical professional can apply as a project lead or project co-lead, provided that they meet the UKRI individual eligibility criteria. Engineering and Physical Sciences Research Council (EPSRC) expects institutions to take a strong strategic approach prioritising applications that are both strongly aligned with EPSRC’s strategic priorities and of highest importance to the institution. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £400,000",
+   "award_text": "£400,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -147716,7 +147764,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-esrc-applicant-led-explore-awards",
@@ -147734,7 +147783,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Economic and Social Research Council (ESRC) Funders: Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £300,000 - £2,000,000.",
+   "description": "ESRC applicant-led: explore awards — funding from Economic and Social Research Council (ESRC) for organisations. Amounts stated: £300,000, £2,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147753,11 +147802,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £300,000 - £2,000,000",
+   "award_text": "£300,000, £2,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -147847,7 +147896,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-esrc-applicant-led-grow-awards",
@@ -147865,7 +147915,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Economic and Social Research Council (ESRC) Funders: Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £100,000 - £500,000.",
+   "description": "ESRC applicant-led: grow awards — funding from Economic and Social Research Council (ESRC) for organisations. Amounts stated: £100,000, £500,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -147884,11 +147934,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000 - £500,000",
+   "award_text": "£100,000, £500,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -147986,7 +148036,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-esrc-responsive-mode-ukri-sbe-lead-agency-round-two",
@@ -148004,7 +148055,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Economic and Social Research Council (ESRC) Funders: Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £350,000 - £1,000,000.",
+   "description": "ESRC responsive mode: UKRI-SBE lead agency opportunity round two — funding from Economic and Social Research Council (ESRC) for organisations. Amounts stated: £350,000, £1,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148023,11 +148074,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "The UK Research and Innovation (UKRI) councils participating in this collaboration with NSF-SBE are ESRC, Arts and Humanities Research Council (AHRC), and Biotechnology and Biological Sciences Research Council (BBSRC). This information relates specifically to a collaboration between ESRC and NSF-SBE. Before applying for funding, check the following: the ESRC eligibility guidance for applicants the eligibility of your organisation the remit query form , if you are unsure whether your proposed research falls within the remit of ESRC UKRI is introducing new role types for opportunities being run on the new Funding Service. For full details please see eligibility as an individual .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £350,000 - £1,000,000",
+   "award_text": "£350,000, £1,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -148149,7 +148200,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-esrc-responsive-mode-working-with-brazilian-researchers-round-two",
@@ -148167,7 +148219,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Economic and Social Research Council (ESRC) Funders: Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £350,000 - £1,000,000.",
+   "description": "ESRC responsive mode: working with Brazilian researchers round two — funding from Economic and Social Research Council (ESRC) for organisations. Amounts stated: £350,000, £1,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148186,11 +148238,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Before applying for funding, check the Eligibility of your organisation . UKRI has introduced new role types for funding opportunities being run on the new Funding Service. For full details, visit Eligibility as an individual . UK partners The project lead for the UK-led (ESRC-funded) part of this funding opportunity can be based at any organisation eligible for ESRC funding throughout the duration of the grant. You can be at any stage of your academic career; but the project team must have a level of skills, knowledge and experience that is appropriate to the proposed project. Applications may be submitted jointly by more than one applicant. In such cases, one person must be regarded as the project lead of the UK part, taking the lead responsibility for the conduct of the project and the observance of the terms and conditions. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £350,000 - £1,000,000",
+   "award_text": "£350,000, £1,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -148312,7 +148364,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-esrc-responsive-mode-working-with-luxembourg-researchers-round-two",
@@ -148330,7 +148383,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Economic and Social Research Council (ESRC) Funders: Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £350,000 - £1,000,000.",
+   "description": "ESRC responsive mode: working with Luxembourg researchers round two — funding from Economic and Social Research Council (ESRC) for organisations. Amounts stated: £350,000, £1,000,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148349,11 +148402,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Before applying for funding, check the Eligibility of your organisation . UKRI has introduced new role types for funding opportunities being run on the new UKRI Funding Service. For full details, visit Eligibility as an individual .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £350,000 - £1,000,000",
+   "award_text": "£350,000, £1,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -148471,7 +148524,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-experimental-medicine-to-define-mechanisms-of-gambling-disorder",
@@ -148489,7 +148543,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Medical Research Council (MRC) , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , UK Research and Innovation Funders: Medical Research Council (MRC) , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , UK R …",
+   "description": "Experimental medicine to define mechanisms of gambling disorder: stage one — funding from Medical Research Council (MRC) , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , UK Researc for organisations. Amounts stated: £3,000,000, £10,000,000. Deadline 2027-04-14.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148508,11 +148562,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £3,000,000; Total fund £10,000,000",
+   "award_text": "£3,000,000, £10,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-04-14",
@@ -148614,7 +148668,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-growth-roundtable",
@@ -148632,7 +148687,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to establish an applied research project that tackles barriers to investment by commissioning, curating and publishing evidence on the regulatory and institutional conditions needed to incentivise investment and drive economic growth, particularly through AI and other technologies. …",
+   "description": "Growth Roundtable — funding from UK Research and Innovation for organisations. Amounts stated: £2,950,000. Deadline 2027-01-07.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148651,11 +148706,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard and non-standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Total fund £2,950,000",
+   "award_text": "£2,950,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-07",
@@ -148741,7 +148796,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-international-placement-scheme-2027",
@@ -148759,7 +148815,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Other. Maximum award £3,927 - £18,500. Total fund £391,074.",
+   "description": "International Placement Scheme 2027 — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £3,927, £18,500, £391,074. Deadline 2027-03-09.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148778,11 +148834,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . This funding opportunity is open to: PhD students currently funded by AHRC early career researchers (ECRs) in any arts or humanities subject You must apply to undertake primary research in an AHRC subject area for all hosts. You can apply for a placement at more than one institution in a single round, noting that separate applications need to be submitted. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £3,927 - £18,500; Total fund £391,074",
+   "award_text": "£3,927, £18,500, £391,074",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-09",
@@ -148868,7 +148924,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-is8-life-sciences-uk-first-in-disease-accelerator-networks-ukfan",
@@ -148886,7 +148943,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to establish a UK First-in-Disease Accelerator Network (UKFAN). Networks will bring together expertise, infrastructure and investment from academia, the NHS, industry and investors to address key translational challenges, de-risk healthcare innovations and accelerate progress towards clinical proof of concept. Funders: UK Research and Innovation. Funding type: Grant. …",
+   "description": "IS8 Life Sciences: UK First in Disease Accelerator Networks (UKFAN) — funding from UK Research and Innovation for organisations. Amounts stated: £3,000,000, £5,000,000, £25,000,000. Deadline 2027-02-25.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -148905,11 +148962,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to UK-based organisations with standard or non-standard UK Research and Innovation (UKRI) eligibility, including charities, non-governmental organisations (NGOs), government departments, third-sector organisations, social enterprises and other educational establishments. Eligibility is also open to UK-based businesses and innovation organisations, including small and medium-sized enterprises (SMEs), catapults, accelerators and innovation support organisations. Potential applicants from commercial, for-profit organisations must contact us before preparing an application to discuss eligibility, the proposed role within the network, and the applicable funding arrangements. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £3,000,000 - £5,000,000; Total fund £25,000,000",
+   "award_text": "£3,000,000, £5,000,000, £25,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-25",
@@ -148995,7 +149052,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-mathematical-sciences-early-independence-fellowship",
@@ -149013,7 +149071,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Fellowship. Maximum award £1,250,000.",
+   "description": "Mathematical Sciences Early Independence Fellowship — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £1,250,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149032,11 +149090,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Engineering and Physical Sciences Research Council (EPSRC) standard eligibility rules apply. For full details, visit EPSRC’s eligibility page . Applications are welcomed from applicants of all nationalities, including those not currently located in the UK, however, this is subject to the fellowship being based at an eligible UK research organisation .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £1,250,000",
+   "award_text": "£1,250,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -149126,7 +149184,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-mathematical-sciences-small-grants",
@@ -149144,7 +149203,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Grant. Maximum award £10,000 - £80,000. Total fund £2,000,000.",
+   "description": "Mathematical sciences small grants — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £10,000, £80,000, £2,000,000. Deadline 2027-02-03.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149163,11 +149222,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Before applying for funding, check the Eligibility of your organisation . Engineering and Physical Sciences Research Council (EPSRC) standard eligibility rules apply. For full details, visit EPSRC’s eligibility page . UK Research and Innovation (UKRI) has introduced new role types for funding opportunities being run on the new UKRI Funding Service. For full details, visit Eligibility as an individual . There is no limit to the number of submissions from a single institution. However, applicants as project leads or project co-leads can only hold one small grant at any one time. Applications are driven by ideas, and as such may involve either single or multiple applicants. Interdisciplinary or multidisciplinary collaborative research is permissible and must be in majority Mathematical Sciences remit. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £10,000 - £80,000; Total fund £2,000,000",
+   "award_text": "£10,000, £80,000, £2,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-03",
@@ -149253,7 +149312,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-mid-range-equipment-for-biosciences-research-alert-2026",
@@ -149271,7 +149331,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Biotechnology and Biological Sciences Research Council (BBSRC) Funders: Biotechnology and Biological Sciences Research Council (BBSRC). Funding type: Grant. Maximum award £200,000 - £1,500,000. Total fund £13,000,000.",
+   "description": "Mid-range equipment for biosciences research: ALERT 2026 — funding from Biotechnology and Biological Sciences Research Council (BBSRC) for organisations. Amounts stated: £200,000, £1,500,000, £13,000,000. Deadline 2027-01-14.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149290,11 +149350,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Check if you meet the individual eligibility criteria . Demand management Organisations may submit a maximum of three applications to this funding opportunity. Potential applicants are advised to contact their research office at the earliest opportunity. We encourage organisations to discuss and prioritise their submissions, to ensure high-quality applications that are competitive for funding. An individual may only apply as the project lead on one application, but there is no limit to the number of applications on which they may be included as a project co-lead. As applications will be in direct competition with each other, this approach is generally not recommended unless the applications are in distinctly different research areas. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £200,000 - £1,500,000; Total fund £13,000,000",
+   "award_text": "£200,000, £1,500,000, £13,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-14",
@@ -149388,7 +149448,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-mrc-centre-of-research-excellence-round-five",
@@ -149406,7 +149467,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for MRC Centre of Research Excellence (MRC CoRE) funding to tackle complex and interdisciplinary health challenges. Funders: Medical Research Council (MRC). Funding type: Grant. Maximum award £26,250,000. Total fund £50,000,000.",
+   "description": "MRC Centre of Research Excellence: round five: outline application — funding from Medical Research Council (MRC) for organisations. Amounts stated: £26,250,000, £50,000,000. Deadline 2027-02-03.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149425,11 +149486,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £26,250,000; Total fund £50,000,000",
+   "award_text": "£26,250,000, £50,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-03",
@@ -149539,7 +149600,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-national-research-and-training-hub-electromagnetic-environment",
@@ -149557,7 +149619,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Grant. Maximum award £14,400,000. Total fund £14,400,000.",
+   "description": "National research and training hub: electromagnetic environment — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £14,400,000. Deadline 2027-01-19.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149576,11 +149638,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "If you intend to apply as a lead applicant, your research organisation must complete the intent to submit survey by 11:59pm on 1 December 2026. You will not be permitted to apply to the funding opportunity if your research organisation has not completed the survey. We require this information in order to effectively plan the assessment process. This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . UK Research and Innovation (UKRI) individual eligibility rules apply. For full details, visit UKRI’s eligibility page .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £14,400,000; Total fund £14,400,000",
+   "award_text": "£14,400,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-19",
@@ -149674,7 +149736,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-nerc-urgency-funding-open",
@@ -149692,7 +149755,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Natural Environment Research Council (NERC) Funders: Natural Environment Research Council (NERC). Funding type: Grant. Maximum award £100,000.",
+   "description": "NERC urgency funding — funding from Natural Environment Research Council (NERC) for organisations. Amounts stated: £100,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149711,11 +149774,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Who is eligible to apply To be a project lead or a project co-lead you must be based at an organisation complying with standard eligibility rules. This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Before applying for funding, check the following: Individual eligibility Check your project is in our remit , if you are unsure whether your proposed research falls within the remit of NERC Who is not eligible to apply You cannot be named on an application if you have been a project lead or project co-lead on another full application to this scheme in the previous two years. Project partners fund their own involvement. We will only fund minor incidental expenses, such as some travel costs, if needed for project partners. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000",
+   "award_text": "£100,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -149801,7 +149864,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-open-source-semiconductor-security-platform-development",
@@ -149819,7 +149883,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Engineering and Physical Sciences Research Council (EPSRC) Funders: Engineering and Physical Sciences Research Council (EPSRC). Funding type: Grant. Maximum award £240,000. Total fund £2,400,000.",
+   "description": "Open-source semiconductor security — funding from Engineering and Physical Sciences Research Council (EPSRC) for organisations. Amounts stated: £240,000, £2,400,000. Deadline 2027-01-14.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149838,11 +149902,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £240,000; Total fund £2,400,000",
+   "award_text": "£240,000, £2,400,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-14",
@@ -149924,7 +149988,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-pushing-the-frontiers-of-environmental-research",
@@ -149942,7 +150007,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Natural Environment Research Council (NERC) Funders: Natural Environment Research Council (NERC). Funding type: Grant. Maximum award £950,000.",
+   "description": "Pushing the frontiers of environmental research — funding from Natural Environment Research Council (NERC) for organisations. Amounts stated: £950,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -149961,11 +150026,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Before applying for funding, check the following: Individual eligibility check your project is in our remit , if you are unsure whether your proposed research falls within the remit of NERC",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £950,000",
+   "award_text": "£950,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -150067,7 +150132,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-return-to-research-support-bursary",
@@ -150085,7 +150151,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Science and Technology Facilities Council (STFC) Funders: Science and Technology Facilities Council (STFC). Funding type: Grant. Maximum award £2,500.",
+   "description": "Return to research support bursary — funding from Science and Technology Facilities Council (STFC) for individual applicants. Amounts stated: £2,500. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150104,11 +150170,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "To be eligible to apply, you must have a PhD in an area that falls within the remit of the STFC core science programme: astronomy solar and planetary science particle physics particle astrophysics cosmology nuclear physics accelerator science. This area should also be the focus of your application. You can apply for the bursary if you are a researcher who has taken a career break because of caring responsibilities, long-term illness or time spent working in a non-research role. We would normally expect you to have a career break of at least two years, but if you have had a shorter break and do not have a right to return to your previous employer you may still be eligible to apply. We calculate your absence from research from the start of your career break to when the next round of fellowship funding is scheduled to start. This is usually in September each year.",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £2,500",
+   "award_text": "£2,500",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -150178,7 +150244,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-sector-transition-ukri-policy-fellowships-2027",
@@ -150196,7 +150263,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , Engineering and Physical Sciences Research Council (EPSRC) , Medical Research Council (MRC) , Natural Environment Research Council (NERC) , Science and Technology Facilities Council (STFC) , UK Research and Innovation Funders: Arts and Humanities Research Council …",
+   "description": "Sector transition: UKRI policy fellowships 2027 — funding from Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , Engineering and Physical Sciences Research  for organisations. Amounts stated: £180,000, £220,000. Deadline 2027-02-16.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150215,11 +150282,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Who is eligible to apply This opportunity is open to organisations on the standard eligibility list. It is not open to organisations based overseas. To apply, you must be: the project lead (or the fellow, if applying for a fellowship) based at a UKRI-approved organisation and have their support resident in the UK when you apply, or will be resident in the UK for the duration of the project This funding opportunity enables applicants to apply to one of 56 specific fellowship positions with a select group of host partners. Specifications for each of the fellowship positions offered by host partners can be found in the ‘What we are looking for’ section of this guidance. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £180,000 - £220,000",
+   "award_text": "£180,000, £220,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-16",
@@ -150321,7 +150388,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-small-molecule-high-throughput-screen-using-astrazeneca-facilities",
@@ -150339,7 +150407,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to run a high throughput screen (HTS) using AstraZeneca’s compound library and screening robots. Funders: Medical Research Council (MRC). Funding type: Grant. Maximum award £270,000. Total fund £1,000,000.",
+   "description": "Small molecule high throughput screen using AstraZeneca facilities — funding from Medical Research Council (MRC) for organisations. Amounts stated: £270,000, £1,000,000. Deadline 2027-09-08.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150358,11 +150426,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £270,000; Total fund £1,000,000",
+   "award_text": "£270,000, £1,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-09-08",
@@ -150452,7 +150520,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-uk-compute-roadmap-community-centres-of-excellence",
@@ -150470,7 +150539,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to establish a Community Centre of Excellence (CCE) that will provide a world class service layer for researchers and innovators to utilise the UKRI National Compute Resources (NCRs). A CCE is a mechanism for providing services and or resources that build an additional community-owned service layer or custodianship of a platform layer embedded between users and NCRs. …",
+   "description": "UK Compute Roadmap – Community Centres of Excellence (outline stage) — funding from UK Research and Innovation for organisations. Amounts stated: £2,000,000, £20,000,000. Deadline 2027-01-12.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150489,11 +150558,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This opportunity is open to organisations with standard and non-standard eligibility. You must be based at an organisation eligible for UKRI funding. Your organisation must meet standard UK Research and Innovation (UKRI) eligibility or intend to complete the non-standard eligibility process for this funding opportunity before an award is made. Further details on non-standard eligibility checking will be included in the full application funding opportunity. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £2,000,000; Total fund £20,000,000",
+   "award_text": "£2,000,000, £20,000,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-12",
@@ -150571,7 +150640,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victi",
@@ -150589,7 +150659,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , Engineering and Physical Sciences Research Council (EPSRC) , Medical Research Council (MRC) , Natural Environment Research Council (NERC) , Science and Technology Facilities Council (STFC) , UK Research and Innovation Funders: Arts and Humanities Research Council …",
+   "description": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG — funding from Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Economic and Social Research Council (ESRC) , Engineering and Physical Sciences Research  for organisations. Amounts stated: £3,600,000. Deadline 2027-03-04.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150608,11 +150678,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £3,600,000; Total fund £3,600,000",
+   "award_text": "£3,600,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-04",
@@ -150714,7 +150784,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-rd-missions-accelerator-programme-local-lab-for-neet-young-people",
@@ -150732,7 +150803,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "UK Research and Innovation, Economic and Social Research Council (ESRC) Funders: UK Research and Innovation, Economic and Social Research Council (ESRC). Funding type: Grant. Maximum award £1,950,000. Total fund £3,900,000.",
+   "description": "UKRI R&D Missions Accelerator Programme: Local Opportunity Lab for NEET Young People — funding from UK Research and Innovation, Economic and Social Research Council (ESRC) for organisations. Amounts stated: £1,950,000, £3,900,000. Deadline 2027-03-03.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150751,11 +150822,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Who is eligible to apply This opportunity is open to organisations with standard eligibility and to mayoral strategic, local or combined or regional authorities who apply under non-standard eligibility . Check if your organisation is eligible . Project leads and co-leads from mayoral strategic, local or combined or regional authorities may need to go through additional funding assurance checks before being awarded funding . The lead organisation will be responsible for submitting the grant application. Project lead The project lead for this funding opportunity can be based at a UK research organisation eligible for UKRI funding or from the mayoral strategic,local or combined or regional authorities. …",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £1,950,000; Total fund £3,900,000",
+   "award_text": "£1,950,000, £3,900,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-03",
@@ -150857,7 +150928,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-research-on-research-security-hub",
@@ -150875,7 +150947,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply for funding to establish a UK Research on Research Security Hub that convenes researchers from social sciences, STEM and security studies with research managers, administrators, professionals and technicians to tackle key research security challenges. Funders: UK Research and Innovation. Funding type: Grant. Maximum award £6,250,000. Total fund £6,250,000.",
+   "description": "UKRI Research on Research Security Hub — funding from UK Research and Innovation for organisations. Amounts stated: £6,250,000. Deadline 2027-02-23.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -150894,11 +150966,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . This is a UKRI-wide funding opportunity. UKRI would like to encourage multidisciplinary and multi-institution teams to apply. Find out if you can apply for funding .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £6,250,000; Total fund £6,250,000",
+   "award_text": "£6,250,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-02-23",
@@ -150980,7 +151052,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-translation-ahrc-proof-of-concept",
@@ -150998,7 +151071,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Arts and Humanities Research Council (AHRC) Funders: Arts and Humanities Research Council (AHRC). Funding type: Grant. Maximum award £150,000.",
+   "description": "UKRI Translation: AHRC Proof of Concept — funding from Arts and Humanities Research Council (AHRC) for organisations. Amounts stated: £150,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -151017,11 +151090,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible . Before applying for funding please check: your eligibility as an individual . UKRI has introduced new role names for funding opportunities being run on the new UKRI Funding Service that your proposal is suitable for AHRC funding the Remit Form if you are unsure whether your proposed research falls within the remit of AHRC",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £150,000",
+   "award_text": "£150,000",
    "availability": "open",
    "application_opens": null,
    "deadline": null,
@@ -151127,7 +151200,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-translation-mrc-impact-acceleration-awards",
@@ -151145,7 +151219,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "Apply to the MRC Impact Acceleration Award for single-step support in developing a new or repurposed medicine, medical device, diagnostic, or other medical product. Funders: Medical Research Council (MRC). Funding type: Grant. Maximum award £50,000 - £300,000.",
+   "description": "UKRI Translation: MRC Impact Acceleration Awards — funding from Medical Research Council (MRC) for organisations. Amounts stated: £50,000, £300,000. Deadline 2027-03-10.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -151164,11 +151238,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £50,000 - £300,000",
+   "award_text": "£50,000, £300,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-03-10",
@@ -151282,7 +151356,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-ukri-translation-proof-of-concept-2027",
@@ -151300,7 +151375,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "UK Research and Innovation, Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Engineering and Physical Sciences Research Council (EPSRC) , Economic and Social Research Council (ESRC) , Medical Research Council (MRC) , Natural Environment Research Council (NERC) , Science and Technology Facilities Council (STFC) Funders: UK Research and Innovation, Arts and  …",
+   "description": "Pre-announcement: UKRI Translation: Proof of Concept 2027 — funding from UK Research and Innovation, Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Engineering and Physical Sciences Research Council (EPSRC) ,  for organisations. Amounts stated: £100,000, £250,000. Deadline 2027-03-11.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -151319,11 +151394,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "Find out if you can apply for funding . This funding opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £100,000 - £250,000",
+   "award_text": "£100,000, £250,000",
    "availability": "unknown",
    "application_opens": "2027-01-06",
    "deadline": "2027-03-11",
@@ -151393,7 +151468,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "ukri-wearables-and-observables-understanding-home-learning-environment",
@@ -151411,7 +151487,7 @@
     "country_code": "GB",
     "city": "Swindon"
    },
-   "description": "UK Research and Innovation, Economic and Social Research Council (ESRC) , Natural Environment Research Council (NERC) , Innovate UK , Arts and Humanities Research Council (AHRC) , Biotechnology and Biological Sciences Research Council (BBSRC) , Engineering and Physical Sciences Research Council (EPSRC) , Medical Research Council (MRC) Funders: UK Research and Innovation, Economic and Social Research Council (ESRC) ,  …",
+   "description": "Wearables and observables: Understanding home learning environment — funding from UK Research and Innovation, Economic and Social Research Council (ESRC) , Natural Environment Research Council (NERC) , Innovate UK , Arts and Humanities Research Council (AHRC) , Biotechnology and Bi for organisations. Amounts stated: £500,000, £900,000, £3,570,000. Deadline 2027-01-19.",
    "country_code": "GB",
    "city": "Swindon",
    "location_precision": "country",
@@ -151430,11 +151506,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "This opportunity is open to organisations with standard eligibility. Check if your organisation is eligible .",
+   "eligibility": "Open to organisations; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Award £500,000 - £900,000; Total fund £3,570,000",
+   "award_text": "£500,000, £900,000, £3,570,000",
    "availability": "open",
    "application_opens": null,
    "deadline": "2027-01-19",
@@ -151520,7 +151596,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "wellcome-early-career-awards",
@@ -151540,7 +151617,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for early-career researcher: Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information.. The administering organisation must be in: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China).",
+   "description": "Wellcome Early-Career Awards — funding from Wellcome for individual applicants. Amounts stated: £400,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -151556,11 +151633,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Early-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). The data show: applications are often withdrawn by Wellcome because the applicant is ineligible Applications for the Wellcome Early-Career Award are often withdrawn by Wellcome before shortlisting because the researcher does not meet eligibility requirements. Check your eligibility using our self-assessment tool. Check your eligibility Lead applicant career stage and experience You should be able to demonstrate the ability to conduct independent, original research that makes a meaningful contribution to knowledge. This can be achieved through: completion of a PhD or equivalent higher research degree. You must have passed your thesis defence (Viva examination) by the date you submit your application. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information. …",
+   "award_text": "£400,000",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -151633,7 +151710,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "wellcome-career-development-awards",
@@ -151653,7 +151731,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for mid-career researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. The annual expenditure for a Career Development Award is usually below £250,000 excluding the applicant’s salary. …",
+   "description": "Wellcome Career Development Awards — funding from Wellcome for individual applicants. Amounts stated: £250,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -151669,11 +151747,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Mid-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Career Development Award if you are a mid-career researcher and you are ready to lead a substantial and innovative research programme. You must aim to make a key contribution to your field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. During the award, we expect you to: develop your research capabilities and leadership skills support others to undertake research responsibly and promote a positive and inclusive culture start training the next generation of researchers and develop their research skills and careers. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. …",
+   "award_text": "£250,000",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -151746,7 +151824,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   },
   {
    "key": "wellcome-discovery-awards",
@@ -151766,7 +151845,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for established researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. Applications above £5 million will be subject to additional scrutiny.. …",
+   "description": "Wellcome Discovery Awards — funding from Wellcome for individual applicants. Amounts stated: £3.5 million. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -151782,11 +151861,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Established researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Discovery Award if you are a researcher who wants to pursue bold and creative research ideas. You must aim to make a major contribution to your research field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. An award can be held by an established researcher or a team of researchers led by an established researcher. If you are applying as a team of researchers Team size will depend on the proposed research. It will usually range from two to eight applicants, including the lead applicant. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. …",
+   "award_text": "£3.5 million",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -151867,7 +151946,8 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true
   }
  ]
 }

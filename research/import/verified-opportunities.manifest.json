@@ -1,7 +1,7 @@
 {
  "created": "2026-12-14",
  "records": 815,
- "sha256": "06657a105f3e407a8f7dfd6151f9d647843098d5d975c3ee28b7a1918dfdb17c",
+ "sha256": "68fbe82f8b9c7a29bcbfc092c6ba1e66040f7254df6231202585715296834988",
  "title_duplicates_dropped": 0,
  "by_applicant": {
   "individual": 73,
@@ -27,5 +27,21 @@
   "uk-find-a-grant": 19,
   "ukri-funding-finder": 50,
   "wellcome": 3
- }
+ },
+ "tiers": {
+  "verified_in_staging": 815,
+  "approved_for_import": 612,
+  "held_source_licence_pending": 191,
+  "held_summary_pending": 12
+ },
+ "held_by_source": {
+  "grants-gov": 74,
+  "business-gov-au": 12,
+  "erasmus-mundus": 49,
+  "fapesp": 7,
+  "royal-society": 8,
+  "ukri-funding-finder": 50,
+  "wellcome": 3
+ },
+ "approved_for_import_sha256": "baf1b383e918a8910ea032cd8ec2f3b14493377e31ca75c322e04a42b4fd013a"
 }

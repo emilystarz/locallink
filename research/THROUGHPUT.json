@@ -1,0 +1,254 @@
+{
+ "totals": {
+  "records_built": 1698,
+  "verified": 815,
+  "unverified": 844,
+  "needs_review": 39,
+  "closed_or_rejected": 2180,
+  "individual_or_both_verified": 88,
+  "non_english_records": 18
+ },
+ "by_source": [
+  {
+   "source": "eu-funding-tenders",
+   "licence_status": "approved_with_conditions",
+   "records_built": 412,
+   "verified": 319,
+   "unverified": 93,
+   "needs_review": 0,
+   "closed_or_rejected": 322,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.774,
+   "individual_or_both_verified": 0,
+   "non_english_records": 0
+  },
+  {
+   "source": "nih-guide",
+   "licence_status": "approved_with_conditions",
+   "records_built": 199,
+   "verified": 178,
+   "unverified": 21,
+   "needs_review": 0,
+   "closed_or_rejected": 28,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.894,
+   "individual_or_both_verified": 0,
+   "non_english_records": 0
+  },
+  {
+   "source": "grants-gov",
+   "licence_status": "pending_review",
+   "records_built": 204,
+   "verified": 74,
+   "unverified": 130,
+   "needs_review": 0,
+   "closed_or_rejected": 2,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.363,
+   "individual_or_both_verified": 6,
+   "non_english_records": 0
+  },
+  {
+   "source": "nsf-solicitations",
+   "licence_status": "approved_with_conditions",
+   "records_built": 109,
+   "verified": 72,
+   "unverified": 37,
+   "needs_review": 0,
+   "closed_or_rejected": 4,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.661,
+   "individual_or_both_verified": 0,
+   "non_english_records": 0
+  },
+  {
+   "source": "ukri-funding-finder",
+   "licence_status": "pending_review",
+   "records_built": 123,
+   "verified": 50,
+   "unverified": 73,
+   "needs_review": 0,
+   "closed_or_rejected": 1568,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.407,
+   "individual_or_both_verified": 1,
+   "non_english_records": 0
+  },
+  {
+   "source": "erasmus-mundus",
+   "licence_status": "pending_review",
+   "records_built": 199,
+   "verified": 49,
+   "unverified": 113,
+   "needs_review": 37,
+   "closed_or_rejected": 0,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.246,
+   "individual_or_both_verified": 49,
+   "non_english_records": 0
+  },
+  {
+   "source": "uk-find-a-grant",
+   "licence_status": "approved_with_conditions",
+   "records_built": 118,
+   "verified": 19,
+   "unverified": 99,
+   "needs_review": 0,
+   "closed_or_rejected": 0,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.161,
+   "individual_or_both_verified": 2,
+   "non_english_records": 0
+  },
+  {
+   "source": "innovate-uk-ifs",
+   "licence_status": "approved_with_conditions",
+   "records_built": 16,
+   "verified": 15,
+   "unverified": 1,
+   "needs_review": 0,
+   "closed_or_rejected": 1,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.938,
+   "individual_or_both_verified": 0,
+   "non_english_records": 0
+  },
+  {
+   "source": "business-gov-au",
+   "licence_status": "approved_with_conditions",
+   "records_built": 256,
+   "verified": 14,
+   "unverified": 242,
+   "needs_review": 0,
+   "closed_or_rejected": 243,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.055,
+   "individual_or_both_verified": 7,
+   "non_english_records": 0
+  },
+  {
+   "source": "royal-society",
+   "licence_status": "pending_review",
+   "records_built": 15,
+   "verified": 8,
+   "unverified": 7,
+   "needs_review": 0,
+   "closed_or_rejected": 3,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.533,
+   "individual_or_both_verified": 8,
+   "non_english_records": 0
+  },
+  {
+   "source": "official-pages",
+   "licence_status": "approved",
+   "records_built": 24,
+   "verified": 7,
+   "unverified": 15,
+   "needs_review": 2,
+   "closed_or_rejected": 0,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.292,
+   "individual_or_both_verified": 7,
+   "non_english_records": 4
+  },
+  {
+   "source": "fapesp",
+   "licence_status": "pending_review",
+   "records_built": 13,
+   "verified": 7,
+   "unverified": 6,
+   "needs_review": 0,
+   "closed_or_rejected": 1,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.538,
+   "individual_or_both_verified": 5,
+   "non_english_records": 13
+  },
+  {
+   "source": "wellcome",
+   "licence_status": "pending_review",
+   "records_built": 9,
+   "verified": 3,
+   "unverified": 6,
+   "needs_review": 0,
+   "closed_or_rejected": 0,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.333,
+   "individual_or_both_verified": 3,
+   "non_english_records": 0
+  },
+  {
+   "source": "minciencias",
+   "licence_status": "pending_review",
+   "records_built": 1,
+   "verified": 0,
+   "unverified": 1,
+   "needs_review": 0,
+   "closed_or_rejected": 8,
+   "duplicates_in_latest_audit": 0,
+   "verified_rate_of_open": 0.0,
+   "individual_or_both_verified": 0,
+   "non_english_records": 1
+  }
+ ],
+ "verified_history": [
+  {
+   "commit_time": "2026-12-13T21:56:53-05:00",
+   "verified": 687
+  },
+  {
+   "commit_time": "2026-12-13T22:50:54-05:00",
+   "verified": 686
+  },
+  {
+   "commit_time": "2026-12-13T23:35:31-05:00",
+   "verified": 686
+  },
+  {
+   "commit_time": "2026-12-13T23:36:29-05:00",
+   "verified": 701
+  },
+  {
+   "commit_time": "2026-12-13T23:36:51-05:00",
+   "verified": 705
+  },
+  {
+   "commit_time": "2026-12-14T06:26:30-05:00",
+   "verified": 717
+  },
+  {
+   "commit_time": "2026-12-14T08:33:29-05:00",
+   "verified": 767
+  },
+  {
+   "commit_time": "2026-12-14T08:39:42-05:00",
+   "verified": 782
+  },
+  {
+   "commit_time": "2026-12-14T09:00:45-05:00",
+   "verified": 789
+  },
+  {
+   "commit_time": "2026-12-14T09:05:06-05:00",
+   "verified": 790
+  },
+  {
+   "commit_time": "2026-12-14T09:10:24-05:00",
+   "verified": 804
+  },
+  {
+   "commit_time": "2026-12-14T09:21:40-05:00",
+   "verified": 807
+  },
+  {
+   "commit_time": "2026-12-14T09:21:58-05:00",
+   "verified": 807
+  },
+  {
+   "commit_time": "2026-12-14T09:23:14-05:00",
+   "verified": 815
+  }
+ ],
+ "worker_queues": {}
+}

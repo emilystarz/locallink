@@ -20,7 +20,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "description": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para empresas ou instituições. Valores: R$ 500.000,00. Prazo 2027-01-26.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -39,11 +39,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "eligibility": "Para empresas ou instituições; ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "award_text": "R$ 500.000,00",
    "availability": "open",
    "deadline": "2027-01-26",
    "recurrence": "temporary",
@@ -128,7 +128,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18256-chamada-conjunta-de-propostas-fapespconfapramp",
@@ -146,7 +148,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP. Modalidade de Apoio: Auxílio à Pesquisa Regular (APR)",
+   "description": "Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 600.000,00. Prazo 2027-02-15.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -165,11 +167,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Procedimentos para participação na Chamada 4.1. Condições Gerais: a. A submissão acontece em duas etapas: pré-propostas e propostas completas. Apenas consórcios de pesquisa cujas pré-propostas tenham sido aprovadas podem submeter propostas completas. b. Cada Pesquisador Responsável poderá submeter apenas uma pré-proposta nesta Chamada e não poderá ser alterado na proposta completa. c. Cada proposta deverá ter um Pesquisador Responsável no estado de São Paulo e, de acordo com as diretrizes da Chamada RAMP 2026, reunir em um consórcio pelo menos outros dois pesquisadores parceiros que solicitem financiamento em três países participantes da chamada. Pelo menos dois desses países devem ser Estados-membros da União Europeia ou países associados ao programa Horizon Europe . d. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: Auxílio à Pesquisa Regular (APR); Valores citados na chamada, p. ex. R$ 600.000,00",
+   "award_text": "R$ 600.000,00",
    "availability": "open",
    "deadline": "2027-02-15",
    "recurrence": "temporary",
@@ -246,7 +248,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18444-chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pes",
@@ -264,7 +268,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático. Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático",
+   "description": "Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 21.000.000,00. Prazo 2027-02-22.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -283,11 +287,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "5. Elegibilidade Os critérios de elegibilidade são detalhados abaixo. É muito importante que os proponentes salientem explicitamente em sua Súmula Curricular os elementos que demonstrem que os critérios abaixo são satisfeitos. Caso tais elementos não sejam explicitamente caracterizados na Súmula, a proposta poderá ser considerada não elegível e denegada pela FAPESP, conforme previsto nas normas da FAPESP. A Súmula Curricular modelo FAPESP é um documento obrigatório para a submissão, devendo ser elaborada conforme o roteiro descrito em www.fapesp.br/sumula . …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático; Valores citados na chamada, p. ex. R$ 21.000.000,00",
+   "award_text": "R$ 21.000.000,00",
    "availability": "open",
    "deadline": "2027-02-22",
    "recurrence": "temporary",
@@ -368,7 +372,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18456-chamada-de-propostas-biota-sintese-e-transformacao",
@@ -386,7 +392,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas Biota Síntese e Transformação. Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular",
+   "description": "Chamada de Propostas Biota Síntese e Transformação — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 15.000.000,00. Prazo 2027-02-22.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -405,11 +411,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular; Valores citados na chamada, p. ex. R$ 15.000.000,00",
+   "award_text": "R$ 15.000.000,00",
    "availability": "open",
    "deadline": "2027-02-22",
    "recurrence": "temporary",
@@ -490,7 +496,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-sprint-chamada2026",
@@ -508,7 +516,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP para pesquisadores e instituições do estado de São Paulo: Chamada de Propostas SPRINT 2026. ",
+   "description": "Chamada de Propostas SPRINT 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Datas conforme a página oficial.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -527,7 +535,7 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Elegibilidade para Submissão de Proposta A FAPESP considera elegíveis para submeter proposta nesta Chamada: 4.1. Pesquisadores Responsáveis por Auxílios à Pesquisa FAPESP vigentes, nas modalidades: Regular (exceto projetos de mobilidade e Fixação de Jovens Doutores), Jovem Pesquisador e Projeto Geração (caso tenham vínculo empregatício), Projeto Inicial (PI), Projeto Temático, Centros de Pesquisa, Inovação e Difusão (CEPID), Centros de Pesquisa em Engenharia/Centros de Pesquisa Aplicada (CPEs/CPAs), Centros de Ciência para o Desenvolvimento (CCDs), Programa Ensino Público, Programa de Pesquisa em Políticas Públicas (PPP) e Programa de Apoio à Pesquisa em Parceria para Inovação Tecnológica (PITE). Pesquisadores Principais de Projetos Temáticos, CEPIDs, CPEs, CPAs, CCDs e PITEs vigentes também são elegíveis. 4.2. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -584,7 +592,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: prazo de submissão não encontrado; modalidade/valor não encontrados."
+   "verification_note": "Não verificado: prazo de submissão não encontrado; modalidade/valor não encontrados.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18238-chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-p",
@@ -602,7 +612,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas – PROFIX FAPESP/CNPq/CAPES 2026/2027 Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo). Modalidade de Apoio FAPESP:",
+   "description": "Chamada de Propostas – PROFIX FAPESP/CNPq/CAPES 2026/2027 Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo) — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 1.500.000,00. Datas conforme a página oficial.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -621,11 +631,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Elegibilidade Os projetos devem ser conduzidos por pesquisadores em início de carreira com elevado potencial acadêmico e científico, que demonstrem experiência bem-sucedida e clara independência em relação a orientadores e supervisores. Poderão submeter propostas a esta Chamada pesquisadores que, no momento da contratação da proposta, não possuam vínculo empregatício, sendo que esse vínculo inclui qualquer tipo de relação de trabalho, mesmo que não regida pela legislação trabalhista ou formalizada por contrato. O proponente deverá ter concluído a graduação há no máximo 12 (doze) anos ou obtido o título de doutor há no máximo 7 (sete) anos até a data limite de submissão da proposta, ressalvadas as situações previstas na Portaria PR nº 171/2024 . Para fins de verificação desses requisitos, será considerado o ano de conclusão indicado nos certificados de Graduação e de Doutorado. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio FAPESP:; Valores citados na chamada, p. ex. R$ 1.500.000,00",
+   "award_text": "R$ 1.500.000,00",
    "availability": "open",
    "deadline": null,
    "recurrence": "temporary",
@@ -678,7 +688,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: prazo de submissão não encontrado."
+   "verification_note": "Não verificado: prazo de submissão não encontrado.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18455-chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-20",
@@ -696,7 +708,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026. Modalidade de Apoio: Auxílio à Pesquisa Jovem Pesquisador",
+   "description": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Prazo 2027-03-04.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -715,11 +727,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: Auxílio à Pesquisa Jovem Pesquisador",
+   "award_text": null,
    "availability": "open",
    "deadline": "2027-03-04",
    "recurrence": "temporary",
@@ -772,7 +784,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: elegibilidade não encontrada."
+   "verification_note": "Não verificado: elegibilidade não encontrada.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18531-chamada-de-propostas-fapesp-cern-2026",
@@ -790,7 +804,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP - CERN 2026. Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1)",
+   "description": "Chamada de Propostas FAPESP - CERN 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 7.500.000,00. Prazo 2027-03-30.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -809,11 +823,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1); Valores citados na chamada, p. ex. R$ 7.500.000,00",
+   "award_text": "R$ 7.500.000,00",
    "availability": "open",
    "deadline": "2027-03-30",
    "recurrence": "temporary",
@@ -886,7 +900,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18365-chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutor",
@@ -904,7 +920,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas UNESCO-TWAS/FAPESP para Bolsas de Pós-Doutorado a Pesquisadores de Países em Desenvolvimento. ",
+   "description": "Chamada de Propostas UNESCO-TWAS/FAPESP para Bolsas de Pós-Doutorado a Pesquisadores de Países em Desenvolvimento — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Prazo 2027-04-01.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -923,7 +939,7 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "2. Elegibilidade 2.1. Elegibilidade dos candidatos a supervisores Convidados a participar desta Chamada como supervisores de Bolsas de Pós-Doutorado são: a) Pesquisadores responsáveis de Auxílios à Pesquisa vigentes na FAPESP nas seguintes modalidades: Regular (exceto projetos de mobilidade), Projeto Temático, Jovem Pesquisador, Centros de Pesquisa, Inovação e Difusão (CEPID), Centros de Pesquisa em Engenharia/Centros de Pesquisa Aplicada (CPEs/CPAs), Centro de Ciência para o Desenvolvimento (CCD), Programa Ensino Público e Programa em Políticas Públicas (PPP). b) Pesquisadores principais de Projetos Temáticos, CEPIDs, CCDs, CPEs e CPAs vigentes também são elegíveis para apresentar propostas. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
@@ -980,7 +996,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: modalidade/valor não encontrados."
+   "verification_note": "Não verificado: modalidade/valor não encontrados.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-17293-submissoes-fapespnsf-national-science-foundation-estados-unidos",
@@ -998,7 +1016,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Submissões FAPESP/NSF – National Science Foundation - Estados Unidos. Modalidade de Apoio:",
+   "description": "Submissões FAPESP/NSF – National Science Foundation - Estados Unidos — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 600 m. Datas conforme a página oficial.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -1017,11 +1035,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Elegibilidade para submissão de Propostas 4.1. Aplicam-se os critérios usuais de elegibilidade da FAPESP para as modalidades oferecidas. 4.2. No intuito de estimular colaborações internacionais, esta Chamada permitirá, excepcionalmente, as seguintes concomitâncias: a) Pesquisadores Responsáveis (PR) e Pesquisadores Principais (PP) de Projetos Temáticos e PITEs, vigentes ou em análise, poderão submeter propostas na modalidade Projeto Temático, desde que a concomitância seja justificada e avaliada como compatível com o comprometimento de tempo para a execução de ambos os projetos. O tema proposto para o Projeto Temático NSF/FAPESP não pode estar contemplado no projeto em andamento ou em análise. As justificativas para concomitância devem ser incluídas no campo Observações/Manifestações da proposta. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio:; Valores citados na chamada, p. ex. R$ 600 mil",
+   "award_text": "R$ 600 m",
    "availability": "open",
    "deadline": null,
    "recurrence": "temporary",
@@ -1074,7 +1092,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: prazo de submissão não encontrado."
+   "verification_note": "Não verificado: prazo de submissão não encontrado.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-16466-chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
@@ -1092,7 +1112,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada Conjunta de Propostas FAPESP/CONFAP/Horizon Europe. Modalidades de Apoio:",
+   "description": "Chamada Conjunta de Propostas FAPESP/CONFAP/Horizon Europe — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Datas conforme a página oficial.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -1111,11 +1131,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidades de Apoio:",
+   "award_text": null,
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -1168,7 +1188,9 @@
     ],
     "note": "Página oficial da chamada lida em português."
    },
-   "verification_note": "Não verificado: elegibilidade não encontrada."
+   "verification_note": "Não verificado: elegibilidade não encontrada.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-comunicarciencia",
@@ -1186,7 +1208,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP para pesquisadores e instituições do estado de São Paulo: Edital Comunicar Ciência – 2026. ",
+   "description": "Edital Comunicar Ciência – 2026 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para pesquisadores (pessoa física). Valores: R$ 1.140,00. Prazo 2027-01-06.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -1205,11 +1227,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "4. Elegibilidade 4.1. São elegíveis para esta Chamada: 4.1.1. Pesquisadores: Pesquisadores Responsáveis ou Principais de projetos apoiados pela FAPESP nas modalidades: Projeto Temático, Centros de Pesquisa, Inovação e Difusão (CEPID), Centros de Pesquisa em Engenharia/Centros de Pesquisa Aplicada (CPE/CPA), Centros de Ciências para o Desenvolvimento (NPOP/CCD), Programa de Pesquisa em Políticas Públicas, Projeto Inicial (PI), Projeto Geração, Auxílio à Pesquisa Regular (APR, incluindo Primeiros Projetos) e Jovem Pesquisador (JP, incluindo JP-2 e Internacional). 4.1.1.1. O número do processo do Auxílio à Pesquisa em andamento deverá ser inserido no campo “Processo Vinculado” da proposta no SAGe. 4.1.1.2. O Auxílio à pesquisa em andamento, ao qual a Bolsa é vinculada, deve estar vigente pelo menos até setembro de 2027. 4.1.2. …",
+   "eligibility": "Para pesquisadores (pessoa física); ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Valores citados na chamada, p. ex. R$ 1.140,00",
+   "award_text": "R$ 1.140,00",
    "availability": "open",
    "deadline": "2027-01-06",
    "recurrence": "temporary",
@@ -1286,7 +1308,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "br-fapesp-18434-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-te",
@@ -1304,7 +1328,7 @@
     "country_code": "BR",
     "city": "São Paulo"
    },
-   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "description": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1 — chamada da FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo para empresas ou instituições. Valores: R$ 500.000,00. Prazo 2027-01-13.",
    "country_code": "BR",
    "city": "São Paulo",
    "location_precision": "city",
@@ -1323,11 +1347,11 @@
    ],
    "education_levels": [],
    "applicant_type": "organization",
-   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "eligibility": "Para empresas ou instituições; ver as condições completas na página oficial.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "award_text": "R$ 500.000,00",
    "availability": "open",
    "deadline": "2027-01-13",
    "recurrence": "temporary",
@@ -1412,7 +1436,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   }
  ]
 }

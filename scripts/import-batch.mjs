@@ -45,6 +45,8 @@ if (ONLY) listings = listings.filter((l) => ONLY.has(l.key));
 {
   const reg = JSON.parse(readFileSync(new URL('../research/sources/registry.json', import.meta.url), 'utf8'));
   const ok = new Set(reg.sources.filter((s) => ['approved', 'approved_with_conditions'].includes(s.approval)).map((s) => s.key));
+  const pending = listings.filter((l) => l.summary_pending).length;
+  if (pending && APPLY && process.env.TEST_DISPOSABLE_DB !== '1') fail(`${pending} record(s) still carry copied text awaiting a LocalLink summary (summary_pending).`);
   const blocked = [...new Set(listings.filter((l) => l.source_key && !ok.has(l.source_key)).map((l) => l.source_key))];
   if (blocked.length) {
     const msg = `Source(s) not approved in research/sources/registry.json: ${blocked.join(', ')}.`;

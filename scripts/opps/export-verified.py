@@ -29,5 +29,15 @@ open('research/import/verified-opportunities.json', 'w').write(s)
 m = {'created': today, 'records': len(final), 'sha256': hashlib.sha256(s.encode()).hexdigest(), 'title_duplicates_dropped': dups,
      'by_applicant': dict(collections.Counter(l.get('applicant_type') for l in final)), 'by_category': dict(collections.Counter(l['category'] for l in final)),
      'by_source': dict(collections.Counter(l.get('source_key') for l in final))}
+# Tiers: only records whose source is approved in the registry and that carry LocalLink wording are import-ready.
+REG = {x['key']: x.get('approval') for x in json.load(open('research/sources/registry.json'))['sources']}
+OK = ('approved', 'approved_with_conditions')
+ready = [l for l in final if REG.get(l.get('source_key')) in OK and not l.get('summary_pending')]
+m['tiers'] = {'verified_in_staging': len(final), 'approved_for_import': len(ready),
+              'held_source_licence_pending': sum(1 for l in final if REG.get(l.get('source_key')) not in OK),
+              'held_summary_pending': sum(1 for l in final if REG.get(l.get('source_key')) in OK and l.get('summary_pending'))}
+m['held_by_source'] = dict(collections.Counter(l.get('source_key') for l in final if l not in ready))
+r = json.dumps({**out, 'batch': f'approved-for-import-{today}', 'focus': 'Verified records from approved sources with LocalLink wording — the only import candidates.', 'listings': ready}, ensure_ascii=False, indent=1)
+open('research/import/approved-for-import.json', 'w').write(r); m['approved_for_import_sha256'] = hashlib.sha256(r.encode()).hexdigest()
 json.dump(m, open('research/import/verified-opportunities.manifest.json', 'w'), indent=1)
 print(json.dumps(m, indent=1))

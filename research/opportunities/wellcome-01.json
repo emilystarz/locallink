@@ -22,7 +22,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for early-career researcher: Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information.. The administering organisation must be in: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China).",
+   "description": "Wellcome Early-Career Awards — funding from Wellcome for individual applicants. Amounts stated: £400,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -38,11 +38,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Early-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). The data show: applications are often withdrawn by Wellcome because the applicant is ineligible Applications for the Wellcome Early-Career Award are often withdrawn by Wellcome before shortlisting because the researcher does not meet eligibility requirements. Check your eligibility using our self-assessment tool. Check your eligibility Lead applicant career stage and experience You should be able to demonstrate the ability to conduct independent, original research that makes a meaningful contribution to knowledge. This can be achieved through: completion of a PhD or equivalent higher research degree. You must have passed your thesis defence (Viva examination) by the date you submit your application. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information. …",
+   "award_text": "£400,000",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -115,7 +115,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-career-development-awards",
@@ -135,7 +137,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for mid-career researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. The annual expenditure for a Career Development Award is usually below £250,000 excluding the applicant’s salary. …",
+   "description": "Wellcome Career Development Awards — funding from Wellcome for individual applicants. Amounts stated: £250,000. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -151,11 +153,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Mid-career researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Career Development Award if you are a mid-career researcher and you are ready to lead a substantial and innovative research programme. You must aim to make a key contribution to your field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. During the award, we expect you to: develop your research capabilities and leadership skills support others to undertake research responsibly and promote a positive and inclusive culture start training the next generation of researchers and develop their research skills and careers. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. …",
+   "award_text": "£250,000",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -228,7 +230,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-discovery-awards",
@@ -248,7 +252,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for established researcher: You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. Applications above £5 million will be subject to additional scrutiny.. …",
+   "description": "Wellcome Discovery Awards — funding from Wellcome for individual applicants. Amounts stated: £3.5 million. Open with no fixed deadline.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -264,11 +268,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Established researcher. Administering organisation location: UK , Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China). You can apply for a Wellcome Discovery Award if you are a researcher who wants to pursue bold and creative research ideas. You must aim to make a major contribution to your research field by: generating significant shifts in understanding and/or developing methodologies, conceptual frameworks, tools or techniques that could benefit health-related research. An award can be held by an established researcher or a team of researchers led by an established researcher. If you are applying as a team of researchers Team size will depend on the proposed research. It will usually range from two to eight applicants, including the lead applicant. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. …",
+   "award_text": "£3.5 million",
    "availability": "open",
    "deadline": null,
    "recurrence": "ongoing",
@@ -349,7 +353,9 @@
       "reasons": []
      }
     ]
-   }
+   },
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-mental-health-award-transforming-early-intervention",
@@ -369,7 +375,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for established researcher: £200,000 for the Foundation Phase and £5 million to £8 million for the Impact Phase over 12 months for the foundation phase and up to 5 years for the impact phase. The administering organisation must be in: Anywhere in the world (apart from mainland China).",
+   "description": "Wellcome Mental Health Award: Transforming mental health outcomes for young people — funding from Wellcome for individual applicants. Amounts stated: £200,000, £5 million, £8 million. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -388,11 +394,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Established researcher. Administering organisation location: Anywhere in the world (apart from mainland China). You can apply to this call if you are a team: From any relevant discipline. We consider a broad range of disciplines to be relevant to mental health science, including but not limited to those listed in our principles of mental health funding . From eligible organisations . Based anywhere in the world ( apart from mainland China ). The research itself must take place in the United Kingdom and/or low- or middle- income countries . Your experience The team Show The team must: Include the necessary research expertise, technical skills and organisational support to deliver the proposed research. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "£200,000 for the Foundation Phase and £5 million to £8 million for the Impact Phase Duration: 12 months for the Foundation Phase and up to 5 years for the Impact Phase",
+   "award_text": "£200,000, £5 million, £8 million",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -445,7 +451,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set)."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set).",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
@@ -465,7 +473,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for mid-career researcher , established researcher: Up to £2.5 million per award over up to 3 years. The administering organisation must be in: Anywhere in the world (apart from mainland China).",
+   "description": "Wellcome Climate Impacts Awards — funding from Wellcome for individual applicants. Amounts stated: £2.5 million. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -484,11 +492,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Mid-career researcher , Established researcher. Administering organisation location: Anywhere in the world (apart from mainland China). The team Show The team must: Be of an appropriate size for the proposed research. Teams must consist of one lead applicant and at least one coapplicant, and must not exceed one lead applicant and seven coapplicants. There must be at least one applicant based at each study site in multi-site projects. There is no limit to the number of collaborators, but all team members must be essential to the delivery of the project. Be transdisciplinary, combining knowledge from different scientific disciplines, with that of public and private sector stakeholders and communities. See the OECD report for further information on what we mean by transdisciplinary . …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Up to £2.5 million per award Duration: Up to 3 years",
+   "award_text": "£2.5 million",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -541,7 +549,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set)."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set).",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-accelerator-awards",
@@ -561,7 +571,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for early-career researcher , mid-career researcher: Your salary (if required) and up to £200,000 for project expenses over up to 2 years. The administering organisation must be in: UK.",
+   "description": "Wellcome Accelerator Awards — funding from Wellcome for individual applicants. Amounts stated: £200,000. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -580,11 +590,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Early-career researcher , Mid-career researcher. Administering organisation location: UK. Your background and experience The lead applicant must: Self-identify as being from a: Black heritage background, including a mixed heritage background. For example, Black African; Black Caribbean; Black Other; Mixed background (must include Black African, Black Caribbean or other Black backgrounds). Bangladeshi heritage background, including a mixed heritage background. For example, Bangladeshi Other; Mixed background (must include Bangladeshi backgrounds). Pakistani heritage background, including a mixed heritage background. For example, Pakistani Other; Mixed background (must include Pakistani backgrounds). Currently be working in or ordinarily resident in the UK. …",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Your salary (if required) and up to £200,000 for project expenses Duration: Up to 2 years",
+   "award_text": "£200,000",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -637,7 +647,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set)."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set).",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-phd-fellowships-health-professionals",
@@ -657,7 +669,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for postgraduate training: Salary and research expenses covered over 3 years (full-time equivalent). The administering organisation must be in: UK.",
+   "description": "Wellcome PhD Fellowships for Health Professionals — funding from Wellcome for individual applicants. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -676,11 +688,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Postgraduate training. Administering organisation location: UK. Who can apply The PhD Fellowships for Health Professionals are for individuals who have demonstrated the potential to pursue a career as an academic health professional. Our programmes are based in centres of excellence throughout the UK. These programmes provide research opportunities for registered health professionals and specialities, including: allied health professionals (art therapists, chiropodists/podiatrists, dieticians, drama therapists, music therapists, occupational therapists, operating department practitioners, orthoptists, osteopaths, paramedics, physiotherapists, prosthetists and orthotists, radiographers, and speech and language therapists) chiropractors clinical psychologists dentists dental hygienists dental nurses dental therapists doctors (all specialities, including General Practitioners)",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Salary and research expenses covered Duration: 3 years (full-time equivalent)",
+   "award_text": null,
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -733,7 +745,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-springboard-awards",
@@ -753,7 +767,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for leading a research programme: Up to £125,000, with research assistance and expenses over two years. The administering organisation must be in: UK.",
+   "description": "Wellcome Springboard Awards — funding from Wellcome for individual applicants. Amounts stated: £125,000,. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -772,11 +786,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Leading a research programme. Administering organisation location: UK. Who can apply You can apply for a Springboard Award if: you’re within five years of being appointed to your first independent post (such as a lecturer position) your current post provides you with a salary you don’t currently hold significant research funding you have the support of your host organisation you are based at an eligible higher education institution. Review the list on the Academy of Medical Sciences website You can find out more about eligibility for the Springboard Award on the Academy of Medical Sciences website . Who can't apply If you’re a practising clinician, you can’t apply to this scheme. You may be able to apply for a Starter Grant for Clinical Lecturers instead. What we offer",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Up to £125,000, with research assistance and expenses Duration: Two years",
+   "award_text": "£125,000,",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -829,7 +843,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform.",
+   "summary_pending": true,
+   "_templated": true
   },
   {
    "key": "wellcome-starter-grants-clinical-lecturers",
@@ -849,7 +865,7 @@
     "country_code": "GB",
     "city": "London"
    },
-   "description": "Wellcome funding for leading a research programme , postdoctoral research: Up to £30,000 over 1 to 2 years. The administering organisation must be in: UK.",
+   "description": "Wellcome Starter Grants for Clinical Lecturers — funding from Wellcome for individual applicants. Amounts stated: £30,000. Dates as announced on the official page.",
    "country_code": "GB",
    "city": "London",
    "location_precision": "country",
@@ -868,11 +884,11 @@
    ],
    "education_levels": [],
    "applicant_type": "individual",
-   "eligibility": "Career stage: Leading a research programme , Postdoctoral research. Administering organisation location: UK. Who can apply To apply for a Starter Grant you must: be a research-active clinical lecturer (or the equivalent for veterinary clinicians) have a PhD or MD hold a medical, dental or veterinary undergraduate degree be in higher speciality training. You can find out more about eligibility for the scheme on the Academy of Medical Sciences website . What we offer Level and duration of funding, available costs Show A Starter Grant offers up to £30,000, spread over one to two years. The amount can be used to cover directly incurred research costs, such as consumables and equipment. Find out more on the Academy of Medical Sciences website .",
+   "eligibility": "Open to individual applicants; see the official page for the full eligibility rules.",
    "cost_type": "free",
    "application_fee": "none",
    "funding_available": "yes",
-   "award_text": "Up to £30,000 Duration: 1 to 2 years",
+   "award_text": "£30,000",
    "availability": "unknown",
    "deadline": null,
    "recurrence": "temporary",
@@ -925,7 +941,9 @@
     ],
     "note": "The researcher applies; the administering organisation approves and submits. Some listed letters are needed only for certain costs."
    },
-   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform."
+   "verification_note": "Not verified: no open basis or future deadline (recruits through partner programmes or dates not set); no direct application on the Wellcome Funding platform.",
+   "summary_pending": true,
+   "_templated": true
   }
  ]
 }

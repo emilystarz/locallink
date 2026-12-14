@@ -216,84 +216,84 @@
    "name": "Grants.gov posted funding opportunities and attached NOFOs",
    "url": "https://www.grants.gov/",
    "owner": "US federal agencies",
-   "license": "US federal government works — public domain (17 U.S.C. §105)",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "Opportunity data and NOFOs are US federal works (public domain). Access was through the Grants.gov API, whose Terms of Service are accepted by use and include an HHS indemnity and an attribution statement.",
+   "terms_url": "https://www.grants.gov/api/terms-conditions",
+   "allowed_use": "Data: public domain. Channel: subject to the API Terms of Service",
+   "attribution": "\"Uses the Grants.gov API; not endorsed or certified by HHS\"",
+   "restrictions": "Rate limits set by HHS; no modification of content presented as Grants.gov content; indemnify HHS",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md) approved the source conditionally, but the API terms are accepted by use and add an indemnity, so this is held as an unresolved question for the owner. No further API harvests until decided."
   },
   {
    "key": "nih-guide",
    "name": "NIH Guide notices of funding opportunity",
    "url": "https://grants.nih.gov/",
    "owner": "National Institutes of Health",
-   "license": "US federal government works — public domain",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "US federal government work — public domain in the US (17 U.S.C. §105). NIH notes that contractor-made material on NIH sites may not be public domain; NIH Guide notices are NIH-authored.",
+   "terms_url": "https://www.nih.gov/web-policies-notices",
+   "allowed_use": "Copy and summarise notice facts and text; link the notice",
+   "attribution": "Name NIH as the funder and link the NIH Guide notice; no NIH logos",
+   "restrictions": "No logos or images; do not imply NIH endorsement; skip any notice that marks third-party copyrighted material",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md). Pages read: grants.nih.gov/grants/guide/*. robots.txt returns 403 to automated clients, so a stored browser copy of robots.txt is used; no rate-limit bypass."
   },
   {
    "key": "nsf-solicitations",
    "name": "NSF program solicitations",
    "url": "https://www.nsf.gov/funding",
    "owner": "US National Science Foundation",
-   "license": "US federal government works — public domain",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "US federal government work — public domain per NSF Web Policies (most NSF text prepared by federal employees or placed in the public domain under contract)",
+   "terms_url": "https://www.nsf.gov/policies/reuse.jsp",
+   "allowed_use": "Copy and summarise solicitation facts and text",
+   "attribution": "Credit \"Courtesy: U.S. National Science Foundation\" and link the solicitation",
+   "restrictions": "No NSF logo (requires permission); no images; do not imply endorsement",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md)."
   },
   {
    "key": "eu-funding-tenders",
    "name": "EU Funding & Tenders Portal (topics, conditions, call documents)",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "owner": "European Commission",
-   "license": "CC BY 4.0 under Commission Decision 2011/833/EU, except third-party material (facts only for third-party calls)",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "CC BY 4.0 for EU-owned content under Commission Decision 2011/833/EU (Commission legal notice); third-party content excluded",
+   "terms_url": "https://commission.europa.eu/legal-notice_en",
+   "allowed_use": "Reuse Commission-authored topic and call text with attribution and an indication of changes; calls run by third parties (cascade funding) facts only",
+   "attribution": "\"© European Union\" with a link to the topic page, and a note that LocalLink adapted the text",
+   "restrictions": "No EU emblem or logos; third-party call texts not copied; read through the public search API and topic JSON used by the portal (no login)",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md)."
   },
   {
    "key": "erasmus-mundus",
    "name": "Erasmus Mundus catalogue and consortium sites",
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "owner": "EACEA and each consortium",
-   "license": "Catalogue CC BY 4.0; consortium sites copyright of the provider — facts only",
+   "license": "EACEA catalogue: CC BY 4.0 (Decision 2011/833). Deadlines, eligibility and document lists come from each consortium's own website (third-party).",
    "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
+   "allowed_use": "Records use LocalLink template wording only; facts read from consortium pages",
    "attribution": "Link the source page",
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md) approved the source conditionally. The facts come from about 199 third-party consortium websites whose own terms have not yet been checked; held until a per-site terms check is done (research worker task)."
   },
   {
    "key": "uk-find-a-grant",
    "name": "GOV.UK Find a grant",
    "url": "https://www.find-government-grants.service.gov.uk/",
    "owner": "UK government",
-   "license": "Open Government Licence v3.0",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "Open Government Licence v3.0 (Find a grant footer: all content available under OGL v3.0 except where otherwise stated)",
+   "terms_url": "https://www.find-government-grants.service.gov.uk/info/terms-and-conditions",
+   "allowed_use": "Copy, adapt and republish with attribution",
+   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "restrictions": "Exempt content (logos, crests, personal data, content marked otherwise) not used; no unauthorised access or load on the service",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md). The terms page body links OGL v1 while the footer states v3.0; v3.0 is applied as the current statement."
   },
   {
    "key": "ukri-funding-finder",
@@ -307,21 +307,21 @@
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md): facts-only research may continue; import needs a check that website terms, database rights and extraction restrictions permit the reuse. Records carry LocalLink wording only (scripts/opps/facts-only.py)."
   },
   {
    "key": "business-gov-au",
    "name": "business.gov.au grants and programs",
    "url": "https://business.gov.au/grants-and-programs",
    "owner": "Australian Government",
-   "license": "CC BY 3.0 AU (© Commonwealth of Australia), except logos and third-party content",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the source page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "CC BY 3.0 AU for Commonwealth content on business.gov.au; logos and content supplied by third parties excluded",
+   "terms_url": "https://business.gov.au/legal-notices/copyright",
+   "allowed_use": "Reuse Commonwealth-authored text with attribution; facts only for state and third-party programmes",
+   "attribution": "© Commonwealth of Australia (business.gov.au), CC BY 3.0 AU",
+   "restrictions": "Do not frame business.gov.au pages; no images or trade marks; state-programme records use LocalLink wording (facts-only step)",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md)."
   },
   {
    "key": "minciencias",
@@ -335,21 +335,21 @@
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md): facts-only research may continue; import needs a check that website terms, database rights and extraction restrictions permit the reuse. Records carry LocalLink wording only (scripts/opps/facts-only.py)."
   },
   {
    "key": "innovate-uk-ifs",
    "name": "Innovate UK competitions — Innovation Funding Service",
    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
    "owner": "Innovate UK (UK Research and Innovation)",
-   "license": "GOV.UK service; licence statement not captured in the staged pages — LocalLink would use facts only, no text",
-   "terms_url": "—",
-   "allowed_use": "To be decided by the owner",
-   "attribution": "Link the competition page",
-   "restrictions": "Not importable until the owner sets approval",
+   "license": "Open Government Licence (Innovation Funding Service terms: content may be reproduced under the OGL if the licence conditions are followed)",
+   "terms_url": "https://apply-for-innovation-funding.service.gov.uk/info/terms-and-conditions",
+   "allowed_use": "Reproduce competition facts and text under the OGL",
+   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (Innovate UK).",
+   "restrictions": "Terms add an indemnity for breach of the licence terms and ask users to contact Innovate UK to reproduce content; LocalLink keeps to the OGL conditions",
    "reviewed": "2026-12-14",
-   "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "approval": "approved_with_conditions",
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md) placed this source under facts-only rules; its own terms state OGL reuse, so the reuse question is resolved. The \"contact us to reproduce\" sentence is advisory alongside the OGL grant."
   },
   {
    "key": "fapesp",
@@ -363,7 +363,7 @@
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md): facts-only research may continue; import needs a check that website terms, database rights and extraction restrictions permit the reuse. Records carry LocalLink wording only (scripts/opps/facts-only.py)."
   },
   {
    "key": "wellcome",
@@ -377,7 +377,7 @@
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md): facts-only research may continue; import needs a check that website terms, database rights and extraction restrictions permit the reuse. Records carry LocalLink wording only (scripts/opps/facts-only.py)."
   },
   {
    "key": "royal-society",
@@ -391,7 +391,7 @@
    "restrictions": "Not importable until the owner sets approval",
    "reviewed": "2026-12-14",
    "approval": "pending_review",
-   "notes": "Licence as read by the assistant; approval is the owner's decision."
+   "notes": "Owner decision of 2026-12-14 (conditional approval, see research/sources/DECISIONS-2026-12-14.md): facts-only research may continue; import needs a check that website terms, database rights and extraction restrictions permit the reuse. Records carry LocalLink wording only (scripts/opps/facts-only.py)."
   }
  ]
 }
