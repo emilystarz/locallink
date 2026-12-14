@@ -34,7 +34,7 @@ def add(tf, name, src, body):
     ti = tarfile.TarInfo(name); ti.size = len(b); tf.addfile(ti, io.BytesIO(b))
 tf = tarfile.open(out, 'w:gz'); n = m = 0
 for u in [l.strip() for l in open(lst) if l.strip()]:
-    slug = re.sub(r'[^a-z0-9-]+', '-', urllib.parse.urlparse(u).path.lower()).strip('-')[:110]
+    pu = urllib.parse.urlparse(u); slug = re.sub(r'[^a-z0-9-]+', '-', (pu.path + ('-' + pu.query if pu.query else '')).lower()).strip('-')[:110]
     try: final, h = get(u)
     except Exception as e: print('fail', u, e); time.sleep(1); continue
     add(tf, f'{slug}.txt', u, text(h)); n += 1; time.sleep(1)
