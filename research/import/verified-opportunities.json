@@ -96652,6 +96652,852 @@
    }
   },
   {
+   "key": "br-fapesp-18515-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a",
+   "status": "verified",
+   "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisa em empresa (PIPE)",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "availability": "open",
+   "deadline": "2027-01-26",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-01-26.",
+   "application_url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+   "website_url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+   "source_url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Súmula curricular do(s) pesquisador(es)",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de trabalho / cronograma",
+     "stage": "application"
+    },
+    {
+     "name": "Documentos da instituição/empresa",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-18256-chamada-conjunta-de-propostas-fapespconfapramp",
+   "status": "verified",
+   "title": "Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP. Modalidade de Apoio: Auxílio à Pesquisa Regular (APR)",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "4. Procedimentos para participação na Chamada 4.1. Condições Gerais: a. A submissão acontece em duas etapas: pré-propostas e propostas completas. Apenas consórcios de pesquisa cujas pré-propostas tenham sido aprovadas podem submeter propostas completas. b. Cada Pesquisador Responsável poderá submeter apenas uma pré-proposta nesta Chamada e não poderá ser alterado na proposta completa. c. Cada proposta deverá ter um Pesquisador Responsável no estado de São Paulo e, de acordo com as diretrizes da Chamada RAMP 2026, reunir em um consórcio pelo menos outros dois pesquisadores parceiros que solicitem financiamento em três países participantes da chamada. Pelo menos dois desses países devem ser Estados-membros da União Europeia ou países associados ao programa Horizon Europe . d. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidade de Apoio: Auxílio à Pesquisa Regular (APR); Valores citados na chamada, p. ex. R$ 600.000,00",
+   "availability": "open",
+   "deadline": "2027-02-15",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-02-15.",
+   "application_url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+   "website_url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+   "source_url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18256/chamada-conjunta-de-propostas-fapespconfapramp",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Súmula curricular do(s) pesquisador(es)",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-18444-chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pes",
+   "status": "verified",
+   "title": "Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático. Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "5. Elegibilidade Os critérios de elegibilidade são detalhados abaixo. É muito importante que os proponentes salientem explicitamente em sua Súmula Curricular os elementos que demonstrem que os critérios abaixo são satisfeitos. Caso tais elementos não sejam explicitamente caracterizados na Súmula, a proposta poderá ser considerada não elegível e denegada pela FAPESP, conforme previsto nas normas da FAPESP. A Súmula Curricular modelo FAPESP é um documento obrigatório para a submissão, devendo ser elaborada conforme o roteiro descrito em www.fapesp.br/sumula . …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidades de Apoio: Auxílio à Pesquisa Regular (APR) e Projeto Temático; Valores citados na chamada, p. ex. R$ 21.000.000,00",
+   "availability": "open",
+   "deadline": "2027-02-22",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-02-22.",
+   "application_url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+   "website_url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+   "source_url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Súmula curricular do(s) pesquisador(es)",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de trabalho / cronograma",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-18456-chamada-de-propostas-biota-sintese-e-transformacao",
+   "status": "verified",
+   "title": "Chamada de Propostas Biota Síntese e Transformação",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada de Propostas Biota Síntese e Transformação. Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidade de Apoio FAPESP: Auxílio à Pesquisa Regular; Valores citados na chamada, p. ex. R$ 15.000.000,00",
+   "availability": "open",
+   "deadline": "2027-02-22",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-02-22.",
+   "application_url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+   "website_url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+   "source_url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18456/chamada-de-propostas-biota-sintese-e-transformacao",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Súmula curricular do(s) pesquisador(es)",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de trabalho / cronograma",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-18531-chamada-de-propostas-fapesp-cern-2026",
+   "status": "verified",
+   "title": "Chamada de Propostas FAPESP - CERN 2026",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada de Propostas FAPESP - CERN 2026. Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1)",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "Pré-requisitos: Pesquisadores vinculados a Instituições de Ensino Superior e Pesquisa no estado de São Paulo",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidade de Apoio FAPESP: Projeto Temático e Jovem Pesquisador (Fase 1); Valores citados na chamada, p. ex. R$ 7.500.000,00",
+   "availability": "open",
+   "deadline": "2027-03-30",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-03-30.",
+   "application_url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+   "website_url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+   "source_url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18531/chamada-de-propostas-fapesp-cern-2026",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de gestão de dados",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-comunicarciencia",
+   "status": "verified",
+   "title": "Edital Comunicar Ciência – 2026",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP para pesquisadores e instituições do estado de São Paulo: Edital Comunicar Ciência – 2026. ",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "individual",
+   "eligibility": "4. Elegibilidade 4.1. São elegíveis para esta Chamada: 4.1.1. Pesquisadores: Pesquisadores Responsáveis ou Principais de projetos apoiados pela FAPESP nas modalidades: Projeto Temático, Centros de Pesquisa, Inovação e Difusão (CEPID), Centros de Pesquisa em Engenharia/Centros de Pesquisa Aplicada (CPE/CPA), Centros de Ciências para o Desenvolvimento (NPOP/CCD), Programa de Pesquisa em Políticas Públicas, Projeto Inicial (PI), Projeto Geração, Auxílio à Pesquisa Regular (APR, incluindo Primeiros Projetos) e Jovem Pesquisador (JP, incluindo JP-2 e Internacional). 4.1.1.1. O número do processo do Auxílio à Pesquisa em andamento deverá ser inserido no campo “Processo Vinculado” da proposta no SAGe. 4.1.1.2. O Auxílio à pesquisa em andamento, ao qual a Bolsa é vinculada, deve estar vigente pelo menos até setembro de 2027. 4.1.2. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Valores citados na chamada, p. ex. R$ 1.140,00",
+   "availability": "open",
+   "deadline": "2027-01-06",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-01-06.",
+   "application_url": "https://fapesp.br/comunicarciencia",
+   "website_url": "https://fapesp.br/comunicarciencia",
+   "source_url": "https://fapesp.br/comunicarciencia",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:comunicarciencia",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de trabalho / cronograma",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/comunicarciencia",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/comunicarciencia",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "br-fapesp-18434-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-te",
+   "status": "verified",
+   "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
+   "category": "grant_award",
+   "subcategory": "Chamada FAPESP — pesquisa em empresa (PIPE)",
+   "subjects": [
+    "general"
+   ],
+   "language": "pt",
+   "organization": {
+    "name": "FAPESP — Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "website_url": "https://fapesp.br/",
+    "country_code": "BR",
+    "city": "São Paulo"
+   },
+   "description": "Chamada da FAPESP: Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1. Modalidade de Apoio: PIPE - Fase 1",
+   "country_code": "BR",
+   "city": "São Paulo",
+   "location_precision": "city",
+   "mode": "in_person",
+   "lat": -23.5505,
+   "lng": -46.6333,
+   "coverage_level": "region",
+   "eligibility_scope": "local",
+   "eligible_countries": [
+    "BR"
+   ],
+   "international_applicants": "unknown",
+   "audiences": [
+    "adults",
+    "professionals"
+   ],
+   "education_levels": [],
+   "applicant_type": "organization",
+   "eligibility": "4.1) Requisitos do Pesquisador Responsável A proposta deve ser submetida pelo Pesquisador Responsável (PR), que assume a responsabilidade pela preparação, submissão da proposta e coordenação do projeto, caso seja aprovado pela FAPESP, e que deve atender os seguintes requisitos: a) ser sócio da Empresa Sede, pessoa natural, que detenha poderes para representar a empresa perante a FAPESP, comprovado pelos atos constitutivos da empresa. Administradores não sócios ou sócios de outras empresas participantes do capital social não são aceitos como Pesquisadores Responsáveis; b) residir no estado de São Paulo durante a execução do projeto; c) deter ou não os conhecimentos críticos para a execução do projeto. Caso também detenha os conhecimentos críticos para o projeto, deverá dedicar um mínimo de 24 horas semanais para sua execução e atender os demais requisitos que constam no item 4.3. …",
+   "cost_type": "free",
+   "application_fee": "none",
+   "funding_available": "yes",
+   "award_text": "Modalidade de Apoio: PIPE - Fase 1; Valores citados na chamada, p. ex. R$ 500.000,00",
+   "availability": "open",
+   "deadline": "2027-01-13",
+   "recurrence": "temporary",
+   "time_commitment": "unknown",
+   "next_cycle": "Prazo 2027-01-13.",
+   "application_url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+   "website_url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+   "source_url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+   "checked_at": "2026-12-14",
+   "source_key": "fapesp",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
+   "checklist_type": "grant",
+   "external_id": "fapesp:18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+   "documents_status": "specified",
+   "required_documents": [
+    {
+     "name": "Formulário de submissão no SAGe",
+     "stage": "application"
+    },
+    {
+     "name": "Projeto de pesquisa",
+     "stage": "application"
+    },
+    {
+     "name": "Súmula curricular do(s) pesquisador(es)",
+     "stage": "application"
+    },
+    {
+     "name": "Orçamento detalhado",
+     "stage": "application"
+    },
+    {
+     "name": "Plano de trabalho / cronograma",
+     "stage": "application"
+    },
+    {
+     "name": "Documentos da instituição/empresa",
+     "stage": "application"
+    }
+   ],
+   "application_steps": [
+    "Ler a chamada completa na página da FAPESP.",
+    "Submeter a proposta pelo sistema SAGe dentro do prazo."
+   ],
+   "evidence": {
+    "source_kind": "official_site",
+    "url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+    "process": "rules:fapesp 2026-12-14",
+    "checklist": {
+     "provider": "confirmed",
+     "applicant_type": "confirmed",
+     "eligibility": "confirmed",
+     "funding": "confirmed",
+     "application_route": "confirmed",
+     "status_or_cycle": "confirmed",
+     "deadline": "confirmed",
+     "documents": "confirmed"
+    },
+    "sources": [
+     {
+      "url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+      "publisher": "FAPESP",
+      "accessed": "2026-12-14",
+      "updated": null,
+      "claims": [
+       "prazo",
+       "elegibilidade",
+       "modalidade/valores",
+       "submissão",
+       "conteúdo da proposta"
+      ],
+      "level": "confirmed",
+      "contradictions": null
+     }
+    ],
+    "note": "Página oficial da chamada lida em português.",
+    "audit": [
+     {
+      "date": "2026-12-14",
+      "from": "verified",
+      "to": "verified",
+      "reasons": []
+     }
+    ]
+   }
+  },
+  {
    "key": "grantsgov-329436",
    "status": "verified",
    "title": "University Nuclear Leadership Program– Scholarship and Fellowship Support (DE-FOA-0002265)",

@@ -66,7 +66,7 @@ for f in sorted(glob.glob(os.path.join(d, '*--link*.txt'))):
         'deadline': cierre.isoformat() if cierre else None, 'recurrence': 'temporary', 'time_commitment': 'unknown',
         'next_cycle': (f'Apertura {apertura}; ' if apertura else '') + (f'cierre {cierre}.' if cierre else ''),
         'application_url': src, 'website_url': src, 'source_url': src, 'checked_at': today.isoformat(), 'source_key': 'minciencias',
-        'source_license': 'Hechos tomados de minciencias.gov.co; resumen propio de LocalLink (sin texto copiado)',
+        'source_license': 'Facts only from minciencias.gov.co (no text reused); LocalLink summary in Spanish',
         'checklist_type': 'grant', 'external_id': f'minciencias:{num or src}', 'documents_status': 'specified' if ok else 'unknown',
         'required_documents': [{'name': a[:120], 'stage': 'application'} for a in anexos[:15]] if ok else [],
         'application_steps': ['Leer los términos de referencia y anexos publicados en la página de la convocatoria.', 'Presentar la propuesta por el medio indicado en los términos de referencia antes del cierre.'],

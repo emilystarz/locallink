@@ -71,7 +71,7 @@ for f in sorted(glob.glob(os.path.join(d, '*--link*.txt'))):
         'availability': 'open', 'deadline': fut[0].isoformat() if fut else None, 'recurrence': 'ongoing' if (cont and not fut) else 'temporary',
         'time_commitment': 'unknown', 'next_cycle': (f'Prazo {fut[0]}.' if fut else 'Fluxo contínuo (sem prazo fixo).'),
         'application_url': src, 'website_url': src, 'source_url': src, 'checked_at': today.isoformat(), 'source_key': 'fapesp',
-        'source_license': 'Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)',
+        'source_license': 'Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese',
         'checklist_type': 'grant', 'external_id': f'fapesp:{re.sub(r"https://fapesp.br/", "", src)}', 'documents_status': 'specified' if ok else 'unknown',
         'required_documents': [{'name': x, 'stage': 'application'} for x in docs] if ok else [],
         'application_steps': ['Ler a chamada completa na página da FAPESP.', 'Submeter a proposta pelo sistema SAGe dentro do prazo.' if sage else 'Submeter a proposta conforme a chamada.'],

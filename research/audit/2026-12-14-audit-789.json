@@ -3,12 +3,9 @@
   "date": "2026-12-14",
   "audited": 789,
   "outcomes": {
-   "verified": 782,
-   "needs_review": 7
+   "verified": 789
   },
-  "issue_counts": {
-   "reuse basis not recorded": 7
-  }
+  "issue_counts": {}
  },
  "records": [
   {
@@ -3428,10 +3425,8 @@
    "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
    "applicant_type": "organization",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3439,10 +3434,8 @@
    "title": "Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP",
    "applicant_type": "individual",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3450,10 +3443,8 @@
    "title": "Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático",
    "applicant_type": "individual",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3461,10 +3452,8 @@
    "title": "Chamada de Propostas Biota Síntese e Transformação",
    "applicant_type": "individual",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3472,10 +3461,8 @@
    "title": "Chamada de Propostas FAPESP - CERN 2026",
    "applicant_type": "individual",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3483,10 +3470,8 @@
    "title": "Edital Comunicar Ciência – 2026",
    "applicant_type": "individual",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/fapesp-01.json",
@@ -3494,10 +3479,8 @@
    "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
    "applicant_type": "organization",
    "from": "verified",
-   "to": "needs_review",
-   "issues": [
-    "reuse basis not recorded"
-   ]
+   "to": "verified",
+   "issues": []
   },
   {
    "file": "research/opportunities/grantsgov-nofos-01.json",

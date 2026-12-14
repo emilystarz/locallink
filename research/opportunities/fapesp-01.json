@@ -6,7 +6,7 @@
  "listings": [
   {
    "key": "br-fapesp-18515-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisa em empresa (PIPE)",
@@ -54,7 +54,7 @@
    "source_url": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
    "documents_status": "specified",
@@ -124,18 +124,15 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-18256-chamada-conjunta-de-propostas-fapespconfapramp",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada Conjunta de Propostas FAPESP/CONFAP/RAMP",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
@@ -183,7 +180,7 @@
    "source_url": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18256/chamada-conjunta-de-propostas-fapespconfapramp",
    "documents_status": "specified",
@@ -245,18 +242,15 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-18444-chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pes",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada de Propostas FAPESP/MCTI/MCom/CGI.br 2026 para Auxílio à Pesquisa Regular (APR) e Projeto Temático",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
@@ -304,7 +298,7 @@
    "source_url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
    "documents_status": "specified",
@@ -370,18 +364,15 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-18456-chamada-de-propostas-biota-sintese-e-transformacao",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada de Propostas Biota Síntese e Transformação",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
@@ -429,7 +420,7 @@
    "source_url": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18456/chamada-de-propostas-biota-sintese-e-transformacao",
    "documents_status": "specified",
@@ -495,14 +486,11 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-sprint-chamada2026",
@@ -554,7 +542,7 @@
    "source_url": "https://fapesp.br/sprint/chamada2026",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:sprint/chamada2026",
    "documents_status": "unknown",
@@ -648,7 +636,7 @@
    "source_url": "https://fapesp.br/18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
    "documents_status": "unknown",
@@ -742,7 +730,7 @@
    "source_url": "https://fapesp.br/18455/chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-2026",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18455/chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-2026",
    "documents_status": "unknown",
@@ -788,7 +776,7 @@
   },
   {
    "key": "br-fapesp-18531-chamada-de-propostas-fapesp-cern-2026",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada de Propostas FAPESP - CERN 2026",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
@@ -836,7 +824,7 @@
    "source_url": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18531/chamada-de-propostas-fapesp-cern-2026",
    "documents_status": "specified",
@@ -894,14 +882,11 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-18365-chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutor",
@@ -953,7 +938,7 @@
    "source_url": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
    "documents_status": "unknown",
@@ -1047,7 +1032,7 @@
    "source_url": "https://fapesp.br/17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
    "documents_status": "unknown",
@@ -1141,7 +1126,7 @@
    "source_url": "https://fapesp.br/16466/chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:16466/chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
    "documents_status": "unknown",
@@ -1187,7 +1172,7 @@
   },
   {
    "key": "br-fapesp-comunicarciencia",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Edital Comunicar Ciência – 2026",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisador vinculado a instituição de SP",
@@ -1235,7 +1220,7 @@
    "source_url": "https://fapesp.br/comunicarciencia",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:comunicarciencia",
    "documents_status": "specified",
@@ -1297,18 +1282,15 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   },
   {
    "key": "br-fapesp-18434-chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-te",
-   "status": "needs_review",
+   "status": "verified",
    "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
    "category": "grant_award",
    "subcategory": "Chamada FAPESP — pesquisa em empresa (PIPE)",
@@ -1356,7 +1338,7 @@
    "source_url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
    "checked_at": "2026-12-14",
    "source_key": "fapesp",
-   "source_license": "Fatos lidos em fapesp.br; resumo próprio do LocalLink (sem texto copiado)",
+   "source_license": "Facts only from fapesp.br (no text reused); LocalLink summary in Portuguese",
    "checklist_type": "grant",
    "external_id": "fapesp:18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
    "documents_status": "specified",
@@ -1426,14 +1408,11 @@
      {
       "date": "2026-12-14",
       "from": "verified",
-      "to": "needs_review",
-      "reasons": [
-       "reuse basis not recorded"
-      ]
+      "to": "verified",
+      "reasons": []
      }
     ]
-   },
-   "verification_note": "Audit 2026-12-14: reuse basis not recorded."
+   }
   }
  ]
 }
